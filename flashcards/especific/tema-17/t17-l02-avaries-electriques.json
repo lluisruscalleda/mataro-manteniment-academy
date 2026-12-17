@@ -1,0 +1,61 @@
+{
+  "conceptId": "t17-l02-avaries-electriques",
+  "topic": 17,
+  "cards": [
+    {
+      "id": "t17-l02-fc01",
+      "topic": 17,
+      "lessonId": "t17-l02-avaries-electriques",
+      "front": "Què indica un dispar d’un diferencial pur?",
+      "back": "Una actuació associada a la funció diferencial; no localitza la fuita ni confirma una sobrecàrrega.",
+      "tags": [
+        "tema-17",
+        "avaries-electriques"
+      ]
+    },
+    {
+      "id": "t17-l02-fc02",
+      "topic": 17,
+      "lessonId": "t17-l02-avaries-electriques",
+      "front": "Què pot haver-hi darrere un dispar magnetotèrmic ràpid?",
+      "back": "Un corrent elevat, per exemple un curtcircuit o un transitori. Cal contrast tècnic.",
+      "tags": [
+        "tema-17",
+        "avaries-electriques"
+      ]
+    },
+    {
+      "id": "t17-l02-fc03",
+      "topic": 17,
+      "lessonId": "t17-l02-avaries-electriques",
+      "front": "Què passa si es triplica R amb I constant?",
+      "back": "La potència local I²R es triplica, sense que calgui un augment del corrent.",
+      "tags": [
+        "tema-17",
+        "avaries-electriques"
+      ]
+    },
+    {
+      "id": "t17-l02-fc04",
+      "topic": 17,
+      "lessonId": "t17-l02-avaries-electriques",
+      "front": "Quina diferència hi ha entre fuita i aïllament deficient?",
+      "back": "La fuita és corrent per un camí no previst; la degradació de l’aïllament n’és una possible causa.",
+      "tags": [
+        "tema-17",
+        "avaries-electriques"
+      ]
+    },
+    {
+      "id": "t17-l02-fc05",
+      "topic": 17,
+      "lessonId": "t17-l02-avaries-electriques",
+      "front": "Què cal revisar en una proposta per sobrecàrrega?",
+      "back": "Coherència entre demanda, capacitat dels conductors i proteccions, amb justificació professional.",
+      "tags": [
+        "tema-17",
+        "avaries-electriques"
+      ]
+    }
+  ]
+}

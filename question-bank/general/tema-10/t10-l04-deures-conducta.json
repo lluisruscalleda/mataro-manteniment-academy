@@ -1,0 +1,356 @@
+{
+  "conceptId": "t10-l04-deures-conducta",
+  "topic": 10,
+  "questions": [
+    {
+      "id": "t10-l04-deures-conducta-q01",
+      "topic": 10,
+      "conceptId": "t10-l04-deures-conducta",
+      "lessonRef": "content/general/tema-10/llicons/04-deures-conducta.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Tema 10, lliçó 4. L'article 52 imposa:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "El sou del subgrup."
+        },
+        {
+          "key": "B",
+          "text": "La classificació C1."
+        },
+        {
+          "key": "C",
+          "text": "Diligència i subjecció a l'ordenament, amb els principis que enumera."
+        },
+        {
+          "key": "D",
+          "text": "La jubilació als seixanta-cinc."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Objectivitat, imparcialitat i confidencialitat en formen part.",
+      "explanationsIncorrect": {
+        "A": "El sou és l'article 23.",
+        "B": "El C1 és l'article 76.",
+        "D": "La jubilació és l'article 67."
+      }
+    },
+    {
+      "id": "t10-l04-deures-conducta-q02",
+      "topic": 10,
+      "conceptId": "t10-l04-deures-conducta",
+      "lessonRef": "content/general/tema-10/llicons/04-deures-conducta.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Tema 10, lliçó 4. Davant d'un interès personal en un assumpte:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Cal abstenir-se, article 53.5."
+        },
+        {
+          "key": "B",
+          "text": "N'hi ha prou amb comunicar-ho a l'empresa."
+        },
+        {
+          "key": "C",
+          "text": "L'interès no importa si la feina és de manteniment."
+        },
+        {
+          "key": "D",
+          "text": "Cal esperar la Llei 40/2015, no llegida, per tenir cap deure."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "L'article 53.6 hi afegeix no intervenir en el negoci en conflicte.",
+      "explanationsIncorrect": {
+        "B": "Comunicar-ho a l'empresa no és el precepte.",
+        "C": "La tasca no esborra l'interès.",
+        "D": "El deure ètic ja és a l'Estatut."
+      }
+    },
+    {
+      "id": "t10-l04-deures-conducta-q03",
+      "topic": 10,
+      "conceptId": "t10-l04-deures-conducta",
+      "lessonRef": "content/general/tema-10/llicons/04-deures-conducta.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Tema 10, lliçó 4. El vehicle municipal:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "És del tècnic mentre dura el torn."
+        },
+        {
+          "key": "B",
+          "text": "Es pot fer servir per a un encàrrec particular curt."
+        },
+        {
+          "key": "C",
+          "text": "És una retribució complementària."
+        },
+        {
+          "key": "D",
+          "text": "No es pot usar en profit propi, article 54.5."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "També cal vetllar per la conservació.",
+      "explanationsIncorrect": {
+        "A": "No transfereix la propietat.",
+        "B": "La durada del trajecte no és l'excepció.",
+        "C": "El vehicle no és un concepte de nòmina."
+      }
+    },
+    {
+      "id": "t10-l04-deures-conducta-q04",
+      "topic": 10,
+      "conceptId": "t10-l04-deures-conducta",
+      "lessonRef": "content/general/tema-10/llicons/04-deures-conducta.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 10, lliçó 4. La informació coneguda pel càrrec:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Es pot passar a un licitador si el tècnic vol ajudar."
+        },
+        {
+          "key": "B",
+          "text": "No es pot usar en benefici propi o de tercers, article 53.12."
+        },
+        {
+          "key": "C",
+          "text": "És sempre anònima."
+        },
+        {
+          "key": "D",
+          "text": "Substitueix el secret professional de la transparència."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "També cal discreció i secret de les matèries de difusió prohibida.",
+      "explanationsIncorrect": {
+        "A": "Ajudar el tercer és el supòsit prohibit.",
+        "C": "No és una categoria del Reglament.",
+        "D": "Són deures diferents."
+      }
+    },
+    {
+      "id": "t10-l04-deures-conducta-q05",
+      "topic": 10,
+      "conceptId": "t10-l04-deures-conducta",
+      "lessonRef": "content/general/tema-10/llicons/04-deures-conducta.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 10, lliçó 4. Una ordre que és infracció manifesta:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "S'obeeix sempre."
+        },
+        {
+          "key": "B",
+          "text": "Es negocia amb l'empresa."
+        },
+        {
+          "key": "C",
+          "text": "No s'obeeix i es comunica als òrgans d'inspecció, article 54.3."
+        },
+        {
+          "key": "D",
+          "text": "Fa perdre la condició de funcionari."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "No tota discrepància tècnica és infracció manifesta.",
+      "explanationsIncorrect": {
+        "A": "L'obediència té aquesta excepció.",
+        "B": "No és un negoci.",
+        "D": "No és una causa de l'article 63."
+      }
+    },
+    {
+      "id": "t10-l04-deures-conducta-q06",
+      "topic": 10,
+      "conceptId": "t10-l04-deures-conducta",
+      "lessonRef": "content/general/tema-10/llicons/04-deures-conducta.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 10, lliçó 4. Un regal d'una empresa de manteniment:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Es rebutja si va més enllà dels usos socials i de cortesia, article 54.6."
+        },
+        {
+          "key": "B",
+          "text": "S'accepta si no hi ha diners."
+        },
+        {
+          "key": "C",
+          "text": "És una indemnització per raó del servei."
+        },
+        {
+          "key": "D",
+          "text": "És un trienni."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "El Codi penal no s'ha llegit. El deure de conducta sí.",
+      "explanationsIncorrect": {
+        "B": "El precepte no es limita als diners.",
+        "C": "L'article 28 és una altra cosa.",
+        "D": "El trienni és antiguitat."
+      }
+    },
+    {
+      "id": "t10-l04-deures-conducta-q07",
+      "topic": 10,
+      "conceptId": "t10-l04-deures-conducta",
+      "lessonRef": "content/general/tema-10/llicons/04-deures-conducta.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 10, lliçó 4. Els principis de l'article 52 informen:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "La quantia del sou."
+        },
+        {
+          "key": "B",
+          "text": "El nombre de places."
+        },
+        {
+          "key": "C",
+          "text": "L'edat de jubilació."
+        },
+        {
+          "key": "D",
+          "text": "La interpretació i l'aplicació del règim disciplinari."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "El catàleg de faltes no s'ha llegit.",
+      "explanationsIncorrect": {
+        "A": "No fixen euros.",
+        "B": "No fixen places.",
+        "C": "No fixen l'edat."
+      }
+    },
+    {
+      "id": "t10-l04-deures-conducta-q08",
+      "topic": 10,
+      "conceptId": "t10-l04-deures-conducta",
+      "lessonRef": "content/general/tema-10/llicons/04-deures-conducta.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Tema 10, lliçó 4. L'article 54.9:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Autoritza a treballar en tensió per acabar abans."
+        },
+        {
+          "key": "B",
+          "text": "Mana observar les normes de seguretat i salut laboral."
+        },
+        {
+          "key": "C",
+          "text": "És el dret de vaga."
+        },
+        {
+          "key": "D",
+          "text": "És la paga extra."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "El dret correlatiu és l'article 14.l. No s'ensenya la maniobra.",
+      "explanationsIncorrect": {
+        "A": "No autoritza a retirar la protecció.",
+        "C": "La vaga és l'article 15.",
+        "D": "La paga és l'article 22."
+      }
+    },
+    {
+      "id": "t10-l04-deures-conducta-q09",
+      "topic": 10,
+      "conceptId": "t10-l04-deures-conducta",
+      "lessonRef": "content/general/tema-10/llicons/04-deures-conducta.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Tema 10, lliçó 4. La llengua d'atenció:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Només el castellà, encara que el català sigui oficial."
+        },
+        {
+          "key": "B",
+          "text": "La tria l'empresa contractista."
+        },
+        {
+          "key": "C",
+          "text": "És la que la persona demani si és oficial al territori, article 54.11."
+        },
+        {
+          "key": "D",
+          "text": "No és un principi de conducta."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "A Catalunya hi ha dues llengües oficials. El requisit C1 de la convocatòria és una altra norma, ja extractada.",
+      "explanationsIncorrect": {
+        "A": "El precepte no exclou la llengua oficial demanada.",
+        "B": "No la tria l'adjudicatari.",
+        "D": "És l'apartat 11."
+      }
+    },
+    {
+      "id": "t10-l04-deures-conducta-q10",
+      "topic": 10,
+      "conceptId": "t10-l04-deures-conducta",
+      "lessonRef": "content/general/tema-10/llicons/04-deures-conducta.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Tema 10, lliçó 4. Objectivitat i imparcialitat:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Són principis de l'article 52 i es concreten a l'article 53.2."
+        },
+        {
+          "key": "B",
+          "text": "Permeten afavorir l'empresa de l'entorn."
+        },
+        {
+          "key": "C",
+          "text": "Són causes de pèrdua de la condició."
+        },
+        {
+          "key": "D",
+          "text": "Són retribucions bàsiques."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "L'actuació es fonamenta en consideracions objectives.",
+      "explanationsIncorrect": {
+        "B": "Afavorir l'entorn és el conflicte.",
+        "C": "No són l'article 63.",
+        "D": "No són el sou."
+      }
+    }
+  ]
+}

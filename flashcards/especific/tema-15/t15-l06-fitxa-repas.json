@@ -1,0 +1,61 @@
+{
+  "conceptId": "t15-l06-fitxa-repas",
+  "topic": 15,
+  "cards": [
+    {
+      "id": "t15-l06-fc01",
+      "topic": 15,
+      "lessonId": "t15-l06",
+      "front": "Quines tres dades no resol el color del conductor?",
+      "back": "La secció, el corrent admissible i la presència o absència de tensió.",
+      "tags": [
+        "tema-15",
+        "fitxa-repas"
+      ]
+    },
+    {
+      "id": "t15-l06-fc02",
+      "topic": 15,
+      "lessonId": "t15-l06",
+      "front": "Què tenen en comú una tapa sense eines i una canal inferior a IP4X?",
+      "back": "Qualsevol de les dues condicions porta al supòsit de coberta estanca i mínim 300/500 V.",
+      "tags": [
+        "tema-15",
+        "fitxa-repas"
+      ]
+    },
+    {
+      "id": "t15-l06-fc03",
+      "topic": 15,
+      "lessonId": "t15-l06",
+      "front": "Retorn íntegre pel neutre i demanda excessiva: quina funció cal distingir?",
+      "back": "La de sobrecàrrega. El balanç dels actius pot ser nul malgrat l'excés.",
+      "tags": [
+        "tema-15",
+        "fitxa-repas"
+      ]
+    },
+    {
+      "id": "t15-l06-fc04",
+      "topic": 15,
+      "lessonId": "t15-l06",
+      "front": "Com s'ordenen comptador a l'origen, quadre, eina portàtil i ordinador sensible?",
+      "back": "Categories IV, III, II i I, respectivament; indiquen suport a impuls.",
+      "tags": [
+        "tema-15",
+        "fitxa-repas"
+      ]
+    },
+    {
+      "id": "t15-l06-fc05",
+      "topic": 15,
+      "lessonId": "t15-l06",
+      "front": "Quina pregunta separa dos riscos de contacte en una fotografia comentada?",
+      "back": "És una part activa en servei normal o una massa que ha quedat en tensió per defecte?",
+      "tags": [
+        "tema-15",
+        "fitxa-repas"
+      ]
+    }
+  ]
+}

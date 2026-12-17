@@ -1,0 +1,1176 @@
+{
+  "conceptId": "t16-acumulat",
+  "topic": 16,
+  "questions": [
+    {
+      "id": "t16-acumulat-q01",
+      "topic": 16,
+      "conceptId": "t16-acumulat",
+      "lessonId": "t16-l06-fitxa-repas",
+      "lessonRef": "content/especific/tema-16/llicons/06-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "conceptual",
+      "prompt": "En l’expressió «un lumen incident per metre quadrat», de quina unitat es dona la definició?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Candela"
+        },
+        {
+          "key": "B",
+          "text": "Lux"
+        },
+        {
+          "key": "C",
+          "text": "Watt"
+        },
+        {
+          "key": "D",
+          "text": "Estereoradiant"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "És flux incident per superfície.",
+      "explanationsIncorrect": {
+        "A": "És flux per angle sòlid.",
+        "C": "Expressa potència.",
+        "D": "Mesura angle sòlid."
+      },
+      "source": "INSHT (INSST), Iluminación en el puesto de trabajo (2015), §§ 2.1–2.5, p. 5–12: magnituds i contrast — https://www.insst.es/documents/94886/789635/Iluminacion+en+el+puesto+de+trabajo.pdf/9f9299b8-ec3c-449e-81af-2f178848fd0a?t=1605802874413#page=5",
+      "normativeReference": null,
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t16-acumulat-q02",
+      "topic": 16,
+      "conceptId": "t16-acumulat",
+      "lessonId": "t16-l06-fitxa-repas",
+      "lessonRef": "content/especific/tema-16/llicons/06-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "conceptual",
+      "prompt": "Per descriure una pantalla vista des d’una butaca, quina magnitud aporta un luminancímetre?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Flux global de tot el recinte"
+        },
+        {
+          "key": "B",
+          "text": "Potència elèctrica del monitor"
+        },
+        {
+          "key": "C",
+          "text": "Il·luminància rebuda pel teclat"
+        },
+        {
+          "key": "D",
+          "text": "Luminància dirigida a la butaca"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "L’instrument avalua la llum de la superfície en la direcció de visió.",
+      "explanationsIncorrect": {
+        "A": "No integra la totalitat de la llum de la sala.",
+        "B": "La mesura és fotomètrica, no elèctrica.",
+        "C": "Seria una lectura independent de luxímetre."
+      },
+      "source": "INSHT (INSST), Iluminación en el puesto de trabajo (2015), §§ 2.1–2.5, p. 5–12: magnituds i contrast — https://www.insst.es/documents/94886/789635/Iluminacion+en+el+puesto+de+trabajo.pdf/9f9299b8-ec3c-449e-81af-2f178848fd0a?t=1605802874413#page=5 · INSHT (INSST), Iluminación en el puesto de trabajo (2015), p. 32–38: mesures i enlluernament — https://www.insst.es/documents/94886/789635/Iluminacion+en+el+puesto+de+trabajo.pdf/9f9299b8-ec3c-449e-81af-2f178848fd0a?t=1605802874413#page=32",
+      "normativeReference": null,
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t16-acumulat-q03",
+      "topic": 16,
+      "conceptId": "t16-acumulat",
+      "lessonId": "t16-l06-fitxa-repas",
+      "lessonRef": "content/especific/tema-16/llicons/06-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "conceptual",
+      "prompt": "Quina especificació d’una oferta informa d’una fidelitat mitjana respecte d’una referència cromàtica?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "3.500 K"
+        },
+        {
+          "key": "B",
+          "text": "3.500 lm"
+        },
+        {
+          "key": "C",
+          "text": "93 lm/W"
+        },
+        {
+          "key": "D",
+          "text": "Ra 93"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Ra resumeix la reproducció cromàtica.",
+      "explanationsIncorrect": {
+        "A": "Informa de l’aparença del blanc.",
+        "B": "Informa de flux lluminós.",
+        "C": "Informa de l’eficàcia."
+      },
+      "source": "INSHT (INSST), Iluminación en el puesto de trabajo (2015), § 7.1, p. 19–20: color aparent i Ra — https://www.insst.es/documents/94886/789635/Iluminacion+en+el+puesto+de+trabajo.pdf/9f9299b8-ec3c-449e-81af-2f178848fd0a?t=1605802874413#page=19",
+      "normativeReference": null,
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t16-acumulat-q04",
+      "topic": 16,
+      "conceptId": "t16-acumulat",
+      "lessonId": "t16-l06-fitxa-repas",
+      "lessonRef": "content/especific/tema-16/llicons/06-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "conceptual",
+      "prompt": "Ampliació. Amb quin principi s’associa un LED?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Filament incandescent dins d’un gas halogen"
+        },
+        {
+          "key": "B",
+          "text": "Descàrrega en vapor de sodi a baixa pressió"
+        },
+        {
+          "key": "C",
+          "text": "Emissió de llum en un semiconductor"
+        },
+        {
+          "key": "D",
+          "text": "Fluorescència d’un tub per descàrrega en gas"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "És un díode emissor de llum.",
+      "explanationsIncorrect": {
+        "A": "Descriu una halògena.",
+        "B": "És una altra tecnologia de font.",
+        "D": "El tub convencional no és un díode."
+      },
+      "source": "INSHT (INSST), Iluminación en el puesto de trabajo (2015), §§ 7.1.1–7.1.3, p. 21–25: tecnologies — https://www.insst.es/documents/94886/789635/Iluminacion+en+el+puesto+de+trabajo.pdf/9f9299b8-ec3c-449e-81af-2f178848fd0a?t=1605802874413#page=21",
+      "normativeReference": null,
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t16-acumulat-q05",
+      "topic": 16,
+      "conceptId": "t16-acumulat",
+      "lessonId": "t16-l06-fitxa-repas",
+      "lessonRef": "content/especific/tema-16/llicons/06-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "conceptual",
+      "prompt": "Una sala disposa de llum comuna i d’un reforç només sobre els punts de lectura. Quin sistema descriu la cobertura?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Exclusivament indirecte"
+        },
+        {
+          "key": "B",
+          "text": "General amb suport localitzat"
+        },
+        {
+          "key": "C",
+          "text": "Només localitzat"
+        },
+        {
+          "key": "D",
+          "text": "Només d’evacuació"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "Es distingeixen cobertura del recinte i reforç de tasca.",
+      "explanationsIncorrect": {
+        "A": "No sabem si la llum arriba per reflexió.",
+        "C": "Hi ha una component comuna explícita.",
+        "D": "La funció descrita és lectura normal."
+      },
+      "source": "INSHT (INSST), Iluminación en el puesto de trabajo (2015), § 7, p. 25–29: lluminàries i distribució — https://www.insst.es/documents/94886/789635/Iluminacion+en+el+puesto+de+trabajo.pdf/9f9299b8-ec3c-449e-81af-2f178848fd0a?t=1605802874413#page=25",
+      "normativeReference": null,
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t16-acumulat-q06",
+      "topic": 16,
+      "conceptId": "t16-acumulat",
+      "lessonId": "t16-l06-fitxa-repas",
+      "lessonRef": "content/especific/tema-16/llicons/06-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Ampliació. Quina categoria laboral de l’annex IV té 50 lx de partida a 85 cm del terra?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Àrea general ocasional"
+        },
+        {
+          "key": "B",
+          "text": "Via habitual"
+        },
+        {
+          "key": "C",
+          "text": "Tasca baixa"
+        },
+        {
+          "key": "D",
+          "text": "Àrea general habitual"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Coincideixen nivell, ús i pla de valoració.",
+      "explanationsIncorrect": {
+        "B": "Té el mateix mínim, però al terra.",
+        "C": "Parteix de 100 lx al pla de la tasca.",
+        "D": "El valor de partida és 100 lx."
+      },
+      "source": "RD 486/1997, art. 1 i annex IV.1–4: llocs de treball — https://www.boe.es/buscar/act.php?id=BOE-A-1997-8669#aniv",
+      "normativeReference": "RD 486/1997, art. 1 i annex IV.1–4: llocs de treball",
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t16-acumulat-q07",
+      "topic": 16,
+      "conceptId": "t16-acumulat",
+      "lessonId": "t16-l06-fitxa-repas",
+      "lessonRef": "content/especific/tema-16/llicons/06-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Ampliació. En circulació normal subjecta a SUA 4, quin espai interior té l’excepció específica de 50 lx?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Passadís ordinari d’accés a les oficines"
+        },
+        {
+          "key": "B",
+          "text": "Escala interior ordinària de l’edifici administratiu"
+        },
+        {
+          "key": "C",
+          "text": "Aparcament interior"
+        },
+        {
+          "key": "D",
+          "text": "Vestíbul ordinari interior d’accés públic"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "El DB diferencia expressament aquest cas.",
+      "explanationsIncorrect": {
+        "A": "S’aplica el mínim interior ordinari de 100 lx.",
+        "B": "No és l’excepció d’aparcament.",
+        "D": "No queda assimilat a un aparcament pel fet de ser de pas."
+      },
+      "source": "CTE DB SUA 4, § 1, p. 21: circulació normal — https://www.codigotecnico.org/pdf/Documentos/SUA/DBSUA.pdf#page=21",
+      "normativeReference": "CTE DB SUA 4, § 1, p. 21: circulació normal",
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t16-acumulat-q08",
+      "topic": 16,
+      "conceptId": "t16-acumulat",
+      "lessonId": "t16-l06-fitxa-repas",
+      "lessonRef": "content/especific/tema-16/llicons/06-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Ampliació. Quina afirmació sobre un teatre petit és correcta segons l’àmbit de la ITC-BT-28?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Només s’hi inclou si supera 100 ocupants"
+        },
+        {
+          "key": "B",
+          "text": "Depèn només de tenir més d’1 kW d’enllumenat"
+        },
+        {
+          "key": "C",
+          "text": "Només s’hi inclou si l’edifici és municipal"
+        },
+        {
+          "key": "D",
+          "text": "S’hi inclou com a local d’espectacles independentment de l’ocupació"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "La instrucció esmenta expressament els teatres.",
+      "explanationsIncorrect": {
+        "A": "Confón la classificació amb un criteri de dotació per recinte.",
+        "B": "Aquest llindar pertany al reglament d’eficiència exterior.",
+        "C": "La titularitat no és el criteri d’aquesta categoria."
+      },
+      "source": "RD 842/2002, REBT, ITC-BT-28, §§ 1 i 3: pública concurrència — https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-28",
+      "normativeReference": "RD 842/2002, REBT, ITC-BT-28, §§ 1 i 3: pública concurrència",
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t16-acumulat-q09",
+      "topic": 16,
+      "conceptId": "t16-acumulat",
+      "lessonId": "t16-l06-fitxa-repas",
+      "lessonRef": "content/especific/tema-16/llicons/06-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "metrics",
+      "prompt": "Ampliació. Una fitxa consigna 0,75 kW en règim estable. A quants watts equival?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "750 W"
+        },
+        {
+          "key": "B",
+          "text": "75 W"
+        },
+        {
+          "key": "C",
+          "text": "7.500 W"
+        },
+        {
+          "key": "D",
+          "text": "0,00075 W"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Cada kW comprèn mil watts.",
+      "explanationsIncorrect": {
+        "B": "S’ha multiplicat per cent.",
+        "C": "S’ha desplaçat la coma una posició de més.",
+        "D": "S’ha fet la conversió inversa."
+      },
+      "source": "U.S. Energy Information Administration, Measuring electricity: watt, Wh i kWh — https://www.eia.gov/energyexplained/electricity/measuring-electricity.php",
+      "normativeReference": null,
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t16-acumulat-q10",
+      "topic": 16,
+      "conceptId": "t16-acumulat",
+      "lessonId": "t16-l06-fitxa-repas",
+      "lessonRef": "content/especific/tema-16/llicons/06-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "case-study",
+      "prompt": "Un reflector concentra més flux en un mateix con sense canviar el flux global. Què augmenta necessàriament dins del con?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "El flux global de la font"
+        },
+        {
+          "key": "B",
+          "text": "La intensitat mitjana"
+        },
+        {
+          "key": "C",
+          "text": "La potència elèctrica instal·lada"
+        },
+        {
+          "key": "D",
+          "text": "L’àrea aparent de qualsevol objecte il·luminat"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "El numerador augmenta i l’angle sòlid es manté.",
+      "explanationsIncorrect": {
+        "A": "El supòsit el manté constant.",
+        "C": "Redistribuir flux no exigeix canviar potència.",
+        "D": "L’àrea aparent depèn de la geometria de visió."
+      },
+      "source": "INSHT (INSST), Iluminación en el puesto de trabajo (2015), §§ 2.1–2.5, p. 5–12: magnituds i contrast — https://www.insst.es/documents/94886/789635/Iluminacion+en+el+puesto+de+trabajo.pdf/9f9299b8-ec3c-449e-81af-2f178848fd0a?t=1605802874413#page=5",
+      "normativeReference": null,
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t16-acumulat-q11",
+      "topic": 16,
+      "conceptId": "t16-acumulat",
+      "lessonId": "t16-l06-fitxa-repas",
+      "lessonRef": "content/especific/tema-16/llicons/06-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "metrics",
+      "prompt": "Ampliació. Una font puntual aporta 50 lx en incidència normal a 4 m. Quina intensitat té cap al punt si no hi ha altres aportacions?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "200 cd"
+        },
+        {
+          "key": "B",
+          "text": "800 cd"
+        },
+        {
+          "key": "C",
+          "text": "3,125 cd"
+        },
+        {
+          "key": "D",
+          "text": "50 cd"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "En incidència normal cal multiplicar 50 pels 16 m² de distància al quadrat.",
+      "explanationsIncorrect": {
+        "A": "S’ha multiplicat només per la distància.",
+        "C": "S’ha dividit pel quadrat quan calia desfer la divisió.",
+        "D": "La correspondència numèrica només s’obtindria a un metre."
+      },
+      "source": "INSHT (INSST), Iluminación en el puesto de trabajo (2015), § 3, p. 12–13: distància i cosinus — https://www.insst.es/documents/94886/789635/Iluminacion+en+el+puesto+de+trabajo.pdf/9f9299b8-ec3c-449e-81af-2f178848fd0a?t=1605802874413#page=12",
+      "normativeReference": null,
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t16-acumulat-q12",
+      "topic": 16,
+      "conceptId": "t16-acumulat",
+      "lessonId": "t16-l06-fitxa-repas",
+      "lessonRef": "content/especific/tema-16/llicons/06-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "metrics",
+      "prompt": "Dues meitats iguals d’un plafó reben mitjanes de 150 i 450 lx. Quina és la mitjana del plafó?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "600 lx"
+        },
+        {
+          "key": "B",
+          "text": "150 lx"
+        },
+        {
+          "key": "C",
+          "text": "300 lx"
+        },
+        {
+          "key": "D",
+          "text": "450 lx"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Les dues àrees pesen igual i es fa la semisuma.",
+      "explanationsIncorrect": {
+        "A": "S’han sumat nivells de regions disjuntes sense ponderar.",
+        "B": "És la menor de les dues mitjanes parcials.",
+        "D": "És la major, no el valor representatiu del conjunt."
+      },
+      "source": "INSHT (INSST), Iluminación en el puesto de trabajo (2015), §§ 2.1–2.5, p. 5–12: magnituds i contrast — https://www.insst.es/documents/94886/789635/Iluminacion+en+el+puesto+de+trabajo.pdf/9f9299b8-ec3c-449e-81af-2f178848fd0a?t=1605802874413#page=5",
+      "normativeReference": null,
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t16-acumulat-q13",
+      "topic": 16,
+      "conceptId": "t16-acumulat",
+      "lessonId": "t16-l06-fitxa-repas",
+      "lessonRef": "content/especific/tema-16/llicons/06-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "metrics",
+      "prompt": "Per obtenir 3.600 lm amb una eficàcia declarada del conjunt de 90 lm/W, quina potència s’infereix al mateix règim?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "25 W"
+        },
+        {
+          "key": "B",
+          "text": "324 W"
+        },
+        {
+          "key": "C",
+          "text": "40 W"
+        },
+        {
+          "key": "D",
+          "text": "90 W"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Es divideix el flux per l’eficàcia.",
+      "explanationsIncorrect": {
+        "A": "No proporciona el flux indicat a 90 lm/W.",
+        "B": "No correspon al quocient de les dades.",
+        "D": "S’ha copiat l’eficàcia com si fos potència."
+      },
+      "source": "RD 1890/2008, Reglament, art. 3.2, 3.3 i 3.21–22: eficàcia, flux i uniformitats — https://www.boe.es/buscar/act.php?id=BOE-A-2008-18634#a3",
+      "normativeReference": "RD 1890/2008, Reglament, art. 3.2, 3.3 i 3.21–22: eficàcia, flux i uniformitats",
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t16-acumulat-q14",
+      "topic": 16,
+      "conceptId": "t16-acumulat",
+      "lessonId": "t16-l06-fitxa-repas",
+      "lessonRef": "content/especific/tema-16/llicons/06-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "case-study",
+      "prompt": "Un inventari antic compta 16 tubs en 8 lluminàries dobles. La proposta nova té 8 conjunts integrats. Quina comparació és coherent?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Flux de sortida i watts totals dels vuit conjunts de cada opció"
+        },
+        {
+          "key": "B",
+          "text": "Flux de 16 tubs nus contra el de vuit conjunts, sense advertiments"
+        },
+        {
+          "key": "C",
+          "text": "Vuit tubs antics contra vuit conjunts nous"
+        },
+        {
+          "key": "D",
+          "text": "Només nombre de lluminàries"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Compara el mateix límit físic, incloent òptica i auxiliars.",
+      "explanationsIncorrect": {
+        "B": "Les pèrdues òptiques queden només en una alternativa.",
+        "C": "S’omet la meitat de les fonts antigues.",
+        "D": "La coincidència de nombre no implica igual servei ni consum."
+      },
+      "source": "INSHT (INSST), Iluminación en el puesto de trabajo (2015), §§ 7.1.1–7.1.3, p. 21–25: tecnologies — https://www.insst.es/documents/94886/789635/Iluminacion+en+el+puesto+de+trabajo.pdf/9f9299b8-ec3c-449e-81af-2f178848fd0a?t=1605802874413#page=21 · INSHT (INSST), Iluminación en el puesto de trabajo (2015), § 7, p. 25–29: lluminàries i distribució — https://www.insst.es/documents/94886/789635/Iluminacion+en+el+puesto+de+trabajo.pdf/9f9299b8-ec3c-449e-81af-2f178848fd0a?t=1605802874413#page=25",
+      "normativeReference": null,
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t16-acumulat-q15",
+      "topic": 16,
+      "conceptId": "t16-acumulat",
+      "lessonId": "t16-l06-fitxa-repas",
+      "lessonRef": "content/especific/tema-16/llicons/06-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "case-study",
+      "prompt": "En dos estudis comparables del mateix lloc, l’UGR previst passa de 16 a 22. Què suggereix?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Augment exacte de 6 lx al document"
+        },
+        {
+          "key": "B",
+          "text": "Millora necessària de fidelitat del color"
+        },
+        {
+          "key": "C",
+          "text": "Disminució de l’enlluernament perquè hi ha més llum"
+        },
+        {
+          "key": "D",
+          "text": "Augment de la molèstia per enlluernament prevista"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Un índex més alt indica més molèstia estimada.",
+      "explanationsIncorrect": {
+        "A": "L’UGR no és una il·luminància.",
+        "B": "L’índex no representa Ra.",
+        "C": "La direcció d’interpretació de l’índex és l’oposada."
+      },
+      "source": "INSHT (INSST), Iluminación en el puesto de trabajo (2015), p. 32–38: mesures i enlluernament — https://www.insst.es/documents/94886/789635/Iluminacion+en+el+puesto+de+trabajo.pdf/9f9299b8-ec3c-449e-81af-2f178848fd0a?t=1605802874413#page=32",
+      "normativeReference": null,
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t16-acumulat-q16",
+      "topic": 16,
+      "conceptId": "t16-acumulat",
+      "lessonId": "t16-l06-fitxa-repas",
+      "lessonRef": "content/especific/tema-16/llicons/06-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "case-study",
+      "prompt": "Ampliació. Una tasca es fa en un panell vertical amb l’objecte a 1,25 m. Quina lectura és pertinent a l’annex IV per a aquella tasca?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Al pla vertical de la tasca a 1,25 m"
+        },
+        {
+          "key": "B",
+          "text": "Al terra sota el panell"
+        },
+        {
+          "key": "C",
+          "text": "Horitzontal a 85 cm per defecte"
+        },
+        {
+          "key": "D",
+          "text": "Sobre la part superior de la lluminària"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "El pla i l’altura han de representar la feina real.",
+      "explanationsIncorrect": {
+        "B": "Caracteritza la via, no l’objecte de lectura.",
+        "C": "Aquesta referència és per a ús general.",
+        "D": "No és la superfície sobre la qual es treballa."
+      },
+      "source": "RD 486/1997, art. 1 i annex IV.1–4: llocs de treball — https://www.boe.es/buscar/act.php?id=BOE-A-1997-8669#aniv",
+      "normativeReference": "RD 486/1997, art. 1 i annex IV.1–4: llocs de treball",
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t16-acumulat-q17",
+      "topic": 16,
+      "conceptId": "t16-acumulat",
+      "lessonId": "t16-l06-fitxa-repas",
+      "lessonRef": "content/especific/tema-16/llicons/06-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "metrics",
+      "prompt": "Ampliació. El model dona 450 lx inicials amb Fu ja incorporat. Quin nivell mantingut s’estima si Fm és 0,8?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "360 lx"
+        },
+        {
+          "key": "B",
+          "text": "562,5 lx"
+        },
+        {
+          "key": "C",
+          "text": "90 lx"
+        },
+        {
+          "key": "D",
+          "text": "450 lx"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Només queda aplicar la fracció de manteniment als 450 lx.",
+      "explanationsIncorrect": {
+        "B": "Recuperaria un nivell inicial si 450 fos la dada mantinguda.",
+        "C": "És la part que es perd.",
+        "D": "Ignora la depreciació indicada."
+      },
+      "source": "INSHT (INSST), Iluminación en el puesto de trabajo (2015), §§ 2.1–2.5, p. 5–12: magnituds i contrast — https://www.insst.es/documents/94886/789635/Iluminacion+en+el+puesto+de+trabajo.pdf/9f9299b8-ec3c-449e-81af-2f178848fd0a?t=1605802874413#page=5 · RD 1890/2008, ITC-EA-01, § 1: potència i factors d’utilització i manteniment (exterior) — https://www.boe.es/buscar/act.php?id=BOE-A-2008-18634#it",
+      "normativeReference": "RD 1890/2008, ITC-EA-01, § 1: potència i factors d’utilització i manteniment (exterior)",
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t16-acumulat-q18",
+      "topic": 16,
+      "conceptId": "t16-acumulat",
+      "lessonId": "t16-l06-fitxa-repas",
+      "lessonRef": "content/especific/tema-16/llicons/06-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Ampliació. Quina conclusió és vàlida en un edifici subjecte a SUA 4 si un recinte té 80 ocupants però forma part d’un itinerari accessible?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Mai cal emergència per sota de 101 ocupants"
+        },
+        {
+          "key": "B",
+          "text": "El mínim de circulació normal substitueix l’emergència"
+        },
+        {
+          "key": "C",
+          "text": "La dotació es decideix només per la potència instal·lada"
+        },
+        {
+          "key": "D",
+          "text": "L’itinerari té un criteri propi de dotació d’emergència"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "SUA 4 § 2.1 inclou els itineraris accessibles de manera independent.",
+      "explanationsIncorrect": {
+        "A": "No és l’únic criteri de dotació.",
+        "B": "Són règims diferents.",
+        "C": "No és el criteri invocat al DB."
+      },
+      "source": "CTE DB SUA 4, §§ 2.1–2.3, p. 21–22: emergència — https://www.codigotecnico.org/pdf/Documentos/SUA/DBSUA.pdf#page=22",
+      "normativeReference": "CTE DB SUA 4, §§ 2.1–2.3, p. 21–22: emergència",
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t16-acumulat-q19",
+      "topic": 16,
+      "conceptId": "t16-acumulat",
+      "lessonId": "t16-l06-fitxa-repas",
+      "lessonRef": "content/especific/tema-16/llicons/06-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Ampliació. Quina distinció és correcta per a una font ornamental nova de 2 kW dins del supòsit ITC-BT-31 i sense exclusions específiques?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Queda automàticament exclosa de tota eficiència exterior"
+        },
+        {
+          "key": "B",
+          "text": "No és de la BT-09 però pot entrar al reglament d’eficiència exterior per la BT-31"
+        },
+        {
+          "key": "C",
+          "text": "La potència s’ha de comparar amb 1 kWh"
+        },
+        {
+          "key": "D",
+          "text": "Només li correspon HE 3 pel fet de tenir il·luminació"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "L’article 2 inclou fonts i se supera 1 kW.",
+      "explanationsIncorrect": {
+        "A": "L’exclusió de BT-09 no anul·la la referència a BT-31.",
+        "C": "L’àmbit usa kW de potència instal·lada.",
+        "D": "HE 3 està orientat a l’interior d’edificis."
+      },
+      "source": "RD 842/2002, REBT, ITC-BT-09, § 1: enllumenat exterior — https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-9 · RD 1890/2008, Reglament, art. 2: àmbit i exclusions — https://www.boe.es/buscar/act.php?id=BOE-A-2008-18634#a2",
+      "normativeReference": "RD 842/2002, REBT, ITC-BT-09, § 1: enllumenat exterior; RD 1890/2008, Reglament, art. 2: àmbit i exclusions",
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t16-acumulat-q20",
+      "topic": 16,
+      "conceptId": "t16-acumulat",
+      "lessonId": "t16-l06-fitxa-repas",
+      "lessonRef": "content/especific/tema-16/llicons/06-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "metrics",
+      "prompt": "Ampliació. Un sistema té 400 W durant 600 h i 200 W durant altres 400 h. Quina energia total consumeix?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "300 kWh"
+        },
+        {
+          "key": "B",
+          "text": "400 kWh"
+        },
+        {
+          "key": "C",
+          "text": "600 kWh"
+        },
+        {
+          "key": "D",
+          "text": "320 kWh"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Els trams no se solapen: 240 i 80 kWh.",
+      "explanationsIncorrect": {
+        "A": "La mitjana simple de potències no pondera la durada desigual.",
+        "B": "Aplica la potència alta durant totes les hores.",
+        "C": "Aplica la suma de potències a tot el període."
+      },
+      "source": "U.S. Energy Information Administration, Measuring electricity: watt, Wh i kWh — https://www.eia.gov/energyexplained/electricity/measuring-electricity.php",
+      "normativeReference": null,
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t16-acumulat-q21",
+      "topic": 16,
+      "conceptId": "t16-acumulat",
+      "lessonId": "t16-l06-fitxa-repas",
+      "lessonRef": "content/especific/tema-16/llicons/06-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "case-study",
+      "prompt": "Ampliació. En una instal·lació exterior subjecta a ITC-EA-06 es lliura només una llista de dates i imports. Quina mancança és clara?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Caldria excloure totes les dates"
+        },
+        {
+          "key": "B",
+          "text": "No consten operacions i personal ni nivells mantinguts"
+        },
+        {
+          "key": "C",
+          "text": "El registre informatitzat està prohibit"
+        },
+        {
+          "key": "D",
+          "text": "El pressupost substitueix el registre si és municipal"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "Són dades del registre que no es dedueixen dels imports.",
+      "explanationsIncorrect": {
+        "A": "La data d’execució és precisament necessària.",
+        "C": "La instrucció l’admet com a suport.",
+        "D": "La titularitat municipal no converteix imports en evidència tècnica."
+      },
+      "source": "RD 1890/2008, ITC-EA-06, §§ 1–3: degradació i registre — https://www.boe.es/buscar/act.php?id=BOE-A-2008-18634#it-6 · CTE DB HE 3, §§ 4 i 5.4, p. 27: justificació i manteniment — https://www.codigotecnico.org/pdf/Documentos/HE/DBHE.pdf#page=27",
+      "normativeReference": "RD 1890/2008, ITC-EA-06, §§ 1–3: degradació i registre; CTE DB HE 3, §§ 4 i 5.4, p. 27: justificació i manteniment",
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t16-acumulat-q22",
+      "topic": 16,
+      "conceptId": "t16-acumulat",
+      "lessonId": "t16-l06-fitxa-repas",
+      "lessonRef": "content/especific/tema-16/llicons/06-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "metrics",
+      "prompt": "Ampliació. Dues fonts puntuals independents aporten llum directa al mateix punt: 400 cd a 2 m normals i 800 cd a 4 m a 60° de la normal. Quina suma resulta?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "150 lx"
+        },
+        {
+          "key": "B",
+          "text": "62,5 lx"
+        },
+        {
+          "key": "C",
+          "text": "200 lx"
+        },
+        {
+          "key": "D",
+          "text": "125 lx"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Les aportacions són 100 i 25 lx i coincideixen sobre el mateix punt.",
+      "explanationsIncorrect": {
+        "A": "S’ha ignorat la incidència obliqua de la segona.",
+        "B": "S’ha fet la mitjana en lloc de sumar aportacions simultànies.",
+        "C": "La segona font no aporta 100 lx amb aquesta geometria."
+      },
+      "source": "INSHT (INSST), Iluminación en el puesto de trabajo (2015), § 3, p. 12–13: distància i cosinus — https://www.insst.es/documents/94886/789635/Iluminacion+en+el+puesto+de+trabajo.pdf/9f9299b8-ec3c-449e-81af-2f178848fd0a?t=1605802874413#page=12 · INSHT (INSST), Iluminación en el puesto de trabajo (2015), §§ 2.1–2.5, p. 5–12: magnituds i contrast — https://www.insst.es/documents/94886/789635/Iluminacion+en+el+puesto+de+trabajo.pdf/9f9299b8-ec3c-449e-81af-2f178848fd0a?t=1605802874413#page=5",
+      "normativeReference": null,
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t16-acumulat-q23",
+      "topic": 16,
+      "conceptId": "t16-acumulat",
+      "lessonId": "t16-l06-fitxa-repas",
+      "lessonRef": "content/especific/tema-16/llicons/06-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "metrics",
+      "prompt": "Ampliació. Es volen almenys 250 lx de mitjana mantinguda en 36 m². Cada lluminària dona 3.000 lm, Fu 0,60 i Fm 0,80. Quantes en demana com a mínim el model?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "6"
+        },
+        {
+          "key": "B",
+          "text": "7"
+        },
+        {
+          "key": "C",
+          "text": "5"
+        },
+        {
+          "key": "D",
+          "text": "4"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "Calen 9.000 lm útils i cada unitat n’aporta 1.440; 6,25 s’arrodoneix a l’alça.",
+      "explanationsIncorrect": {
+        "A": "Només dona 8.640 lm útils, per sota de l’objectiu.",
+        "C": "Arribaria al valor inicial, però no al mantingut.",
+        "D": "No cobreix les pèrdues d’utilització i manteniment."
+      },
+      "source": "INSHT (INSST), Iluminación en el puesto de trabajo (2015), §§ 2.1–2.5, p. 5–12: magnituds i contrast — https://www.insst.es/documents/94886/789635/Iluminacion+en+el+puesto+de+trabajo.pdf/9f9299b8-ec3c-449e-81af-2f178848fd0a?t=1605802874413#page=5 · RD 1890/2008, ITC-EA-01, § 1: potència i factors d’utilització i manteniment (exterior) — https://www.boe.es/buscar/act.php?id=BOE-A-2008-18634#it",
+      "normativeReference": "RD 1890/2008, ITC-EA-01, § 1: potència i factors d’utilització i manteniment (exterior)",
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t16-acumulat-q24",
+      "topic": 16,
+      "conceptId": "t16-acumulat",
+      "lessonId": "t16-l06-fitxa-repas",
+      "lessonRef": "content/especific/tema-16/llicons/06-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "metrics",
+      "prompt": "Ampliació. En una zona interior ordinària de circulació de SUA 4, quatre cel·les iguals donen 110, 310, 390 i 390 lx al terra. Quina lectura és correcta?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Els dos criteris es compleixen perquè cap punt baixa de 100 lx"
+        },
+        {
+          "key": "B",
+          "text": "La uniformitat és 28,2 % per definició de mitjana"
+        },
+        {
+          "key": "C",
+          "text": "El mínim indicat basta però la uniformitat mitjana no"
+        },
+        {
+          "key": "D",
+          "text": "El mínim és insuficient perquè calen 300 lx a cada punt"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "La mitjana és 300 lx i 110 dividit per 300 és aproximadament 36,7 %.",
+      "explanationsIncorrect": {
+        "A": "La uniformitat també té un llindar del 40 %.",
+        "B": "S’ha dividit pel màxim de 390, no per 300.",
+        "D": "La mitjana obtinguda no és el mínim normatiu."
+      },
+      "source": "RD 1890/2008, Reglament, art. 3.2, 3.3 i 3.21–22: eficàcia, flux i uniformitats — https://www.boe.es/buscar/act.php?id=BOE-A-2008-18634#a3 · CTE DB SUA 4, § 1, p. 21: circulació normal — https://www.codigotecnico.org/pdf/Documentos/SUA/DBSUA.pdf#page=21",
+      "normativeReference": "RD 1890/2008, Reglament, art. 3.2, 3.3 i 3.21–22: eficàcia, flux i uniformitats; CTE DB SUA 4, § 1, p. 21: circulació normal",
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t16-acumulat-q25",
+      "topic": 16,
+      "conceptId": "t16-acumulat",
+      "lessonId": "t16-l06-fitxa-repas",
+      "lessonRef": "content/especific/tema-16/llicons/06-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "case-study",
+      "prompt": "Ampliació. Una obra temporal mòbil té problemes de visibilitat. Es pot justificar un incompliment citant directament només la taula de l’annex IV del RD 486/1997?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Sí, si es duplica qualsevol xifra de la taula"
+        },
+        {
+          "key": "B",
+          "text": "No, perquè no hi pot haver cap obligació preventiva"
+        },
+        {
+          "key": "C",
+          "text": "No; l’article 1 exclou aquest supòsit i cal identificar el marc específic"
+        },
+        {
+          "key": "D",
+          "text": "Sí, sempre que hi hagi una mesura de luxímetre"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "La utilitat tècnica d’una referència no n’estén l’àmbit legal.",
+      "explanationsIncorrect": {
+        "A": "La duplicació no canvia l’àmbit.",
+        "B": "L’exclusió d’un reglament no equival a absència d’obligacions.",
+        "D": "La mesura no modifica l’àmbit jurídic."
+      },
+      "source": "RD 486/1997, art. 1 i annex IV.1–4: llocs de treball — https://www.boe.es/buscar/act.php?id=BOE-A-1997-8669#aniv · INSHT (INSST), Iluminación en el puesto de trabajo (2015), p. 32–38: mesures i enlluernament — https://www.insst.es/documents/94886/789635/Iluminacion+en+el+puesto+de+trabajo.pdf/9f9299b8-ec3c-449e-81af-2f178848fd0a?t=1605802874413#page=32",
+      "normativeReference": "RD 486/1997, art. 1 i annex IV.1–4: llocs de treball",
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t16-acumulat-q26",
+      "topic": 16,
+      "conceptId": "t16-acumulat",
+      "lessonId": "t16-l06-fitxa-repas",
+      "lessonRef": "content/especific/tema-16/llicons/06-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "case-study",
+      "prompt": "Ampliació. L’acta d’una via de 2 m sotmesa a SUA 4 dona 1,3 lx a l’eix, 0,6 lx a la banda central d’1 m i el 45 % del nivell requerit als 5 s. Als 60 s arriba al 100 %. Què falla?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "L’amplada de la banda, que ha de superar sempre 1 m"
+        },
+        {
+          "key": "B",
+          "text": "L’eix, perquè calen 5 lx a tota la ruta"
+        },
+        {
+          "key": "C",
+          "text": "La resposta inicial"
+        },
+        {
+          "key": "D",
+          "text": "Res, perquè als 60 s s’ha recuperat el nivell"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "El 45 % als 5 s queda per sota del 50 %, encara que després arribi al total.",
+      "explanationsIncorrect": {
+        "A": "Un metre ja és la meitat d’aquesta via.",
+        "B": "Els 5 lx corresponen a punts especials.",
+        "D": "El requisit intermedi també és exigible."
+      },
+      "source": "CTE DB SUA 4, §§ 2.1–2.3, p. 21–22: emergència — https://www.codigotecnico.org/pdf/Documentos/SUA/DBSUA.pdf#page=22 · RD 842/2002, REBT, ITC-BT-28, §§ 1 i 3: pública concurrència — https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-28",
+      "normativeReference": "CTE DB SUA 4, §§ 2.1–2.3, p. 21–22: emergència; RD 842/2002, REBT, ITC-BT-28, §§ 1 i 3: pública concurrència",
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t16-acumulat-q27",
+      "topic": 16,
+      "conceptId": "t16-acumulat",
+      "lessonId": "t16-l06-fitxa-repas",
+      "lessonRef": "content/especific/tema-16/llicons/06-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "case-study",
+      "prompt": "Ampliació. Dues propostes exteriors tenen igual TCC i consum anual. Una emet més llum per damunt de l’horitzontal. Què cal evitar concloure?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Que convé estudiar el flux superior"
+        },
+        {
+          "key": "B",
+          "text": "Que cal identificar la zona de protecció"
+        },
+        {
+          "key": "C",
+          "text": "Que interessa la llum intrusa en habitatges"
+        },
+        {
+          "key": "D",
+          "text": "Que l’impacte ambiental és idèntic perquè les dues etiquetes coincideixen"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Distribució angular, espectre, ús, zona i horari poden diferir.",
+      "explanationsIncorrect": {
+        "A": "És pertinent perquè l’emissió cap al cel és diferent.",
+        "B": "La Generalitat la considera una dada bàsica.",
+        "C": "És una dimensió ambiental diferent del consum."
+      },
+      "source": "Generalitat de Catalunya, Instal·lacions d’il·luminació artificial: zona, ús i horari — https://mediambient.gencat.cat/ca/05_ambits_dactuacio/atmosfera/contaminacio_luminica/installacions-llum-artificial/ · Generalitat de Catalunya, Llums: orientació i intrusió — https://mediambient.gencat.cat/ca/05_ambits_dactuacio/atmosfera/contaminacio_luminica/installacions-llum-artificial/llums/ · Generalitat de Catalunya, Làmpades: espectre i justificació — https://mediambient.gencat.cat/ca/05_ambits_dactuacio/atmosfera/contaminacio_luminica/installacions-llum-artificial/lampades/",
+      "normativeReference": null,
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t16-acumulat-q28",
+      "topic": 16,
+      "conceptId": "t16-acumulat",
+      "lessonId": "t16-l06-fitxa-repas",
+      "lessonRef": "content/especific/tema-16/llicons/06-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "metrics",
+      "prompt": "Ampliació. La nova potència total és un 20 % inferior però les hores augmenten un 25 %. A càrrega constant i sense altres consums, com varia l’energia?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Augmenta un 5 %"
+        },
+        {
+          "key": "B",
+          "text": "Es manté"
+        },
+        {
+          "key": "C",
+          "text": "Baixa un 20 %"
+        },
+        {
+          "key": "D",
+          "text": "Augmenta un 25 %"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "La potència relativa 0,80 multiplicada per les hores relatives 1,25 dona 1.",
+      "explanationsIncorrect": {
+        "A": "Els percentatges actuen multiplicativament, no se sumen.",
+        "C": "S’ignora l’augment d’hores.",
+        "D": "S’ignora la reducció de potència."
+      },
+      "source": "U.S. Energy Information Administration, Measuring electricity: watt, Wh i kWh — https://www.eia.gov/energyexplained/electricity/measuring-electricity.php · CTE DB HE 3, §§ 1 i 3.1–3.4, p. 23–26: àmbit, límits i control — https://www.codigotecnico.org/pdf/Documentos/HE/DBHE.pdf#page=23",
+      "normativeReference": "CTE DB HE 3, §§ 1 i 3.1–3.4, p. 23–26: àmbit, límits i control",
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t16-acumulat-q29",
+      "topic": 16,
+      "conceptId": "t16-acumulat",
+      "lessonId": "t16-l06-fitxa-repas",
+      "lessonRef": "content/especific/tema-16/llicons/06-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "metrics",
+      "prompt": "Ampliació. Dues zones administratives de 100 m² tenen 900 W i 300 lx, i 1.000 W i 500 lx, respectivament. Quina té VEEI més baix?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "La segona, amb 2,0 davant de 3,0"
+        },
+        {
+          "key": "B",
+          "text": "La primera, perquè consumeix menys watts"
+        },
+        {
+          "key": "C",
+          "text": "Empaten perquè tenen igual superfície"
+        },
+        {
+          "key": "D",
+          "text": "No es pot saber sense les hores anuals"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "En normalitzar per superfície i nivell, 100.000 / 50.000 és inferior a 90.000 / 30.000.",
+      "explanationsIncorrect": {
+        "B": "Ignora els diferents nivells mantinguts.",
+        "C": "La resta de variables també compten.",
+        "D": "El VEEI no és energia anual."
+      },
+      "source": "CTE DB HE, annex A, p. 44: valor d’eficiència energètica de la instal·lació — https://www.codigotecnico.org/pdf/Documentos/HE/DBHE.pdf#page=44 · CTE DB HE 3, §§ 1 i 3.1–3.4, p. 23–26: àmbit, límits i control — https://www.codigotecnico.org/pdf/Documentos/HE/DBHE.pdf#page=23",
+      "normativeReference": "CTE DB HE, annex A, p. 44: valor d’eficiència energètica de la instal·lació; CTE DB HE 3, §§ 1 i 3.1–3.4, p. 23–26: àmbit, límits i control",
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t16-acumulat-q30",
+      "topic": 16,
+      "conceptId": "t16-acumulat",
+      "lessonId": "t16-l06-fitxa-repas",
+      "lessonRef": "content/especific/tema-16/llicons/06-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "case-study",
+      "prompt": "Ampliació. Un informe atribueix un Fm d’1,10 a la brutícia després de comparar dues campanyes amb horaris i regulacions diferents. Quina resposta és defensable?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Revisar comparabilitat i canvis abans d’atribuir el quocient a depreciació"
+        },
+        {
+          "key": "B",
+          "text": "Acceptar que la brutícia causa un guany de llum garantit"
+        },
+        {
+          "key": "C",
+          "text": "Invertir sempre el quocient perquè quedi per sota d’1"
+        },
+        {
+          "key": "D",
+          "text": "Traslladar directament 1,10 com a Fu de qualsevol interior"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "El règim ha variat i la ITC-EA-06 preveu un factor inferior a la unitat.",
+      "explanationsIncorrect": {
+        "B": "La degradació no justifica per si sola l’increment.",
+        "C": "Canviaria la definició sense corregir les condicions.",
+        "D": "Confondria manteniment amb distribució i canviaria l’àmbit."
+      },
+      "source": "RD 1890/2008, ITC-EA-01, § 1: potència i factors d’utilització i manteniment (exterior) — https://www.boe.es/buscar/act.php?id=BOE-A-2008-18634#it · RD 1890/2008, ITC-EA-06, §§ 1–3: degradació i registre — https://www.boe.es/buscar/act.php?id=BOE-A-2008-18634#it-6",
+      "normativeReference": "RD 1890/2008, ITC-EA-01, § 1: potència i factors d’utilització i manteniment (exterior); RD 1890/2008, ITC-EA-06, §§ 1–3: degradació i registre",
+      "verificationStatus": "verificada"
+    }
+  ]
+}

@@ -1,0 +1,1056 @@
+{
+  "conceptId": "t03-acumulat",
+  "topic": 3,
+  "questions": [
+    {
+      "id": "t03-ac-q01",
+      "topic": 3,
+      "conceptId": "t03-acumulat",
+      "lessonRef": "content/general/tema-03/llicons/07-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 3. El ROM de Mataró té:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "100 articles i va entrar en vigor el 2015."
+        },
+        {
+          "key": "B",
+          "text": "98 articles i encara no és vigent."
+        },
+        {
+          "key": "C",
+          "text": "98 articles, publicació al BOPB el 10 de març de 2017 i vigor el 3 d'abril de 2017."
+        },
+        {
+          "key": "D",
+          "text": "Un annex de competències de la Generalitat."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "El CIDO el marca vigent sense modificació posterior a la fitxa.",
+      "explanationsIncorrect": {
+        "A": "Ni el nombre ni l'any coincideixen.",
+        "B": "El nombre és 98, però sí que és vigent.",
+        "D": "Això no és el ROM."
+      }
+    },
+    {
+      "id": "t03-ac-q02",
+      "topic": 3,
+      "conceptId": "t03-acumulat",
+      "lessonRef": "content/general/tema-03/llicons/07-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 3. L'article 71.3.d del ROM:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Cita l'article 14 per al secret, però el secret és l'article 15."
+        },
+        {
+          "key": "B",
+          "text": "S'ha de corregir en silenci i ensenyar que cita l'article 15."
+        },
+        {
+          "key": "C",
+          "text": "Regula les esmenes."
+        },
+        {
+          "key": "D",
+          "text": "Fixa el padró de Mataró."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "No es corregeix el ROM. L'article 14 són les esmenes.",
+      "explanationsIncorrect": {
+        "B": "La discrepància es documenta.",
+        "C": "Les esmenes són l'article 14, no el 71.3.d.",
+        "D": "El padró no surt d'aquest article. La xifra oficial és de l'INE, no del ROM."
+      }
+    },
+    {
+      "id": "t03-ac-q03",
+      "topic": 3,
+      "conceptId": "t03-acumulat",
+      "lessonRef": "content/general/tema-03/llicons/07-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 3. Són necessaris a tots els ajuntaments:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Només la Junta de Govern."
+        },
+        {
+          "key": "B",
+          "text": "Només el Defensor del Ciutadà."
+        },
+        {
+          "key": "C",
+          "text": "El Consell Europeu."
+        },
+        {
+          "key": "D",
+          "text": "L'alcalde, els tinents d'alcalde i el Ple."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "La comissió de comptes també és necessària. La Junta depèn del llindar.",
+      "explanationsIncorrect": {
+        "A": "La Junta no ho és a tots.",
+        "B": "El Defensor del ROM és complementari.",
+        "C": "No és un òrgan municipal."
+      }
+    },
+    {
+      "id": "t03-ac-q04",
+      "topic": 3,
+      "conceptId": "t03-acumulat",
+      "lessonRef": "content/general/tema-03/llicons/07-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 3. La Junta de Govern és necessària:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "A tots els municipis, sense llindar."
+        },
+        {
+          "key": "B",
+          "text": "En els de més de 5.000 habitants i, al text refós, també a les capitals de comarca."
+        },
+        {
+          "key": "C",
+          "text": "Només a Mataró, perquè el padró ja s'ha aplicat."
+        },
+        {
+          "key": "D",
+          "text": "En cap municipi."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "El llindar legal és el de més de 5.000 habitants i, al text refós, les capitals de comarca. Mataró supera els 5.000, segons l'INE, però la pregunta demana el supòsit de la llei, no el cens.",
+      "explanationsIncorrect": {
+        "A": "El llindar existeix.",
+        "C": "El padró no crea l'article ni limita la Junta a Mataró.",
+        "D": "La llei la preveu."
+      }
+    },
+    {
+      "id": "t03-ac-q05",
+      "topic": 3,
+      "conceptId": "t03-acumulat",
+      "lessonRef": "content/general/tema-03/llicons/07-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 3. El crèdit de l'alcalde:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "És il·limitat."
+        },
+        {
+          "key": "B",
+          "text": "És el 15 % dels recursos ordinaris."
+        },
+        {
+          "key": "C",
+          "text": "Arriba al 10 % dels recursos ordinaris, si hi ha consignació."
+        },
+        {
+          "key": "D",
+          "text": "És 6.010.121,04 euros en la llei estatal."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "El 15 % és la tresoreria. La quantia llarga és del text refós.",
+      "explanationsIncorrect": {
+        "A": "El precepte posa un límit.",
+        "B": "S'han intercanviat les xifres.",
+        "D": "Aquesta quantia no és la de l'article estatal del crèdit."
+      }
+    },
+    {
+      "id": "t03-ac-q06",
+      "topic": 3,
+      "conceptId": "t03-acumulat",
+      "lessonRef": "content/general/tema-03/llicons/07-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 3. La tresoreria de l'alcalde:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Mentre les operacions vives no superin el 15 % dels ingressos corrents liquidats de l'any anterior."
+        },
+        {
+          "key": "B",
+          "text": "Fins al 65 % de la població."
+        },
+        {
+          "key": "C",
+          "text": "Sense cap límit."
+        },
+        {
+          "key": "D",
+          "text": "És la quantia de 3.005.060,52 euros."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "El 65 % és la majoria qualificada europea.",
+      "explanationsIncorrect": {
+        "B": "No és una regla municipal.",
+        "C": "Hi ha límit.",
+        "D": "Aquesta quantia és de les adquisicions del Ple al text refós."
+      }
+    },
+    {
+      "id": "t03-ac-q07",
+      "topic": 3,
+      "conceptId": "t03-acumulat",
+      "lessonRef": "content/general/tema-03/llicons/07-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 3. La quantia de 6.010.121,04 euros:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "S'arrodoneix a sis milions."
+        },
+        {
+          "key": "B",
+          "text": "És el crèdit ordinari de l'alcalde a la llei estatal."
+        },
+        {
+          "key": "C",
+          "text": "És un servei mínim."
+        },
+        {
+          "key": "D",
+          "text": "És la del text refós per als contractes del Ple, alternativa al 10 %."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "No s'arrodoneix.",
+      "explanationsIncorrect": {
+        "A": "La xifra es cita sencera.",
+        "B": "El 10 % estatal del crèdit no porta aquesta quantia.",
+        "C": "No és un servei."
+      }
+    },
+    {
+      "id": "t03-ac-q08",
+      "topic": 3,
+      "conceptId": "t03-acumulat",
+      "lessonRef": "content/general/tema-03/llicons/07-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 3. La STC 111/2016:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Anul·la tot l'article 26.2."
+        },
+        {
+          "key": "B",
+          "text": "Anul·la només dos incisos: la remissió al Ministeri i la decisió d'aquest Ministeri."
+        },
+        {
+          "key": "C",
+          "text": "Assigna Mataró al tram de 50.000."
+        },
+        {
+          "key": "D",
+          "text": "Reforma el ROM."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "No s'ensenya que el Ministeri decideix la forma de prestació.",
+      "explanationsIncorrect": {
+        "A": "No és tot el precepte.",
+        "C": "La sentència no assigna el tram. El padró és de l'INE, no d'aquesta sentència.",
+        "D": "No és una reforma del ROM."
+      }
+    },
+    {
+      "id": "t03-ac-q09",
+      "topic": 3,
+      "conceptId": "t03-acumulat",
+      "lessonRef": "content/general/tema-03/llicons/07-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 3. L'enllumenat públic:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Només és obligatori en els municipis de més de 50.000."
+        },
+        {
+          "key": "B",
+          "text": "És una competència exclusiva de la Generalitat."
+        },
+        {
+          "key": "C",
+          "text": "És un servei mínim de tots els municipis."
+        },
+        {
+          "key": "D",
+          "text": "No és a la llei."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "No es classifica com a competència de l'article 110 de l'Estatut.",
+      "explanationsIncorrect": {
+        "A": "És de tots.",
+        "B": "No s'ha de respondre així.",
+        "D": "És a l'article 26."
+      }
+    },
+    {
+      "id": "t03-ac-q10",
+      "topic": 3,
+      "conceptId": "t03-acumulat",
+      "lessonRef": "content/general/tema-03/llicons/07-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 3. Les comissions informatives:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "No resolen."
+        },
+        {
+          "key": "B",
+          "text": "Substitueixen el Ple."
+        },
+        {
+          "key": "C",
+          "text": "Són l'òrgan que aprova el pressupost municipal del tema 11."
+        },
+        {
+          "key": "D",
+          "text": "Voten amb majoria qualificada del 55 %."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "El seu vot no vincula el Ple.",
+      "explanationsIncorrect": {
+        "B": "No el substitueixen.",
+        "C": "El tema 11 no és aquesta comissió.",
+        "D": "Aquesta majoria és del Consell de la Unió."
+      }
+    },
+    {
+      "id": "t03-ac-q11",
+      "topic": 3,
+      "conceptId": "t03-acumulat",
+      "lessonRef": "content/general/tema-03/llicons/07-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 3. El Defensor del ROM i el síndic legal:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "S'elegeixen amb la mateixa majoria."
+        },
+        {
+          "key": "B",
+          "text": "Són segur el mateix càrrec, ja decidit."
+        },
+        {
+          "key": "C",
+          "text": "Són el Síndic de Greuges de l'Estatut."
+        },
+        {
+          "key": "D",
+          "text": "El ROM en demana quatre cinquenes parts i l'article 59 del text refós, tres. No s'ha decidit si són el mateix càrrec."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "No s'unifiquen les majories.",
+      "explanationsIncorrect": {
+        "A": "Les majories escrites són diferents.",
+        "B": "No s'ha decidit.",
+        "C": "El Síndic estatutari és una altra institució, també de tres cinquenes parts, però no es fon amb aquests."
+      }
+    },
+    {
+      "id": "t03-ac-q12",
+      "topic": 3,
+      "conceptId": "t03-acumulat",
+      "lessonRef": "content/general/tema-03/llicons/07-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 3. Es pot dir el tram de població de Mataró?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Sí, més de 50.000."
+        },
+        {
+          "key": "B",
+          "text": "No. El padró no s'ha obert."
+        },
+        {
+          "key": "C",
+          "text": "Sí, menys de 5.000."
+        },
+        {
+          "key": "D",
+          "text": "Sí, perquè el ROM ho escriu."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "L'INE, taula 2861, municipi 08121, dona 131.683 habitants a 1 de gener de 2025, amb efectes des del 31 de desembre de 2025. Supera el tram de 50.000. La xifra de 132.768, referida a 1 de gener de 2026, no té efectes fins al 31 de desembre de 2026.",
+      "explanationsIncorrect": {
+        "B": "El padró oficial s'ha consultat. Ja no es pot dir que no s'ha obert.",
+        "C": "La xifra oficial supera amb escreix els 5.000.",
+        "D": "El ROM no publica el cens. La font és l'INE."
+      }
+    },
+    {
+      "id": "t03-ac-q13",
+      "topic": 3,
+      "conceptId": "t03-acumulat",
+      "lessonRef": "content/general/tema-03/llicons/07-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 3. Les adquisicions del Ple al text refós superen:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Sempre 6.010.121,04 euros."
+        },
+        {
+          "key": "B",
+          "text": "El 15 % sense alternativa."
+        },
+        {
+          "key": "C",
+          "text": "El 10 % dels recursos ordinaris o, en tot cas, 3.005.060,52 euros."
+        },
+        {
+          "key": "D",
+          "text": "El 55 % de la població."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "No s'arrodoneix la quantia.",
+      "explanationsIncorrect": {
+        "A": "Aquesta és la quantia dels contractes, no de les adquisicions.",
+        "B": "El 15 % és la tresoreria.",
+        "D": "No és una regla municipal."
+      }
+    },
+    {
+      "id": "t03-ac-q14",
+      "topic": 3,
+      "conceptId": "t03-acumulat",
+      "lessonRef": "content/general/tema-03/llicons/07-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 3. L'article 27 del ROM cita:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "L'article 54 de la Llei 8/1987, sense que s'hagi trobat que aquest número sobrevisqui al text refós."
+        },
+        {
+          "key": "B",
+          "text": "L'article 110 de l'Estatut."
+        },
+        {
+          "key": "C",
+          "text": "El Tractat de Niça."
+        },
+        {
+          "key": "D",
+          "text": "L'article 288."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Les regles de delegació que s'ensenyen són les vigents de la llei i del text refós.",
+      "explanationsIncorrect": {
+        "B": "No és la cita.",
+        "C": "No és la cita.",
+        "D": "És el dret de la Unió."
+      }
+    },
+    {
+      "id": "t03-ac-q15",
+      "topic": 3,
+      "conceptId": "t03-acumulat",
+      "lessonRef": "content/general/tema-03/llicons/07-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 3. La delegació de l'article 27 de la llei estatal:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Converteix la competència en pròpia de l'article 25."
+        },
+        {
+          "key": "B",
+          "text": "No exigeix acceptació."
+        },
+        {
+          "key": "C",
+          "text": "Pot ser de menys de cinc anys."
+        },
+        {
+          "key": "D",
+          "text": "Ha de millorar l'eficiència, no durar menys de cinc anys, i és nul·la sense consignació adequada."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "La llista de l'article 27.3 no són competències pròpies.",
+      "explanationsIncorrect": {
+        "A": "Són competències delegables, no pròpies.",
+        "B": "El municipi ha d'acceptar.",
+        "C": "La durada no és inferior a cinc anys."
+      }
+    },
+    {
+      "id": "t03-ac-q16",
+      "topic": 3,
+      "conceptId": "t03-acumulat",
+      "lessonRef": "content/general/tema-03/llicons/07-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 3. Els grups municipals al text refós, en els municipis de més de 20.000:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Són prohibits."
+        },
+        {
+          "key": "B",
+          "text": "S'han de constituir. Qui no s'hi incorpora mai passa al grup mixt."
+        },
+        {
+          "key": "C",
+          "text": "Són el Tribunal de Comptes."
+        },
+        {
+          "key": "D",
+          "text": "Substitueixen el Ple."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "Qui deixa el grup de la candidatura no entra al mixt, llevat de l'escissió de coalició. No es fon amb el ROM.",
+      "explanationsIncorrect": {
+        "A": "La llei en preveu la constitució.",
+        "C": "No és aquesta institució.",
+        "D": "No substitueixen el Ple."
+      }
+    },
+    {
+      "id": "t03-ac-q17",
+      "topic": 3,
+      "conceptId": "t03-acumulat",
+      "lessonRef": "content/general/tema-03/llicons/07-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 3. El secret de les sessions del ROM:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "És l'article 14, i la cita del 71.3.d és correcta."
+        },
+        {
+          "key": "B",
+          "text": "No existeix."
+        },
+        {
+          "key": "C",
+          "text": "És l'article 15, malgrat la cita de l'article 14."
+        },
+        {
+          "key": "D",
+          "text": "El decideix el Ministeri."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "No es corregeix el text del ROM.",
+      "explanationsIncorrect": {
+        "A": "L'article 14 són les esmenes.",
+        "B": "L'article 15 el regula.",
+        "D": "No és l'incís anul·lat de l'article 26.2."
+      }
+    },
+    {
+      "id": "t03-ac-q18",
+      "topic": 3,
+      "conceptId": "t03-acumulat",
+      "lessonRef": "content/general/tema-03/llicons/07-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 3. Un servei mínim de tots els municipis, a més de l'enllumenat, és:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "El cementiri, la recollida de residus, la neteja, l'aigua, el clavegueram, l'accés als nuclis i la pavimentació."
+        },
+        {
+          "key": "B",
+          "text": "El transport col·lectiu urbà, a tots."
+        },
+        {
+          "key": "C",
+          "text": "La biblioteca, a tots."
+        },
+        {
+          "key": "D",
+          "text": "El mercat, a tots, segons la llei estatal."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "El transport col·lectiu urbà és del tram de més de 50.000 a la llei estatal. El mercat de més de 5.000 és del text refós, no de la llista estatal de tots.",
+      "explanationsIncorrect": {
+        "B": "No és de tots.",
+        "C": "La biblioteca és del tram de més de 5.000.",
+        "D": "El mercat no és a la llista estatal de tots els municipis."
+      }
+    },
+    {
+      "id": "t03-ac-q19",
+      "topic": 3,
+      "conceptId": "t03-acumulat",
+      "lessonRef": "content/general/tema-03/llicons/07-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 3. El text refós del BOE:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "És la versió oficial del DOGC amb valor legal propi."
+        },
+        {
+          "key": "B",
+          "text": "Substitueix el ROM."
+        },
+        {
+          "key": "C",
+          "text": "Ha retornat l'articulat del portal jurídic."
+        },
+        {
+          "key": "D",
+          "text": "És informatiu i sense valor legal propi. El portal jurídic no va retornar el cos."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "S'ensenya dient-ho.",
+      "explanationsIncorrect": {
+        "A": "El BOE adverteix que la consolidació autonòmica és informativa.",
+        "B": "El ROM continua essent la norma municipal.",
+        "C": "No el va retornar."
+      }
+    },
+    {
+      "id": "t03-ac-q20",
+      "topic": 3,
+      "conceptId": "t03-acumulat",
+      "lessonRef": "content/general/tema-03/llicons/07-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 3. Les lletres derogades de la llei de bases:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Es reconstrueixen amb les quanties del text refós."
+        },
+        {
+          "key": "B",
+          "text": "No es reconstrueixen."
+        },
+        {
+          "key": "C",
+          "text": "Són l'article 13 de la Constitució."
+        },
+        {
+          "key": "D",
+          "text": "Són els advocats generals."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "Les quanties catalanes no es posen dins de lletres derogades.",
+      "explanationsIncorrect": {
+        "A": "No es fa aquesta reconstrucció.",
+        "C": "No és aquesta matèria.",
+        "D": "Són del Tribunal de Justícia."
+      }
+    },
+    {
+      "id": "t03-ac-q21",
+      "topic": 3,
+      "conceptId": "t03-acumulat",
+      "lessonRef": "content/general/tema-03/llicons/07-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 3. L'alcalde pot delegar a la Junta la planificació, segons la llei estatal?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "No pot delegar res."
+        },
+        {
+          "key": "B",
+          "text": "El text refós copia la mateixa excepció."
+        },
+        {
+          "key": "C",
+          "text": "La llei estatal permet delegar a la Junta els instruments de planificació. El text refós no copia aquesta excepció."
+        },
+        {
+          "key": "D",
+          "text": "Ho delega el tècnic."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "No es fonen les dues llistes de coses indelegables.",
+      "explanationsIncorrect": {
+        "A": "Hi ha una llista de coses indelegables i una excepció estatal.",
+        "B": "El text refós no la copia.",
+        "D": "No és una atribució del lloc."
+      }
+    },
+    {
+      "id": "t03-ac-q22",
+      "topic": 3,
+      "conceptId": "t03-acumulat",
+      "lessonRef": "content/general/tema-03/llicons/07-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 3. La consulta popular del ROM:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "No pot tenir per objecte les finances locals. El nombre de signatures de la Llei 4/2010 no s'ha obert."
+        },
+        {
+          "key": "B",
+          "text": "La decideix el tècnic."
+        },
+        {
+          "key": "C",
+          "text": "Substitueix el pressupost del tema 11."
+        },
+        {
+          "key": "D",
+          "text": "És un reglament europeu."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "El 5 % de la població resident obliga l'alcalde a portar la iniciativa al Ple. No s'inventa el cens.",
+      "explanationsIncorrect": {
+        "B": "No és el lloc.",
+        "C": "No substitueix el pressupost.",
+        "D": "No és l'article 288."
+      }
+    },
+    {
+      "id": "t03-ac-q23",
+      "topic": 3,
+      "conceptId": "t03-acumulat",
+      "lessonRef": "content/general/tema-03/llicons/07-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 3. Un incís anul·lat no s'ensenya com a vigent quan diu:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Que la coordinació amb el consentiment dels municipis roman."
+        },
+        {
+          "key": "B",
+          "text": "Que només són nuls dos incisos."
+        },
+        {
+          "key": "C",
+          "text": "Que l'article 26.1 continua amb la llista de serveis."
+        },
+        {
+          "key": "D",
+          "text": "Que el Ministeri decideix la forma de prestació."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Això és precisament l'incís nul.",
+      "explanationsIncorrect": {
+        "A": "Això no és l'incís anul·lat.",
+        "B": "És el abast correcte de la sentència.",
+        "C": "La llista de serveis no és l'incís nul."
+      }
+    },
+    {
+      "id": "t03-ac-q24",
+      "topic": 3,
+      "conceptId": "t03-acumulat",
+      "lessonRef": "content/general/tema-03/llicons/07-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 3. El Ple no pot delegar, entre d'altres:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Qualsevol informe del tècnic."
+        },
+        {
+          "key": "B",
+          "text": "Les competències que la llei exclou, com els pressupostos i les ordenances, segons les lletres ja llegides."
+        },
+        {
+          "key": "C",
+          "text": "L'enllumenat, que deixa de ser servei mínim."
+        },
+        {
+          "key": "D",
+          "text": "La qüestió prejudicial."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "No es reconstrueixen les lletres derogades.",
+      "explanationsIncorrect": {
+        "A": "No és la llista legal.",
+        "C": "L'enllumenat continua essent servei mínim.",
+        "D": "És del Tribunal de Justícia."
+      }
+    },
+    {
+      "id": "t03-ac-q25",
+      "topic": 3,
+      "conceptId": "t03-acumulat",
+      "lessonRef": "content/general/tema-03/llicons/07-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 3. La capital de comarca, al text refós:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "No afegeix res a la Junta de Govern."
+        },
+        {
+          "key": "B",
+          "text": "Elimina la comissió de comptes."
+        },
+        {
+          "key": "C",
+          "text": "Té Junta de Govern i comissions d'estudi encara que no superi els 5.000 habitants."
+        },
+        {
+          "key": "D",
+          "text": "Fixa el padró de Mataró."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "No es diu si Mataró és capital de comarca: no s'ha obert aquesta dada com a aplicació del tram.",
+      "explanationsIncorrect": {
+        "A": "El text refós ho afegeix.",
+        "B": "La comissió de comptes continua.",
+        "D": "El padró no surt d'aquest precepte."
+      }
+    },
+    {
+      "id": "t03-ac-q26",
+      "topic": 3,
+      "conceptId": "t03-acumulat",
+      "lessonRef": "content/general/tema-03/llicons/07-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 3. L'article 25.2:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "És una llista tancada de competències pròpies, que no es confon amb les delegables de l'article 27."
+        },
+        {
+          "key": "B",
+          "text": "És el ROM sencer."
+        },
+        {
+          "key": "C",
+          "text": "És el títol preliminar."
+        },
+        {
+          "key": "D",
+          "text": "És l'article 288."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Les lleis sectorials no s'han obertes.",
+      "explanationsIncorrect": {
+        "B": "El ROM no és aquesta llista.",
+        "C": "És constitucional, no municipal.",
+        "D": "És dret de la Unió."
+      }
+    },
+    {
+      "id": "t03-ac-q27",
+      "topic": 3,
+      "conceptId": "t03-acumulat",
+      "lessonRef": "content/general/tema-03/llicons/07-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 3. El tècnic, davant d'un llindar de població:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Aplica 50.000 a Mataró."
+        },
+        {
+          "key": "B",
+          "text": "Arrodoneix 6.010.121,04."
+        },
+        {
+          "key": "C",
+          "text": "Corregeix l'article 71.3.d."
+        },
+        {
+          "key": "D",
+          "text": "Ensenya el llindar i no tria el tram de la ciutat."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "L'INE, taula 2861, municipi 08121, dona 131.683 habitants a 1 de gener de 2025, amb efectes des del 31 de desembre de 2025. El tram de més de 50.000 ja es pot aplicar. La xifra de 2026 encara no té efectes.",
+      "explanationsIncorrect": {
+        "B": "La quantia no s'arrodoneix.",
+        "C": "La cita errònia es conserva.",
+        "D": "Ja no és el límit de la fitxa: el padró oficial s'ha consultat."
+      }
+    },
+    {
+      "id": "t03-ac-q28",
+      "topic": 3,
+      "conceptId": "t03-acumulat",
+      "lessonRef": "content/general/tema-03/llicons/07-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 3. Quatre cinquenes parts i tres cinquenes parts:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Són la mateixa institució ja unificada."
+        },
+        {
+          "key": "B",
+          "text": "Són, respectivament, el Defensor del ROM i el síndic de l'article 59."
+        },
+        {
+          "key": "C",
+          "text": "Són el Parlament Europeu."
+        },
+        {
+          "key": "D",
+          "text": "Són l'article 16.4."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "El Síndic de Greuges de l'Estatut també és de tres cinquenes parts i no es fon amb aquests.",
+      "explanationsIncorrect": {
+        "A": "No s'ha decidit la identitat dels càrrecs municipals.",
+        "C": "No és la composició del Parlament.",
+        "D": "És la majoria qualificada, en percentatge."
+      }
+    },
+    {
+      "id": "t03-ac-q29",
+      "topic": 3,
+      "conceptId": "t03-acumulat",
+      "lessonRef": "content/general/tema-03/llicons/07-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 3. El test acumulat no pot donar per fet:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Els 98 articles del ROM."
+        },
+        {
+          "key": "B",
+          "text": "El 10 % i el 15 %."
+        },
+        {
+          "key": "C",
+          "text": "El tram de població de Mataró o la identitat entre Defensor i síndic."
+        },
+        {
+          "key": "D",
+          "text": "Els dos incisos nuls."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Són les dues reserves principals.",
+      "explanationsIncorrect": {
+        "A": "Consta al ROM.",
+        "B": "Consten a la llei.",
+        "D": "Consten a la sentència."
+      }
+    },
+    {
+      "id": "t03-ac-q30",
+      "topic": 3,
+      "conceptId": "t03-acumulat",
+      "lessonRef": "content/general/tema-03/llicons/07-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 3. Una nota que reconstrueix una lletra derogada amb 6.010.121,04 euros:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "És incorrecta. La quantia és del text refós i no es posa dins la lletra derogada."
+        },
+        {
+          "key": "B",
+          "text": "És la manera correcta d'ensenyar la llei estatal."
+        },
+        {
+          "key": "C",
+          "text": "És l'article 135."
+        },
+        {
+          "key": "D",
+          "text": "És l'article 111 de l'Estatut."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Les fonts es mantenen separades.",
+      "explanationsIncorrect": {
+        "B": "No es reconstrueix.",
+        "C": "És l'estabilitat pressupostària constitucional.",
+        "D": "És la competència compartida."
+      }
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "conceptId": "t11-l02-estructura",
+  "topic": 11,
+  "cards": [
+    {
+      "id": "t11-l02-fc01",
+      "topic": 11,
+      "lessonId": "t11-l02",
+      "front": "Aplicació",
+      "back": "Com a mínim, programa i classificació econòmica.",
+      "tags": [
+        "tema-11"
+      ]
+    },
+    {
+      "id": "t11-l02-fc02",
+      "topic": 11,
+      "lessonId": "t11-l02",
+      "front": "Corrent",
+      "back": "Funcionament, interessos i transferències corrents.",
+      "tags": [
+        "tema-11"
+      ]
+    },
+    {
+      "id": "t11-l02-fc03",
+      "topic": 11,
+      "lessonId": "t11-l02",
+      "front": "Capital",
+      "back": "Inversions reals, transferències de capital i variacions financeres.",
+      "tags": [
+        "tema-11"
+      ]
+    },
+    {
+      "id": "t11-l02-fc04",
+      "topic": 11,
+      "lessonId": "t11-l02",
+      "front": "Capítols",
+      "back": "1 personal, 2 béns i serveis, 6 inversions reals, 5 fons des de 2015.",
+      "tags": [
+        "tema-11"
+      ]
+    },
+    {
+      "id": "t11-l02-fc05",
+      "topic": 11,
+      "lessonId": "t11-l02",
+      "front": "Programes",
+      "back": "1522 edificació, 1532 vies, 163 neteja, 165 enllumenat. No són el codi orgànic.",
+      "tags": [
+        "tema-11"
+      ]
+    }
+  ]
+}

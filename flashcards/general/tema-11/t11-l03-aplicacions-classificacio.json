@@ -1,0 +1,56 @@
+{
+  "conceptId": "t11-l03-aplicacions-classificacio",
+  "topic": 11,
+  "cards": [
+    {
+      "id": "t11-l03-fc01",
+      "topic": 11,
+      "lessonId": "t11-l03",
+      "front": "Article 21",
+      "back": "Conservació al capítol 2. Reparació important amb increment: capítol 6.",
+      "tags": [
+        "tema-11"
+      ]
+    },
+    {
+      "id": "t11-l03-fc02",
+      "topic": 11,
+      "lessonId": "t11-l03",
+      "front": "212 i 213",
+      "back": "Edificis i instal·lacions, dins la conservació.",
+      "tags": [
+        "tema-11"
+      ]
+    },
+    {
+      "id": "t11-l03-fc03",
+      "topic": 11,
+      "lessonId": "t11-l03",
+      "front": "61 i 63",
+      "back": "Reposició d'ús general i reposició de servei.",
+      "tags": [
+        "tema-11"
+      ]
+    },
+    {
+      "id": "t11-l03-fc04",
+      "topic": 11,
+      "lessonId": "t11-l03",
+      "front": "227",
+      "back": "El tercer no tria el capítol. El 227.06 sí que pot anar al 6.",
+      "tags": [
+        "tema-11"
+      ]
+    },
+    {
+      "id": "t11-l03-fc05",
+      "topic": 11,
+      "lessonId": "t11-l03",
+      "front": "Dada que falta",
+      "back": "Si canvia capacitat, rendiment, eficiència o vida útil.",
+      "tags": [
+        "tema-11"
+      ]
+    }
+  ]
+}

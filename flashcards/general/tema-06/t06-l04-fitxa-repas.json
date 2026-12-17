@@ -1,0 +1,11 @@
+{
+  "conceptId": "t06-l04-fitxa-repas",
+  "topic": 6,
+  "cards": [
+    {"id": "t06-l04-fc01", "topic": 6, "lessonId": "t06-l04-fitxa-repas", "front": "Quatre peces", "back": "Titular: article 13. Dret i interès: article 4. Capacitat jurídica: articles 29 i 249. Capacitat d'obrar: articles 240 i 3.", "tags": ["repàs"]},
+    {"id": "t06-l04-fc02", "topic": 6, "lessonId": "t06-l04-fitxa-repas", "front": "Què no és el tema 6", "back": "Iniciació, ordenació, instrucció, finalització i còmput de terminis. Això és el tema 7.", "tags": ["límit"]},
+    {"id": "t06-l04-fc03", "topic": 6, "lessonId": "t06-l04-fitxa-repas", "front": "Personació", "back": "La lletra c la exigeix. La lletra b, no.", "tags": ["repàs"]},
+    {"id": "t06-l04-fc04", "topic": 6, "lessonId": "t06-l04-fitxa-repas", "front": "Divuit, deu i cinc", "back": "Divuit anys: majoria. Deu dies o més: esmena de la representació. Cinc anys: màxim del poder inscrit.", "tags": ["xifres"]},
+    {"id": "t06-l04-fc05", "topic": 6, "lessonId": "t06-l04-fitxa-repas", "front": "Test acumulat", "back": "Trenta preguntes en un sol fitxer, no la suma de tres tests de lliçó.", "tags": ["prova"]}
+  ]
+}

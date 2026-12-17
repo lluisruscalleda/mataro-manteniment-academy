@@ -1,0 +1,11 @@
+{
+  "conceptId": "t04-l04-fitxa-repas",
+  "topic": 4,
+  "cards": [
+    {"id": "t04-l04-fc01", "topic": 4, "lessonId": "t04-l04-fitxa-repas", "front": "Dates de l'Estatut", "back": "Publicació el 20 de juliol de 2006. Entrada en vigor el 9 d'agost de 2006. La data del referèndum no és a la capçalera.", "tags": ["xifres"]},
+    {"id": "t04-l04-fc02", "topic": 4, "lessonId": "t04-l04-fitxa-repas", "front": "Nuls de la STC 31/2010", "back": "El preàmbul no té eficàcia jurídica. Són nuls «y preferente», l'incís de les bases de l'article 111, l'article 76.4 i «con carácter exclusivo».", "tags": ["repàs"]},
+    {"id": "t04-l04-fc03", "topic": 4, "lessonId": "t04-l04-fitxa-repas", "front": "Articles 110 i 112", "back": "No són nuls. Només valen amb els fonaments 59 i 61, que no es parafrasegen.", "tags": ["límit"]},
+    {"id": "t04-l04-fc04", "topic": 4, "lessonId": "t04-l04-fitxa-repas", "front": "Parlament i Síndic", "back": "El Parlament té de 100 a 150 diputats. No es respon 135. El Síndic de Greuges s'elegeix per tres cinquenes parts.", "tags": ["xifres"]},
+    {"id": "t04-l04-fc05", "topic": 4, "lessonId": "t04-l04-fitxa-repas", "front": "Matèries", "back": "El catàleg és als articles 116 a 173 i no s'ha copiat. Els articles 148 i 149 no són la llista de la Generalitat.", "tags": ["límit"]}
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "conceptId": "t07-l02",
+  "topic": 7,
+  "cards": [
+    {
+      "id": "t07-l02-fc01",
+      "topic": 7,
+      "lessonId": "t07-l02",
+      "front": "Article 54",
+      "back": "D'ofici o a sol·licitud.",
+      "tags": [
+        "inici"
+      ]
+    },
+    {
+      "id": "t07-l02-fc02",
+      "topic": 7,
+      "lessonId": "t07-l02",
+      "front": "Denúncia",
+      "back": "No dona sola la condició d'interessat. Article 62.5.",
+      "tags": [
+        "inici"
+      ]
+    },
+    {
+      "id": "t07-l02-fc03",
+      "topic": 7,
+      "lessonId": "t07-l02",
+      "front": "Esmena",
+      "back": "Deu dies. Fins a cinc més si hi ha dificultat especial i no és un selectiu.",
+      "tags": [
+        "termini"
+      ]
+    },
+    {
+      "id": "t07-l02-fc04",
+      "topic": 7,
+      "lessonId": "t07-l02",
+      "front": "Desistiment",
+      "back": "Si no s'esmena, cal resolució. Article 68.1 i article 21.",
+      "tags": [
+        "efecte"
+      ]
+    },
+    {
+      "id": "t07-l02-fc05",
+      "topic": 7,
+      "lessonId": "t07-l02",
+      "front": "Petició raonada",
+      "back": "No vincula. Article 61.",
+      "tags": [
+        "inici"
+      ]
+    }
+  ]
+}

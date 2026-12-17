@@ -1,0 +1,396 @@
+{
+  "conceptId": "t16-l04-emergencia-exterior",
+  "topic": 16,
+  "questions": [
+    {
+      "id": "t16-l04-emergencia-exterior-q01",
+      "topic": 16,
+      "conceptId": "t16-l04-emergencia-exterior",
+      "lessonId": "t16-l04-emergencia-exterior",
+      "lessonRef": "content/especific/tema-16/llicons/04-emergencia-exterior.md",
+      "difficulty": "basic",
+      "questionType": "conceptual",
+      "prompt": "Ampliació. Quina part de l’enllumenat de seguretat ajuda a identificar obstacles i arribar a les rutes?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Reemplaçament"
+        },
+        {
+          "key": "B",
+          "text": "Enllumenat ornamental"
+        },
+        {
+          "key": "C",
+          "text": "Enllumenat normal de treball"
+        },
+        {
+          "key": "D",
+          "text": "Ambient o antipànic"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "La ITC-BT-28 li assigna aquesta funció.",
+      "explanationsIncorrect": {
+        "A": "Permet continuïtat o finalització segura segons el nivell.",
+        "B": "Té una finalitat de ressalt arquitectònic.",
+        "C": "No és el servei d’emergència descrit."
+      },
+      "source": "RD 842/2002, REBT, ITC-BT-28, §§ 1 i 3: pública concurrència — https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-28",
+      "normativeReference": "RD 842/2002, REBT, ITC-BT-28, §§ 1 i 3: pública concurrència",
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t16-l04-emergencia-exterior-q02",
+      "topic": 16,
+      "conceptId": "t16-l04-emergencia-exterior",
+      "lessonId": "t16-l04-emergencia-exterior",
+      "lessonRef": "content/especific/tema-16/llicons/04-emergencia-exterior.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Ampliació. Quina instrucció del REBT tracta l’enllumenat exterior d’una plaça pública?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "ITC-BT-28"
+        },
+        {
+          "key": "B",
+          "text": "ITC-EA-06"
+        },
+        {
+          "key": "C",
+          "text": "ITC-BT-09"
+        },
+        {
+          "key": "D",
+          "text": "DB HE 3"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Inclou expressament carrers, places i parcs.",
+      "explanationsIncorrect": {
+        "A": "Té per objecte locals de pública concurrència.",
+        "B": "Pertany al reglament d’eficiència exterior, no al REBT.",
+        "D": "Tracta instal·lacions interiors d’edificis en el seu àmbit."
+      },
+      "source": "RD 842/2002, REBT, ITC-BT-09, § 1: enllumenat exterior — https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-9",
+      "normativeReference": "RD 842/2002, REBT, ITC-BT-09, § 1: enllumenat exterior",
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t16-l04-emergencia-exterior-q03",
+      "topic": 16,
+      "conceptId": "t16-l04-emergencia-exterior",
+      "lessonId": "t16-l04-emergencia-exterior",
+      "lessonRef": "content/especific/tema-16/llicons/04-emergencia-exterior.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Ampliació. Quin trio de dades demana la Generalitat per contextualitzar l’enllumenat exterior?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Només potència, consum i preu"
+        },
+        {
+          "key": "B",
+          "text": "Zona de protecció, ús i horari"
+        },
+        {
+          "key": "C",
+          "text": "Només marca, model i antiguitat"
+        },
+        {
+          "key": "D",
+          "text": "Només tensió, corrent i freqüència"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "Determinen les condicions ambientals a contrastar.",
+      "explanationsIncorrect": {
+        "A": "Descriuen energia i cost, no el receptor ni l’horari complet.",
+        "C": "No ubiquen la instal·lació al mapa de protecció.",
+        "D": "No defineixen l’ús ni la vulnerabilitat ambiental."
+      },
+      "source": "Generalitat de Catalunya, Instal·lacions d’il·luminació artificial: zona, ús i horari — https://mediambient.gencat.cat/ca/05_ambits_dactuacio/atmosfera/contaminacio_luminica/installacions-llum-artificial/",
+      "normativeReference": null,
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t16-l04-emergencia-exterior-q04",
+      "topic": 16,
+      "conceptId": "t16-l04-emergencia-exterior",
+      "lessonId": "t16-l04-emergencia-exterior",
+      "lessonRef": "content/especific/tema-16/llicons/04-emergencia-exterior.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Ampliació. En una via d’evacuació d’1,4 m, quina amplada mínima de banda central s’ha de considerar segons SUA 4?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "0,5 m"
+        },
+        {
+          "key": "B",
+          "text": "0,7 m"
+        },
+        {
+          "key": "C",
+          "text": "0,35 m"
+        },
+        {
+          "key": "D",
+          "text": "1 m obligatòriament"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "És la meitat de l’amplada de la via.",
+      "explanationsIncorrect": {
+        "A": "Confón el nivell de 0,5 lx amb una longitud.",
+        "C": "És només una quarta part del pas.",
+        "D": "Un metre seria la meitat d’una via de 2 m, no d’aquesta."
+      },
+      "source": "CTE DB SUA 4, §§ 2.1–2.3, p. 21–22: emergència — https://www.codigotecnico.org/pdf/Documentos/SUA/DBSUA.pdf#page=22",
+      "normativeReference": "CTE DB SUA 4, §§ 2.1–2.3, p. 21–22: emergència",
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t16-l04-emergencia-exterior-q05",
+      "topic": 16,
+      "conceptId": "t16-l04-emergencia-exterior",
+      "lessonId": "t16-l04-emergencia-exterior",
+      "lessonRef": "content/especific/tema-16/llicons/04-emergencia-exterior.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Ampliació. Quina evolució mínima del nivell requerit correspon a la via d’evacuació segons SUA 4?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "50 % als 60 s i 100 % als 5 min"
+        },
+        {
+          "key": "B",
+          "text": "70 % als 5 s i 100 % als 60 s com a mínims textuals"
+        },
+        {
+          "key": "C",
+          "text": "50 % als 5 s i 100 % als 60 s"
+        },
+        {
+          "key": "D",
+          "text": "100 % només al final de l’hora"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Són els dos instants de referència del § 2.3.",
+      "explanationsIncorrect": {
+        "A": "Endarrereix tots dos terminis.",
+        "B": "El 70 % correspon al llindar de tensió, no al primer nivell exigit.",
+        "D": "L’hora és durada de servei, no temps d’arrencada."
+      },
+      "source": "CTE DB SUA 4, §§ 2.1–2.3, p. 21–22: emergència — https://www.codigotecnico.org/pdf/Documentos/SUA/DBSUA.pdf#page=22",
+      "normativeReference": "CTE DB SUA 4, §§ 2.1–2.3, p. 21–22: emergència",
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t16-l04-emergencia-exterior-q06",
+      "topic": 16,
+      "conceptId": "t16-l04-emergencia-exterior",
+      "lessonId": "t16-l04-emergencia-exterior",
+      "lessonRef": "content/especific/tema-16/llicons/04-emergencia-exterior.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Ampliació. Quin ús té el reemplaçament si proporciona menys il·luminància que l’enllumenat normal?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Mantenir indefinidament totes les activitats"
+        },
+        {
+          "key": "B",
+          "text": "Substituir qualsevol exigència d’evacuació"
+        },
+        {
+          "key": "C",
+          "text": "Acabar el treball amb seguretat"
+        },
+        {
+          "key": "D",
+          "text": "Garantir únicament llum ornamental"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Així ho limita el § 3.2 de la ITC-BT-28.",
+      "explanationsIncorrect": {
+        "A": "Amb nivell inferior no s’admet aquesta continuïtat normal.",
+        "B": "La funció de seguretat continua diferenciada.",
+        "D": "La finalitat està relacionada amb l’activitat, no amb decoració."
+      },
+      "source": "RD 842/2002, REBT, ITC-BT-28, §§ 1 i 3: pública concurrència — https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-28",
+      "normativeReference": "RD 842/2002, REBT, ITC-BT-28, §§ 1 i 3: pública concurrència",
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t16-l04-emergencia-exterior-q07",
+      "topic": 16,
+      "conceptId": "t16-l04-emergencia-exterior",
+      "lessonId": "t16-l04-emergencia-exterior",
+      "lessonRef": "content/especific/tema-16/llicons/04-emergencia-exterior.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Ampliació. Una nova instal·lació exterior inclosa a la ITC-BT-09 té exactament 1.000 W. Què se’n dedueix de l’article 2 del RD 1890/2008?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "No supera el llindar de potència"
+        },
+        {
+          "key": "B",
+          "text": "S’hi inclou perquè el llindar és inclusiu"
+        },
+        {
+          "key": "C",
+          "text": "Queda fora també del REBT"
+        },
+        {
+          "key": "D",
+          "text": "La potència s’ha de convertir a kWh per decidir"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "L’article exigeix més d’1 kW.",
+      "explanationsIncorrect": {
+        "B": "La redacció no diu igual o superior.",
+        "C": "El llindar esmentat pertany a un altre reglament.",
+        "D": "La condició recau en potència instal·lada, no energia."
+      },
+      "source": "RD 1890/2008, Reglament, art. 2: àmbit i exclusions — https://www.boe.es/buscar/act.php?id=BOE-A-2008-18634#a2",
+      "normativeReference": "RD 1890/2008, Reglament, art. 2: àmbit i exclusions",
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t16-l04-emergencia-exterior-q08",
+      "topic": 16,
+      "conceptId": "t16-l04-emergencia-exterior",
+      "lessonId": "t16-l04-emergencia-exterior",
+      "lessonRef": "content/especific/tema-16/llicons/04-emergencia-exterior.md",
+      "difficulty": "advanced",
+      "questionType": "metrics",
+      "prompt": "Ampliació. En un mateix eix de pas principal sotmès als dos textos, Emax és 60 lx i Emin 1,5 lx. Com es valora només la relació?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "SUA 4 l’admet i ITC-BT-28 no"
+        },
+        {
+          "key": "B",
+          "text": "Tots dos l’admeten"
+        },
+        {
+          "key": "C",
+          "text": "Tots dos la rebutgen"
+        },
+        {
+          "key": "D",
+          "text": "La ITC l’admet i SUA 4 no"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "El quocient és 40; un text admet la igualtat i l’altre exigeix menys de 40.",
+      "explanationsIncorrect": {
+        "B": "La ITC no admet el valor frontera.",
+        "C": "SUA 4 només exclou valors superiors a 40.",
+        "D": "És la ITC la que estableix desigualtat estricta."
+      },
+      "source": "CTE DB SUA 4, §§ 2.1–2.3, p. 21–22: emergència — https://www.codigotecnico.org/pdf/Documentos/SUA/DBSUA.pdf#page=22 · RD 842/2002, REBT, ITC-BT-28, §§ 1 i 3: pública concurrència — https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-28",
+      "normativeReference": "CTE DB SUA 4, §§ 2.1–2.3, p. 21–22: emergència; RD 842/2002, REBT, ITC-BT-28, §§ 1 i 3: pública concurrència",
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t16-l04-emergencia-exterior-q09",
+      "topic": 16,
+      "conceptId": "t16-l04-emergencia-exterior",
+      "lessonId": "t16-l04-emergencia-exterior",
+      "lessonRef": "content/especific/tema-16/llicons/04-emergencia-exterior.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Ampliació. En enllumenat anterior al reglament i de més d’1 kW, quin canvi per si sol satisfà el criteri de modificació important de l’art. 2.3.c?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Afectar exactament la meitat de tots dos"
+        },
+        {
+          "key": "B",
+          "text": "Afectar el 30 % de cada magnitud"
+        },
+        {
+          "key": "C",
+          "text": "Augmentar les hores un 60 % sense modificar equips ni potència"
+        },
+        {
+          "key": "D",
+          "text": "Afectar el 51 % de les lluminàries i el 40 % de la potència"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Se supera la meitat en un dels dos criteris alternatius.",
+      "explanationsIncorrect": {
+        "A": "El text requereix més de la meitat.",
+        "B": "No es poden sumar percentatges de bases diferents.",
+        "C": "Les hores no són la variable d’aquest criteri."
+      },
+      "source": "RD 1890/2008, Reglament, art. 2: àmbit i exclusions — https://www.boe.es/buscar/act.php?id=BOE-A-2008-18634#a2",
+      "normativeReference": "RD 1890/2008, Reglament, art. 2: àmbit i exclusions",
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t16-l04-emergencia-exterior-q10",
+      "topic": 16,
+      "conceptId": "t16-l04-emergencia-exterior",
+      "lessonId": "t16-l04-emergencia-exterior",
+      "lessonRef": "content/especific/tema-16/llicons/04-emergencia-exterior.md",
+      "difficulty": "advanced",
+      "questionType": "case-study",
+      "prompt": "Ampliació. Un projecte redueix el consum d’una plaça però manté queixes per llum als dormitoris. Quina dada respon directament al problema?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Només flux total facturat pel fabricant"
+        },
+        {
+          "key": "B",
+          "text": "Intrusió al receptor i distribució segons zona i hora"
+        },
+        {
+          "key": "C",
+          "text": "Només temperatura de color"
+        },
+        {
+          "key": "D",
+          "text": "Només rendiment anual en kWh"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "La llum que arriba fora de l’àrea útil és la qüestió denunciada.",
+      "explanationsIncorrect": {
+        "A": "La distribució pot canviar amb igual flux.",
+        "C": "No concreta quanta llum arriba a cada habitatge.",
+        "D": "L’energia agregada no localitza el receptor."
+      },
+      "source": "Generalitat de Catalunya, Instal·lacions d’il·luminació artificial: zona, ús i horari — https://mediambient.gencat.cat/ca/05_ambits_dactuacio/atmosfera/contaminacio_luminica/installacions-llum-artificial/ · Generalitat de Catalunya, Llums: orientació i intrusió — https://mediambient.gencat.cat/ca/05_ambits_dactuacio/atmosfera/contaminacio_luminica/installacions-llum-artificial/llums/ · Generalitat de Catalunya, Làmpades: espectre i justificació — https://mediambient.gencat.cat/ca/05_ambits_dactuacio/atmosfera/contaminacio_luminica/installacions-llum-artificial/lampades/",
+      "normativeReference": null,
+      "verificationStatus": "verificada"
+    }
+  ]
+}

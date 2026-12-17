@@ -1,0 +1,396 @@
+{
+  "conceptId": "t13-l01-territori",
+  "topic": 13,
+  "questions": [
+    {
+      "id": "t13-l01-territori-q01",
+      "topic": 13,
+      "lessonId": "t13-l01-territori",
+      "conceptId": "t13-l01-territori",
+      "lessonRef": "content/especific/tema-13/llicons/01-territori.md",
+      "difficulty": "basic",
+      "questionType": "conceptual",
+      "prompt": "De quina comarca és capital Mataró?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Barcelonès"
+        },
+        {
+          "key": "B",
+          "text": "Vallès Oriental"
+        },
+        {
+          "key": "C",
+          "text": "Maresme"
+        },
+        {
+          "key": "D",
+          "text": "Selva"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "La presentació institucional municipal explicita la capitalitat del Maresme.",
+      "explanationsIncorrect": {
+        "A": "La proximitat a Barcelona no canvia la comarca de Mataró.",
+        "B": "La referència als turons interiors no situa la capital en aquesta comarca.",
+        "D": "No és la comarca identificada per l’Ajuntament."
+      },
+      "source": "Una pinzellada sobre Mataró (MUN) · Pla de mobilitat urbana sostenible. Estudi ambiental estratègic (PMU) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "t13-l01-territori-q02",
+      "topic": 13,
+      "lessonId": "t13-l01-territori",
+      "conceptId": "t13-l01-territori",
+      "lessonRef": "content/especific/tema-13/llicons/01-territori.md",
+      "difficulty": "basic",
+      "questionType": "conceptual",
+      "prompt": "Quin municipi situa el pla al nord del terme?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Sant Andreu de Llavaneres"
+        },
+        {
+          "key": "B",
+          "text": "Cabrera de Mar"
+        },
+        {
+          "key": "C",
+          "text": "Argentona"
+        },
+        {
+          "key": "D",
+          "text": "Dosrius"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "El pla situa Dosrius al nord.",
+      "explanationsIncorrect": {
+        "A": "És la referència de llevant.",
+        "B": "És al sud-oest.",
+        "C": "És la referència occidental i nord-occidental."
+      },
+      "source": "Una pinzellada sobre Mataró (MUN) · Pla de mobilitat urbana sostenible. Estudi ambiental estratègic (PMU) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "t13-l01-territori-q03",
+      "topic": 13,
+      "lessonId": "t13-l01-territori",
+      "conceptId": "t13-l01-territori",
+      "lessonRef": "content/especific/tema-13/llicons/01-territori.md",
+      "difficulty": "basic",
+      "questionType": "conceptual",
+      "prompt": "Quin element tanca la lectura del relleu pel costat interior?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "La serralada Litoral"
+        },
+        {
+          "key": "B",
+          "text": "El port"
+        },
+        {
+          "key": "C",
+          "text": "La riera de Sant Simó"
+        },
+        {
+          "key": "D",
+          "text": "La platja del Callao"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "La presentació contraposa serralada i mar.",
+      "explanationsIncorrect": {
+        "B": "És una referència de la façana marítima.",
+        "C": "És un curs que orienta el costat de llevant.",
+        "D": "És una referència marítima."
+      },
+      "source": "Una pinzellada sobre Mataró (MUN) · Pla de mobilitat urbana sostenible. Estudi ambiental estratègic (PMU) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "t13-l01-territori-q04",
+      "topic": 13,
+      "lessonId": "t13-l01-territori",
+      "conceptId": "t13-l01-territori",
+      "lessonRef": "content/especific/tema-13/llicons/01-territori.md",
+      "difficulty": "intermediate",
+      "questionType": "conceptual",
+      "prompt": "En passar del sector de ponent al de llevant, quin ordre tenen les rieres que emmarquen el creixement urbà?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Sant Simó i Argentona"
+        },
+        {
+          "key": "B",
+          "text": "Argentona i Camí Ral"
+        },
+        {
+          "key": "C",
+          "text": "Camí Ral i Sant Simó"
+        },
+        {
+          "key": "D",
+          "text": "Argentona i Sant Simó"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "L’estudi descriu Argentona a l’oest i Sant Simó a l’est.",
+      "explanationsIncorrect": {
+        "A": "Inverteix el sentit de lectura.",
+        "B": "El segon és un eix viari, no la riera de llevant.",
+        "C": "Falta la riera de ponent."
+      },
+      "source": "Una pinzellada sobre Mataró (MUN) · Pla de mobilitat urbana sostenible. Estudi ambiental estratègic (PMU) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "t13-l01-territori-q05",
+      "topic": 13,
+      "lessonId": "t13-l01-territori",
+      "conceptId": "t13-l01-territori",
+      "lessonRef": "content/especific/tema-13/llicons/01-territori.md",
+      "difficulty": "intermediate",
+      "questionType": "conceptual",
+      "prompt": "Quina parella associa correctament un veí a l’est i un altre al sud-oest, en aquest ordre?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Dosrius i Argentona"
+        },
+        {
+          "key": "B",
+          "text": "Cabrera de Mar i Dosrius"
+        },
+        {
+          "key": "C",
+          "text": "Argentona i Cabrera de Mar"
+        },
+        {
+          "key": "D",
+          "text": "Sant Andreu de Llavaneres i Cabrera de Mar"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Són les dues orientacions de l’apartat 2.2.",
+      "explanationsIncorrect": {
+        "A": "Són referències del nord i de l’oest.",
+        "B": "Comença pel sud-oest i acaba al nord.",
+        "C": "El primer és a ponent."
+      },
+      "source": "Una pinzellada sobre Mataró (MUN) · Pla de mobilitat urbana sostenible. Estudi ambiental estratègic (PMU) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "t13-l01-territori-q06",
+      "topic": 13,
+      "lessonId": "t13-l01-territori",
+      "conceptId": "t13-l01-territori",
+      "lessonRef": "content/especific/tema-13/llicons/01-territori.md",
+      "difficulty": "intermediate",
+      "questionType": "conceptual",
+      "prompt": "A la fitxa 081213, quin valor correspon a la superfície municipal 2026 (p)?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "32.107,98 km²"
+        },
+        {
+          "key": "B",
+          "text": "22,53 ha"
+        },
+        {
+          "key": "C",
+          "text": "22,53 km²"
+        },
+        {
+          "key": "D",
+          "text": "398,53 km²"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "És la primera columna de f271, provisional.",
+      "explanationsIncorrect": {
+        "A": "És la de Catalunya.",
+        "B": "El valor es publica en quilòmetres quadrats, no en hectàrees.",
+        "D": "És la columna comarcal."
+      },
+      "source": "El municipi en xifres, 081213 (ID) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "t13-l01-territori-q07",
+      "topic": 13,
+      "lessonId": "t13-l01-territori",
+      "conceptId": "t13-l01-territori",
+      "lessonRef": "content/especific/tema-13/llicons/01-territori.md",
+      "difficulty": "intermediate",
+      "questionType": "case-study",
+      "prompt": "Quina és la població total municipal segons el cens anual de 2026 a t195?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "132.549"
+        },
+        {
+          "key": "B",
+          "text": "65.795"
+        },
+        {
+          "key": "C",
+          "text": "481.706"
+        },
+        {
+          "key": "D",
+          "text": "66.754"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "És el total de la primera columna de f321.",
+      "explanationsIncorrect": {
+        "B": "És la fila d’homes del municipi.",
+        "C": "És el total de la columna del Maresme.",
+        "D": "És la fila de dones del municipi."
+      },
+      "source": "El municipi en xifres, 081213 (ID) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "t13-l01-territori-q08",
+      "topic": 13,
+      "lessonId": "t13-l01-territori",
+      "conceptId": "t13-l01-territori",
+      "lessonRef": "content/especific/tema-13/llicons/01-territori.md",
+      "difficulty": "advanced",
+      "questionType": "case-study",
+      "prompt": "Un full combina la població municipal i 398,53 km². Quina revisió cal fer abans de calcular la densitat municipal?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Mantenir les columnes si coincideix l’any"
+        },
+        {
+          "key": "B",
+          "text": "Canviar l’àrea per la de la primera columna"
+        },
+        {
+          "key": "C",
+          "text": "Usar la superfície de la tercera columna"
+        },
+        {
+          "key": "D",
+          "text": "Canviar la població pel total comarcal"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "398,53 correspon al Maresme i la primera columna a Mataró.",
+      "explanationsIncorrect": {
+        "A": "La coincidència temporal no corregeix l’escala territorial.",
+        "C": "Aquesta representa Catalunya.",
+        "D": "Donaria una densitat comarcal, no municipal."
+      },
+      "source": "El municipi en xifres, 081213 (ID) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "t13-l01-territori-q09",
+      "topic": 13,
+      "lessonId": "t13-l01-territori",
+      "conceptId": "t13-l01-territori",
+      "lessonRef": "content/especific/tema-13/llicons/01-territori.md",
+      "difficulty": "advanced",
+      "questionType": "case-study",
+      "prompt": "Com s’ha de retolar la xifra 132.549 per no alterar-ne el valor probatori?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Cens anual de població 2026, Mataró"
+        },
+        {
+          "key": "B",
+          "text": "Padró amb efectes jurídics de 2026"
+        },
+        {
+          "key": "C",
+          "text": "Població del Maresme el 2026"
+        },
+        {
+          "key": "D",
+          "text": "Cens de 2025 publicat el 2026"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "És la sèrie de l’INE difosa per l’Idescat.",
+      "explanationsIncorrect": {
+        "B": "La fitxa censal no determina aquests efectes.",
+        "C": "El Maresme és la segona columna.",
+        "D": "L’any de referència t195 és 2026."
+      },
+      "source": "El municipi en xifres, 081213 (ID) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "t13-l01-territori-q10",
+      "topic": 13,
+      "lessonId": "t13-l01-territori",
+      "conceptId": "t13-l01-territori",
+      "lessonRef": "content/especific/tema-13/llicons/01-territori.md",
+      "difficulty": "advanced",
+      "questionType": "case-study",
+      "prompt": "Quina conclusió és defensable quan el pla anomena Sant Simó límit del creixement urbà?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "El seu traçat substitueix el polígon municipal"
+        },
+        {
+          "key": "B",
+          "text": "És una referència urbana i ecològica, no una delimitació jurídica completa"
+        },
+        {
+          "key": "C",
+          "text": "Cada marge pertany necessàriament a un terme diferent"
+        },
+        {
+          "key": "D",
+          "text": "Identifica la riera de ponent"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "El pla descriu el creixement i la fitxa municipal un corredor ecològic.",
+      "explanationsIncorrect": {
+        "A": "La font no fixa així la delimitació jurídica.",
+        "C": "No es pot deduir l’adscripció dels marges d’una descripció urbana.",
+        "D": "Ponent correspon a Argentona."
+      },
+      "source": "Pla de mobilitat urbana sostenible. Estudi ambiental estratègic (PMU) · La riera de Sant Simó (RIU) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified"
+    }
+  ]
+}

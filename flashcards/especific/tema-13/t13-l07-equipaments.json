@@ -1,0 +1,51 @@
+{
+  "topic": 13,
+  "conceptId": "t13-l07-equipaments",
+  "cards": [
+    {
+      "id": "t13-l07-fc01",
+      "front": "Què distingeix les dues seus de Germanes Bertomeu?",
+      "back": "Infantil figura a la ronda de Rafael Estrany, 2; primària, al carrer de Colòmbia, 15.",
+      "tags": [
+        "Mataró",
+        "equipaments"
+      ]
+    },
+    {
+      "id": "t13-l07-fc02",
+      "front": "Com diferencies les dues biblioteques públiques de l’exemple?",
+      "back": "Pompeu Fabra: passatge de Can Bonminyó, 6. Antoni Comas: carrer d’Enric Prat de la Riba, 110.",
+      "tags": [
+        "Mataró",
+        "equipaments"
+      ]
+    },
+    {
+      "id": "t13-l07-fc03",
+      "front": "Per què cal concretar la seu del Museu de Mataró?",
+      "back": "Can Serra i Can Marfà són fitxes de museu diferents. El nom institucional no identifica el portal.",
+      "tags": [
+        "Mataró",
+        "equipaments"
+      ]
+    },
+    {
+      "id": "t13-l07-fc04",
+      "front": "On consta el Centre Cívic Cirera?",
+      "back": "El Centre Cívic Cirera figura al carrer de Cadis, 1.",
+      "tags": [
+        "Mataró",
+        "equipaments"
+      ]
+    },
+    {
+      "id": "t13-l07-fc05",
+      "front": "Què distingeix funció social i categoria?",
+      "back": "Una oficina de serveis socials i una unitat administrativa poden compartir adreça sense compartir categoria.",
+      "tags": [
+        "Mataró",
+        "equipaments"
+      ]
+    }
+  ]
+}

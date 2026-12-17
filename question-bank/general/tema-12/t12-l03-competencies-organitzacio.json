@@ -1,0 +1,356 @@
+{
+  "conceptId": "t12-l03-competencies-organitzacio",
+  "topic": 12,
+  "questions": [
+    {
+      "id": "t12-l03-competencies-organitzacio-q01",
+      "topic": 12,
+      "conceptId": "t12-l03-competencies-organitzacio",
+      "lessonRef": "content/general/tema-12/llicons/03-competencies-organitzacio.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Tema 12, lliçó 3. L'article 5 correspon a:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Els ens locals."
+        },
+        {
+          "key": "B",
+          "text": "El taller."
+        },
+        {
+          "key": "C",
+          "text": "L'Administració de la Generalitat."
+        },
+        {
+          "key": "D",
+          "text": "El Ple de Mataró."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "L'article 6 és el dels ens locals.",
+      "explanationsIncorrect": {
+        "A": "No és l'article 5.",
+        "B": "No és un servei municipal.",
+        "D": "El Ple no és l'Administració de la Generalitat."
+      }
+    },
+    {
+      "id": "t12-l03-competencies-organitzacio-q02",
+      "topic": 12,
+      "conceptId": "t12-l03-competencies-organitzacio",
+      "lessonRef": "content/general/tema-12/llicons/03-competencies-organitzacio.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Tema 12, lliçó 3. L'article 6 correspon a:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Municipis i altres entitats locals, dins del seu territori."
+        },
+        {
+          "key": "B",
+          "text": "Només la Generalitat."
+        },
+        {
+          "key": "C",
+          "text": "Només l'Institut."
+        },
+        {
+          "key": "D",
+          "text": "Les empreses adjudicatàries."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Les funcions inclouen plans, formació i estadístiques.",
+      "explanationsIncorrect": {
+        "B": "Això és l'article 5.",
+        "C": "L'Institut és l'article 7.",
+        "D": "L'adjudicatari no rep aquestes funcions."
+      }
+    },
+    {
+      "id": "t12-l03-competencies-organitzacio-q03",
+      "topic": 12,
+      "conceptId": "t12-l03-competencies-organitzacio",
+      "lessonRef": "content/general/tema-12/llicons/03-competencies-organitzacio.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Tema 12, lliçó 3. L'article 6.2:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Fixa el 5 % del capítol 2."
+        },
+        {
+          "key": "B",
+          "text": "És el 40 % de paritat."
+        },
+        {
+          "key": "C",
+          "text": "El consigna el cap del taller."
+        },
+        {
+          "key": "D",
+          "text": "Parla de suficiència financera sense cap percentatge."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Els contractes programa no tenen import en el precepte.",
+      "explanationsIncorrect": {
+        "A": "No hi ha aquest percentatge.",
+        "B": "La paritat és l'article 2.i.",
+        "C": "El taller no aprova el pressupost."
+      }
+    },
+    {
+      "id": "t12-l03-competencies-organitzacio-q04",
+      "topic": 12,
+      "conceptId": "t12-l03-competencies-organitzacio",
+      "lessonRef": "content/general/tema-12/llicons/03-competencies-organitzacio.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 12, lliçó 3. L'Institut, des de l'1 de gener de 2022:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Resta adscrit al Departament de la Presidència per l'apartat 1.a."
+        },
+        {
+          "key": "B",
+          "text": "Resta adscrit al departament competent en igualtat i feminismes."
+        },
+        {
+          "key": "C",
+          "text": "És un òrgan de l'Ajuntament."
+        },
+        {
+          "key": "D",
+          "text": "És el Consell Nacional."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "L'apartat 4, de Presidència, no reescriu l'apartat 1.a.",
+      "explanationsIncorrect": {
+        "A": "Són apartats diferents.",
+        "C": "No és municipal.",
+        "D": "El Consell és consultiu, apartat 2."
+      }
+    },
+    {
+      "id": "t12-l03-competencies-organitzacio-q05",
+      "topic": 12,
+      "conceptId": "t12-l03-competencies-organitzacio",
+      "lessonRef": "content/general/tema-12/llicons/03-competencies-organitzacio.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 12, lliçó 3. L'article 7.4:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Canvia l'adscripció de l'Institut."
+        },
+        {
+          "key": "B",
+          "text": "Crea el Servei de Manteniment."
+        },
+        {
+          "key": "C",
+          "text": "Adscriu a Presidència els òrgans que lideren les polítiques de gènere."
+        },
+        {
+          "key": "D",
+          "text": "És la disposició transitòria."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "No es fon amb l'apartat 1.a.",
+      "explanationsIncorrect": {
+        "A": "L'Institut té la seva lletra.",
+        "B": "No crea el servei.",
+        "D": "La transitòria és de paritat."
+      }
+    },
+    {
+      "id": "t12-l03-competencies-organitzacio-q06",
+      "topic": 12,
+      "conceptId": "t12-l03-competencies-organitzacio",
+      "lessonRef": "content/general/tema-12/llicons/03-competencies-organitzacio.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 12, lliçó 3. Els òrgans consultius de l'article 7.2 són:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "El Consell Nacional de les Dones i la Comissió Nacional contra la Violència Masclista."
+        },
+        {
+          "key": "B",
+          "text": "L'Institut i el taller."
+        },
+        {
+          "key": "C",
+          "text": "El Ple i la Junta de Govern."
+        },
+        {
+          "key": "D",
+          "text": "Dos capítols pressupostaris."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Creats per normes que l'article cita. No se n'ha llegit l'articulat sencer.",
+      "explanationsIncorrect": {
+        "B": "L'Institut no és consultiu en aquest apartat.",
+        "C": "Són òrgans municipals d'un altre tema.",
+        "D": "No són capítols."
+      }
+    },
+    {
+      "id": "t12-l03-competencies-organitzacio-q07",
+      "topic": 12,
+      "conceptId": "t12-l03-competencies-organitzacio",
+      "lessonRef": "content/general/tema-12/llicons/03-competencies-organitzacio.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 12, lliçó 3. L'article 8:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Obliga a modificar el ROM."
+        },
+        {
+          "key": "B",
+          "text": "És el pla del personal."
+        },
+        {
+          "key": "C",
+          "text": "És l'article 10."
+        },
+        {
+          "key": "D",
+          "text": "Obliga els departaments i organismes de la Generalitat a designar l'òrgan de transversalitat."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "El ROM no s'ha tornat a obrir.",
+      "explanationsIncorrect": {
+        "A": "No parla del ROM.",
+        "B": "El pla és l'article 15.",
+        "C": "La contractació és l'article 10."
+      }
+    },
+    {
+      "id": "t12-l03-competencies-organitzacio-q08",
+      "topic": 12,
+      "conceptId": "t12-l03-competencies-organitzacio",
+      "lessonRef": "content/general/tema-12/llicons/03-competencies-organitzacio.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Tema 12, lliçó 3. L'article 9:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Converteix el tècnic C1-04 en aquest professional."
+        },
+        {
+          "key": "B",
+          "text": "Impulsa la incorporació progressiva de professionals d'igualtat."
+        },
+        {
+          "key": "C",
+          "text": "Fixa el seu sou."
+        },
+        {
+          "key": "D",
+          "text": "És la paritat del 40 %."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "La regulació de la capacitació no s'ha llegida més enllà de l'article.",
+      "explanationsIncorrect": {
+        "A": "No ho diu.",
+        "C": "No hi ha sou.",
+        "D": "La xifra és l'article 2.i."
+      }
+    },
+    {
+      "id": "t12-l03-competencies-organitzacio-q09",
+      "topic": 12,
+      "conceptId": "t12-l03-competencies-organitzacio",
+      "lessonRef": "content/general/tema-12/llicons/03-competencies-organitzacio.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Tema 12, lliçó 3. Les estadístiques locals de l'article 6.k:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Són el padró de l'INE."
+        },
+        {
+          "key": "B",
+          "text": "Les fa només l'Institut d'Estadística, sense l'ens local."
+        },
+        {
+          "key": "C",
+          "text": "Han de permetre conèixer la situació diferencial de dones i homes."
+        },
+        {
+          "key": "D",
+          "text": "Són el capítol 1."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "L'article 5.g és l'estadística de la Generalitat, vinculada a l'Idescat.",
+      "explanationsIncorrect": {
+        "A": "El padró és un altre tema.",
+        "B": "L'ens local té la seva lletra.",
+        "D": "No és una despesa de personal."
+      }
+    },
+    {
+      "id": "t12-l03-competencies-organitzacio-q10",
+      "topic": 12,
+      "conceptId": "t12-l03-competencies-organitzacio",
+      "lessonRef": "content/general/tema-12/llicons/03-competencies-organitzacio.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Tema 12, lliçó 3. L'assistència tècnica als ens locals:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "És una funció de la Generalitat, article 5.k."
+        },
+        {
+          "key": "B",
+          "text": "És una funció del taller."
+        },
+        {
+          "key": "C",
+          "text": "És l'article 17."
+        },
+        {
+          "key": "D",
+          "text": "És un ajut de l'article 11."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "L'article 6 no la converteix en competència de l'adjudicatari.",
+      "explanationsIncorrect": {
+        "B": "No és el tècnic.",
+        "C": "L'article 17 és pressupost de la Generalitat.",
+        "D": "L'article 11 és denegació d'ajuts."
+      }
+    }
+  ]
+}

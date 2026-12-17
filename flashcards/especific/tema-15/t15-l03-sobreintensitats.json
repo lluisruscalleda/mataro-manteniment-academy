@@ -1,0 +1,61 @@
+{
+  "conceptId": "t15-l03-sobreintensitats",
+  "topic": 15,
+  "cards": [
+    {
+      "id": "t15-l03-fc01",
+      "topic": 15,
+      "lessonId": "t15-l03",
+      "front": "Quin és el valor de referència d'una sobreintensitat al conductor?",
+      "back": "El seu corrent admissible en les condicions d'instal·lació.",
+      "tags": [
+        "tema-15",
+        "sobreintensitats"
+      ]
+    },
+    {
+      "id": "t15-l03-fc02",
+      "topic": 15,
+      "lessonId": "t15-l03",
+      "front": "Què defineix el curtcircuit franc?",
+      "back": "Defecte d'impedància negligible entre actius normalment a diferent potencial.",
+      "tags": [
+        "tema-15",
+        "sobreintensitats"
+      ]
+    },
+    {
+      "id": "t15-l03-fc03",
+      "topic": 15,
+      "lessonId": "t15-l03",
+      "front": "Quines funcions integra el magnetotèrmic?",
+      "back": "Protecció contra sobrecàrregues i curtcircuits, amb característiques adequades al circuit.",
+      "tags": [
+        "tema-15",
+        "sobreintensitats"
+      ]
+    },
+    {
+      "id": "t15-l03-fc04",
+      "topic": 15,
+      "lessonId": "t15-l03",
+      "front": "De què depèn la fusió de l'element calibrat?",
+      "back": "Del corrent i del temps durant el qual circula; no és un contacte rearmable.",
+      "tags": [
+        "tema-15",
+        "sobreintensitats"
+      ]
+    },
+    {
+      "id": "t15-l03-fc05",
+      "topic": 15,
+      "lessonId": "t15-l03",
+      "front": "Què informa el poder de tall?",
+      "back": "El corrent que es pot interrompre sota les condicions prescrites, no el corrent habitual de la càrrega.",
+      "tags": [
+        "tema-15",
+        "sobreintensitats"
+      ]
+    }
+  ]
+}

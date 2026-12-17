@@ -1,0 +1,56 @@
+{
+  "conceptId": "t10-l08-fitxa-repas",
+  "topic": 10,
+  "cards": [
+    {
+      "id": "t10-l08-fc01",
+      "topic": 10,
+      "lessonId": "t10-l08",
+      "front": "Enunciat",
+      "back": "Classes, drets i deures, retribucions, adquisició i pèrdua.",
+      "tags": [
+        "tema-10"
+      ]
+    },
+    {
+      "id": "t10-l08-fc02",
+      "topic": 10,
+      "lessonId": "t10-l08",
+      "front": "No llegit",
+      "back": "Llei catalana, conveni, imports, article 49 transcrit i Llei 31/1995.",
+      "tags": [
+        "tema-10"
+      ]
+    },
+    {
+      "id": "t10-l08-fc03",
+      "topic": 10,
+      "lessonId": "t10-l08",
+      "front": "Manteniment",
+      "back": "El vincle no el decideix l'avaria. El decideix el nomenament o el contracte.",
+      "tags": [
+        "tema-10"
+      ]
+    },
+    {
+      "id": "t10-l08-fc04",
+      "topic": 10,
+      "lessonId": "t10-l08",
+      "front": "Nòmina",
+      "back": "Classificar sense euros. Dos triennis cada sis anys, no cada any.",
+      "tags": [
+        "tema-10"
+      ]
+    },
+    {
+      "id": "t10-l08-fc05",
+      "topic": 10,
+      "lessonId": "t10-l08",
+      "front": "Conducta",
+      "back": "Empresa, vehicle i secret: articles 53 i 54.",
+      "tags": [
+        "tema-10"
+      ]
+    }
+  ]
+}

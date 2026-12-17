@@ -1,0 +1,56 @@
+{
+  "conceptId": "t08-l04-relacions-casos-manteniment",
+  "topic": 8,
+  "cards": [
+    {
+      "id": "t08-l04-fc01",
+      "topic": 8,
+      "lessonId": "t08-l04",
+      "front": "Empresa",
+      "back": "Article 16: activitat econòmica, sigui quina sigui la forma. Preferència si el cost global no és més gran.",
+      "tags": [
+        "tema-8"
+      ]
+    },
+    {
+      "id": "t08-l04-fc02",
+      "topic": 8,
+      "lessonId": "t08-l04",
+      "front": "Obligació",
+      "back": "Article 14.2.a de la Llei 39/2015: la persona jurídica es relaciona electrònicament.",
+      "tags": [
+        "tema-8"
+      ]
+    },
+    {
+      "id": "t08-l04-fc03",
+      "topic": 8,
+      "lessonId": "t08-l04",
+      "front": "Seu",
+      "back": "Article 11: difon la informació general de les lletres a, b i c de l'article 10.",
+      "tags": [
+        "tema-8"
+      ]
+    },
+    {
+      "id": "t08-l04-fc04",
+      "topic": 8,
+      "lessonId": "t08-l04",
+      "front": "Entre serveis",
+      "back": "Article 24: autenticació, constància i integritat.",
+      "tags": [
+        "tema-8"
+      ]
+    },
+    {
+      "id": "t08-l04-fc05",
+      "topic": 8,
+      "lessonId": "t08-l04",
+      "front": "Paper de l'empresa",
+      "back": "Article 68.4, tema 7: la data és la de l'esmena electrònica.",
+      "tags": [
+        "tema-8"
+      ]
+    }
+  ]
+}

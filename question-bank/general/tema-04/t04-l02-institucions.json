@@ -1,0 +1,236 @@
+{
+  "conceptId": "t04-l02-institucions",
+  "topic": 4,
+  "questions": [
+    {
+      "id": "t04-l02-q01",
+      "topic": 4,
+      "conceptId": "t04-l02-institucions",
+      "lessonRef": "content/general/tema-04/llicons/02-institucions.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "El Parlament, segons l'article 55:",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "Només controla el Govern i no legisla." },
+        { "key": "B", "text": "És un òrgan consultiu sense pressupost." },
+        { "key": "C", "text": "Representa els ajuntaments i no el poble." },
+        { "key": "D", "text": "Representa el poble de Catalunya, exerceix la potestat legislativa, aprova els pressupostos de la Generalitat i controla i impulsa l'acció de govern." }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "També és inviolable.",
+      "explanationsIncorrect": {
+        "A": "La potestat legislativa és una de les funcions expresses.",
+        "B": "Aprova els pressupostos de la Generalitat.",
+        "C": "Representa el poble de Catalunya."
+      }
+    },
+    {
+      "id": "t04-l02-q02",
+      "topic": 4,
+      "conceptId": "t04-l02-institucions",
+      "lessonRef": "content/general/tema-04/llicons/02-institucions.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "La composició del Parlament, article 56, és:",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "Exactament 135 diputats." },
+        { "key": "B", "text": "Un mínim de cent i un màxim de cent cinquanta diputats, elegits per a quatre anys." },
+        { "key": "C", "text": "De 300 a 400, com el Congrés." },
+        { "key": "D", "text": "La que fixi cada ajuntament." }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "El nombre concret dins d'aquesta forquilla el determina la llei electoral, que no s'ha obert. No es respon 135.",
+      "explanationsIncorrect": {
+        "A": "L'article no fixa 135.",
+        "C": "Aquesta forquilla és la del Congrés dels Diputats, article 68 de la Constitució.",
+        "D": "No és una competència municipal."
+      }
+    },
+    {
+      "id": "t04-l02-q03",
+      "topic": 4,
+      "conceptId": "t04-l02-institucions",
+      "lessonRef": "content/general/tema-04/llicons/02-institucions.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Per adoptar acords, l'article 60.3 exigeix:",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "La presència de la majoria absoluta dels diputats. L'acord ordinari és la majoria simple dels presents." },
+        { "key": "B", "text": "La presència d'un terç i l'acord per majoria absoluta dels presents." },
+        { "key": "C", "text": "Unanimitat." },
+        { "key": "D", "text": "La mateixa quarta part del Ple extraordinari municipal." }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Les majories especials de l'Estatut, de les lleis o del Reglament se salven.",
+      "explanationsIncorrect": {
+        "B": "Intercanvia el quòrum de presència i la majoria de l'acord.",
+        "C": "No és la regla ordinària.",
+        "D": "La quarta part és una de les vies per demanar una sessió extraordinària del Parlament, no el quòrum dels acords."
+      }
+    },
+    {
+      "id": "t04-l02-q04",
+      "topic": 4,
+      "conceptId": "t04-l02-institucions",
+      "lessonRef": "content/general/tema-04/llicons/02-institucions.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "La llei electoral del Parlament s'aprova:",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "Per majoria simple." },
+        { "key": "B", "text": "Per decret del president o presidenta." },
+        { "key": "C", "text": "Per majoria de dues terceres parts dels diputats, en una votació final sobre el conjunt." },
+        { "key": "D", "text": "Pels ajuntaments." }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Article 56.2. El Reglament, en canvi, es reforma per majoria absoluta, article 58.3.",
+      "explanationsIncorrect": {
+        "A": "És una majoria qualificada, no la simple.",
+        "B": "És una llei del Parlament.",
+        "D": "No és una competència municipal."
+      }
+    },
+    {
+      "id": "t04-l02-q05",
+      "topic": 4,
+      "conceptId": "t04-l02-institucions",
+      "lessonRef": "content/general/tema-04/llicons/02-institucions.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Si transcorren dos mesos des de la primera votació d'investidura i ningú no és elegit:",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "El Rei nomena el candidat més votat." },
+        { "key": "B", "text": "Es repeteix la votació per majoria simple, com a l'article 99 de la Constitució." },
+        { "key": "C", "text": "El Govern continua quatre anys més." },
+        { "key": "D", "text": "El Parlament es dissol automàticament i el president o presidenta en funcions convoca eleccions, entre quaranta i seixanta dies després." }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Article 67.3. L'article no diu quina majoria cal per ser elegit.",
+      "explanationsIncorrect": {
+        "A": "El nomenament reial és del qui el Parlament ha elegit, no d'un candidat no elegit.",
+        "B": "Aquest esquema és el de la investidura del president del Govern. L'article 67 no el copia.",
+        "C": "La conseqüència és la dissolució, no la pròrroga."
+      }
+    },
+    {
+      "id": "t04-l02-q06",
+      "topic": 4,
+      "conceptId": "t04-l02-institucions",
+      "lessonRef": "content/general/tema-04/llicons/02-institucions.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "El president o presidenta de la Generalitat:",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "L'elegeixen directament els ciutadans i no el nomena ningú." },
+        { "key": "B", "text": "L'elegeix el Parlament d'entre els seus membres i el nomena el Rei." },
+        { "key": "C", "text": "L'elegeix la Junta de Govern de Mataró." },
+        { "key": "D", "text": "És el president del Parlament." }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "Articles 67.2 i 67.4. Dirigeix l'acció del Govern i té la representació ordinària de l'Estat a Catalunya.",
+      "explanationsIncorrect": {
+        "A": "L'elecció és parlamentària.",
+        "C": "No és un òrgan municipal.",
+        "D": "Són dues presidències diferents. El Parlament té la seva, article 59."
+      }
+    },
+    {
+      "id": "t04-l02-q07",
+      "topic": 4,
+      "conceptId": "t04-l02-institucions",
+      "lessonRef": "content/general/tema-04/llicons/02-institucions.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "El Síndic de Greuges és elegit:",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "Pel Parlament, per majoria de tres cinquenes parts dels seus membres." },
+        { "key": "B", "text": "Per quatre cinquenes parts, com el Defensor del Ciutadà del ROM." },
+        { "key": "C", "text": "Pel Govern, sense el Parlament." },
+        { "key": "D", "text": "Pel Defensor del Poble." }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Article 79.1. L'expressió «con carácter exclusivo» de l'article 78.1 és nul·la.",
+      "explanationsIncorrect": {
+        "B": "Quatre cinquenes parts és la majoria del ROM, d'una institució municipal diferent.",
+        "C": "L'elecció és del Parlament.",
+        "D": "Col·laboren, article 78.2. No és una designació del Defensor del Poble."
+      }
+    },
+    {
+      "id": "t04-l02-q08",
+      "topic": 4,
+      "conceptId": "t04-l02-institucions",
+      "lessonRef": "content/general/tema-04/llicons/02-institucions.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "L'article 76.4 del Consell de Garanties Estatutàries:",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "Regula el quòrum del Parlament." },
+        { "key": "B", "text": "Continua en vigor i atribueix dictàmens vinculants." },
+        { "key": "C", "text": "Figura anul·lat. No se'n reconstrueix el text." },
+        { "key": "D", "text": "És la majoria d'elecció del Síndic." }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "La STC 31/2010 el declara nul. El dictamen previ al recurs d'inconstitucionalitat és a l'article 76.3, que no és l'apartat anul·lat.",
+      "explanationsIncorrect": {
+        "A": "El quòrum és a l'article 60.",
+        "B": "No es pot ensenyar com a vigent un apartat anul·lat.",
+        "D": "La majoria del Síndic és l'article 79.1."
+      }
+    },
+    {
+      "id": "t04-l02-q09",
+      "topic": 4,
+      "conceptId": "t04-l02-institucions",
+      "lessonRef": "content/general/tema-04/llicons/02-institucions.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Els drets i principis del títol I, segons l'article 37.4:",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "Creen competències noves de la Generalitat." },
+        { "key": "B", "text": "Poden limitar els drets fonamentals de la Constitució." },
+        { "key": "C", "text": "Substitueixen l'article 149." },
+        { "key": "D", "text": "No alteren la distribució de competències ni es poden aplicar de manera que redueixin els drets fonamentals." }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "La regulació essencial d'aquests drets és per llei del Parlament, article 37.3.",
+      "explanationsIncorrect": {
+        "A": "El precepte diu que no creen títols competencials nous.",
+        "B": "Ho prohibeix expressament.",
+        "C": "No modifiquen els títols existents."
+      }
+    },
+    {
+      "id": "t04-l02-q10",
+      "topic": 4,
+      "conceptId": "t04-l02-institucions",
+      "lessonRef": "content/general/tema-04/llicons/02-institucions.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Les normes del Govern de la Generalitat:",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "Entren en vigor quan les publica un ajuntament." },
+        { "key": "B", "text": "S'han de publicar al Diari Oficial de la Generalitat de Catalunya, i aquesta publicació és suficient per a la seva entrada en vigor." },
+        { "key": "C", "text": "No s'han de publicar." },
+        { "key": "D", "text": "Només es publiquen al BOE." }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "Article 68.5. El Govern cessa quan cessa el president o presidenta.",
+      "explanationsIncorrect": {
+        "A": "La publicació municipal no substitueix el diari oficial.",
+        "C": "La publicació és un requisit de l'article.",
+        "D": "El precepte exigeix el Diari Oficial de la Generalitat de Catalunya."
+      }
+    }
+  ]
+}

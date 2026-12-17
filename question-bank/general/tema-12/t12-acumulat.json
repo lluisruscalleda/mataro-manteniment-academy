@@ -1,0 +1,1056 @@
+{
+  "conceptId": "t12-acumulat",
+  "topic": 12,
+  "questions": [
+    {
+      "id": "t12-acumulat-q01",
+      "topic": 12,
+      "conceptId": "t12-acumulat",
+      "lessonRef": "content/general/tema-12/llicons/05-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 12. L'enunciat arriba:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Al capítol IV sencer."
+        },
+        {
+          "key": "B",
+          "text": "Al pressupost local."
+        },
+        {
+          "key": "C",
+          "text": "Als capítols I, II i III."
+        },
+        {
+          "key": "D",
+          "text": "Al TREBEP."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "L'article 35 només entra per la cita de l'article 10 i per la derogació de l'apartat 4.",
+      "explanationsIncorrect": {
+        "A": "No es desenvolupa.",
+        "B": "És el tema 11.",
+        "D": "És el tema 10."
+      }
+    },
+    {
+      "id": "t12-acumulat-q02",
+      "topic": 12,
+      "conceptId": "t12-acumulat",
+      "lessonRef": "content/general/tema-12/llicons/05-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 12. 40 i 60:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Són la paritat de l'article 2.i."
+        },
+        {
+          "key": "B",
+          "text": "Són la primera renovació."
+        },
+        {
+          "key": "C",
+          "text": "Són l'article 174."
+        },
+        {
+          "key": "D",
+          "text": "Són l'article 6.2."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "La primera renovació és equilibrada, sense aquest llindar.",
+      "explanationsIncorrect": {
+        "B": "No és el moment de la transitòria, apartat 1.",
+        "C": "No és pluriennalitat.",
+        "D": "No hi ha percentatge de finançament."
+      }
+    },
+    {
+      "id": "t12-acumulat-q03",
+      "topic": 12,
+      "conceptId": "t12-acumulat",
+      "lessonRef": "content/general/tema-12/llicons/05-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 12. Article 3 i article 6:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Tots dos aproven el pla."
+        },
+        {
+          "key": "B",
+          "text": "Tots dos són l'Institut."
+        },
+        {
+          "key": "C",
+          "text": "Tots dos són contractació."
+        },
+        {
+          "key": "D",
+          "text": "Principis, i funcions dels ens locals."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "El pla del personal és l'article 15, i la funció d'aprovar-lo és l'article 6.f.",
+      "explanationsIncorrect": {
+        "A": "El principi no és l'acte d'aprovació.",
+        "B": "L'Institut és l'article 7.",
+        "C": "La contractació és l'article 10."
+      }
+    },
+    {
+      "id": "t12-acumulat-q04",
+      "topic": 12,
+      "conceptId": "t12-acumulat",
+      "lessonRef": "content/general/tema-12/llicons/05-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 12. Article 4 i article 2.a:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Ja citen la Llei 39/2015 i la Llei 9/2017."
+        },
+        {
+          "key": "B",
+          "text": "Citen la Llei 30/1992 i el text refós de contractes de 2011."
+        },
+        {
+          "key": "C",
+          "text": "No tenen cites."
+        },
+        {
+          "key": "D",
+          "text": "Citen l'Ordre de 2008."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "No es reescriuen.",
+      "explanationsIncorrect": {
+        "A": "El consolidat no les ha canviades.",
+        "C": "Les cites hi són.",
+        "D": "L'ordre és el tema 11."
+      }
+    },
+    {
+      "id": "t12-acumulat-q05",
+      "topic": 12,
+      "conceptId": "t12-acumulat",
+      "lessonRef": "content/general/tema-12/llicons/05-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 12. Institut i Presidència:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Són el mateix."
+        },
+        {
+          "key": "B",
+          "text": "Són l'Ajuntament."
+        },
+        {
+          "key": "C",
+          "text": "Apartat 1.a i apartat 4 de l'article 7."
+        },
+        {
+          "key": "D",
+          "text": "Són l'article 15."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Des de l'01/01/2022 l'Institut depèn del departament d'igualtat i feminismes.",
+      "explanationsIncorrect": {
+        "A": "No es fonen.",
+        "B": "No són municipals.",
+        "D": "El pla és un altre article."
+      }
+    },
+    {
+      "id": "t12-acumulat-q06",
+      "topic": 12,
+      "conceptId": "t12-acumulat",
+      "lessonRef": "content/general/tema-12/llicons/05-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 12. Article 10 i article 11:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Contractació, i denegació d'ajuts si hi ha fermesa."
+        },
+        {
+          "key": "B",
+          "text": "Són el mateix."
+        },
+        {
+          "key": "C",
+          "text": "Tots dos fixen euros."
+        },
+        {
+          "key": "D",
+          "text": "Tots dos són el capítol 6."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "La declaració responsable no concedeix l'ajut.",
+      "explanationsIncorrect": {
+        "B": "No coincideixen.",
+        "C": "No hi ha euros.",
+        "D": "No són inversió real."
+      }
+    },
+    {
+      "id": "t12-acumulat-q07",
+      "topic": 12,
+      "conceptId": "t12-acumulat",
+      "lessonRef": "content/general/tema-12/llicons/05-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 12. Article 15.2:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Pla ja llegit de Mataró."
+        },
+        {
+          "key": "B",
+          "text": "Memòria del pressupost de la Generalitat."
+        },
+        {
+          "key": "C",
+          "text": "Primera renovació."
+        },
+        {
+          "key": "D",
+          "text": "Pla del personal de l'ens local amb representació. El conveni no s'ha llegit."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "El termini de dos anys és a l'apartat 1.",
+      "explanationsIncorrect": {
+        "A": "No s'ha obert.",
+        "B": "Això és l'article 17.",
+        "C": "Això és la transitòria."
+      }
+    },
+    {
+      "id": "t12-acumulat-q08",
+      "topic": 12,
+      "conceptId": "t12-acumulat",
+      "lessonRef": "content/general/tema-12/llicons/05-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 12. Article 16 i article 60 del TREBEP:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Són el mateix article."
+        },
+        {
+          "key": "B",
+          "text": "Paritat del tribunal, i qui no en pot formar part."
+        },
+        {
+          "key": "C",
+          "text": "Tots dos fixen el sou."
+        },
+        {
+          "key": "D",
+          "text": "Tots dos són el 7 %."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "No es fonen.",
+      "explanationsIncorrect": {
+        "A": "Són lleis diferents.",
+        "C": "No hi ha sou.",
+        "D": "El 7 % és l'oferta d'ocupació."
+      }
+    },
+    {
+      "id": "t12-acumulat-q09",
+      "topic": 12,
+      "conceptId": "t12-acumulat",
+      "lessonRef": "content/general/tema-12/llicons/05-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 12. Article 17:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Converteix tota reparació en capítol 6."
+        },
+        {
+          "key": "B",
+          "text": "És l'article 21 de l'ordre."
+        },
+        {
+          "key": "C",
+          "text": "No canvia els capítols locals."
+        },
+        {
+          "key": "D",
+          "text": "És la pròrroga."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Parla dels pressupostos de la Generalitat.",
+      "explanationsIncorrect": {
+        "A": "La frontera 2 o 6 és l'ordre.",
+        "B": "L'article 21 és del tema 11.",
+        "D": "La pròrroga és l'article 169.6."
+      }
+    },
+    {
+      "id": "t12-acumulat-q10",
+      "topic": 12,
+      "conceptId": "t12-acumulat",
+      "lessonRef": "content/general/tema-12/llicons/05-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 12. Via pública i sexe:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Un criteri de plantilla masculina per ser feina de carrer és estereotip i pot ser discriminació directa."
+        },
+        {
+          "key": "B",
+          "text": "És paritat."
+        },
+        {
+          "key": "C",
+          "text": "És el programa 165."
+        },
+        {
+          "key": "D",
+          "text": "És acció positiva automàtica."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Article 2.j i 2.k. El programa 165 és enllumenat, no un sexe.",
+      "explanationsIncorrect": {
+        "B": "La paritat no reserva la feina.",
+        "C": "No és un programa.",
+        "D": "No hi ha la justificació de l'article 2.k."
+      }
+    },
+    {
+      "id": "t12-acumulat-q11",
+      "topic": 12,
+      "conceptId": "t12-acumulat",
+      "lessonRef": "content/general/tema-12/llicons/05-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 12. Llenguatge:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "És l'article 8."
+        },
+        {
+          "key": "B",
+          "text": "És un crèdit."
+        },
+        {
+          "key": "C",
+          "text": "És la Llei 30/1992."
+        },
+        {
+          "key": "D",
+          "text": "El vuitè principi. Un avís neutre no és el mateix que un rol pel sexe."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Article 3.",
+      "explanationsIncorrect": {
+        "A": "L'article 8 és organització.",
+        "B": "No és pressupost.",
+        "C": "La llei de 1992 és l'article 4."
+      }
+    },
+    {
+      "id": "t12-acumulat-q12",
+      "topic": 12,
+      "conceptId": "t12-acumulat",
+      "lessonRef": "content/general/tema-12/llicons/05-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 12. Article 6.k:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "El padró de 131.683."
+        },
+        {
+          "key": "B",
+          "text": "Estadístiques locals de la situació diferencial."
+        },
+        {
+          "key": "C",
+          "text": "L'Idescat en exclusiva, sense l'ens."
+        },
+        {
+          "key": "D",
+          "text": "El capítol 5."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "L'Idescat es vincula a l'estadística de la Generalitat, article 5.g.",
+      "explanationsIncorrect": {
+        "A": "El padró és un altre tema.",
+        "C": "L'ens local té la funció.",
+        "D": "No és el fons de contingència."
+      }
+    },
+    {
+      "id": "t12-acumulat-q13",
+      "topic": 12,
+      "conceptId": "t12-acumulat",
+      "lessonRef": "content/general/tema-12/llicons/05-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 12. Professionals d'igualtat:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Són tots els tècnics de manteniment."
+        },
+        {
+          "key": "B",
+          "text": "Tenen el sou escrit a la llei."
+        },
+        {
+          "key": "C",
+          "text": "Incorporació progressiva, article 9. No és la plaça C1-04."
+        },
+        {
+          "key": "D",
+          "text": "Són l'òrgan del ROM."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "La regulació de la capacitació no s'ha llegida a part.",
+      "explanationsIncorrect": {
+        "A": "No ho diu l'article.",
+        "B": "No hi ha sou.",
+        "D": "L'article 8 no és el ROM."
+      }
+    },
+    {
+      "id": "t12-acumulat-q14",
+      "topic": 12,
+      "conceptId": "t12-acumulat",
+      "lessonRef": "content/general/tema-12/llicons/05-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 12. Registre de plans d'igualtat:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "L'article 10.2 mana consultar-lo."
+        },
+        {
+          "key": "B",
+          "text": "El porta el taller."
+        },
+        {
+          "key": "C",
+          "text": "És el padró."
+        },
+        {
+          "key": "D",
+          "text": "És l'article 191."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "No se n'ha llegit l'expedient de cap empresa de Mataró.",
+      "explanationsIncorrect": {
+        "B": "No és el servei.",
+        "C": "No és població.",
+        "D": "No és la liquidació."
+      }
+    },
+    {
+      "id": "t12-acumulat-q15",
+      "topic": 12,
+      "conceptId": "t12-acumulat",
+      "lessonRef": "content/general/tema-12/llicons/05-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 12. Article 12.2:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Ha de tenir el 50 % exacte."
+        },
+        {
+          "key": "B",
+          "text": "És nul."
+        },
+        {
+          "key": "C",
+          "text": "És un ajut."
+        },
+        {
+          "key": "D",
+          "text": "L'òrgan de promoció dels drets d'un sol sexe no queda subjecte a la paritat."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "És l'excepció de l'apartat.",
+      "explanationsIncorrect": {
+        "A": "No és la regla general.",
+        "B": "No és nul·litat.",
+        "C": "L'ajut és l'article 11."
+      }
+    },
+    {
+      "id": "t12-acumulat-q16",
+      "topic": 12,
+      "conceptId": "t12-acumulat",
+      "lessonRef": "content/general/tema-12/llicons/05-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 12. Cinc anys:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Primera renovació col·legiada."
+        },
+        {
+          "key": "B",
+          "text": "Paritat dels òrgans de direcció, des del 12/08/2015."
+        },
+        {
+          "key": "C",
+          "text": "Dos anys de l'article 15.2."
+        },
+        {
+          "key": "D",
+          "text": "Liquidació de l'1 de març."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "La primera renovació és equilibrada. L'article 15.2 no diu dos anys.",
+      "explanationsIncorrect": {
+        "A": "No és aquest supòsit.",
+        "C": "El termini de dos anys és l'apartat 1.",
+        "D": "No és pressupost."
+      }
+    },
+    {
+      "id": "t12-acumulat-q17",
+      "topic": 12,
+      "conceptId": "t12-acumulat",
+      "lessonRef": "content/general/tema-12/llicons/05-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 12. Beques, article 11.3:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "És una sanció."
+        },
+        {
+          "key": "B",
+          "text": "És el trienni."
+        },
+        {
+          "key": "C",
+          "text": "L'absència per maternitat o paternitat no fa perdre la condició de persona beneficiària."
+        },
+        {
+          "key": "D",
+          "text": "És el capítol 6."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Els requisits es determinen a la convocatòria.",
+      "explanationsIncorrect": {
+        "A": "No és sanció.",
+        "B": "El trienni és el tema 10.",
+        "D": "No és inversió."
+      }
+    },
+    {
+      "id": "t12-acumulat-q18",
+      "topic": 12,
+      "conceptId": "t12-acumulat",
+      "lessonRef": "content/general/tema-12/llicons/05-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 12. Article 14.4:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "El Govern incentiva i dona suport als plans locals, amb participació."
+        },
+        {
+          "key": "B",
+          "text": "El tècnic aprova el pla de la Generalitat."
+        },
+        {
+          "key": "C",
+          "text": "Ja s'ha llegit el pla de Mataró."
+        },
+        {
+          "key": "D",
+          "text": "És el distintiu de l'article 35 sencer."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "El pla municipal no s'ha obert.",
+      "explanationsIncorrect": {
+        "B": "No és el tècnic.",
+        "C": "No s'ha llegit.",
+        "D": "L'article 35 no es desplega."
+      }
+    },
+    {
+      "id": "t12-acumulat-q19",
+      "topic": 12,
+      "conceptId": "t12-acumulat",
+      "lessonRef": "content/general/tema-12/llicons/05-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 12. Article 16.5:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Publica el sou de Mataró."
+        },
+        {
+          "key": "B",
+          "text": "És el trienni de 40 unitats."
+        },
+        {
+          "key": "C",
+          "text": "És l'article 23 del TREBEP."
+        },
+        {
+          "key": "D",
+          "text": "Anàlisi periòdica dels llocs per a la igualtat retributiva."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "No se'n calcula cap diferència.",
+      "explanationsIncorrect": {
+        "A": "No hi ha nòmina real.",
+        "B": "Les unitats del tema 10 són hipòtesis.",
+        "C": "El sou bàsic és un altre precepte."
+      }
+    },
+    {
+      "id": "t12-acumulat-q20",
+      "topic": 12,
+      "conceptId": "t12-acumulat",
+      "lessonRef": "content/general/tema-12/llicons/05-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 12. Article 13:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "És un sol pla per a tot Catalunya sense matisos."
+        },
+        {
+          "key": "B",
+          "text": "Llista els plans, entre ells el local i el del personal."
+        },
+        {
+          "key": "C",
+          "text": "És el capítol 2."
+        },
+        {
+          "key": "D",
+          "text": "És la fase D."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "Cada lletra remet a un article. No es fonen.",
+      "explanationsIncorrect": {
+        "A": "Hi ha plans diferents.",
+        "C": "No és pressupost.",
+        "D": "No és un compromís de despesa."
+      }
+    },
+    {
+      "id": "t12-acumulat-q21",
+      "topic": 12,
+      "conceptId": "t12-acumulat",
+      "lessonRef": "content/general/tema-12/llicons/05-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 12. Condicions d'execució de l'article 10:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Converteixen la conservació en capítol 6."
+        },
+        {
+          "key": "B",
+          "text": "Les puntua el tècnic."
+        },
+        {
+          "key": "C",
+          "text": "Han de tendir a mesures d'igualtat de l'adjudicatari, d'acord amb la contractació."
+        },
+        {
+          "key": "D",
+          "text": "Deroguen l'article 172."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "No es declara la nul·litat. La finalitat del crèdit continua sent l'article 172.",
+      "explanationsIncorrect": {
+        "A": "El capítol el decideix l'ordre pressupostària.",
+        "B": "El tècnic no adjudica.",
+        "D": "No hi ha derogació."
+      }
+    },
+    {
+      "id": "t12-acumulat-q22",
+      "topic": 12,
+      "conceptId": "t12-acumulat",
+      "lessonRef": "content/general/tema-12/llicons/05-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 12. Article 5.s:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Prevenció i atenció de la violència masclista segons la Llei 5/2008, no oberta."
+        },
+        {
+          "key": "B",
+          "text": "Descriu el servei de Mataró."
+        },
+        {
+          "key": "C",
+          "text": "És l'article 11."
+        },
+        {
+          "key": "D",
+          "text": "És un percentatge."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "No s'inventa el servei municipal.",
+      "explanationsIncorrect": {
+        "B": "No s'ha llegit.",
+        "C": "L'article 11 és ajuts.",
+        "D": "No hi ha xifra."
+      }
+    },
+    {
+      "id": "t12-acumulat-q23",
+      "topic": 12,
+      "conceptId": "t12-acumulat",
+      "lessonRef": "content/general/tema-12/llicons/05-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 12. Article 8 i article 9:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Són el ROM."
+        },
+        {
+          "key": "B",
+          "text": "Són el C1 de batxillerat."
+        },
+        {
+          "key": "C",
+          "text": "Són el programa 165."
+        },
+        {
+          "key": "D",
+          "text": "Òrgan de transversalitat de la Generalitat, i professional d'igualtat."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "No es prediquen de l'organigrama municipal no llegit.",
+      "explanationsIncorrect": {
+        "A": "El ROM no és l'article.",
+        "B": "El C1 és l'article 76 del TREBEP.",
+        "C": "El 165 és enllumenat."
+      }
+    },
+    {
+      "id": "t12-acumulat-q24",
+      "topic": 12,
+      "conceptId": "t12-acumulat",
+      "lessonRef": "content/general/tema-12/llicons/05-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 12. Declaració responsable:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Concedeix sempre l'ajut."
+        },
+        {
+          "key": "B",
+          "text": "Acompanya la sol·licitud d'ajut. No substitueix una sanció ferma si la dada contrària existeix."
+        },
+        {
+          "key": "C",
+          "text": "És el nomenament de funcionari."
+        },
+        {
+          "key": "D",
+          "text": "És la presa de possessió."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "Si hi ha sanció ferma, l'article 11.1 denega.",
+      "explanationsIncorrect": {
+        "A": "No concedeix sola.",
+        "C": "L'article 62 és una altra llei.",
+        "D": "La possessió és el tema 10."
+      }
+    },
+    {
+      "id": "t12-acumulat-q25",
+      "topic": 12,
+      "conceptId": "t12-acumulat",
+      "lessonRef": "content/general/tema-12/llicons/05-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 12. Avaluació quadriennal:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "És el pla d'inversions de quatre anys del pressupost."
+        },
+        {
+          "key": "B",
+          "text": "És el trienni."
+        },
+        {
+          "key": "C",
+          "text": "És un requisit del pla del sector públic, article 15.4.e."
+        },
+        {
+          "key": "D",
+          "text": "És la legislatura."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "No es confon amb l'article 166 del pressupost.",
+      "explanationsIncorrect": {
+        "A": "Són normes diferents.",
+        "B": "El trienni és cada tres anys de servei.",
+        "D": "No ho diu l'article 15."
+      }
+    },
+    {
+      "id": "t12-acumulat-q26",
+      "topic": 12,
+      "conceptId": "t12-acumulat",
+      "lessonRef": "content/general/tema-12/llicons/05-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 12. Article 35.4:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Derogat des del 18 de març de 2023. La resta de l'article no es desplega."
+        },
+        {
+          "key": "B",
+          "text": "És vigent i fixa el barem."
+        },
+        {
+          "key": "C",
+          "text": "És l'article 10 sencer."
+        },
+        {
+          "key": "D",
+          "text": "És el capítol I."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "L'article 10 només el cita com a distintiu.",
+      "explanationsIncorrect": {
+        "B": "No se'n transcriu el barem.",
+        "C": "No és tot l'article 10.",
+        "D": "És del capítol IV."
+      }
+    },
+    {
+      "id": "t12-acumulat-q27",
+      "topic": 12,
+      "conceptId": "t12-acumulat",
+      "lessonRef": "content/general/tema-12/llicons/05-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 12. Formació de l'article 6.3:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "La imparteix només l'empresa contractista."
+        },
+        {
+          "key": "B",
+          "text": "És el temari de l'article 16.3 i res més."
+        },
+        {
+          "key": "C",
+          "text": "És un crèdit del capítol 1 ja quantificat."
+        },
+        {
+          "key": "D",
+          "text": "La Generalitat l'ha de facilitar al personal tècnic i als electes locals."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "L'article 16.4 afegeix la formació permanent dels poders públics. No hi ha import.",
+      "explanationsIncorrect": {
+        "A": "No és l'adjudicatari.",
+        "B": "Són deures diferents que es complementen, no un de sol.",
+        "C": "No hi ha quantia."
+      }
+    },
+    {
+      "id": "t12-acumulat-q28",
+      "topic": 12,
+      "conceptId": "t12-acumulat",
+      "lessonRef": "content/general/tema-12/llicons/05-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 12. Equipament i vestidor:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "És l'article 2.e aplicat com a quota de feina."
+        },
+        {
+          "key": "B",
+          "text": "Una reserva de tasques pel sexe no és perspectiva de gènere ni paritat."
+        },
+        {
+          "key": "C",
+          "text": "És el concepte 212."
+        },
+        {
+          "key": "D",
+          "text": "És l'article 54.3 del TREBEP."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "La perspectiva analitza com l'actuació afecta dones i homes. No assigna l'ofici pel sexe.",
+      "explanationsIncorrect": {
+        "A": "No és una quota d'oficis.",
+        "C": "El 212 és conservació d'edificis.",
+        "D": "L'ordre il·legal del TREBEP és una altra norma."
+      }
+    },
+    {
+      "id": "t12-acumulat-q29",
+      "topic": 12,
+      "conceptId": "t12-acumulat",
+      "lessonRef": "content/general/tema-12/llicons/05-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 12. Cap import d'aquest tema:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "És la dotació de l'article 6.2."
+        },
+        {
+          "key": "B",
+          "text": "És el distintiu."
+        },
+        {
+          "key": "C",
+          "text": "No és un ajut, un sou ni un crèdit de Mataró."
+        },
+        {
+          "key": "D",
+          "text": "És el 5 % de l'article 177."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "L'article 6.2 no quantifica.",
+      "explanationsIncorrect": {
+        "A": "No hi ha xifra.",
+        "B": "El distintiu no és un euro.",
+        "D": "És del pressupost, no d'aquesta llei."
+      }
+    },
+    {
+      "id": "t12-acumulat-q30",
+      "topic": 12,
+      "conceptId": "t12-acumulat",
+      "lessonRef": "content/general/tema-12/llicons/05-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 12. Tancar el tema exigeix recordar:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Que el pla, el conveni, la Llei de contractes i la Llei 5/2008 no s'han oberts."
+        },
+        {
+          "key": "B",
+          "text": "Que tot això s'ha aplicat a un expedient real."
+        },
+        {
+          "key": "C",
+          "text": "Que el taller aprova el pla."
+        },
+        {
+          "key": "D",
+          "text": "Que el capítol IV s'ha desenvolupat sencer."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "El límit de lectura forma part de la resposta.",
+      "explanationsIncorrect": {
+        "B": "No hi ha expedient real.",
+        "C": "El taller no aprova el pla.",
+        "D": "El capítol IV no s'ha desenvolupat."
+      }
+    }
+  ]
+}

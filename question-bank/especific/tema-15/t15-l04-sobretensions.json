@@ -1,0 +1,427 @@
+{
+  "conceptId": "t15-l04-sobretensions",
+  "topic": 15,
+  "lessonId": "t15-l04-sobretensions",
+  "questions": [
+    {
+      "id": "t15-l04-sobretensions-q01",
+      "topic": 15,
+      "conceptId": "t15-l04-sobretensions",
+      "lessonId": "t15-l04-sobretensions",
+      "lessonRef": "content/especific/tema-15/llicons/04-sobretensions.md",
+      "block": "specific",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Quin fenomen entra en l'àmbit de la ITC-BT-23?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Excés permanent de corrent per demanda"
+        },
+        {
+          "key": "B",
+          "text": "Impacte directe d'un llamp a l'edifici"
+        },
+        {
+          "key": "C",
+          "text": "Impuls transmès per la xarxa després d'una commutació"
+        },
+        {
+          "key": "D",
+          "text": "Interferència al senyal d'una línia de dades"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Les commutacions poden originar transitòries de xarxa.",
+      "explanationsIncorrect": {
+        "A": "És una sobreintensitat per ús, no un impuls de tensió.",
+        "B": "L'apartat 3 n'exclou el cas directe.",
+        "D": "Els senyals de telecomunicació queden fora del punt 1."
+      },
+      "source": "Reial decret 842/2002, de 2 d’agost. REBT, BOE-A-2002-18099. Text consolidat, darrera actualització publicada el 03/09/2025. https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099 · ITC-BT-23, 1 i 3",
+      "normativeReference": "ITC-BT-23, 1 i 3",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t15-l04-sobretensions-q02",
+      "topic": 15,
+      "conceptId": "t15-l04-sobretensions",
+      "lessonId": "t15-l04-sobretensions",
+      "lessonRef": "content/especific/tema-15/llicons/04-sobretensions.md",
+      "block": "specific",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Què representa una categoria de sobretensió d'un equip?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "El grau d'estanquitat de la caixa"
+        },
+        {
+          "key": "B",
+          "text": "El grau de tensió suportada a impuls"
+        },
+        {
+          "key": "C",
+          "text": "El corrent de servei del receptor"
+        },
+        {
+          "key": "D",
+          "text": "La sensibilitat del diferencial"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "La categoria permet coordinar l'aïllament i la protecció dels equips.",
+      "explanationsIncorrect": {
+        "A": "La penetració d'aigua és una propietat de l'envolupant.",
+        "C": "El corrent de servei no classifica el suport a impuls.",
+        "D": "La sensibilitat fa referència al corrent residual."
+      },
+      "source": "Reial decret 842/2002, de 2 d’agost. REBT, BOE-A-2002-18099. Text consolidat, darrera actualització publicada el 03/09/2025. https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099 · ITC-BT-23, 2.1",
+      "normativeReference": "ITC-BT-23, 2.1",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t15-l04-sobretensions-q03",
+      "topic": 15,
+      "conceptId": "t15-l04-sobretensions",
+      "lessonId": "t15-l04-sobretensions",
+      "lessonRef": "content/especific/tema-15/llicons/04-sobretensions.md",
+      "block": "specific",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "A quina categoria correspon l'exemple d'una eina portàtil destinada a connectar-se a la instal·lació fixa?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "IV"
+        },
+        {
+          "key": "B",
+          "text": "I"
+        },
+        {
+          "key": "C",
+          "text": "III"
+        },
+        {
+          "key": "D",
+          "text": "II"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "La ITC cita eines portàtils i electrodomèstics com a exemples de II.",
+      "explanationsIncorrect": {
+        "A": "Correspon a equips a l'origen o molt a prop, abans del quadre.",
+        "B": "S'exemplifica amb electrònica molt sensible.",
+        "C": "Es refereix, entre altres, a aparellatge de la instal·lació fixa."
+      },
+      "source": "Reial decret 842/2002, de 2 d’agost. REBT, BOE-A-2002-18099. Text consolidat, darrera actualització publicada el 03/09/2025. https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099 · ITC-BT-23, 2.2",
+      "normativeReference": "ITC-BT-23, 2.2",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t15-l04-sobretensions-q04",
+      "topic": 15,
+      "conceptId": "t15-l04-sobretensions",
+      "lessonId": "t15-l04-sobretensions",
+      "lessonRef": "content/especific/tema-15/llicons/04-sobretensions.md",
+      "block": "specific",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Quina lectura correspon a un armari de distribució fix en la fila de 230/400 V de la taula 1?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "III, 4 kV"
+        },
+        {
+          "key": "B",
+          "text": "IV, 6 kV"
+        },
+        {
+          "key": "C",
+          "text": "II, 2,5 kV"
+        },
+        {
+          "key": "D",
+          "text": "I, 1,5 kV"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "L'armari és exemple de III i la fila assigna 4 kV a impuls.",
+      "explanationsIncorrect": {
+        "B": "És el parell del comptador a l'origen, no de l'armari de distribució.",
+        "C": "Aquest parell correspon, per exemple, a una eina portàtil.",
+        "D": "És el cas de l'electrònica molt sensible de categoria I."
+      },
+      "source": "Reial decret 842/2002, de 2 d’agost. REBT, BOE-A-2002-18099. Text consolidat, darrera actualització publicada el 03/09/2025. https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099 · ITC-BT-23, 2.2 i 4, taula 1",
+      "normativeReference": "ITC-BT-23, 2.2 i 4, taula 1",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t15-l04-sobretensions-q05",
+      "topic": 15,
+      "conceptId": "t15-l04-sobretensions",
+      "lessonId": "t15-l04-sobretensions",
+      "lessonRef": "content/especific/tema-15/llicons/04-sobretensions.md",
+      "block": "specific",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Amb xarxa íntegrament subterrània, risc baix i suport de taula acreditat, quin és el punt de partida?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Absència de qualsevol risc elèctric"
+        },
+        {
+          "key": "B",
+          "text": "Exclusió de qualsevol protecció voluntària"
+        },
+        {
+          "key": "C",
+          "text": "Situació controlada obligatòria perquè hi ha cables soterrats"
+        },
+        {
+          "key": "D",
+          "text": "Situació natural sense exigència de protecció suplementària contra transitòries"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Són les condicions previstes a 3.1.",
+      "explanationsIncorrect": {
+        "A": "El supòsit només tracta la protecció suplementària contra transitòries.",
+        "B": "El 3.2 admet conveniència per motius de seguretat o continuïtat.",
+        "C": "L'alimentació subterrània completa és el supòsit de baix risc descrit."
+      },
+      "source": "Reial decret 842/2002, de 2 d’agost. REBT, BOE-A-2002-18099. Text consolidat, darrera actualització publicada el 03/09/2025. https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099 · ITC-BT-23, 3.1",
+      "normativeReference": "ITC-BT-23, 3.1",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t15-l04-sobretensions-q06",
+      "topic": 15,
+      "conceptId": "t15-l04-sobretensions",
+      "lessonId": "t15-l04-sobretensions",
+      "lessonRef": "content/especific/tema-15/llicons/04-sobretensions.md",
+      "block": "specific",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Una línia amb tram aeri de conductors nus alimenta una biblioteca. Quina protecció considera necessària l'apartat 3.2?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Només contra impactes directes de llamp"
+        },
+        {
+          "key": "B",
+          "text": "Contra sobretensions atmosfèriques a l'origen de la instal·lació"
+        },
+        {
+          "key": "C",
+          "text": "Només contra el contacte directe als receptors"
+        },
+        {
+          "key": "D",
+          "text": "Exclusivament contra sobrecàrregues a cada presa"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "El tram aeri nu és un cas de situació controlada.",
+      "explanationsIncorrect": {
+        "A": "La instrucció no tracta l'impacte directe.",
+        "C": "La barrera de contacte no limita la sobretensió atmosfèrica.",
+        "D": "És un fenomen diferent del que regula 3.2."
+      },
+      "source": "Reial decret 842/2002, de 2 d’agost. REBT, BOE-A-2002-18099. Text consolidat, darrera actualització publicada el 03/09/2025. https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099 · ITC-BT-23, 3.2",
+      "normativeReference": "ITC-BT-23, 3.2",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t15-l04-sobretensions-q07",
+      "topic": 15,
+      "conceptId": "t15-l04-sobretensions",
+      "lessonId": "t15-l04-sobretensions",
+      "lessonRef": "content/especific/tema-15/llicons/04-sobretensions.md",
+      "block": "specific",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Quin motiu cita la ITC per passar voluntàriament d'una situació natural a una de controlada?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "El color dels conductors actius"
+        },
+        {
+          "key": "B",
+          "text": "La presència de tres fases per si sola"
+        },
+        {
+          "key": "C",
+          "text": "La continuïtat del servei"
+        },
+        {
+          "key": "D",
+          "text": "El nombre de corbes del tub"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Pot convenir més protecció encara que el risc inicial sigui baix.",
+      "explanationsIncorrect": {
+        "A": "Identifica funcions i no justifica la mesura.",
+        "B": "No és el criteri de conveniència esmentat.",
+        "D": "És una qüestió de traçat, no de protecció davant impulsos."
+      },
+      "source": "Reial decret 842/2002, de 2 d’agost. REBT, BOE-A-2002-18099. Text consolidat, darrera actualització publicada el 03/09/2025. https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099 · ITC-BT-23, 3.2",
+      "normativeReference": "ITC-BT-23, 3.2",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t15-l04-sobretensions-q08",
+      "topic": 15,
+      "conceptId": "t15-l04-sobretensions",
+      "lessonId": "t15-l04-sobretensions",
+      "lessonRef": "content/especific/tema-15/llicons/04-sobretensions.md",
+      "block": "specific",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Quina línia aèria reuneix la condició expressa d'equivalència amb una de subterrània?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Conductors aïllats amb pantalla metàl·lica a terra als dos extrems"
+        },
+        {
+          "key": "B",
+          "text": "Conductors aïllats sense pantalla metàl·lica"
+        },
+        {
+          "key": "C",
+          "text": "Conductors nus amb suports metàl·lics connectats a terra"
+        },
+        {
+          "key": "D",
+          "text": "Conductors aïllats amb pantalla a terra en un extrem"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "El text exigeix conjuntament aïllament, pantalla metàl·lica i les dues connexions a terra.",
+      "explanationsIncorrect": {
+        "B": "L'aïllament per si sol no dona l'equivalència.",
+        "C": "Els suports no substitueixen la pantalla dels conductors aïllats.",
+        "D": "Falta el segon extrem exigit."
+      },
+      "source": "Reial decret 842/2002, de 2 d’agost. REBT, BOE-A-2002-18099. Text consolidat, darrera actualització publicada el 03/09/2025. https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099 · ITC-BT-23, 3.1 i 3.2",
+      "normativeReference": "ITC-BT-23, 3.1 i 3.2",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t15-l04-sobretensions-q09",
+      "topic": 15,
+      "conceptId": "t15-l04-sobretensions",
+      "lessonId": "t15-l04-sobretensions",
+      "lessonRef": "content/especific/tema-15/llicons/04-sobretensions.md",
+      "block": "specific",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Quina relació exigeix la ITC entre nivell de protecció contra sobretensions atmosfèriques i suport a impuls de l'equip?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Igualtat amb el corrent assignat del diferencial"
+        },
+        {
+          "key": "B",
+          "text": "Nivell de protecció superior al suport"
+        },
+        {
+          "key": "C",
+          "text": "Nivell de protecció necessàriament igual al suport"
+        },
+        {
+          "key": "D",
+          "text": "Nivell de protecció inferior al suport a impuls"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "La relació prescrita és estrictament inferior.",
+      "explanationsIncorrect": {
+        "A": "Es compararien tensió i corrent, magnituds diferents.",
+        "B": "Això no limitaria prou la tensió respecte de la que suporta l'equip.",
+        "C": "La igualtat no compleix el criteri d'inferioritat."
+      },
+      "source": "Reial decret 842/2002, de 2 d’agost. REBT, BOE-A-2002-18099. Text consolidat, darrera actualització publicada el 03/09/2025. https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099 · ITC-BT-23, 3.2",
+      "normativeReference": "ITC-BT-23, 3.2",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t15-l04-sobretensions-q10",
+      "topic": 15,
+      "conceptId": "t15-l04-sobretensions",
+      "lessonId": "t15-l04-sobretensions",
+      "lessonRef": "content/especific/tema-15/llicons/04-sobretensions.md",
+      "block": "specific",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Un equip declara un suport inferior al de la seva categoria a la taula 1. Quin matís preveu l'apartat 4?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Acceptació si el quadre té un diferencial sensible"
+        },
+        {
+          "key": "B",
+          "text": "Acceptació automàtica si l'equip és de categoria I"
+        },
+        {
+          "key": "C",
+          "text": "Risc acceptable en situació natural o protecció adequada en controlada"
+        },
+        {
+          "key": "D",
+          "text": "Rebuig sense excepcions en qualsevol situació"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Són les dues possibilitats condicionades previstes després de la regla general.",
+      "explanationsIncorrect": {
+        "A": "La sensibilitat residual no acredita la limitació d'impulsos.",
+        "B": "La categoria I també té un valor de referència.",
+        "D": "L'apartat 4 preveu explícitament supòsits d'ús."
+      },
+      "source": "Reial decret 842/2002, de 2 d’agost. REBT, BOE-A-2002-18099. Text consolidat, darrera actualització publicada el 03/09/2025. https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099 · ITC-BT-23, 4, taula 1",
+      "normativeReference": "ITC-BT-23, 4, taula 1",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    }
+  ]
+}

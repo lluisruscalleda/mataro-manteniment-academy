@@ -1,0 +1,88 @@
+.t16-taller {
+  display: grid;
+  gap: 1.5rem;
+  color: #163a39;
+  background: #fff;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+  font-variant-numeric: tabular-nums;
+}
+
+.t16-taller fieldset {
+  min-width: 0;
+  padding: 0;
+  border: 0;
+  margin: 0;
+}
+
+.t16-taller legend {
+  max-width: 100%;
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.t16-taller p {
+  max-width: 74ch;
+  margin: .65rem 0;
+}
+
+.t16-camps, .t16-escenaris, .t16-resultat {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+  gap: 1rem;
+  margin-block: 1rem;
+}
+
+.t16-camps {
+  align-items: end;
+}
+
+.t16-escenaris fieldset {
+  padding-inline-start: .8rem;
+  border-inline-start: .24rem solid #163a39;
+}
+
+.t16-escenaris fieldset + fieldset {
+  border-color: #996311;
+}
+
+.t16-camp {
+  min-width: 0;
+  display: grid;
+  gap: .25rem;
+  margin-top: .5rem;
+}
+
+.t16-taller input, .t16-taller button {
+  font: inherit;
+  font-size: 1rem;
+  box-sizing: border-box;
+  min-height: 2.8rem;
+  border-radius: .35rem;
+  padding: .5rem .7rem;
+}
+
+.t16-taller input {
+  width: 100%;
+  min-width: 0;
+  color: inherit;
+  background: #fff;
+  border: 1px solid #56736b;
+}
+
+.t16-taller input[aria-invalid=true] { border-color: #a32414; }
+.t16-taller input[aria-invalid=true] + small { color: #a32414; }
+.t16-taller button { color: #fff; background: #163a39; cursor: pointer; }
+.t16-taller :focus-visible { outline: 3px solid #996311; outline-offset: 3px; }
+
+.t16-resultat {
+  align-items: center;
+  background: #eef6f1;
+  padding: 1rem;
+}
+
+.t16-resultat svg {
+  width: 100%;
+  max-width: 20rem;
+  margin-inline: auto;
+}

@@ -1,0 +1,62 @@
+{
+  "conceptId": "t02-l02-drets-deures-ciutadans",
+  "topic": 2,
+  "cards": [
+    {
+      "id": "t02-l02-fc01",
+      "topic": 2,
+      "lessonId": "t02-l02-drets-deures-ciutadans",
+      "front": "Article 30 i empara",
+      "back": "Dret i deure dels espanyols de defensar Espanya. La llei regula les obligacions militars, l'objecció i les exempcions. Aquesta llei no s'ha obert. L'empara només arriba a l'objecció de consciència, no a tota la secció.",
+      "tags": ["article 30"]
+    },
+    {
+      "id": "t02-l02-fc02",
+      "topic": 2,
+      "lessonId": "t02-l02-drets-deures-ciutadans",
+      "front": "Article 31, què no és",
+      "back": "Deure de contribuir segons la capacitat, amb igualtat i progressivitat, sense confiscació. Prestacions públiques només per llei. No és el pressupost municipal del tema 11 ni el de l'Estat de l'article 134.",
+      "tags": ["article 31"]
+    },
+    {
+      "id": "t02-l02-fc03",
+      "topic": 2,
+      "lessonId": "t02-l02-drets-deures-ciutadans",
+      "front": "Article 33.3",
+      "back": "Privar dels béns exigeix causa justificada d'utilitat pública o interès social, indemnització corresponent i conformitat amb les lleis.",
+      "tags": ["article 33"]
+    },
+    {
+      "id": "t02-l02-fc04",
+      "topic": 2,
+      "lessonId": "t02-l02-drets-deures-ciutadans",
+      "front": "Article 34 i article 22",
+      "back": "La fundació és per a fins d'interès general. Només se li apliquen els apartats 2 i 4 de l'article 22: fins o mitjans delictius, i dissolució o suspensió per resolució judicial motivada.",
+      "tags": ["article 34"]
+    },
+    {
+      "id": "t02-l02-fc05",
+      "topic": 2,
+      "lessonId": "t02-l02-drets-deures-ciutadans",
+      "front": "Article 35",
+      "back": "Els espanyols tenen el deure de treballar i el dret al treball, a la lliure elecció, a la promoció i a una remuneració suficient sense discriminació per raó de sexe.",
+      "tags": ["article 35"]
+    },
+    {
+      "id": "t02-l02-fc06",
+      "topic": 2,
+      "lessonId": "t02-l02-drets-deures-ciutadans",
+      "front": "Article 37",
+      "back": "Força vinculant dels convenis. Mesures de conflicte col·lectiu de treballadors i empresaris, amb garanties dels serveis essencials. No és la vaga de l'article 28.2.",
+      "tags": ["article 37"]
+    },
+    {
+      "id": "t02-l02-fc07",
+      "topic": 2,
+      "lessonId": "t02-l02-drets-deures-ciutadans",
+      "front": "Article 38",
+      "back": "Llibertat d'empresa en el marc de l'economia de mercat. Es protegeix d'acord amb l'economia general i, si escau, la planificació. No deroga els articles 128 i 131.",
+      "tags": ["article 38"]
+    }
+  ]
+}

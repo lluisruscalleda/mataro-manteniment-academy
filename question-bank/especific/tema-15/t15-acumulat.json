@@ -1,0 +1,1267 @@
+{
+  "conceptId": "t15-acumulat",
+  "topic": 15,
+  "lessonId": "t15-l06-fitxa-repas",
+  "questions": [
+    {
+      "id": "t15-acumulat-q01",
+      "topic": 15,
+      "conceptId": "t15-acumulat",
+      "lessonId": "t15-l06-fitxa-repas",
+      "lessonRef": "content/especific/tema-15/llicons/06-fitxa-repas.md",
+      "block": "specific",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "El catàleg d'un cable descriu un revestiment tubular continu i uniforme, sense dades d'entrada d'aigua. Què es pot transcriure amb certesa?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Té coberta estanca"
+        },
+        {
+          "key": "B",
+          "text": "És necessàriament multiconductor"
+        },
+        {
+          "key": "C",
+          "text": "Té doble aïllament"
+        },
+        {
+          "key": "D",
+          "text": "Té coberta"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "La forma descrita identifica la coberta, no la seva estanquitat.",
+      "explanationsIncorrect": {
+        "A": "Falta acreditar protecció eficaç contra l'entrada d'aigua.",
+        "B": "El revestiment no indica quants conductors conté.",
+        "C": "No consten aïllament principal i suplementari independents."
+      },
+      "source": "Reial decret 842/2002, de 2 d’agost. REBT, BOE-A-2002-18099. Text consolidat, darrera actualització publicada el 03/09/2025. https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099 · ITC-BT-01, coberta d'un cable i cable amb coberta estanca",
+      "normativeReference": "ITC-BT-01, coberta d'un cable i cable amb coberta estanca",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t15-acumulat-q02",
+      "topic": 15,
+      "conceptId": "t15-acumulat",
+      "lessonId": "t15-l06-fitxa-repas",
+      "lessonRef": "content/especific/tema-15/llicons/06-fitxa-repas.md",
+      "block": "specific",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Quina entrada de l'inventari descriu una canalització elèctrica i no sols un component buit?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Perfil amb tapa desmuntable emmagatzemat"
+        },
+        {
+          "key": "B",
+          "text": "Caixa de derivació sense cap línia associada"
+        },
+        {
+          "key": "C",
+          "text": "Conductors amb els elements que els fixen i protegeixen mecànicament"
+        },
+        {
+          "key": "D",
+          "text": "Tub rígid encara sense conductors"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "El conjunt inclou els conductors i la seva fixació, amb protecció mecànica quan escau.",
+      "explanationsIncorrect": {
+        "A": "És una canal protectora buida.",
+        "B": "La caixa sola no conté el conjunt definit.",
+        "D": "És només el tub del futur conjunt."
+      },
+      "source": "Reial decret 842/2002, de 2 d’agost. REBT, BOE-A-2002-18099. Text consolidat, darrera actualització publicada el 03/09/2025. https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099 · ITC-BT-01, canalització elèctrica; ITC-BT-21, 1.1",
+      "normativeReference": "ITC-BT-01, canalització elèctrica; ITC-BT-21, 1.1",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t15-acumulat-q03",
+      "topic": 15,
+      "conceptId": "t15-acumulat",
+      "lessonId": "t15-l06-fitxa-repas",
+      "lessonRef": "content/especific/tema-15/llicons/06-fitxa-repas.md",
+      "block": "specific",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "En un informe apareixen «corrent superior a l'admissible» i «impuls de tensió». Com s'han d'ordenar els conceptes?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Sobreintensitat i sobretensió transitòria"
+        },
+        {
+          "key": "B",
+          "text": "Dos corrents diferencials"
+        },
+        {
+          "key": "C",
+          "text": "Sobretensió i sobrecàrrega"
+        },
+        {
+          "key": "D",
+          "text": "Dos curtcircuits francs"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "El primer compara corrents; el segon descriu una variació de tensió.",
+      "explanationsIncorrect": {
+        "B": "No es descriu cap suma dels corrents dels actius.",
+        "C": "S'han intercanviat les magnituds dels dos fets.",
+        "D": "Cap de les dues frases acredita el defecte de baixa impedància entre actius."
+      },
+      "source": "Reial decret 842/2002, de 2 d’agost. REBT, BOE-A-2002-18099. Text consolidat, darrera actualització publicada el 03/09/2025. https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099 · ITC-BT-01, sobreintensitat; ITC-BT-23, 1",
+      "normativeReference": "ITC-BT-01, sobreintensitat; ITC-BT-23, 1",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t15-acumulat-q04",
+      "topic": 15,
+      "conceptId": "t15-acumulat",
+      "lessonId": "t15-l06-fitxa-repas",
+      "lessonRef": "content/especific/tema-15/llicons/06-fitxa-repas.md",
+      "block": "specific",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Un resum equipara les quatre categories I–IV amb quatre nivells de protecció en cascada. Quina correcció correspon?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Només hi ha tres categories d'equips"
+        },
+        {
+          "key": "B",
+          "text": "Hi ha quatre categories d'equips i tres nivells de protecció en cascada"
+        },
+        {
+          "key": "C",
+          "text": "Les categories són quatre sensibilitats diferencials"
+        },
+        {
+          "key": "D",
+          "text": "Cal una etapa per cada categoria present"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "Les categories indiquen suport a impuls i la cascada integra protecció gruixuda, mitjana i fina.",
+      "explanationsIncorrect": {
+        "A": "L'apartat 2.2 distingeix I, II, III i IV.",
+        "C": "La sensibilitat diferencial no és el suport a impuls.",
+        "D": "La classificació de suport no prescriu aquesta correspondència numèrica."
+      },
+      "source": "Reial decret 842/2002, de 2 d’agost. REBT, BOE-A-2002-18099. Text consolidat, darrera actualització publicada el 03/09/2025. https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099 · ITC-BT-23, 2.1 i 2.2",
+      "normativeReference": "ITC-BT-23, 2.1 i 2.2",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t15-acumulat-q05",
+      "topic": 15,
+      "conceptId": "t15-acumulat",
+      "lessonId": "t15-l06-fitxa-repas",
+      "lessonRef": "content/especific/tema-15/llicons/06-fitxa-repas.md",
+      "block": "specific",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Quina frase explica per què una presa de terra no equival al tall automàtic?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "La terra facilita el pas de corrents de defecte; el dispositiu de tall limita la durada del perill"
+        },
+        {
+          "key": "B",
+          "text": "L'elèctrode interromp el corrent per fusió"
+        },
+        {
+          "key": "C",
+          "text": "La terra elimina qualsevol tensió de contacte de manera instantània"
+        },
+        {
+          "key": "D",
+          "text": "El tall automàtic només identifica els conductors"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Les dues funcions es coordinen però són diferents.",
+      "explanationsIncorrect": {
+        "B": "La presa és una unió a terra, no un tallacircuit fusible.",
+        "C": "El seu objectiu és limitar tensions, no garantir potencial nul.",
+        "D": "Interromp l'alimentació en les condicions de defecte previstes."
+      },
+      "source": "Reial decret 842/2002, de 2 d’agost. REBT, BOE-A-2002-18099. Text consolidat, darrera actualització publicada el 03/09/2025. https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099 · ITC-BT-18, 1 i 2; ITC-BT-24, 4.1",
+      "normativeReference": "ITC-BT-18, 1 i 2; ITC-BT-24, 4.1",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t15-acumulat-q06",
+      "topic": 15,
+      "conceptId": "t15-acumulat",
+      "lessonId": "t15-l06-fitxa-repas",
+      "lessonRef": "content/especific/tema-15/llicons/06-fitxa-repas.md",
+      "block": "specific",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Una llegenda trifàsica presenta marró, negre, gris, blau clar i verd-groc. Quin ús del gris concorda amb la instrucció?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Identificar el neutre quan hi ha tres fases"
+        },
+        {
+          "key": "B",
+          "text": "Assenyalar una fase reservada per passar a neutre"
+        },
+        {
+          "key": "C",
+          "text": "Indicar un segon conductor de protecció"
+        },
+        {
+          "key": "D",
+          "text": "Distingir tres fases diferents"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Quan cal identificar tres fases es fa servir també el gris.",
+      "explanationsIncorrect": {
+        "A": "El neutre continua identificat amb blau clar.",
+        "B": "Per a aquesta previsió correspon el blau clar.",
+        "C": "El PE es reconeix pel verd-groc."
+      },
+      "source": "Reial decret 842/2002, de 2 d’agost. REBT, BOE-A-2002-18099. Text consolidat, darrera actualització publicada el 03/09/2025. https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099 · ITC-BT-19, 2.2.4",
+      "normativeReference": "ITC-BT-19, 2.2.4",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t15-acumulat-q07",
+      "topic": 15,
+      "conceptId": "t15-acumulat",
+      "lessonId": "t15-l06-fitxa-repas",
+      "lessonRef": "content/especific/tema-15/llicons/06-fitxa-repas.md",
+      "block": "specific",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Un informe descriu una unió de tub amb prestacions inferiors a les declarades per al sistema i arestes que poden danyar el cable. Què cal registrar?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Cap deficiència si el tub és rígid"
+        },
+        {
+          "key": "B",
+          "text": "Dues deficiències: protecció de la unió i superfície interior"
+        },
+        {
+          "key": "C",
+          "text": "Només les arestes, perquè les unions no formen part del sistema"
+        },
+        {
+          "key": "D",
+          "text": "Només la unió, perquè el cable ja té aïllament"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "Les unions han de conservar la protecció i no hi ha d'haver arestes lesives.",
+      "explanationsIncorrect": {
+        "A": "La rigidesa no eximeix de les dues condicions generals.",
+        "C": "La protecció de l'enllaç amb els accessoris és exigible.",
+        "D": "Les arestes poden danyar precisament l'aïllament."
+      },
+      "source": "Reial decret 842/2002, de 2 d’agost. REBT, BOE-A-2002-18099. Text consolidat, darrera actualització publicada el 03/09/2025. https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099 · ITC-BT-21, 1.1 i 2.1",
+      "normativeReference": "ITC-BT-21, 1.1 i 2.1",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t15-acumulat-q08",
+      "topic": 15,
+      "conceptId": "t15-acumulat",
+      "lessonId": "t15-l06-fitxa-repas",
+      "lessonRef": "content/especific/tema-15/llicons/06-fitxa-repas.md",
+      "block": "specific",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Un plec descarta tots els fusibles perquè «només els interruptors automàtics protegeixen contra curtcircuits». Quina objecció és exacta?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Els fusibles només s'admeten per al corrent diferencial"
+        },
+        {
+          "key": "B",
+          "text": "Tot fusible protegeix sempre davant de qualsevol sobreintensitat"
+        },
+        {
+          "key": "C",
+          "text": "La ITC admet fusibles calibrats adequats per a curtcircuit i també els preveu per a sobrecàrrega"
+        },
+        {
+          "key": "D",
+          "text": "Els fusibles són admissibles únicament contra sobretensions"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Els dos apartats esmenten fusibles amb característiques adequades, sense equiparar tots els models.",
+      "explanationsIncorrect": {
+        "A": "El fusible respon al corrent que el travessa, no al balanç dels actius.",
+        "B": "La calibració i les característiques d'actuació són determinants.",
+        "D": "Els apartats citats tracten sobreintensitats, no la limitació d'impulsos."
+      },
+      "source": "Reial decret 842/2002, de 2 d’agost. REBT, BOE-A-2002-18099. Text consolidat, darrera actualització publicada el 03/09/2025. https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099 · ITC-BT-22, 1.1.a i 1.1.b",
+      "normativeReference": "ITC-BT-22, 1.1.a i 1.1.b",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t15-acumulat-q09",
+      "topic": 15,
+      "conceptId": "t15-acumulat",
+      "lessonId": "t15-l06-fitxa-repas",
+      "lessonRef": "content/especific/tema-15/llicons/06-fitxa-repas.md",
+      "block": "specific",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "En un supòsit aeri no equivalent a subterrani consta un protector a la línia, però no la distància a l'origen. Quina dada impedeix valorar aquesta ubicació segons la ITC?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Si el diferencial de l'edifici té sensibilitat de 30 mA"
+        },
+        {
+          "key": "B",
+          "text": "Si el tram final té exactament 15 m"
+        },
+        {
+          "key": "C",
+          "text": "Si la línia utilitza conductors de coure o d'alumini"
+        },
+        {
+          "key": "D",
+          "text": "Si el dispositiu de la línia és prou pròxim a l'origen"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "La ITC admet aquesta ubicació amb la condició de proximitat suficient.",
+      "explanationsIncorrect": {
+        "A": "El corrent diferencial no justifica la ubicació del protector de sobretensions.",
+        "B": "Els 15 m es refereixen als registres en trams rectes de tub.",
+        "C": "El metall no acredita la proximitat del protector a l'origen."
+      },
+      "source": "Reial decret 842/2002, de 2 d’agost. REBT, BOE-A-2002-18099. Text consolidat, darrera actualització publicada el 03/09/2025. https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099 · ITC-BT-23, 3.2; ITC-BT-17, 1.2",
+      "normativeReference": "ITC-BT-23, 3.2; ITC-BT-17, 1.2",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t15-acumulat-q10",
+      "topic": 15,
+      "conceptId": "t15-acumulat",
+      "lessonId": "t15-l06-fitxa-repas",
+      "lessonRef": "content/especific/tema-15/llicons/06-fitxa-repas.md",
+      "block": "specific",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Un informe proposa aplicar sense excepcions la protecció diferencial per grups també al tram TN-C. Quin problema té l'afirmació?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "En TN-C el neutre i la protecció són comuns i no s'hi admet diferencial"
+        },
+        {
+          "key": "B",
+          "text": "N'hi ha prou que el diferencial sigui de 30 mA"
+        },
+        {
+          "key": "C",
+          "text": "El problema és només que cada grup tingui més d'un circuit"
+        },
+        {
+          "key": "D",
+          "text": "La prohibició afecta tots els esquemes TN per igual"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "La possibilitat general de grups no anul·la la restricció de l'esquema.",
+      "explanationsIncorrect": {
+        "B": "La sensibilitat no elimina la incompatibilitat de l'esquema.",
+        "C": "La ITC-BT-17 preveu grups si queden protegits tots els circuits.",
+        "D": "L'apartat diferencia específicament el cas TN-C."
+      },
+      "source": "Reial decret 842/2002, de 2 d’agost. REBT, BOE-A-2002-18099. Text consolidat, darrera actualització publicada el 03/09/2025. https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099 · ITC-BT-17, 1.2; ITC-BT-24, 4.1.1",
+      "normativeReference": "ITC-BT-17, 1.2; ITC-BT-24, 4.1.1",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t15-acumulat-q11",
+      "topic": 15,
+      "conceptId": "t15-acumulat",
+      "lessonId": "t15-l06-fitxa-repas",
+      "lessonRef": "content/especific/tema-15/llicons/06-fitxa-repas.md",
+      "block": "specific",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Quina parella d'exemples ocupa els dos extrems de l'escala de categories de sobretensió?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Eina portàtil i armari de distribució"
+        },
+        {
+          "key": "B",
+          "text": "Electrodomèstic i eina portàtil"
+        },
+        {
+          "key": "C",
+          "text": "Ordinador molt sensible i comptador a l'origen"
+        },
+        {
+          "key": "D",
+          "text": "Interruptor fix i armari de distribució"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Són exemples de les categories I i IV, respectivament.",
+      "explanationsIncorrect": {
+        "A": "Són exemples de les categories intermèdies II i III.",
+        "B": "Tots dos figuren com a exemples de II.",
+        "D": "Tots dos són exemples de III."
+      },
+      "source": "Reial decret 842/2002, de 2 d’agost. REBT, BOE-A-2002-18099. Text consolidat, darrera actualització publicada el 03/09/2025. https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099 · ITC-BT-23, 2.2",
+      "normativeReference": "ITC-BT-23, 2.2",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t15-acumulat-q12",
+      "topic": 15,
+      "conceptId": "t15-acumulat",
+      "lessonId": "t15-l06-fitxa-repas",
+      "lessonRef": "content/especific/tema-15/llicons/06-fitxa-repas.md",
+      "block": "specific",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Què tenen en comú un obstacle i l'allunyament com a mesures contra contactes directes?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Mesuren el corrent residual del circuit"
+        },
+        {
+          "key": "B",
+          "text": "Pretenen evitar contactes fortuïts i no donen protecció completa"
+        },
+        {
+          "key": "C",
+          "text": "Són formes de doble aïllament del receptor"
+        },
+        {
+          "key": "D",
+          "text": "Garanteixen que cap persona pugui tocar deliberadament la part activa"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "L'aplicació pràctica queda limitada a locals de servei d'accés autoritzat.",
+      "explanationsIncorrect": {
+        "A": "Cap de les dues mesures compara corrents.",
+        "C": "Actuen sobre l'accés, no sobre l'aïllament de classe II.",
+        "D": "La protecció contra el contacte voluntari no queda assegurada."
+      },
+      "source": "Reial decret 842/2002, de 2 d’agost. REBT, BOE-A-2002-18099. Text consolidat, darrera actualització publicada el 03/09/2025. https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099 · ITC-BT-24, 3.3 i 3.4",
+      "normativeReference": "ITC-BT-24, 3.3 i 3.4",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t15-acumulat-q13",
+      "topic": 15,
+      "conceptId": "t15-acumulat",
+      "lessonId": "t15-l06-fitxa-repas",
+      "lessonRef": "content/especific/tema-15/llicons/06-fitxa-repas.md",
+      "block": "specific",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Quina transcripció d'una fitxa «Cu; 2,5 mm²; 450/750 V» conserva el significat de cada camp?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Coure, secció nominal i tensió assignada"
+        },
+        {
+          "key": "B",
+          "text": "Coure, diàmetre exterior i tensió mesurada ara"
+        },
+        {
+          "key": "C",
+          "text": "Alumini, secció nominal i poder de tall"
+        },
+        {
+          "key": "D",
+          "text": "Coure, intensitat admissible i corrent residual"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Cu identifica el coure, mm² una secció i V una tensió.",
+      "explanationsIncorrect": {
+        "B": "Ni els mm² són diàmetre ni una fitxa és una mesura actual.",
+        "C": "Cu indica coure i el poder de tall s'expressa com a corrent.",
+        "D": "Els corrents no s'expressen en mm² ni en volts."
+      },
+      "source": "Reial decret 842/2002, de 2 d’agost. REBT, BOE-A-2002-18099. Text consolidat, darrera actualització publicada el 03/09/2025. https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099 · ITC-BT-19, 2.2.1–2.2.3",
+      "normativeReference": "ITC-BT-19, 2.2.1–2.2.3",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t15-acumulat-q14",
+      "topic": 15,
+      "conceptId": "t15-acumulat",
+      "lessonId": "t15-l06-fitxa-repas",
+      "lessonRef": "content/especific/tema-15/llicons/06-fitxa-repas.md",
+      "block": "specific",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Dos circuits ordinaris de tensions assignades diferents comparteixen un compartiment de canal. Quina condició d'aïllament indica la regla general?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Només els conductors de fase per al valor més alt"
+        },
+        {
+          "key": "B",
+          "text": "Aïllament segons la mitjana de les dues tensions"
+        },
+        {
+          "key": "C",
+          "text": "Cada conductor només per a la tensió més baixa del conjunt"
+        },
+        {
+          "key": "D",
+          "text": "Tots els conductors aïllats per a la tensió assignada més elevada"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "La referència comuna és el valor més alt present en aquest supòsit.",
+      "explanationsIncorrect": {
+        "A": "El text es refereix a tots els conductors, no sols a les fases.",
+        "B": "La instrucció no utilitza un valor mitjà.",
+        "C": "No cobriria el nivell superior existent."
+      },
+      "source": "Reial decret 842/2002, de 2 d’agost. REBT, BOE-A-2002-18099. Text consolidat, darrera actualització publicada el 03/09/2025. https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099 · ITC-BT-20, 2.1, disposició de circuits",
+      "normativeReference": "ITC-BT-20, 2.1, disposició de circuits",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t15-acumulat-q15",
+      "topic": 15,
+      "conceptId": "t15-acumulat",
+      "lessonId": "t15-l06-fitxa-repas",
+      "lessonRef": "content/especific/tema-15/llicons/06-fitxa-repas.md",
+      "block": "specific",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Si un informe aconsella augmentar la protecció assignada només perquè hi ha talls repetits, quina comprovació documental s'ha omès?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "El color de la tapa del quadre"
+        },
+        {
+          "key": "B",
+          "text": "La longitud del registre més proper"
+        },
+        {
+          "key": "C",
+          "text": "La compatibilitat de la protecció amb el corrent admissible dels conductors"
+        },
+        {
+          "key": "D",
+          "text": "El nivell de tensió suportada a impuls del comptador com a únic criteri"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "La protecció ha de mantenir el límit del conductor i els talls no determinen la causa.",
+      "explanationsIncorrect": {
+        "A": "No defineix les característiques d'interrupció necessàries.",
+        "B": "La distància entre registres no és el criteri d'interrupció per sobrecàrrega.",
+        "D": "El suport a impuls no fixa el límit de sobrecàrrega del conductor."
+      },
+      "source": "Reial decret 842/2002, de 2 d’agost. REBT, BOE-A-2002-18099. Text consolidat, darrera actualització publicada el 03/09/2025. https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099 · ITC-BT-17, 1.3; ITC-BT-22, 1.1.a",
+      "normativeReference": "ITC-BT-17, 1.3; ITC-BT-22, 1.1.a",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t15-acumulat-q16",
+      "topic": 15,
+      "conceptId": "t15-acumulat",
+      "lessonId": "t15-l06-fitxa-repas",
+      "lessonRef": "content/especific/tema-15/llicons/06-fitxa-repas.md",
+      "block": "specific",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Després d'una tempesta es documenten impulsos a l'alimentació i danys en una entrada de telecomunicacions. Quina part pot estudiar-se directament amb la ITC-BT-23?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Tots dos circuits amb les mateixes prescripcions"
+        },
+        {
+          "key": "B",
+          "text": "Les transitòries transmeses per la xarxa d'alimentació"
+        },
+        {
+          "key": "C",
+          "text": "Només la línia de dades per la sensibilitat dels equips"
+        },
+        {
+          "key": "D",
+          "text": "Només la descàrrega directa del llamp"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "Els senyals de telecomunicació queden fora de l'àmbit indicat.",
+      "explanationsIncorrect": {
+        "A": "La coincidència temporal no amplia l'àmbit de la instrucció.",
+        "C": "La sensibilitat de l'equip no converteix un senyal en alimentació principal.",
+        "D": "La instrucció exclou expressament aquest cas."
+      },
+      "source": "Reial decret 842/2002, de 2 d’agost. REBT, BOE-A-2002-18099. Text consolidat, darrera actualització publicada el 03/09/2025. https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099 · ITC-BT-23, 1 i 3",
+      "normativeReference": "ITC-BT-23, 1 i 3",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t15-acumulat-q17",
+      "topic": 15,
+      "conceptId": "t15-acumulat",
+      "lessonId": "t15-l06-fitxa-repas",
+      "lessonRef": "content/especific/tema-15/llicons/06-fitxa-repas.md",
+      "block": "specific",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "En un model monofàsic, els corrents instantanis són +5 A i −5 A als dos actius. Què indica això en aquell instant?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Residual de 10 A"
+        },
+        {
+          "key": "B",
+          "text": "Residual de 5 A"
+        },
+        {
+          "key": "C",
+          "text": "Absència garantida de tensió entre fase i neutre"
+        },
+        {
+          "key": "D",
+          "text": "Residual nul, sense demostrar absència de perill"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "La suma amb signe és zero i això no garanteix la resta de mesures de protecció.",
+      "explanationsIncorrect": {
+        "A": "Seria sumar els mòduls ignorant els signes.",
+        "B": "Es comptaria només un dels conductors actius.",
+        "C": "El balanç de corrents no mesura la tensió."
+      },
+      "source": "Reial decret 842/2002, de 2 d’agost. REBT, BOE-A-2002-18099. Text consolidat, darrera actualització publicada el 03/09/2025. https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099 · ITC-BT-01, corrent diferencial residual; ITC-BT-24, 3.5",
+      "normativeReference": "ITC-BT-01, corrent diferencial residual; ITC-BT-24, 3.5",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t15-acumulat-q18",
+      "topic": 15,
+      "conceptId": "t15-acumulat",
+      "lessonId": "t15-l06-fitxa-repas",
+      "lessonRef": "content/especific/tema-15/llicons/06-fitxa-repas.md",
+      "block": "specific",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Un expedient justifica només l'escalfament admissible i dona per validada la caiguda de tensió sense revisar els receptors. Quina informació falta per a aquesta segona qüestió?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Només el color del neutre"
+        },
+        {
+          "key": "B",
+          "text": "La categoria d'impuls de l'armari com a únic paràmetre"
+        },
+        {
+          "key": "C",
+          "text": "Quins aparells són susceptibles de funcionar simultàniament"
+        },
+        {
+          "key": "D",
+          "text": "Només el nombre de tapes de registre"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "La caiguda s'estudia considerant les càrregues que poden coincidir.",
+      "explanationsIncorrect": {
+        "A": "La identificació no descriu la simultaneïtat dels receptors.",
+        "B": "El suport davant transitòries no resol la caiguda en servei.",
+        "D": "Els registres no acrediten el règim de càrrega."
+      },
+      "source": "Reial decret 842/2002, de 2 d’agost. REBT, BOE-A-2002-18099. Text consolidat, darrera actualització publicada el 03/09/2025. https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099 · ITC-BT-19, 2.2.2 i 2.2.3",
+      "normativeReference": "ITC-BT-19, 2.2.2 i 2.2.3",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t15-acumulat-q19",
+      "topic": 15,
+      "conceptId": "t15-acumulat",
+      "lessonId": "t15-l06-fitxa-repas",
+      "lessonRef": "content/especific/tema-15/llicons/06-fitxa-repas.md",
+      "block": "specific",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Una canal IP4X amb tapa només amb eines té mecanismes previstos a l'interior. Quina lectura encaixa amb les condicions de la ITC-BT-21?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "S'admeten amb fixació segons el fabricant i cal considerar els accessoris en valorar la capacitat"
+        },
+        {
+          "key": "B",
+          "text": "La tapa pot quedar definitivament inaccessible si cal una eina"
+        },
+        {
+          "key": "C",
+          "text": "La capacitat es determina com si els mecanismes no ocupessin espai"
+        },
+        {
+          "key": "D",
+          "text": "La classificació elimina la necessitat de seguir el fabricant"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "La classificació permet mecanismes, sense ignorar fixació, espai ni protecció del conjunt.",
+      "explanationsIncorrect": {
+        "B": "La tapa ha de quedar sempre accessible, encara que calgui eina.",
+        "C": "L'apartat 3.2 obliga a considerar els accessoris.",
+        "D": "Les instruccions del fabricant continuen essent necessàries."
+      },
+      "source": "Reial decret 842/2002, de 2 d’agost. REBT, BOE-A-2002-18099. Text consolidat, darrera actualització publicada el 03/09/2025. https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099 · ITC-BT-21, 3.1, 3.2 i 4.1",
+      "normativeReference": "ITC-BT-21, 3.1, 3.2 i 4.1",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t15-acumulat-q20",
+      "topic": 15,
+      "conceptId": "t15-acumulat",
+      "lessonId": "t15-l06-fitxa-repas",
+      "lessonRef": "content/especific/tema-15/llicons/06-fitxa-repas.md",
+      "block": "specific",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Un registre només identifica l'actuació d'un magnetotèrmic sense funció diferencial. Quina conclusió seria excessiva?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Que falten dades per identificar la causa precisa"
+        },
+        {
+          "key": "B",
+          "text": "Que queda provat un curtcircuit franc entre fase i neutre"
+        },
+        {
+          "key": "C",
+          "text": "Que cal diferenciar sobrecàrrega i curtcircuit"
+        },
+        {
+          "key": "D",
+          "text": "Que el registre no és una mesura del corrent diferencial"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "L'aparell té més d'una funció de sobreintensitat i l'actuació no identifica el defecte exacte.",
+      "explanationsIncorrect": {
+        "A": "La identificació de l'aparell no aporta tota la seqüència del defecte.",
+        "C": "Són dues causes compatibles amb les funcions del dispositiu.",
+        "D": "L'aparell descrit no incorpora la funció diferencial."
+      },
+      "source": "Reial decret 842/2002, de 2 d’agost. REBT, BOE-A-2002-18099. Text consolidat, darrera actualització publicada el 03/09/2025. https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099 · ITC-BT-01, interruptor magnetotèrmic i interruptor diferencial; ITC-BT-22, 1.1",
+      "normativeReference": "ITC-BT-01, interruptor magnetotèrmic i interruptor diferencial; ITC-BT-22, 1.1",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t15-acumulat-q21",
+      "topic": 15,
+      "conceptId": "t15-acumulat",
+      "lessonId": "t15-l06-fitxa-repas",
+      "lessonRef": "content/especific/tema-15/llicons/06-fitxa-repas.md",
+      "block": "specific",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Una fitxa diu «tub compost». A quina combinació fa referència el terme en la classificació per materials?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Conductors de fase i neutre"
+        },
+        {
+          "key": "B",
+          "text": "Trams vistos i encastats"
+        },
+        {
+          "key": "C",
+          "text": "Trams rígids i flexibles"
+        },
+        {
+          "key": "D",
+          "text": "Materials metàl·lics i no metàl·lics"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "És el sentit de compost a l'apartat 1.1.",
+      "explanationsIncorrect": {
+        "A": "Són continguts possibles del tub, no els seus materials.",
+        "B": "Es tracta de situacions de muntatge diferents.",
+        "C": "Aquesta distinció descriu el sistema, no la composició material."
+      },
+      "source": "Reial decret 842/2002, de 2 d’agost. REBT, BOE-A-2002-18099. Text consolidat, darrera actualització publicada el 03/09/2025. https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099 · ITC-BT-21, 1.1",
+      "normativeReference": "ITC-BT-21, 1.1",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t15-acumulat-q22",
+      "topic": 15,
+      "conceptId": "t15-acumulat",
+      "lessonId": "t15-l06-fitxa-repas",
+      "lessonRef": "content/especific/tema-15/llicons/06-fitxa-repas.md",
+      "block": "specific",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "A banda de sobrecàrregues i curtcircuits, quin origen de sobreintensitat cita expressament la ITC-BT-22?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Descàrregues elèctriques atmosfèriques"
+        },
+        {
+          "key": "B",
+          "text": "La classificació IP de l'envolupant"
+        },
+        {
+          "key": "C",
+          "text": "La caiguda de tensió admissible de servei"
+        },
+        {
+          "key": "D",
+          "text": "El tall omnipolar de l'IGA"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Un fenomen atmosfèric també pot originar sobreintensitats.",
+      "explanationsIncorrect": {
+        "B": "És una característica de protecció de la caixa.",
+        "C": "No figura com a tercera causa de la llista.",
+        "D": "Descriu una forma d'interrupció, no l'origen citat."
+      },
+      "source": "Reial decret 842/2002, de 2 d’agost. REBT, BOE-A-2002-18099. Text consolidat, darrera actualització publicada el 03/09/2025. https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099 · ITC-BT-22, 1.1",
+      "normativeReference": "ITC-BT-22, 1.1",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t15-acumulat-q23",
+      "topic": 15,
+      "conceptId": "t15-acumulat",
+      "lessonId": "t15-l06-fitxa-repas",
+      "lessonRef": "content/especific/tema-15/llicons/06-fitxa-repas.md",
+      "block": "specific",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Un catàleg indica «1,5 kV a impuls» per a un equip de categoria I en xarxa monofàsica de 230 V. Com s'interpreta?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Corrent màxim que pot tallar el dispositiu"
+        },
+        {
+          "key": "B",
+          "text": "Grau mínim de protecció davant contacte directe"
+        },
+        {
+          "key": "C",
+          "text": "Suport a impuls de referència, diferent de la tensió normal de servei"
+        },
+        {
+          "key": "D",
+          "text": "Tensió contínua necessària per fer funcionar l'equip"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "La fila monofàsica de 230 V dona 1,5 kV per a I.",
+      "explanationsIncorrect": {
+        "A": "Els kV són unitats de tensió, no de corrent.",
+        "B": "La categoria d'impuls no és un grau d'accés a parts actives.",
+        "D": "El valor correspon a l'assaig d'impuls, no a l'alimentació de servei."
+      },
+      "source": "Reial decret 842/2002, de 2 d’agost. REBT, BOE-A-2002-18099. Text consolidat, darrera actualització publicada el 03/09/2025. https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099 · ITC-BT-23, 4, taula 1",
+      "normativeReference": "ITC-BT-23, 4, taula 1",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t15-acumulat-q24",
+      "topic": 15,
+      "conceptId": "t15-acumulat",
+      "lessonId": "t15-l06-fitxa-repas",
+      "lessonRef": "content/especific/tema-15/llicons/06-fitxa-repas.md",
+      "block": "specific",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Un informe diu que un diferencial en TT «només serveix contra contactes directes». Quina esmena és correcta?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Sempre substitueix l'aïllament principal si és de 30 mA"
+        },
+        {
+          "key": "B",
+          "text": "Pot intervenir en el tall contra indirectes i, fins a 30 mA, complementar mesures contra directes"
+        },
+        {
+          "key": "C",
+          "text": "En TT la presa de terra assumeix tota la funció de tall"
+        },
+        {
+          "key": "D",
+          "text": "En TT només es poden emprar fusibles contra indirectes"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "La funció depèn del risc considerat i de la coordinació amb la instal·lació.",
+      "explanationsIncorrect": {
+        "A": "Davant directes, només complementa altres mesures.",
+        "C": "L'elèctrode no interromp automàticament l'alimentació.",
+        "D": "La ITC preveu dispositius diferencials i condiciona l'ús de màxima intensitat."
+      },
+      "source": "Reial decret 842/2002, de 2 d’agost. REBT, BOE-A-2002-18099. Text consolidat, darrera actualització publicada el 03/09/2025. https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099 · ITC-BT-24, 3.5 i 4.1.2",
+      "normativeReference": "ITC-BT-24, 3.5 i 4.1.2",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t15-acumulat-q25",
+      "topic": 15,
+      "conceptId": "t15-acumulat",
+      "lessonId": "t15-l06-fitxa-repas",
+      "lessonRef": "content/especific/tema-15/llicons/06-fitxa-repas.md",
+      "block": "specific",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "El certificat d'un equip de classe II acredita aïllament reforçat però no descriu dues capes independents. Quina interpretació és correcta?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "El reforçat pot ser equivalent al doble aïllament"
+        },
+        {
+          "key": "B",
+          "text": "El reforçat només identifica la funció del conductor PE"
+        },
+        {
+          "key": "C",
+          "text": "L'aïllament reforçat és només una coberta contra l'aigua"
+        },
+        {
+          "key": "D",
+          "text": "La classe II sempre requereix veure dos revestiments"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "La classe II admet les dues modalitats de protecció.",
+      "explanationsIncorrect": {
+        "B": "No és un codi de colors ni un tipus de conductor.",
+        "C": "La seva equivalència correspon a la protecció elèctrica, no a l'estanquitat.",
+        "D": "La protecció no s'acredita comptant capes visibles."
+      },
+      "source": "Reial decret 842/2002, de 2 d’agost. REBT, BOE-A-2002-18099. Text consolidat, darrera actualització publicada el 03/09/2025. https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099 · ITC-BT-01, aïllament reforçat i doble aïllament; ITC-BT-24, 4.2",
+      "normativeReference": "ITC-BT-01, aïllament reforçat i doble aïllament; ITC-BT-24, 4.2",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t15-acumulat-q26",
+      "topic": 15,
+      "conceptId": "t15-acumulat",
+      "lessonId": "t15-l06-fitxa-repas",
+      "lessonRef": "content/especific/tema-15/llicons/06-fitxa-repas.md",
+      "block": "specific",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Quina diferència de redacció hi ha entre el traçat dels tubs i el de les canals respecte de línies verticals, horitzontals o paral·leles a les arestes?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Ambdós apartats imposen exclusivament línies verticals"
+        },
+        {
+          "key": "B",
+          "text": "Només per als tubs es formula com a preferent"
+        },
+        {
+          "key": "C",
+          "text": "Per als tubs s'indica el traçat; per a les canals es formula com a preferent"
+        },
+        {
+          "key": "D",
+          "text": "Les canals no tenen cap indicació de traçat"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "El 4.1 de canals incorpora el matís de preferència que no figura al 2.1 de tubs.",
+      "explanationsIncorrect": {
+        "A": "També preveuen horitzontals o paral·leles a arestes.",
+        "B": "S'ha invertit la distinció dels apartats.",
+        "D": "El 4.1 sí que inclou un criteri preferent."
+      },
+      "source": "Reial decret 842/2002, de 2 d’agost. REBT, BOE-A-2002-18099. Text consolidat, darrera actualització publicada el 03/09/2025. https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099 · ITC-BT-21, 2.1 i 4.1",
+      "normativeReference": "ITC-BT-21, 2.1 i 4.1",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t15-acumulat-q27",
+      "topic": 15,
+      "conceptId": "t15-acumulat",
+      "lessonId": "t15-l06-fitxa-repas",
+      "lessonRef": "content/especific/tema-15/llicons/06-fitxa-repas.md",
+      "block": "specific",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Dues proteccions amb el mateix corrent nominal figuren en punts amb diferent curtcircuit previsible. Què cal comparar per separat en cada punt?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "La sensibilitat diferencial amb la tensió de servei"
+        },
+        {
+          "key": "B",
+          "text": "Només els corrents nominals entre si"
+        },
+        {
+          "key": "C",
+          "text": "La categoria de sobretensió amb el corrent de servei"
+        },
+        {
+          "key": "D",
+          "text": "El poder de tall amb el curtcircuit previsible local"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "La capacitat d'interrupció ha de correspondre a la intensitat que es pot presentar en aquell punt.",
+      "explanationsIncorrect": {
+        "A": "No és la verificació d'interrupció de curtcircuit i les magnituds són diferents.",
+        "B": "La coincidència nominal no demostra suficiència de tall.",
+        "C": "La categoria d'impuls no expressa capacitat d'interrompre corrents."
+      },
+      "source": "Reial decret 842/2002, de 2 d’agost. REBT, BOE-A-2002-18099. Text consolidat, darrera actualització publicada el 03/09/2025. https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099 · ITC-BT-22, 1.1.b; ITC-BT-01, poder de tall",
+      "normativeReference": "ITC-BT-22, 1.1.b; ITC-BT-01, poder de tall",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t15-acumulat-q28",
+      "topic": 15,
+      "conceptId": "t15-acumulat",
+      "lessonId": "t15-l06-fitxa-repas",
+      "lessonRef": "content/especific/tema-15/llicons/06-fitxa-repas.md",
+      "block": "specific",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "La memòria diu «últims vint metres soterrats; risc baix» sense descriure la resta del subministrament. Què impedeix donar per justificada la situació natural?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Qualsevol tram soterrat obliga a una situació controlada"
+        },
+        {
+          "key": "B",
+          "text": "No s'acredita que tota la xarxa sigui subterrània o equivalent"
+        },
+        {
+          "key": "C",
+          "text": "La situació natural només existeix en habitatges"
+        },
+        {
+          "key": "D",
+          "text": "La longitud soterrada hauria de ser com a màxim de 15 m"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "El tram final no descarta una línia aèria no equivalent aigües amunt.",
+      "explanationsIncorrect": {
+        "A": "El soterrament íntegre amb risc baix és precisament el supòsit natural.",
+        "C": "El 3.1 no la defineix pel tipus d'usuari indicat.",
+        "D": "El límit de 15 m és dels registres de tubs en recta, no del risc d'impulsos."
+      },
+      "source": "Reial decret 842/2002, de 2 d’agost. REBT, BOE-A-2002-18099. Text consolidat, darrera actualització publicada el 03/09/2025. https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099 · ITC-BT-23, 1, 3.1 i 3.2",
+      "normativeReference": "ITC-BT-23, 1, 3.1 i 3.2",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t15-acumulat-q29",
+      "topic": 15,
+      "conceptId": "t15-acumulat",
+      "lessonId": "t15-l06-fitxa-repas",
+      "lessonRef": "content/especific/tema-15/llicons/06-fitxa-repas.md",
+      "block": "specific",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "En TT es pretén justificar el tall contra indirectes amb un dispositiu de màxima intensitat només perquè té prou poder de tall de curtcircuit. Què falta acreditar?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Que el dispositiu sigui l'únic del quadre"
+        },
+        {
+          "key": "B",
+          "text": "Que la canal tingui tapa només amb eina"
+        },
+        {
+          "key": "C",
+          "text": "RA molt baixa i condicions d'actuació i coordinació exigides per a TT"
+        },
+        {
+          "key": "D",
+          "text": "Que el poder de tall coincideixi amb els 30 mA"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Poder interrompre un corrent elevat no demostra que el defecte a massa provoqui el tall requerit.",
+      "explanationsIncorrect": {
+        "A": "La quantitat de dispositius no acredita la coordinació en TT.",
+        "B": "És una condició de canalització que no resol el corrent de defecte.",
+        "D": "Es confon poder de tall amb sensibilitat diferencial complementària."
+      },
+      "source": "Reial decret 842/2002, de 2 d’agost. REBT, BOE-A-2002-18099. Text consolidat, darrera actualització publicada el 03/09/2025. https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099 · ITC-BT-24, 4.1.2; ITC-BT-17, 1.2",
+      "normativeReference": "ITC-BT-24, 4.1.2; ITC-BT-17, 1.2",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t15-acumulat-q30",
+      "topic": 15,
+      "conceptId": "t15-acumulat",
+      "lessonId": "t15-l06-fitxa-repas",
+      "lessonRef": "content/especific/tema-15/llicons/06-fitxa-repas.md",
+      "block": "specific",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Un expedient aplica el criteri del neutre al PE i copia intensitats d'una taula a l'aire per a una línia enterrada. Quina valoració és correcta?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Cal distingir les regles del PE i les condicions de la línia enterrada"
+        },
+        {
+          "key": "B",
+          "text": "Només és incorrecta la regla del PE perquè la taula depèn exclusivament del metall"
+        },
+        {
+          "key": "C",
+          "text": "Només és incorrecta la taula perquè neutre i PE sempre comparteixen criteri"
+        },
+        {
+          "key": "D",
+          "text": "Les dues extrapolacions són vàlides si tots els conductors són de coure"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "El PE té apartat propi i la taula a l'aire no s'extrapola directament al soterrament.",
+      "explanationsIncorrect": {
+        "B": "El mètode d'instal·lació també determina l'aplicabilitat de la taula.",
+        "C": "El criteri general del neutre no substitueix les regles del PE.",
+        "D": "La igualtat del metall no resol ni la funció del conductor ni l'entorn tèrmic."
+      },
+      "source": "Reial decret 842/2002, de 2 d’agost. REBT, BOE-A-2002-18099. Text consolidat, darrera actualització publicada el 03/09/2025. https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099 · ITC-BT-19, 2.2.2, 2.2.3 i 2.3",
+      "normativeReference": "ITC-BT-19, 2.2.2, 2.2.3 i 2.3",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    }
+  ]
+}

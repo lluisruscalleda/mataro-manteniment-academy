@@ -1,0 +1,83 @@
+{
+  "administracio": "Ajuntament de Mataró",
+  "expedient": "2026/000036705",
+  "decret": "9884/2026, de 6 d'agost",
+  "organ": "Regidor delegat de Bon Govern, Bona Gestió i Estratègia de Futur",
+  "signant": "Miquel Àngel Vadell Torres",
+  "csv": "IV762WZMNUETLP4JDVNXI5HHCQ",
+  "verificacio": "https://seu.mataro.cat/verifirma/code/IV762WZMNUETLP4JDVNXI5HHCQ",
+  "cve": "202610135181",
+  "dataSignaturaElectronica": "2026-08-19T13:18:35",
+  "publicacio": "BOPB; la capçalera del PDF indica la data 1-9-2026. Extracte al DOGC segons l'anunci.",
+  "modalitat": "concurs oposició d'accés lliure",
+  "normaDeRemissio": "Bases generals reguladores dels processos selectius de cobertura temporal i definitiva de places de la plantilla de l'Ajuntament de Mataró, aprovades pel Ple de 7 d'abril de 2022 (BOPB 28/04/2022). Les bases específiques també esmenten una modificació del Ple d'1 de desembre de 2022 (BOPB 9/12/2022), no localitzada com a text consolidat de les bases generals ordinàries.",
+  "placa": {
+    "annex": "C1-04",
+    "denominacio": "Tècnic Especialista Manteniment",
+    "subgrup": "C1",
+    "codiIdentificador": "48",
+    "naturalesa": "funcionari",
+    "nombrePlaces": 1,
+    "unitatOrganica": "Servei de Manteniment",
+    "missio": "Donar suport tècnic operatiu a la unitat orgànica en què s'adscrigui el lloc.",
+    "funcions": [
+      "Gestionar les incidències de manteniment i assignar les ordres de treball al servei municipal corresponent.",
+      "Mantenir els contactes necessaris amb tercers (empreses, entitats locals, associacions i altres institucions i organismes) per a dur a terme les seves tasques.",
+      "Realitzar visites i inspeccions als equipaments municipals i a l'espai públic i elaborar informes al respecte si s'escau.",
+      "Col·laborar en la gestió de l'inventari adscrit al servei en bases de dades corporatives i sistemes d'informació gràfica.",
+      "Donar suport als tècnics municipals en el seguiment de serveis i obres externalitzats: visites, control documental, control econòmic, etc.",
+      "Realitzar desplaçaments en vehicle municipal en l'àmbit del municipi per visitar els edificis o ubicacions de l'espai públic on es portin a terme tasques vinculades amb el seu lloc de treball.",
+      "Vetllar per la seguretat i salut en l'àmbit del seu lloc de treball, d'acord amb els procediments establerts i la normativa en matèria de prevenció de riscos laborals.",
+      "Qualsevol altra funció de la competència professional de l'ocupant que els seus caps jeràrquics li puguin encomanar."
+    ],
+    "titulacio": ["Batxillerat", "FPII", "CFGS"],
+    "catala": "Nivell C1, o prova apte/no apte. El nivell B2 de l'annex C1-02 no s'aplica a aquesta plaça.",
+    "condicionsRetributivesSegonsBases": {
+      "salariBaseGrupC1": "900,63 €",
+      "complementDesti": "465,75 € (nivell 17)",
+      "complementEspecific": "893,58 €",
+      "nota": "Imports que consten a l'annex C1-04 de les bases específiques. No són una nòmina actualitzada ni un contingut del temari. Altres complements, segons l'Acord de condicions de treball del personal funcionari."
+    }
+  },
+  "proves": {
+    "faseOposicioMaxim": 36,
+    "faseConcursMaxim": 18,
+    "teorica": {
+      "maxim": 10,
+      "minim": 5,
+      "eliminatoria": true,
+      "preguntesPuntuables": 20,
+      "preguntesReserva": 2,
+      "formula": "Q = (A - E/4) × P / N",
+      "variables": {
+        "Q": "qualificació resultant",
+        "A": "nombre d'encerts",
+        "E": "nombre d'errors",
+        "P": "puntuació màxima de l'exercici",
+        "N": "nombre de preguntes totals, segons la redacció literal de les bases específiques"
+      },
+      "enBlancOMesDunaResposta": "No es tenen en compte: no sumen ni resten.",
+      "penalitzacio": "Cada error descompta una quarta part del valor d'una resposta encertada.",
+      "ambPN20i10": {
+        "valorEncert": 0.5,
+        "valorError": -0.125,
+        "valorEnBlanc": 0,
+        "nota": "Aquest valor per pregunta surt de P=10 i N=20. Les bases no diuen expressament que N exclogui les dues de reserva."
+      },
+      "durada": null,
+      "duradaNota": "Les bases específiques consultades no fixen durada de la prova teòrica. No se n'ha d'inventar cap."
+    },
+    "practica": {
+      "maximSegonsBGRALS": 20,
+      "minimPerLaReglaDeLaMeitat": 10,
+      "font": "BGRALS, apartat 8.5.1.5: les proves pràctiques es valoren sobre 20 punts. Base específica 8.1: el mínim de cada prova eliminatòria és la meitat del màxim. Les bases específiques remeten el format a l'apartat 8.5.1.5 i no fixen nombre de supòsits, durada ni si es pot consultar material.",
+      "formatPossibleSegonsBGRALS": "Desenvolupament per escrit d'un o més supòsits, prova sobre el terreny, treball o projecte, o una altra formulació que determinin les bases específiques i concreti l'òrgan de selecció. L'òrgan pot admetre material de suport i lectura pública."
+    },
+    "psicologica": {
+      "maxim": 6,
+      "eliminatoria": false,
+      "font": "Base específica 8.1 i BGRALS 8.5.1.5.3"
+    }
+  },
+  "consulta": "2026-12-15"
+}

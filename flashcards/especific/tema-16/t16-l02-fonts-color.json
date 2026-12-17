@@ -1,0 +1,61 @@
+{
+  "conceptId": "t16-l02-fonts-color",
+  "topic": 16,
+  "cards": [
+    {
+      "id": "t16-l02-fc01",
+      "topic": 16,
+      "lessonId": "t16-l02",
+      "front": "Què fa un difusor?",
+      "back": "Redistribueix la llum, pot suavitzar punts brillants i pot introduir pèrdues.",
+      "tags": [
+        "tema-16",
+        "fonts-color"
+      ]
+    },
+    {
+      "id": "t16-l02-fc02",
+      "topic": 16,
+      "lessonId": "t16-l02",
+      "front": "Quina família inclou els fluorescents?",
+      "back": "Descàrrega; el recobriment transforma radiació ultraviolada en visible.",
+      "tags": [
+        "tema-16",
+        "fonts-color"
+      ]
+    },
+    {
+      "id": "t16-l02-fc03",
+      "topic": 16,
+      "lessonId": "t16-l02",
+      "front": "Què significa LED?",
+      "back": "Díode emissor de llum, una font semiconductora.",
+      "tags": [
+        "tema-16",
+        "fonts-color"
+      ]
+    },
+    {
+      "id": "t16-l02-fc04",
+      "topic": 16,
+      "lessonId": "t16-l02",
+      "front": "Què no es dedueix de 4.000 K?",
+      "back": "Ni la fidelitat cromàtica ni la quantitat de llum.",
+      "tags": [
+        "tema-16",
+        "fonts-color"
+      ]
+    },
+    {
+      "id": "t16-l02-fc05",
+      "topic": 16,
+      "lessonId": "t16-l02",
+      "front": "Per què l’eficàcia no és un percentatge?",
+      "back": "Relaciona magnituds diferents: flux lluminós i potència elèctrica, en lm/W.",
+      "tags": [
+        "tema-16",
+        "fonts-color"
+      ]
+    }
+  ]
+}

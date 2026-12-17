@@ -1,0 +1,61 @@
+{
+  "conceptId": "t15-l05-contactes-terra",
+  "topic": 15,
+  "cards": [
+    {
+      "id": "t15-l05-fc01",
+      "topic": 15,
+      "lessonId": "t15-l05",
+      "front": "Quin fet diferencia el contacte indirecte?",
+      "back": "La part tocada ha quedat en tensió per una fallada d'aïllament.",
+      "tags": [
+        "tema-15",
+        "contactes-terra"
+      ]
+    },
+    {
+      "id": "t15-l05-fc02",
+      "topic": 15,
+      "lessonId": "t15-l05",
+      "front": "Què suma el diferencial?",
+      "back": "Els corrents instantanis amb signe de tots els conductors actius en un punt.",
+      "tags": [
+        "tema-15",
+        "contactes-terra"
+      ]
+    },
+    {
+      "id": "t15-l05-fc03",
+      "topic": 15,
+      "lessonId": "t15-l05",
+      "front": "Quin límit té la regla de 30 mA?",
+      "back": "Fins a 30 mA és protecció complementària contra directes; no és una barrera ni un valor corporal segur.",
+      "tags": [
+        "tema-15",
+        "contactes-terra"
+      ]
+    },
+    {
+      "id": "t15-l05-fc04",
+      "topic": 15,
+      "lessonId": "t15-l05",
+      "front": "Quines terres són diferents en TT?",
+      "back": "La de l'alimentació i la de les masses receptores. Les masses d'un mateix dispositiu comparteixen presa.",
+      "tags": [
+        "tema-15",
+        "contactes-terra"
+      ]
+    },
+    {
+      "id": "t15-l05-fc05",
+      "topic": 15,
+      "lessonId": "t15-l05",
+      "front": "Què acreditaria MBTS?",
+      "back": "Tensió dins del camp previst, font de seguretat i circuits conformes. No n'hi ha prou amb una tensió baixa.",
+      "tags": [
+        "tema-15",
+        "contactes-terra"
+      ]
+    }
+  ]
+}

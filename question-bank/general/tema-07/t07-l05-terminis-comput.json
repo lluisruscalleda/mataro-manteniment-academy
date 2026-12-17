@@ -1,0 +1,356 @@
+{
+  "conceptId": "t07-l05",
+  "topic": 7,
+  "questions": [
+    {
+      "id": "t07-l05-q01",
+      "topic": 7,
+      "conceptId": "t07-l05",
+      "lessonRef": "content/general/tema-07/llicons/05-terminis-comput.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Tema 7, lliçó 5. Els terminis per dies, article 30.2, són:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Sempre naturals."
+        },
+        {
+          "key": "B",
+          "text": "Només hores."
+        },
+        {
+          "key": "C",
+          "text": "Hàbils, llevat que una llei o el dret de la Unió imposin dies naturals."
+        },
+        {
+          "key": "D",
+          "text": "Els que triï el tècnic."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "S'exclouen dissabtes, diumenges i festius.",
+      "explanationsIncorrect": {
+        "A": "Els naturals són l'excepció i s'han de fer constar.",
+        "B": "Les hores són l'apartat 1.",
+        "D": "No és una tria del lloc."
+      }
+    },
+    {
+      "id": "t07-l05-q02",
+      "topic": 7,
+      "conceptId": "t07-l05",
+      "lessonRef": "content/general/tema-07/llicons/05-terminis-comput.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Tema 7, lliçó 5. El còmput de dies comença:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "L'endemà de la notificació o publicació."
+        },
+        {
+          "key": "B",
+          "text": "El mateix minut de la notificació, sempre."
+        },
+        {
+          "key": "C",
+          "text": "El dia de l'avís al mòbil."
+        },
+        {
+          "key": "D",
+          "text": "Als tres mesos."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Article 30.3.",
+      "explanationsIncorrect": {
+        "B": "Això és el còmput per hores.",
+        "C": "L'avís no és la notificació.",
+        "D": "No és l'inici."
+      }
+    },
+    {
+      "id": "t07-l05-q03",
+      "topic": 7,
+      "conceptId": "t07-l05",
+      "lessonRef": "content/general/tema-07/llicons/05-terminis-comput.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Tema 7, lliçó 5. Si el darrer dia és inhàbil:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "El termini venç igualment."
+        },
+        {
+          "key": "B",
+          "text": "Es redueix a la meitat."
+        },
+        {
+          "key": "C",
+          "text": "Caduca el procediment."
+        },
+        {
+          "key": "D",
+          "text": "Es prorroga al primer dia hàbil següent."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Article 30.5.",
+      "explanationsIncorrect": {
+        "A": "El precepte prorroga.",
+        "B": "Això seria urgència.",
+        "C": "No és la caducitat."
+      }
+    },
+    {
+      "id": "t07-l05-q04",
+      "topic": 7,
+      "conceptId": "t07-l05",
+      "lessonRef": "content/general/tema-07/llicons/05-terminis-comput.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 7, lliçó 5. Una presentació al registre electrònic en diumenge, termini hàbil:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "No existeix, perquè el registre tanca."
+        },
+        {
+          "key": "B",
+          "text": "Es té per feta a la primera hora del primer dia hàbil següent, article 31.2."
+        },
+        {
+          "key": "C",
+          "text": "És nul·la."
+        },
+        {
+          "key": "D",
+          "text": "Compta com a dia hàbil."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "El registre obre les vint-i-quatre hores.",
+      "explanationsIncorrect": {
+        "A": "L'article 31.2.a ho impedeix.",
+        "C": "No és nul·la.",
+        "D": "El diumenge no és hàbil."
+      }
+    },
+    {
+      "id": "t07-l05-q05",
+      "topic": 7,
+      "conceptId": "t07-l05",
+      "lessonRef": "content/general/tema-07/llicons/05-terminis-comput.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 7, lliçó 5. L'article 30.6 no s'aplica:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Mai."
+        },
+        {
+          "key": "B",
+          "text": "Als mesos."
+        },
+        {
+          "key": "C",
+          "text": "Al còmput dels registres electrònics, article 31.3."
+        },
+        {
+          "key": "D",
+          "text": "Als interessats."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Al registre val el calendari de la seu.",
+      "explanationsIncorrect": {
+        "A": "S'aplica fora del registre.",
+        "B": "No és la regla que l'article 31 exclou.",
+        "D": "La regla existeix per a ells fora del registre."
+      }
+    },
+    {
+      "id": "t07-l05-q06",
+      "topic": 7,
+      "conceptId": "t07-l05",
+      "lessonRef": "content/general/tema-07/llicons/05-terminis-comput.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 7, lliçó 5. L'ampliació de l'article 32:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "No passa de la meitat i no cap en un termini ja vençut."
+        },
+        {
+          "key": "B",
+          "text": "És la de l'article 23, idèntica."
+        },
+        {
+          "key": "C",
+          "text": "Redueix els terminis."
+        },
+        {
+          "key": "D",
+          "text": "La concedeix el veí."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "La petició i la decisió són abans del venciment.",
+      "explanationsIncorrect": {
+        "B": "L'article 23 és el termini màxim per resoldre i notificar.",
+        "C": "Reduir és l'article 33.",
+        "D": "L'acorda l'Administració."
+      }
+    },
+    {
+      "id": "t07-l05-q07",
+      "topic": 7,
+      "conceptId": "t07-l05",
+      "lessonRef": "content/general/tema-07/llicons/05-terminis-comput.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 7, lliçó 5. La tramitació d'urgència:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Redueix també el termini per recórrer."
+        },
+        {
+          "key": "B",
+          "text": "La declara el tècnic sense acord."
+        },
+        {
+          "key": "C",
+          "text": "Dobla els terminis."
+        },
+        {
+          "key": "D",
+          "text": "Redueix a la meitat els terminis ordinaris, excepte sol·licituds i recursos."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Article 33.1.",
+      "explanationsIncorrect": {
+        "A": "Els recursos queden exclosos.",
+        "B": "Cal l'acord.",
+        "C": "No els dobla."
+      }
+    },
+    {
+      "id": "t07-l05-q08",
+      "topic": 7,
+      "conceptId": "t07-l05",
+      "lessonRef": "content/general/tema-07/llicons/05-terminis-comput.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Tema 7, lliçó 5. El termini màxim per resoldre:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "És sempre de tres mesos, encara que la norma del procediment no s'hagi llegit."
+        },
+        {
+          "key": "B",
+          "text": "És el de la norma del procediment. El de tres mesos només és supletori."
+        },
+        {
+          "key": "C",
+          "text": "És de deu dies naturals."
+        },
+        {
+          "key": "D",
+          "text": "És la meitat de l'article 32."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "Article 21.2 i 21.3.",
+      "explanationsIncorrect": {
+        "A": "No es pot afirmar sense saber si la norma en fixa un.",
+        "C": "No és aquesta xifra.",
+        "D": "Són ampliacions diferents."
+      }
+    },
+    {
+      "id": "t07-l05-q09",
+      "topic": 7,
+      "conceptId": "t07-l05",
+      "lessonRef": "content/general/tema-07/llicons/05-terminis-comput.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Tema 7, lliçó 5. Un termini de mesos:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Acaba sempre el dia 31."
+        },
+        {
+          "key": "B",
+          "text": "Compta des del mateix dia de la notificació."
+        },
+        {
+          "key": "C",
+          "text": "Acaba el mateix dia del mes de venciment, o el darrer dia del mes si no hi ha equivalent."
+        },
+        {
+          "key": "D",
+          "text": "No existeix a l'article 30."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Article 30.4.",
+      "explanationsIncorrect": {
+        "A": "Només si no hi ha dia equivalent.",
+        "B": "Comença l'endemà.",
+        "D": "L'apartat 4 el regula."
+      }
+    },
+    {
+      "id": "t07-l05-q10",
+      "topic": 7,
+      "conceptId": "t07-l05",
+      "lessonRef": "content/general/tema-07/llicons/05-terminis-comput.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Tema 7, lliçó 5. El calendari anual d'inhàbils:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "No s'ha obert. No es dona per festiu un dia concret de Mataró."
+        },
+        {
+          "key": "B",
+          "text": "És el ROM."
+        },
+        {
+          "key": "C",
+          "text": "El fixa cada tècnic."
+        },
+        {
+          "key": "D",
+          "text": "És l'article 95."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "L'article 30.7 mana publicar-lo. No s'ha llegit el de l'any.",
+      "explanationsIncorrect": {
+        "B": "No és el ROM.",
+        "C": "El fixen l'Estat i la comunitat autònoma.",
+        "D": "És la caducitat."
+      }
+    }
+  ]
+}

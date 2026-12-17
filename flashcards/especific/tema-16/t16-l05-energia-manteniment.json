@@ -1,0 +1,61 @@
+{
+  "conceptId": "t16-l05-energia-manteniment",
+  "topic": 16,
+  "cards": [
+    {
+      "id": "t16-l05-fc01",
+      "topic": 16,
+      "lessonId": "t16-l05",
+      "front": "Ampliació: quina potència s’inclou al consum?",
+      "back": "La potència activa del conjunt, amb auxiliars i trams de funcionament pertinents.",
+      "tags": [
+        "tema-16",
+        "energia-manteniment"
+      ]
+    },
+    {
+      "id": "t16-l05-fc02",
+      "topic": 16,
+      "lessonId": "t16-l05",
+      "front": "Ampliació: base nul·la, quin estalvi percentual?",
+      "back": "Indefinit. Sí que es pot calcular la diferència en kWh.",
+      "tags": [
+        "tema-16",
+        "energia-manteniment"
+      ]
+    },
+    {
+      "id": "t16-l05-fc03",
+      "topic": 16,
+      "lessonId": "t16-l05",
+      "front": "Ampliació: quina unitat té el VEEI?",
+      "back": "W/m² per cada 100 lx, no kWh.",
+      "tags": [
+        "tema-16",
+        "energia-manteniment"
+      ]
+    },
+    {
+      "id": "t16-l05-fc04",
+      "topic": 16,
+      "lessonId": "t16-l05",
+      "front": "Ampliació: un Fm de 0,75 expressa què?",
+      "back": "Es conserva el 75 % del nivell de referència; la pèrdua és del 25 %.",
+      "tags": [
+        "tema-16",
+        "energia-manteniment"
+      ]
+    },
+    {
+      "id": "t16-l05-fc05",
+      "topic": 16,
+      "lessonId": "t16-l05",
+      "front": "Ampliació: cinc anys a la ITC-EA-06?",
+      "back": "Conservació mínima dels documents des de cada operació, no interval entre operacions.",
+      "tags": [
+        "tema-16",
+        "energia-manteniment"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "conceptId": "t10-l07-perdua",
+  "topic": 10,
+  "cards": [
+    {
+      "id": "t10-l07-fc01",
+      "topic": 10,
+      "lessonId": "t10-l07",
+      "front": "Cinc causes",
+      "back": "Renúncia, nacionalitat, jubilació total, separació ferma i inhabilitació ferma.",
+      "tags": [
+        "tema-10"
+      ]
+    },
+    {
+      "id": "t10-l07-fc02",
+      "topic": 10,
+      "lessonId": "t10-l07",
+      "front": "Renúncia",
+      "back": "Escrita i acceptada. No, si hi ha expedient o causa penal de l'article 64.2.",
+      "tags": [
+        "tema-10"
+      ]
+    },
+    {
+      "id": "t10-l07-fc03",
+      "topic": 10,
+      "lessonId": "t10-l07",
+      "front": "Jubilació",
+      "back": "Seixanta-cinc, article 67.3, sens perjudici de l'apartat 4.",
+      "tags": [
+        "tema-10"
+      ]
+    },
+    {
+      "id": "t10-l07-fc04",
+      "topic": 10,
+      "lessonId": "t10-l07",
+      "front": "Rehabilitació",
+      "back": "Deguda en nacionalitat o incapacitat. Excepcional en la pena. El silenci desestima.",
+      "tags": [
+        "tema-10"
+      ]
+    },
+    {
+      "id": "t10-l07-fc05",
+      "topic": 10,
+      "lessonId": "t10-l07",
+      "front": "Interí",
+      "back": "El cessament de l'article 10 no és pèrdua de la condició de carrera.",
+      "tags": [
+        "tema-10"
+      ]
+    }
+  ]
+}

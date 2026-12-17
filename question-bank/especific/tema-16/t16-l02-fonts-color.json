@@ -1,0 +1,396 @@
+{
+  "conceptId": "t16-l02-fonts-color",
+  "topic": 16,
+  "questions": [
+    {
+      "id": "t16-l02-fonts-color-q01",
+      "topic": 16,
+      "conceptId": "t16-l02-fonts-color",
+      "lessonId": "t16-l02-fonts-color",
+      "lessonRef": "content/especific/tema-16/llicons/02-fonts-color.md",
+      "difficulty": "basic",
+      "questionType": "conceptual",
+      "prompt": "Quin procés caracteritza una làmpada incandescent?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Fluorescència del recobriment d’un tub"
+        },
+        {
+          "key": "B",
+          "text": "Escalfament d’un filament"
+        },
+        {
+          "key": "C",
+          "text": "Emissió d’una unió semiconductora"
+        },
+        {
+          "key": "D",
+          "text": "Descàrrega en vapor de sodi"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "El filament emet radiació en escalfar-se.",
+      "explanationsIncorrect": {
+        "A": "Descriu el tub fluorescent.",
+        "C": "Descriu un díode emissor de llum.",
+        "D": "Pertany a una família de descàrrega."
+      },
+      "source": "INSHT (INSST), Iluminación en el puesto de trabajo (2015), §§ 7.1.1–7.1.3, p. 21–25: tecnologies — https://www.insst.es/documents/94886/789635/Iluminacion+en+el+puesto+de+trabajo.pdf/9f9299b8-ec3c-449e-81af-2f178848fd0a?t=1605802874413#page=21",
+      "normativeReference": null,
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t16-l02-fonts-color-q02",
+      "topic": 16,
+      "conceptId": "t16-l02-fonts-color",
+      "lessonId": "t16-l02-fonts-color",
+      "lessonRef": "content/especific/tema-16/llicons/02-fonts-color.md",
+      "difficulty": "basic",
+      "questionType": "conceptual",
+      "prompt": "Quin element del conjunt té la funció específica de repartir i suavitzar la llum transmesa?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Equip d’alimentació"
+        },
+        {
+          "key": "B",
+          "text": "Filament"
+        },
+        {
+          "key": "C",
+          "text": "Suport mecànic"
+        },
+        {
+          "key": "D",
+          "text": "Difusor"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Redistribueix la llum i pot suavitzar punts brillants.",
+      "explanationsIncorrect": {
+        "A": "Adapta l’alimentació, no és l’element òptic esmentat.",
+        "B": "És una font emissora, no el difusor.",
+        "C": "Sosté el conjunt; no defineix la difusió."
+      },
+      "source": "INSHT (INSST), Iluminación en el puesto de trabajo (2015), § 7, p. 25–29: lluminàries i distribució — https://www.insst.es/documents/94886/789635/Iluminacion+en+el+puesto+de+trabajo.pdf/9f9299b8-ec3c-449e-81af-2f178848fd0a?t=1605802874413#page=25",
+      "normativeReference": null,
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t16-l02-fonts-color-q03",
+      "topic": 16,
+      "conceptId": "t16-l02-fonts-color",
+      "lessonId": "t16-l02-fonts-color",
+      "lessonRef": "content/especific/tema-16/llicons/02-fonts-color.md",
+      "difficulty": "basic",
+      "questionType": "conceptual",
+      "prompt": "Una etiqueta indica 2.700 K. Quina informació aporta?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Fidelitat cromàtica alta"
+        },
+        {
+          "key": "B",
+          "text": "Flux de 2.700 lm"
+        },
+        {
+          "key": "C",
+          "text": "Temperatura de treball de la carcassa"
+        },
+        {
+          "key": "D",
+          "text": "Aparença de blanc càlid"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "És una temperatura de color baixa segons la classificació orientativa.",
+      "explanationsIncorrect": {
+        "A": "La fidelitat es valora amb Ra i altres dades.",
+        "B": "Els kelvins no són lúmens.",
+        "C": "La temperatura de color no és la de contacte."
+      },
+      "source": "INSHT (INSST), Iluminación en el puesto de trabajo (2015), § 7.1, p. 19–20: color aparent i Ra — https://www.insst.es/documents/94886/789635/Iluminacion+en+el+puesto+de+trabajo.pdf/9f9299b8-ec3c-449e-81af-2f178848fd0a?t=1605802874413#page=19",
+      "normativeReference": null,
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t16-l02-fonts-color-q04",
+      "topic": 16,
+      "conceptId": "t16-l02-fonts-color",
+      "lessonId": "t16-l02-fonts-color",
+      "lessonRef": "content/especific/tema-16/llicons/02-fonts-color.md",
+      "difficulty": "intermediate",
+      "questionType": "conceptual",
+      "prompt": "En el tub fluorescent convencional, què transforma radiació ultraviolada en visible?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "El recobriment fluorescent"
+        },
+        {
+          "key": "B",
+          "text": "Un reflector exterior"
+        },
+        {
+          "key": "C",
+          "text": "El difusor del recinte"
+        },
+        {
+          "key": "D",
+          "text": "La geometria del portalàmpades"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "La radiació excita el recobriment interior.",
+      "explanationsIncorrect": {
+        "B": "Redistribueix llum ja emesa.",
+        "C": "Dispersa la llum però no explica la fluorescència del tub.",
+        "D": "La subjecció no genera aquesta conversió."
+      },
+      "source": "INSHT (INSST), Iluminación en el puesto de trabajo (2015), §§ 7.1.1–7.1.3, p. 21–25: tecnologies — https://www.insst.es/documents/94886/789635/Iluminacion+en+el+puesto+de+trabajo.pdf/9f9299b8-ec3c-449e-81af-2f178848fd0a?t=1605802874413#page=21",
+      "normativeReference": null,
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t16-l02-fonts-color-q05",
+      "topic": 16,
+      "conceptId": "t16-l02-fonts-color",
+      "lessonId": "t16-l02-fonts-color",
+      "lessonRef": "content/especific/tema-16/llicons/02-fonts-color.md",
+      "difficulty": "intermediate",
+      "questionType": "metrics",
+      "prompt": "Una lluminària emet 2.700 lm i absorbeix 18 W. Quina eficàcia declara el conjunt?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "0,0067 lm/W"
+        },
+        {
+          "key": "B",
+          "text": "48.600 lm/W"
+        },
+        {
+          "key": "C",
+          "text": "150 lm/W"
+        },
+        {
+          "key": "D",
+          "text": "15 lm/W"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "2.700 dividit per 18 és 150.",
+      "explanationsIncorrect": {
+        "A": "S’ha invertit el quocient: serien W/lm.",
+        "B": "És el producte, no el flux per watt.",
+        "D": "L’error és d’un ordre de magnitud."
+      },
+      "source": "RD 1890/2008, Reglament, art. 3.2, 3.3 i 3.21–22: eficàcia, flux i uniformitats — https://www.boe.es/buscar/act.php?id=BOE-A-2008-18634#a3",
+      "normativeReference": "RD 1890/2008, Reglament, art. 3.2, 3.3 i 3.21–22: eficàcia, flux i uniformitats",
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t16-l02-fonts-color-q06",
+      "topic": 16,
+      "conceptId": "t16-l02-fonts-color",
+      "lessonId": "t16-l02-fonts-color",
+      "lessonRef": "content/especific/tema-16/llicons/02-fonts-color.md",
+      "difficulty": "intermediate",
+      "questionType": "case-study",
+      "prompt": "Dues alternatives donen Ra 85 però indiquen 3.000 i 6.000 K. Quina lectura és coherent?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "La segona té el doble de fidelitat"
+        },
+        {
+          "key": "B",
+          "text": "La segona té aparença més freda i el mateix índex mitjà"
+        },
+        {
+          "key": "C",
+          "text": "La primera sempre il·lumina menys"
+        },
+        {
+          "key": "D",
+          "text": "Les dues presenten el mateix blanc perquè coincideix Ra"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "La temperatura i la fidelitat són eixos diferents.",
+      "explanationsIncorrect": {
+        "A": "Doblar kelvins no dobla Ra.",
+        "C": "No es coneixen flux ni geometria.",
+        "D": "La coincidència d’índex no iguala temperatures de color."
+      },
+      "source": "INSHT (INSST), Iluminación en el puesto de trabajo (2015), § 7.1, p. 19–20: color aparent i Ra — https://www.insst.es/documents/94886/789635/Iluminacion+en+el+puesto+de+trabajo.pdf/9f9299b8-ec3c-449e-81af-2f178848fd0a?t=1605802874413#page=19",
+      "normativeReference": null,
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t16-l02-fonts-color-q07",
+      "topic": 16,
+      "conceptId": "t16-l02-fonts-color",
+      "lessonId": "t16-l02-fonts-color",
+      "lessonRef": "content/especific/tema-16/llicons/02-fonts-color.md",
+      "difficulty": "intermediate",
+      "questionType": "case-study",
+      "prompt": "Ampliació. Després d’un canvi a LED amb flux total similar apareixen ombres entre prestatges. Quina dada prioritzaries?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Només temperatura de color"
+        },
+        {
+          "key": "B",
+          "text": "Distribució angular de la lluminària"
+        },
+        {
+          "key": "C",
+          "text": "Només potència absorbida"
+        },
+        {
+          "key": "D",
+          "text": "Només Ra"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "Un repartiment direccional pot desplaçar la llum fora dels buits.",
+      "explanationsIncorrect": {
+        "A": "No especifica cap on va la llum.",
+        "C": "No determina la cobertura espacial.",
+        "D": "La fidelitat no descriu les ombres geomètriques."
+      },
+      "source": "INSHT (INSST), Iluminación en el puesto de trabajo (2015), §§ 7.1.1–7.1.3, p. 21–25: tecnologies — https://www.insst.es/documents/94886/789635/Iluminacion+en+el+puesto+de+trabajo.pdf/9f9299b8-ec3c-449e-81af-2f178848fd0a?t=1605802874413#page=21 · INSHT (INSST), Iluminación en el puesto de trabajo (2015), § 7, p. 25–29: lluminàries i distribució — https://www.insst.es/documents/94886/789635/Iluminacion+en+el+puesto+de+trabajo.pdf/9f9299b8-ec3c-449e-81af-2f178848fd0a?t=1605802874413#page=25",
+      "normativeReference": null,
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t16-l02-fonts-color-q08",
+      "topic": 16,
+      "conceptId": "t16-l02-fonts-color",
+      "lessonId": "t16-l02-fonts-color",
+      "lessonRef": "content/especific/tema-16/llicons/02-fonts-color.md",
+      "difficulty": "advanced",
+      "questionType": "metrics",
+      "prompt": "Ampliació. Un mòdul produeix 4.800 lm. Després de l’òptica en surten 3.840. L’equip complet absorbeix 32 W, dels quals 2 són auxiliars. Quina eficàcia de sortida té?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "120 lm/W"
+        },
+        {
+          "key": "B",
+          "text": "150 lm/W"
+        },
+        {
+          "key": "C",
+          "text": "128 lm/W"
+        },
+        {
+          "key": "D",
+          "text": "160 lm/W"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "S’usen 3.840 lm de sortida i els 32 W totals.",
+      "explanationsIncorrect": {
+        "B": "Compta els lúmens abans de l’òptica.",
+        "C": "Treu indegudament els 2 W auxiliars.",
+        "D": "Combina el flux i la potència del mòdul, no del conjunt."
+      },
+      "source": "RD 1890/2008, Reglament, art. 3.2, 3.3 i 3.21–22: eficàcia, flux i uniformitats — https://www.boe.es/buscar/act.php?id=BOE-A-2008-18634#a3 · RD 1890/2008, ITC-EA-01, § 1: potència i factors d’utilització i manteniment (exterior) — https://www.boe.es/buscar/act.php?id=BOE-A-2008-18634#it",
+      "normativeReference": "RD 1890/2008, Reglament, art. 3.2, 3.3 i 3.21–22: eficàcia, flux i uniformitats; RD 1890/2008, ITC-EA-01, § 1: potència i factors d’utilització i manteniment (exterior)",
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t16-l02-fonts-color-q09",
+      "topic": 16,
+      "conceptId": "t16-l02-fonts-color",
+      "lessonId": "t16-l02-fonts-color",
+      "lessonRef": "content/especific/tema-16/llicons/02-fonts-color.md",
+      "difficulty": "advanced",
+      "questionType": "case-study",
+      "prompt": "Una sala exigeix, com a hipòtesi, blanc intermedi segons l’INSST i Ra mínim 88. Quina fitxa satisfà els dos filtres?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "3.000 K i Ra 95"
+        },
+        {
+          "key": "B",
+          "text": "5.500 K i Ra 90"
+        },
+        {
+          "key": "C",
+          "text": "4.500 K i Ra 85"
+        },
+        {
+          "key": "D",
+          "text": "4.000 K i Ra 90"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "El blanc és intermedi i el Ra supera 88.",
+      "explanationsIncorrect": {
+        "A": "La fidelitat basta però el blanc és càlid.",
+        "B": "El blanc ja és fred segons aquesta classificació.",
+        "C": "El blanc és intermedi però no arriba al Ra demanat."
+      },
+      "source": "INSHT (INSST), Iluminación en el puesto de trabajo (2015), § 7.1, p. 19–20: color aparent i Ra — https://www.insst.es/documents/94886/789635/Iluminacion+en+el+puesto+de+trabajo.pdf/9f9299b8-ec3c-449e-81af-2f178848fd0a?t=1605802874413#page=19 · INSHT (INSST), Iluminación en el puesto de trabajo (2015), § 7, p. 25–29: lluminàries i distribució — https://www.insst.es/documents/94886/789635/Iluminacion+en+el+puesto+de+trabajo.pdf/9f9299b8-ec3c-449e-81af-2f178848fd0a?t=1605802874413#page=25",
+      "normativeReference": null,
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t16-l02-fonts-color-q10",
+      "topic": 16,
+      "conceptId": "t16-l02-fonts-color",
+      "lessonId": "t16-l02-fonts-color",
+      "lessonRef": "content/especific/tema-16/llicons/02-fonts-color.md",
+      "difficulty": "advanced",
+      "questionType": "case-study",
+      "prompt": "Per comparar dues tintes molt semblants, què falta si dos proveïdors només acrediten igual TCC i Ra?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Confirmar que l’índex Ra està en kelvins"
+        },
+        {
+          "key": "B",
+          "text": "Escollir el conjunt de més watts sense més dades"
+        },
+        {
+          "key": "C",
+          "text": "Evidència sobre la reproducció d’aquelles mostres"
+        },
+        {
+          "key": "D",
+          "text": "Comprovar que els lúmens coincideixen amb els kelvins"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Dos indicadors resumits no fixen la resposta de tots els pigments.",
+      "explanationsIncorrect": {
+        "A": "Ra no té unitat.",
+        "B": "La potència no especifica l’espectre.",
+        "D": "La igualtat numèrica de magnituds diferents no té valor cromàtic."
+      },
+      "source": "INSHT (INSST), Iluminación en el puesto de trabajo (2015), § 7.1, p. 19–20: color aparent i Ra — https://www.insst.es/documents/94886/789635/Iluminacion+en+el+puesto+de+trabajo.pdf/9f9299b8-ec3c-449e-81af-2f178848fd0a?t=1605802874413#page=19",
+      "normativeReference": null,
+      "verificationStatus": "verificada"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "conceptId": "t05-l04-fitxa-repas",
+  "topic": 5,
+  "cards": [
+    {"id": "t05-l04-fc01", "topic": 5, "lessonId": "t05-l04-fitxa-repas", "front": "Article 288", "back": "El reglament és general, obligatori sencer i directament aplicable. La directiva obliga quant al resultat. La recomanació no vincula.", "tags": ["repàs"]},
+    {"id": "t05-l04-fc02", "topic": 5, "lessonId": "t05-l04-fitxa-repas", "front": "Majoria qualificada", "back": "Regla general: 55 % dels membres, almenys quinze, i 65 % de la població. Excepció de l'article 238.2: 72 % i 65 % de la població.", "tags": ["xifres"]},
+    {"id": "t05-l04-fc03", "topic": 5, "lessonId": "t05-l04-fitxa-repas", "front": "Tres consells", "back": "El Consell legisla. El Consell Europeu no legisla. El Consell d'Europa no és una institució de l'article 13.", "tags": ["repàs"]},
+    {"id": "t05-l04-fc04", "topic": 5, "lessonId": "t05-l04-fitxa-repas", "front": "Xifres que no es responen", "back": "No es responen 27 comissaris, 720 escons ni 61 eurodiputats. La Comissió és de dos terços llevat de decisió no llegida. Els advocats generals de l'article són vuit.", "tags": ["límit"]},
+    {"id": "t05-l04-fc05", "topic": 5, "lessonId": "t05-l04-fitxa-repas", "front": "Tribunals", "back": "El nom vigent és Tribunal General, no Tribunal de Primera Instància. El Tribunal de Comptes de la Unió no és el Tribunal de Comptes espanyol.", "tags": ["repàs"]}
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "conceptId": "t02-l03-principis-rectors",
+  "topic": 2,
+  "cards": [
+    {
+      "id": "t02-l03-fc01",
+      "topic": 2,
+      "lessonId": "t02-l03-principis-rectors",
+      "front": "On són els principis rectors",
+      "back": "Capítol tercer del títol I, articles 39 a 52. No són la secció primera. Davant el jutge ordinari només s'al·leguen segons la llei que els desenvolupi, article 53.3.",
+      "tags": ["article 53"]
+    },
+    {
+      "id": "t02-l03-fc02",
+      "topic": 2,
+      "lessonId": "t02-l03-principis-rectors",
+      "front": "Article 39",
+      "back": "Protecció de la família. Fills iguals amb independència de la filiació. Assistència dels pares dins o fora del matrimoni. La llei possibilitarà la investigació de la paternitat.",
+      "tags": ["article 39"]
+    },
+    {
+      "id": "t02-l03-fc03",
+      "topic": 2,
+      "lessonId": "t02-l03-principis-rectors",
+      "front": "Article 40.2",
+      "back": "Mandat de seguretat i higiene, formació, descans, limitació de la jornada i vacances retribuïdes. No és la llei de prevenció ni fixa hores.",
+      "tags": ["article 40"]
+    },
+    {
+      "id": "t02-l03-fc04",
+      "topic": 2,
+      "lessonId": "t02-l03-principis-rectors",
+      "front": "Article 45",
+      "back": "Dret a un medi ambient adequat i deure de conservar-lo. Sanció penal o administrativa i reparació del dany, en els termes de la llei.",
+      "tags": ["article 45"]
+    },
+    {
+      "id": "t02-l03-fc05",
+      "topic": 2,
+      "lessonId": "t02-l03-principis-rectors",
+      "front": "Article 47",
+      "back": "Tots els espanyols tenen dret a un habitatge digne i adequat. La comunitat participa en les plusvàlues de l'acció urbanística dels ens públics. No fixa metres ni preus.",
+      "tags": ["article 47"]
+    },
+    {
+      "id": "t02-l03-fc06",
+      "topic": 2,
+      "lessonId": "t02-l03-principis-rectors",
+      "front": "Article 49 vigent",
+      "back": "Reforma de 15 de febrer de 2024, en vigor el 17 de febrer. Persones amb discapacitat, igualtat real i efectiva, accessibilitat universal, atenció particular a dones i menors.",
+      "tags": ["article 49"]
+    },
+    {
+      "id": "t02-l03-fc07",
+      "topic": 2,
+      "lessonId": "t02-l03-principis-rectors",
+      "front": "Articles 51 i 52",
+      "back": "Consumidors: seguretat, salut i interessos econòmics legítims. Article 52: organitzacions professionals d'interessos econòmics, amb funcionament democràtic. No són els col·legis de l'article 36.",
+      "tags": ["article 51", "article 52"]
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "conceptId": "t11-l01-concepte-finalitats",
+  "topic": 11,
+  "cards": [
+    {
+      "id": "t11-l01-fc01",
+      "topic": 11,
+      "lessonId": "t11-l01",
+      "front": "Article 162",
+      "back": "Obligacions màximes i drets previstos. Cap euro de Mataró.",
+      "tags": [
+        "tema-11"
+      ]
+    },
+    {
+      "id": "t11-l01-fc02",
+      "topic": 11,
+      "lessonId": "t11-l01",
+      "front": "Article 164",
+      "back": "Entitat, organismes autònoms i societats de capital íntegre.",
+      "tags": [
+        "tema-11"
+      ]
+    },
+    {
+      "id": "t11-l01-fc03",
+      "topic": 11,
+      "lessonId": "t11-l01",
+      "front": "Any",
+      "back": "Article 163. Pla a quatre anys: article 166, sense substituir l'any.",
+      "tags": [
+        "tema-11"
+      ]
+    },
+    {
+      "id": "t11-l01-fc04",
+      "topic": 11,
+      "lessonId": "t11-l01",
+      "front": "Pròrroga",
+      "back": "Article 169.6: crèdits inicials. Fora: programes que acaben i crèdits afectats.",
+      "tags": [
+        "tema-11"
+      ]
+    },
+    {
+      "id": "t11-l01-fc05",
+      "topic": 11,
+      "lessonId": "t11-l01",
+      "front": "Actualització 07/10/2026",
+      "back": "És de l'IBI, no de la definició de pressupost.",
+      "tags": [
+        "tema-11"
+      ]
+    }
+  ]
+}

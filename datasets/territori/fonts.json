@@ -1,0 +1,453 @@
+[
+  {
+    "id": "MUN",
+    "organisme": "Ajuntament de Mataró",
+    "recurs": "Una pinzellada sobre Mataró",
+    "url": "https://www.mataro.cat/ca/la-ciutat/sobre-mataro",
+    "consulta": "2026-12-16",
+    "actualitzacio": null,
+    "format": "HTML",
+    "llicencia": null,
+    "cobertura": "Mataró",
+    "camps": [
+      "capitalitat",
+      "comarca",
+      "relleu"
+    ],
+    "estat": "consultada",
+    "limitacions": "Descripció institucional, no sèrie estadística."
+  },
+  {
+    "id": "PMU",
+    "organisme": "Ajuntament de Mataró",
+    "recurs": "Pla de mobilitat urbana sostenible. Estudi ambiental estratègic",
+    "url": "https://www.mataro.cat/ca/temes/urbanisme/imatges-i-documents/20191010_eae_mataro.pdf",
+    "consulta": "2026-12-16",
+    "actualitzacio": "2019-03",
+    "format": "PDF",
+    "llicencia": null,
+    "cobertura": "Mataró",
+    "camps": [
+      "àmbit territorial",
+      "estructura urbana",
+      "eixos",
+      "espais verds"
+    ],
+    "estat": "consultada",
+    "limitacions": "Lectura dirigida, apartat 2.2 i entorn de les figures 4-12 a 4-20. No certifica itineraris actuals."
+  },
+  {
+    "id": "RIU",
+    "organisme": "Ajuntament de Mataró",
+    "recurs": "La riera de Sant Simó",
+    "url": "https://www.mataro.cat/sites/re-natura/la-riera-de-sant-simo",
+    "consulta": "2026-12-16",
+    "actualitzacio": null,
+    "format": "HTML",
+    "llicencia": null,
+    "cobertura": "Mataró",
+    "camps": [
+      "corredors ecològics",
+      "tram del projecte"
+    ],
+    "estat": "consultada",
+    "limitacions": "Àmbit de renaturalització, no límit cadastral."
+  },
+  {
+    "id": "ID",
+    "organisme": "Idescat",
+    "recurs": "El municipi en xifres, 081213",
+    "url": "https://api.idescat.cat/emex/v1/dades.json?id=081213",
+    "consulta": "2026-12-16",
+    "actualitzacio": "2026-11-24",
+    "format": "API JSON",
+    "llicencia": null,
+    "cobertura": "Mataró, Maresme i Catalunya",
+    "camps": [
+      "cols",
+      "g",
+      "t",
+      "f",
+      "c",
+      "r",
+      "u",
+      "v",
+      "updated"
+    ],
+    "estat": "instantània",
+    "limitacions": "f271: 04/05/2026, superfície provisional. t195/f321: cens anual, no padró. Primera columna municipal."
+  },
+  {
+    "id": "INE",
+    "organisme": "INE",
+    "recurs": "Barcelona: población por municipios y sexo (2861)",
+    "url": "https://www.ine.es/jaxiT3/Tabla.htm?t=2861",
+    "consulta": "2026-12-16",
+    "actualitzacio": null,
+    "format": "HTML",
+    "llicencia": null,
+    "cobertura": "Província de Barcelona",
+    "camps": [
+      "municipio",
+      "sexo"
+    ],
+    "estat": "consultada",
+    "limitacions": "Pàgina identificada; no s’han extret valors del padró per al tema 13."
+  },
+  {
+    "id": "GEO",
+    "organisme": "Ajuntament de Mataró",
+    "recurs": "Geoportal",
+    "url": "https://mapes.mataro.cat/",
+    "consulta": "2026-12-16",
+    "actualitzacio": null,
+    "format": "HTML",
+    "llicencia": null,
+    "cobertura": "Mataró",
+    "camps": [
+      "guia",
+      "plànols",
+      "descàrregues SHP, PDF i DWG"
+    ],
+    "estat": "consultada",
+    "limitacions": "Catàleg; no s’ha utilitzat com a servidor de tessel·les."
+  },
+  {
+    "id": "NOM",
+    "organisme": "Ajuntament de Mataró",
+    "recurs": "Catàleg de Nomenclàtor Oficial",
+    "url": "https://serveisweb.mataro.cat/GeoMat/Nomenclator/",
+    "consulta": "2026-12-16",
+    "actualitzacio": null,
+    "format": "HTML",
+    "llicencia": null,
+    "cobertura": "Mataró",
+    "camps": [
+      "consulta de vials"
+    ],
+    "estat": "consultada",
+    "limitacions": "Interfície consultada, no s’han verificat totes les fitxes històriques."
+  },
+  {
+    "id": "MDB",
+    "organisme": "Ajuntament de Mataró",
+    "recurs": "Llistat oficial dels vials",
+    "url": "https://serveisweb.mataro.cat/visorSIG/images/RecursosVisor/SSIT/minisite/descarrega_productes/nomenclator.zip",
+    "consulta": "2026-12-16",
+    "actualitzacio": null,
+    "format": "ZIP/MDB",
+    "llicencia": null,
+    "cobertura": "Mataró",
+    "camps": [
+      "nomenclator.mdb"
+    ],
+    "estat": "parcial",
+    "limitacions": "Contenidor inspeccionat; taules no llegides. Last-Modified: 30/05/2019. Es prioritza DS_CARRER01."
+  },
+  {
+    "id": "EIX",
+    "organisme": "Ajuntament de Mataró",
+    "recurs": "Eixos de vial",
+    "url": "https://serveisweb.mataro.cat/visorSIG/images/RecursosVisor/SSIT/minisite/descarrega_productes/t_c_eixvial.zip",
+    "consulta": "2026-12-16",
+    "actualitzacio": null,
+    "format": "ZIP/SHP",
+    "llicencia": null,
+    "cobertura": "Mataró",
+    "camps": [
+      "CODI",
+      "NOM_OFICIA",
+      "T_C_NOMENC",
+      "geometria"
+    ],
+    "estat": "mostra",
+    "limitacions": "Mostra i CRS comprovats. Last-Modified: 04/05/2023. Substituït per CSV amb WKT."
+  },
+  {
+    "id": "TOP",
+    "organisme": "Ajuntament de Mataró",
+    "recurs": "Topònims",
+    "url": "https://serveisweb.mataro.cat/visorSIG/images/RecursosVisor/SSIT/minisite/descarrega_productes/t_c_toponims_point.zip",
+    "consulta": "2026-12-16",
+    "actualitzacio": null,
+    "format": "ZIP/SHP",
+    "llicencia": null,
+    "cobertura": "Mataró",
+    "camps": [
+      "TEXTSTRING",
+      "TIPUS",
+      "HISTORIC",
+      "geometria"
+    ],
+    "estat": "mostra",
+    "limitacions": "Mostra inspeccionada, no importada."
+  },
+  {
+    "id": "BAR",
+    "organisme": "Ajuntament de Mataró. Servei en Sistemes d’Informació i Telecomunicacions",
+    "recurs": "Límit dels barris de Mataró",
+    "url": "https://serveisweb.mataro.cat/visorSIG/images/RecursosVisor/SSIT/minisite/descarrega_productes/t_c_limit_barris.zip",
+    "consulta": "2026-12-16",
+    "actualitzacio": null,
+    "format": "ZIP/SHP ETRS89 UTM 31N",
+    "llicencia": "Llicència oberta d’ús d’informació – Catalunya (general, vegeu LIC; cap fitxer de llicència al ZIP)",
+    "cobertura": "Mataró",
+    "camps": [
+      "NOM_BARRIS",
+      "polígon"
+    ],
+    "estat": "instantània",
+    "limitacions": "Last-Modified HTTP 04/05/2023, no data efectiva. Reprojecció EPSG:4326. Interseccions derivades, no adscripcions oficials."
+  },
+  {
+    "id": "LIC",
+    "organisme": "Ajuntament de Mataró",
+    "recurs": "Llicència de reutilització de la informació pública",
+    "url": "https://www.mataro.cat/transparencia/llicencia-de-reutilitzacio-de-la-informacio-publica",
+    "consulta": "2026-12-16",
+    "actualitzacio": null,
+    "format": "HTML",
+    "llicencia": null,
+    "cobertura": "Mataró",
+    "camps": [
+      "condicions",
+      "atribució",
+      "prevalença"
+    ],
+    "estat": "consultada",
+    "limitacions": "Prevalen les condicions específiques."
+  },
+  {
+    "id": "LEG",
+    "organisme": "Ajuntament de Mataró",
+    "recurs": "Avís legal",
+    "url": "https://www.mataro.cat/ca/legal",
+    "consulta": "2026-12-16",
+    "actualitzacio": null,
+    "format": "HTML",
+    "llicencia": null,
+    "cobertura": "Mataró",
+    "camps": [
+      "propietat intel·lectual"
+    ],
+    "estat": "consultada",
+    "limitacions": "No es reprodueixen textos ni imatges del portal."
+  },
+  {
+    "id": "OD",
+    "organisme": "Ajuntament de Mataró",
+    "recurs": "Dades obertes",
+    "url": "https://apex.mataro.org/dadesobertes",
+    "consulta": "2026-12-16",
+    "actualitzacio": null,
+    "format": "HTML",
+    "llicencia": null,
+    "cobertura": "Mataró",
+    "camps": [
+      "catàleg",
+      "CSV",
+      "WS"
+    ],
+    "estat": "consultada",
+    "limitacions": "dadesobertes.mataro.cat redirigeix a APEX. No s’han trobat GeoJSON ni XML dels dos conjunts a les fitxes."
+  },
+  {
+    "id": "VIA",
+    "organisme": "Ajuntament de Mataró",
+    "recurs": "Carrers · DS_CARRER01",
+    "url": "https://dadesobertes.mataro.cat/carrer.csv",
+    "consulta": "2026-12-16",
+    "actualitzacio": "2026-12-16",
+    "format": "CSV Windows-1252 + WKT",
+    "llicencia": "CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "cobertura": "Mataró",
+    "camps": [
+      "CODI_INTERN",
+      "CODI",
+      "MUNICIPI_CODI",
+      "TIPUSVIA_CURT",
+      "TIPUSVIA_LLARG",
+      "NOM_CURT",
+      "NOM_LLARG",
+      "NOM_PART",
+      "WKT"
+    ],
+    "estat": "instantània",
+    "limitacions": "Sense portals. Es descarta el codi 95969 sense nom llarg. WKT nul o invàlid: només directori."
+  },
+  {
+    "id": "VIA-FITXA",
+    "organisme": "Ajuntament de Mataró",
+    "recurs": "Carrers · DS_CARRER01",
+    "url": "https://apex.mataro.org/ords/f?p=145:3:0::NO::P3_CODIDATASET,P3_PAGINAORIGEN:DS_CARRER01,1",
+    "consulta": "2026-12-16",
+    "actualitzacio": "2026-12-16",
+    "format": "HTML",
+    "llicencia": "CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "cobertura": "Mataró",
+    "camps": [
+      "actualització",
+      "formats",
+      "drets"
+    ],
+    "estat": "consultada",
+    "limitacions": "Sense portals. Es descarta el codi 95969 sense nom llarg. WKT nul o invàlid: només directori."
+  },
+  {
+    "id": "VIA-API",
+    "organisme": "Ajuntament de Mataró",
+    "recurs": "Carrers · DS_CARRER01",
+    "url": "https://apex.mataro.org/ords/rest/dobertes/elements?dataset=DS_CARRER01",
+    "consulta": "2026-12-16",
+    "actualitzacio": "2026-12-16",
+    "format": "REST JSON",
+    "llicencia": "CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "cobertura": "Mataró",
+    "camps": [
+      "resposta JSON"
+    ],
+    "estat": "mostra",
+    "limitacions": "Sense portals. Es descarta el codi 95969 sense nom llarg. WKT nul o invàlid: només directori."
+  },
+  {
+    "id": "EQU",
+    "organisme": "Ajuntament de Mataró",
+    "recurs": "Equipaments · DS_EQUIP01",
+    "url": "https://dadesobertes.mataro.cat/equipaments_tots.csv",
+    "consulta": "2026-12-16",
+    "actualitzacio": "2026-12-16",
+    "format": "CSV Windows-1252 + WKT",
+    "llicencia": "CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "cobertura": "Mataró",
+    "camps": [
+      "NOM",
+      "ADRECA",
+      "CATEGORIA",
+      "TIPUS",
+      "DESCRIPCIO",
+      "WKT",
+      "LAT",
+      "LNG"
+    ],
+    "estat": "instantània",
+    "limitacions": "Selecció de set categories. No prova titularitat, mantenidor, vigència operativa ni accés. Sense descripcions a l’atles."
+  },
+  {
+    "id": "EQU-FITXA",
+    "organisme": "Ajuntament de Mataró",
+    "recurs": "Equipaments · DS_EQUIP01",
+    "url": "https://apex.mataro.org/ords/f?p=145:3:0::NO::P3_CODIDATASET,P3_PAGINAORIGEN:DS_EQUIP01,1",
+    "consulta": "2026-12-16",
+    "actualitzacio": "2026-12-16",
+    "format": "HTML",
+    "llicencia": "CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "cobertura": "Mataró",
+    "camps": [
+      "actualització",
+      "formats",
+      "drets"
+    ],
+    "estat": "consultada",
+    "limitacions": "Selecció de set categories. No prova titularitat, mantenidor, vigència operativa ni accés. Sense descripcions a l’atles."
+  },
+  {
+    "id": "EQU-API",
+    "organisme": "Ajuntament de Mataró",
+    "recurs": "Equipaments · DS_EQUIP01",
+    "url": "https://apex.mataro.org/ords/rest/dobertes/elements?dataset=DS_EQUIP01",
+    "consulta": "2026-12-16",
+    "actualitzacio": "2026-12-16",
+    "format": "REST JSON",
+    "llicencia": "CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    "cobertura": "Mataró",
+    "camps": [
+      "resposta JSON"
+    ],
+    "estat": "mostra",
+    "limitacions": "Selecció de set categories. No prova titularitat, mantenidor, vigència operativa ni accés. Sense descripcions a l’atles."
+  },
+  {
+    "id": "RTL",
+    "organisme": "Ajuntament de Mataró",
+    "recurs": "Referencial topogràfic local",
+    "url": "https://mapes.mataro.cat/Nova_Cartografia_Topografica/",
+    "consulta": "2026-12-16",
+    "actualitzacio": null,
+    "format": "HTML",
+    "llicencia": null,
+    "cobertura": "Mataró",
+    "camps": [
+      "GPKG 2D i 3D",
+      "SHP",
+      "DWG",
+      "WMS"
+    ],
+    "estat": "consultada",
+    "limitacions": "Enllaços de descàrrega identificats, no importats. Lliurament 21/09/2026, vol octubre 2022."
+  },
+  {
+    "id": "WMS",
+    "organisme": "ICGC",
+    "recurs": "Mapa base",
+    "url": "https://geoserveis.icgc.cat/servei/catalunya/mapa-base/wms?service=WMS&request=GetCapabilities",
+    "consulta": "2026-12-16",
+    "actualitzacio": null,
+    "format": "WMS XML 1.1.1",
+    "llicencia": null,
+    "cobertura": "Catalunya",
+    "camps": [
+      "topografic",
+      "topografic-gris",
+      "administratiu"
+    ],
+    "estat": "consultada",
+    "limitacions": "Capacitats consultades. No se serveix cartografia externa."
+  },
+  {
+    "id": "WFS",
+    "organisme": "ICGC",
+    "recurs": "Consulta de capacitats administratives",
+    "url": "https://geoserveis.icgc.cat/servei/catalunya/administratiu/wfs?service=WFS&request=GetCapabilities",
+    "consulta": "2026-12-16",
+    "actualitzacio": null,
+    "format": "WFS",
+    "llicencia": null,
+    "cobertura": "Catalunya",
+    "camps": [],
+    "estat": "no verificat",
+    "limitacions": "Ruta provada: HTTP 404; no demostra inexistència. Alternativa BAR i VIA."
+  },
+  {
+    "id": "CAT",
+    "organisme": "Generalitat de Catalunya",
+    "recurs": "Cerca al catàleg",
+    "url": "https://analisi.transparenciacatalunya.cat/api/catalog/v1?q=matar%C3%B3",
+    "consulta": "2026-12-16",
+    "actualitzacio": null,
+    "format": "JSON",
+    "llicencia": null,
+    "cobertura": "Catalunya",
+    "camps": [
+      "results",
+      "resultSetSize"
+    ],
+    "estat": "consultada",
+    "limitacions": "0 resultats en aquesta consulta; alternativa OD."
+  },
+  {
+    "id": "SOC",
+    "organisme": "Socrata",
+    "recurs": "Catàleg federat",
+    "url": "https://api.us.socrata.com/api/catalog/v1?domains=analisi.transparenciacatalunya.cat&q=mataro",
+    "consulta": "2026-12-16",
+    "actualitzacio": null,
+    "format": "JSON",
+    "llicencia": null,
+    "cobertura": "Catalunya",
+    "camps": [
+      "error"
+    ],
+    "estat": "no verificat",
+    "limitacions": "HTTP 404 Domain not found. Consulta directa CAT."
+  }
+]

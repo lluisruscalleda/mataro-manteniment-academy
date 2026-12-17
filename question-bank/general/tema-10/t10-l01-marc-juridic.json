@@ -1,0 +1,356 @@
+{
+  "conceptId": "t10-l01-marc-juridic",
+  "topic": 10,
+  "questions": [
+    {
+      "id": "t10-l01-marc-juridic-q01",
+      "topic": 10,
+      "conceptId": "t10-l01-marc-juridic",
+      "lessonRef": "content/general/tema-10/llicons/01-marc-juridic.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Tema 10, lliçó 1. L'article 1.1 de l'Estatut té per objecte:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Només el sou del subgrup C1."
+        },
+        {
+          "key": "B",
+          "text": "El pressupost municipal."
+        },
+        {
+          "key": "C",
+          "text": "Les bases del règim estatutari dels funcionaris inclosos."
+        },
+        {
+          "key": "D",
+          "text": "El conveni de manteniment."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "L'apartat 2 determina, a més, les normes aplicables al personal laboral.",
+      "explanationsIncorrect": {
+        "A": "El sou no és l'objecte.",
+        "B": "El pressupost és el tema 11.",
+        "D": "El conveni no s'ha obert."
+      }
+    },
+    {
+      "id": "t10-l01-marc-juridic-q02",
+      "topic": 10,
+      "conceptId": "t10-l01-marc-juridic",
+      "lessonRef": "content/general/tema-10/llicons/01-marc-juridic.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Tema 10, lliçó 1. L'Ajuntament entra a l'Estatut per:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "L'article 2.1.c, administracions de les entitats locals."
+        },
+        {
+          "key": "B",
+          "text": "L'article 4, com a personal amb legislació pròpia exclòs."
+        },
+        {
+          "key": "C",
+          "text": "El llibre segon del Reial decret llei 6/2023."
+        },
+        {
+          "key": "D",
+          "text": "L'article 49."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "L'article 3.1 hi afegeix el règim del funcionari local.",
+      "explanationsIncorrect": {
+        "B": "L'article 4 llista altres col·lectius.",
+        "C": "El BOE limita aquell llibre a l'Administració de l'Estat.",
+        "D": "L'article 49 és de permisos."
+      }
+    },
+    {
+      "id": "t10-l01-marc-juridic-q03",
+      "topic": 10,
+      "conceptId": "t10-l01-marc-juridic",
+      "lessonRef": "content/general/tema-10/llicons/01-marc-juridic.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Tema 10, lliçó 1. L'empleat públic de l'article 8.1 és:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "La plaça vacant."
+        },
+        {
+          "key": "B",
+          "text": "El vehicle municipal."
+        },
+        {
+          "key": "C",
+          "text": "El crèdit pressupostari."
+        },
+        {
+          "key": "D",
+          "text": "Qui exerceix funcions retribuïdes al servei dels interessos generals."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "La plaça i el lloc no es defineixen en un article propi.",
+      "explanationsIncorrect": {
+        "A": "La plaça és la unitat que es cobreix.",
+        "B": "El vehicle és un bé, no la persona.",
+        "C": "El crèdit no és l'empleat."
+      }
+    },
+    {
+      "id": "t10-l01-marc-juridic-q04",
+      "topic": 10,
+      "conceptId": "t10-l01-marc-juridic",
+      "lessonRef": "content/general/tema-10/llicons/01-marc-juridic.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 10, lliçó 1. L'actualització publicada el 25 de novembre de 2026:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Canvia les quatre classes de personal."
+        },
+        {
+          "key": "B",
+          "text": "És en vigor des del 26 de novembre de 2026 i modifica l'article 49."
+        },
+        {
+          "key": "C",
+          "text": "Fixa el sou del C1."
+        },
+        {
+          "key": "D",
+          "text": "Encara no és en vigor el 16 de desembre de 2026."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "La fitxa del BOE ho diu. Les durades de permisos no es transcriuen.",
+      "explanationsIncorrect": {
+        "A": "Les classes continuen a l'article 8.",
+        "C": "No hi ha quantia.",
+        "D": "El 16 de desembre ja és posterior al 26 de novembre."
+      }
+    },
+    {
+      "id": "t10-l01-marc-juridic-q05",
+      "topic": 10,
+      "conceptId": "t10-l01-marc-juridic",
+      "lessonRef": "content/general/tema-10/llicons/01-marc-juridic.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 10, lliçó 1. El funcionari local es regeix:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Només pel conveni."
+        },
+        {
+          "key": "B",
+          "text": "Només pel ROM."
+        },
+        {
+          "key": "C",
+          "text": "Per la legislació estatal aplicable, inclòs l'Estatut, i per la legislació autonòmica."
+        },
+        {
+          "key": "D",
+          "text": "Pel llibre segon del Reial decret llei 6/2023."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Article 3.1. La llei catalana de desplegament no s'ha llegida.",
+      "explanationsIncorrect": {
+        "A": "El conveni regeix el laboral en el que l'article 7 diu.",
+        "B": "El ROM no és l'estatut del personal.",
+        "D": "Aquell llibre és de l'Administració de l'Estat."
+      }
+    },
+    {
+      "id": "t10-l01-marc-juridic-q06",
+      "topic": 10,
+      "conceptId": "t10-l01-marc-juridic",
+      "lessonRef": "content/general/tema-10/llicons/01-marc-juridic.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 10, lliçó 1. La disposició final quarta.1:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Difereix l'eficàcia de la carrera i de les retribucions, excepte l'article 25.2, fins a les lleis de desplegament."
+        },
+        {
+          "key": "B",
+          "text": "Deroga l'article 8."
+        },
+        {
+          "key": "C",
+          "text": "Fixa imports."
+        },
+        {
+          "key": "D",
+          "text": "Ja s'ha llegit la llei catalana que la fa efectiva a Mataró."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "No s'afirma ni l'eficàcia ni la suspensió municipal.",
+      "explanationsIncorrect": {
+        "B": "L'article 8 no és en aquests capítols.",
+        "C": "No hi ha imports.",
+        "D": "La llei catalana no s'ha llegida."
+      }
+    },
+    {
+      "id": "t10-l01-marc-juridic-q07",
+      "topic": 10,
+      "conceptId": "t10-l01-marc-juridic",
+      "lessonRef": "content/general/tema-10/llicons/01-marc-juridic.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 10, lliçó 1. El personal laboral, article 7:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "És sempre funcionari."
+        },
+        {
+          "key": "B",
+          "text": "No pot treballar en manteniment."
+        },
+        {
+          "key": "C",
+          "text": "Es regeix només per l'article 12."
+        },
+        {
+          "key": "D",
+          "text": "Es regeix per la legislació laboral, el conveni i els preceptes de l'Estatut que així ho disposin."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "El conveni no s'ha obert.",
+      "explanationsIncorrect": {
+        "A": "L'article 8 el separa del funcionari.",
+        "B": "La tasca no el prohibeix.",
+        "C": "L'article 12 és l'eventual."
+      }
+    },
+    {
+      "id": "t10-l01-marc-juridic-q08",
+      "topic": 10,
+      "conceptId": "t10-l01-marc-juridic",
+      "lessonRef": "content/general/tema-10/llicons/01-marc-juridic.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Tema 10, lliçó 1. Plaça i lloc de treball:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Són sinònims definits a l'article 1."
+        },
+        {
+          "key": "B",
+          "text": "La llei els fa servir, però no els defineix en un article propi."
+        },
+        {
+          "key": "C",
+          "text": "La plaça és la persona."
+        },
+        {
+          "key": "D",
+          "text": "El lloc és el sou."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "No s'inventa una definició doctrinal com si fos legal.",
+      "explanationsIncorrect": {
+        "A": "L'article 1 no els defineix.",
+        "C": "La persona és l'empleat.",
+        "D": "El sou és l'article 23."
+      }
+    },
+    {
+      "id": "t10-l01-marc-juridic-q09",
+      "topic": 10,
+      "conceptId": "t10-l01-marc-juridic",
+      "lessonRef": "content/general/tema-10/llicons/01-marc-juridic.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Tema 10, lliçó 1. Els fonaments de l'article 1.3 inclouen:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "El secret de les nòmines reals."
+        },
+        {
+          "key": "B",
+          "text": "La lliure designació de tot el personal de manteniment."
+        },
+        {
+          "key": "C",
+          "text": "Igualtat, mèrit i capacitat, i igualtat de tracte entre dones i homes."
+        },
+        {
+          "key": "D",
+          "text": "L'exclusió dels ens locals."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Són lletres de l'apartat.",
+      "explanationsIncorrect": {
+        "A": "No hi ha aquest secret.",
+        "B": "No tot el personal es designa lliurement.",
+        "D": "Els ens locals hi són inclosos."
+      }
+    },
+    {
+      "id": "t10-l01-marc-juridic-q10",
+      "topic": 10,
+      "conceptId": "t10-l01-marc-juridic",
+      "lessonRef": "content/general/tema-10/llicons/01-marc-juridic.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Tema 10, lliçó 1. El text llegit és:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "El consolidat BOE-A-2015-11719, en vigor des de l'1 de novembre de 2015, amb l'actualització identificada."
+        },
+        {
+          "key": "B",
+          "text": "Un apunte sense font."
+        },
+        {
+          "key": "C",
+          "text": "La Llei 7/1985."
+        },
+        {
+          "key": "D",
+          "text": "El pressupost de Mataró."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "L'1 de novembre de 2015 és l'entrada en vigor del text refós.",
+      "explanationsIncorrect": {
+        "B": "Els apunts no són la font.",
+        "C": "La Llei 7/1985 és de règim local.",
+        "D": "No s'ha obert el pressupost salarial."
+      }
+    }
+  ]
+}

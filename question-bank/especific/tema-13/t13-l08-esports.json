@@ -1,0 +1,445 @@
+{
+  "conceptId": "t13-l08-esports",
+  "topic": 13,
+  "questions": [
+    {
+      "id": "t13-l08-esports-q01",
+      "topic": 13,
+      "lessonId": "t13-l08-esports",
+      "conceptId": "t13-l08-esports",
+      "lessonRef": "content/especific/tema-13/llicons/08-esports.md",
+      "difficulty": "basic",
+      "questionType": "conceptual",
+      "prompt": "Quina adreça publica el directori per a «Piscina Municipal»?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Carrer de Sant Cugat, 146"
+        },
+        {
+          "key": "B",
+          "text": "Passeig de Carles Padrós, 12"
+        },
+        {
+          "key": "C",
+          "text": "Ronda de Josep Tarradellas, 103"
+        },
+        {
+          "key": "D",
+          "text": "Avinguda del Velòdrom, 25"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "La fitxa d’equipament de Piscina Municipal indica Avinguda del Velòdrom, 25.",
+      "explanationsIncorrect": {
+        "A": "La fitxa d’equipament de Poliesportiu Municipal Eusebi Millán indica Carrer de Sant Cugat, 146.",
+        "B": "La fitxa d’equipament de Palau Municipal d'Esports Josep Mora indica Passeig de Carles Padrós, 12.",
+        "C": "La fitxa d’equipament de Centre Municipal d'Esports El Sorrall indica Ronda de Josep Tarradellas, 103."
+      },
+      "source": "Equipaments · DS_EQUIP01 (EQU) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified",
+      "territoryIds": [
+        "ec8e5e78faebf",
+        "e4b936d4c0fc4",
+        "e4aca6819697e",
+        "ea77777ebdff4"
+      ],
+      "relation": "addr"
+    },
+    {
+      "id": "t13-l08-esports-q02",
+      "topic": 13,
+      "lessonId": "t13-l08-esports",
+      "conceptId": "t13-l08-esports",
+      "lessonRef": "content/especific/tema-13/llicons/08-esports.md",
+      "difficulty": "basic",
+      "questionType": "conceptual",
+      "prompt": "Quina d’aquestes fitxes correspon a Passeig de Carles Padrós, 12?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Camp Municipal de Futbol Pla d'en Boet"
+        },
+        {
+          "key": "B",
+          "text": "Camp Municipal de Futbol Can Xalant"
+        },
+        {
+          "key": "C",
+          "text": "Palau Municipal d'Esports Josep Mora"
+        },
+        {
+          "key": "D",
+          "text": "Poliesportiu Municipal Jaume Parera i León"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "La fitxa d’equipament de Palau Municipal d'Esports Josep Mora indica Passeig de Carles Padrós, 12.",
+      "explanationsIncorrect": {
+        "A": "La fitxa d’equipament de Camp Municipal de Futbol Pla d'en Boet indica Avinguda de Lluís Companys, 65.",
+        "B": "La fitxa d’equipament de Camp Municipal de Futbol Can Xalant indica Carrer de Pablo Iglesias, 64.",
+        "D": "La fitxa d’equipament de Poliesportiu Municipal Jaume Parera i León indica Avinguda del Corregiment de Mataró, 62."
+      },
+      "source": "Equipaments · DS_EQUIP01 (EQU) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified",
+      "territoryIds": [
+        "e4aca6819697e",
+        "e5dae51eb6781",
+        "e8a0abb18173d",
+        "e9169fe670a4a"
+      ],
+      "relation": "site"
+    },
+    {
+      "id": "t13-l08-esports-q03",
+      "topic": 13,
+      "lessonId": "t13-l08-esports",
+      "conceptId": "t13-l08-esports",
+      "lessonRef": "content/especific/tema-13/llicons/08-esports.md",
+      "difficulty": "basic",
+      "questionType": "conceptual",
+      "prompt": "Quina adreça publica el directori per a «Pista Municipal Remigio Herrero»?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Carrer de Sant Cugat, 146"
+        },
+        {
+          "key": "B",
+          "text": "Ronda de Josep Tarradellas, 103"
+        },
+        {
+          "key": "C",
+          "text": "Avinguda del Velòdrom, 25"
+        },
+        {
+          "key": "D",
+          "text": "Carrer de l'Estadi, 5"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "La fitxa d’equipament de Pista Municipal Remigio Herrero indica Carrer de l'Estadi, 5.",
+      "explanationsIncorrect": {
+        "A": "La fitxa d’equipament de Poliesportiu Municipal Eusebi Millán indica Carrer de Sant Cugat, 146.",
+        "B": "La fitxa d’equipament de Centre Municipal d'Esports El Sorrall indica Ronda de Josep Tarradellas, 103.",
+        "C": "La fitxa d’equipament de Piscina Municipal indica Avinguda del Velòdrom, 25."
+      },
+      "source": "Equipaments · DS_EQUIP01 (EQU) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified",
+      "territoryIds": [
+        "e1f876beb4641",
+        "ec8e5e78faebf",
+        "e4b936d4c0fc4",
+        "ea77777ebdff4"
+      ],
+      "relation": "addr"
+    },
+    {
+      "id": "t13-l08-esports-q04",
+      "topic": 13,
+      "lessonId": "t13-l08-esports",
+      "conceptId": "t13-l08-esports",
+      "lessonRef": "content/especific/tema-13/llicons/08-esports.md",
+      "difficulty": "intermediate",
+      "questionType": "conceptual",
+      "prompt": "Quin és el resultat complet del filtre espacial per a «Poliesportiu Municipal Jaume Parera i León»?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Cerdanyola"
+        },
+        {
+          "key": "B",
+          "text": "Cirera"
+        },
+        {
+          "key": "C",
+          "text": "Pla d'en Boet"
+        },
+        {
+          "key": "D",
+          "text": "Eixample"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "Poliesportiu Municipal Jaume Parera i León: el punt és dins de Cirera. És un resultat espacial, no una adscripció de servei.",
+      "explanationsIncorrect": {
+        "A": "Centre Municipal d'Esports El Sorrall: el punt és dins de Cerdanyola. És un resultat espacial, no una adscripció de servei.",
+        "C": "Camp Municipal de Futbol Pla d'en Boet: el punt és dins de Pla d'en Boet. És un resultat espacial, no una adscripció de servei.",
+        "D": "Camp Municipal d'Esports del Centenari: el punt és dins de Eixample. És un resultat espacial, no una adscripció de servei."
+      },
+      "source": "Equipaments · DS_EQUIP01 (EQU) · Límit dels barris de Mataró (BAR) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified",
+      "territoryIds": [
+        "e8a0abb18173d",
+        "ea77777ebdff4",
+        "e5dae51eb6781",
+        "e9b5216f9767e"
+      ],
+      "relation": "zone"
+    },
+    {
+      "id": "t13-l08-esports-q05",
+      "topic": 13,
+      "lessonId": "t13-l08-esports",
+      "conceptId": "t13-l08-esports",
+      "lessonRef": "content/especific/tema-13/llicons/08-esports.md",
+      "difficulty": "intermediate",
+      "questionType": "conceptual",
+      "prompt": "Quina d’aquestes fitxes correspon a Carrer de Sant Cugat, 146?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Centre Municipal d'Esports El Sorrall"
+        },
+        {
+          "key": "B",
+          "text": "Poliesportiu Municipal Jaume Parera i León"
+        },
+        {
+          "key": "C",
+          "text": "Poliesportiu Municipal Eusebi Millán"
+        },
+        {
+          "key": "D",
+          "text": "Camp Municipal de Futbol Pla d'en Boet"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "La fitxa d’equipament de Poliesportiu Municipal Eusebi Millán indica Carrer de Sant Cugat, 146.",
+      "explanationsIncorrect": {
+        "A": "La fitxa d’equipament de Centre Municipal d'Esports El Sorrall indica Ronda de Josep Tarradellas, 103.",
+        "B": "La fitxa d’equipament de Poliesportiu Municipal Jaume Parera i León indica Avinguda del Corregiment de Mataró, 62.",
+        "D": "La fitxa d’equipament de Camp Municipal de Futbol Pla d'en Boet indica Avinguda de Lluís Companys, 65."
+      },
+      "source": "Equipaments · DS_EQUIP01 (EQU) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified",
+      "territoryIds": [
+        "e4b936d4c0fc4",
+        "ea77777ebdff4",
+        "e8a0abb18173d",
+        "e5dae51eb6781"
+      ],
+      "relation": "site"
+    },
+    {
+      "id": "t13-l08-esports-q06",
+      "topic": 13,
+      "lessonId": "t13-l08-esports",
+      "conceptId": "t13-l08-esports",
+      "lessonRef": "content/especific/tema-13/llicons/08-esports.md",
+      "difficulty": "intermediate",
+      "questionType": "conceptual",
+      "prompt": "Amb la categoria «Esports» i el filtre de barri «Cerdanyola», quin dels quatre registres trobaràs a l’atles?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Centre Municipal d'Esports El Sorrall"
+        },
+        {
+          "key": "B",
+          "text": "Camp Municipal de Futbol Pla d'en Boet"
+        },
+        {
+          "key": "C",
+          "text": "Poliesportiu Municipal Jaume Parera i León"
+        },
+        {
+          "key": "D",
+          "text": "Camp Municipal d'Esports del Centenari"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Centre Municipal d'Esports El Sorrall: el punt és dins de Cerdanyola. És un resultat espacial, no una adscripció de servei.",
+      "explanationsIncorrect": {
+        "B": "Camp Municipal de Futbol Pla d'en Boet: el punt és dins de Pla d'en Boet. És un resultat espacial, no una adscripció de servei.",
+        "C": "Poliesportiu Municipal Jaume Parera i León: el punt és dins de Cirera. És un resultat espacial, no una adscripció de servei.",
+        "D": "Camp Municipal d'Esports del Centenari: el punt és dins de Eixample. És un resultat espacial, no una adscripció de servei."
+      },
+      "source": "Equipaments · DS_EQUIP01 (EQU) · Límit dels barris de Mataró (BAR) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified",
+      "territoryIds": [
+        "ea77777ebdff4",
+        "e5dae51eb6781",
+        "e8a0abb18173d",
+        "e9b5216f9767e"
+      ],
+      "relation": "inside"
+    },
+    {
+      "id": "t13-l08-esports-q07",
+      "topic": 13,
+      "lessonId": "t13-l08-esports",
+      "conceptId": "t13-l08-esports",
+      "lessonRef": "content/especific/tema-13/llicons/08-esports.md",
+      "difficulty": "intermediate",
+      "questionType": "case-study",
+      "prompt": "Quina adreça publica el directori per a «Camp Municipal d'Hoquei»?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Carrer de Galícia, 180"
+        },
+        {
+          "key": "B",
+          "text": "Carrer de Pablo Iglesias, 64"
+        },
+        {
+          "key": "C",
+          "text": "Avinguda de Lluís Companys, 65"
+        },
+        {
+          "key": "D",
+          "text": "Ronda de Josep Tarradellas, 103"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "La fitxa d’equipament de Camp Municipal d'Hoquei indica Carrer de Galícia, 180.",
+      "explanationsIncorrect": {
+        "B": "La fitxa d’equipament de Camp Municipal de Futbol Can Xalant indica Carrer de Pablo Iglesias, 64.",
+        "C": "La fitxa d’equipament de Camp Municipal de Futbol Pla d'en Boet indica Avinguda de Lluís Companys, 65.",
+        "D": "La fitxa d’equipament de Centre Municipal d'Esports El Sorrall indica Ronda de Josep Tarradellas, 103."
+      },
+      "source": "Equipaments · DS_EQUIP01 (EQU) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified",
+      "territoryIds": [
+        "e70bb954fae9c",
+        "e5dae51eb6781",
+        "e9169fe670a4a",
+        "ea77777ebdff4"
+      ],
+      "relation": "addr"
+    },
+    {
+      "id": "t13-l08-esports-q08",
+      "topic": 13,
+      "lessonId": "t13-l08-esports",
+      "conceptId": "t13-l08-esports",
+      "lessonRef": "content/especific/tema-13/llicons/08-esports.md",
+      "difficulty": "advanced",
+      "questionType": "case-study",
+      "prompt": "Quina referència identifica el Camp del Centenari sense confondre’l amb el Palau Josep Mora?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Avinguda del Velòdrom, 25"
+        },
+        {
+          "key": "B",
+          "text": "Passeig de Carles Padrós, 14"
+        },
+        {
+          "key": "C",
+          "text": "Passeig de Carles Padrós, 12"
+        },
+        {
+          "key": "D",
+          "text": "Carrer de l’Estadi, 5"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "És el portal del camp.",
+      "explanationsIncorrect": {
+        "A": "És la Piscina Municipal.",
+        "C": "És el del Palau.",
+        "D": "Correspon a la pista Remigio Herrero."
+      },
+      "source": "Equipaments · DS_EQUIP01 (EQU) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "t13-l08-esports-q09",
+      "topic": 13,
+      "lessonId": "t13-l08-esports",
+      "conceptId": "t13-l08-esports",
+      "lessonRef": "content/especific/tema-13/llicons/08-esports.md",
+      "difficulty": "advanced",
+      "questionType": "case-study",
+      "prompt": "Què ha de revisar qui rep «Direcció d’Esports, Sant Cugat, 146»?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Si les dues fitxes són de la mateixa categoria esportiva"
+        },
+        {
+          "key": "B",
+          "text": "Si volen la dependència del 169 o el poliesportiu del 146"
+        },
+        {
+          "key": "C",
+          "text": "Si el 169 és el Palau Josep Mora"
+        },
+        {
+          "key": "D",
+          "text": "Si el 146 és el Camp del Centenari"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "El nom i el portal remeten a fitxes diferents.",
+      "explanationsIncorrect": {
+        "A": "La Direcció és administrativa.",
+        "C": "El Palau té el portal 12 d’un altre passeig.",
+        "D": "Aquest camp figura a Carles Padrós."
+      },
+      "source": "Equipaments · DS_EQUIP01 (EQU) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "t13-l08-esports-q10",
+      "topic": 13,
+      "lessonId": "t13-l08-esports",
+      "conceptId": "t13-l08-esports",
+      "lessonRef": "content/especific/tema-13/llicons/08-esports.md",
+      "difficulty": "advanced",
+      "questionType": "case-study",
+      "prompt": "Quina dada no es pot certificar amb l’etiqueta «Pistes i Poliesportius» i l’adreça del Palau Josep Mora?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "El portal publicat"
+        },
+        {
+          "key": "B",
+          "text": "El vial de l’adreça"
+        },
+        {
+          "key": "C",
+          "text": "La denominació de la instal·lació"
+        },
+        {
+          "key": "D",
+          "text": "Les característiques tècniques de la coberta"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "La categoria no és una fitxa constructiva.",
+      "explanationsIncorrect": {
+        "A": "El directori especifica el 12.",
+        "B": "L’adreça indica el passeig de Carles Padrós.",
+        "C": "El registre inclou el nom del Palau."
+      },
+      "source": "Equipaments · DS_EQUIP01 (EQU) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified"
+    }
+  ]
+}

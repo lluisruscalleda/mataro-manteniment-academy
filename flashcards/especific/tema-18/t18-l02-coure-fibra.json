@@ -1,0 +1,66 @@
+{
+  "conceptId": "t18-l02-coure-fibra",
+  "topic": 18,
+  "cards": [
+    {
+      "id": "t18-l02-fc01",
+      "topic": 18,
+      "lessonId": "t18-l02",
+      "conceptId": "t18-l02-coure-fibra",
+      "front": "Què és la diafonia?",
+      "back": "Influència no desitjada del senyal d’un parell sobre un altre.",
+      "tags": [
+        "tema-18",
+        "coure-fibra"
+      ]
+    },
+    {
+      "id": "t18-l02-fc02",
+      "topic": 18,
+      "lessonId": "t18-l02",
+      "conceptId": "t18-l02-coure-fibra",
+      "front": "Què diferencia T568A de T568B?",
+      "back": "L’assignació de dos parells als contactes, no la categoria.",
+      "tags": [
+        "tema-18",
+        "coure-fibra"
+      ]
+    },
+    {
+      "id": "t18-l02-fc03",
+      "topic": 18,
+      "lessonId": "t18-l02",
+      "conceptId": "t18-l02-coure-fibra",
+      "front": "Per què pot enganyar la continuïtat?",
+      "back": "Pot no detectar un parell dividit ni la degradació en freqüència.",
+      "tags": [
+        "tema-18",
+        "coure-fibra"
+      ]
+    },
+    {
+      "id": "t18-l02-fc04",
+      "topic": 18,
+      "lessonId": "t18-l02",
+      "conceptId": "t18-l02-coure-fibra",
+      "front": "Què distingeix els modes òptics?",
+      "back": "La multimode admet diversos modes espacials i la monomode un, en les condicions de treball.",
+      "tags": [
+        "tema-18",
+        "coure-fibra"
+      ]
+    },
+    {
+      "id": "t18-l02-fc05",
+      "topic": 18,
+      "lessonId": "t18-l02",
+      "conceptId": "t18-l02-coure-fibra",
+      "front": "Com s’obté el marge òptic simplificat?",
+      "back": "Pressupost disponible menys suma de pèrdues, tot en dB.",
+      "tags": [
+        "tema-18",
+        "coure-fibra"
+      ]
+    }
+  ]
+}

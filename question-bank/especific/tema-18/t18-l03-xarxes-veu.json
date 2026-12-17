@@ -1,0 +1,396 @@
+{
+  "topic": 18,
+  "conceptId": "t18-l03-xarxes-veu",
+  "questions": [
+    {
+      "id": "t18-l03-xarxes-veu-q01",
+      "topic": 18,
+      "lessonId": "t18-l03-xarxes-veu",
+      "conceptId": "t18-l03-xarxes-veu",
+      "lessonRef": "content/especific/tema-18/llicons/03-xarxes-veu.md",
+      "difficulty": "basic",
+      "questionType": "conceptual",
+      "prompt": "Quina funció incorpora una tauleta a la xarxa local per ràdio?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Encaminament IP exclusivament"
+        },
+        {
+          "key": "B",
+          "text": "Servei de noms"
+        },
+        {
+          "key": "C",
+          "text": "Punt d’accés"
+        },
+        {
+          "key": "D",
+          "text": "Panell passiu"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Proporciona la connexió sense fil dels terminals.",
+      "explanationsIncorrect": {
+        "A": "Selecciona camins entre xarxes, no proporciona per si sol ràdio.",
+        "B": "Relaciona noms i registres quan ja hi ha comunicació.",
+        "D": "Acaba cables, no emet el senyal de ràdio."
+      },
+      "source": "Cisco, Networking basics: Switches, Routers, Access Points — https://www.cisco.com/c/en/us/solutions/small-business/resource-center/networking/networking-basics.html",
+      "normativeReference": null,
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t18-l03-xarxes-veu-q02",
+      "topic": 18,
+      "lessonId": "t18-l03-xarxes-veu",
+      "conceptId": "t18-l03-xarxes-veu",
+      "lessonRef": "content/especific/tema-18/llicons/03-xarxes-veu.md",
+      "difficulty": "basic",
+      "questionType": "conceptual",
+      "prompt": "Quina topologia simple presenta un ramal independent de cada lloc fins a un centre comú?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Malla completa"
+        },
+        {
+          "key": "B",
+          "text": "Estrella"
+        },
+        {
+          "key": "C",
+          "text": "Anell"
+        },
+        {
+          "key": "D",
+          "text": "Bus"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "Cada node perifèric disposa d’una connexió al centre.",
+      "explanationsIncorrect": {
+        "A": "Cada node té connexió directa amb la resta.",
+        "C": "Cada node es relaciona amb dos veïns en un circuit tancat.",
+        "D": "Comparteix un medi lineal."
+      },
+      "source": "IBM, What is network topology?: Physical topology vs. logical topology i tipus de topologia — https://www.ibm.com/think/topics/network-topology",
+      "normativeReference": null,
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t18-l03-xarxes-veu-q03",
+      "topic": 18,
+      "lessonId": "t18-l03-xarxes-veu",
+      "conceptId": "t18-l03-xarxes-veu",
+      "lessonRef": "content/especific/tema-18/llicons/03-xarxes-veu.md",
+      "difficulty": "basic",
+      "questionType": "conceptual",
+      "prompt": "Quin fenomen descriu el terme jitter en un informe de veu?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Potència elèctrica de cada telèfon"
+        },
+        {
+          "key": "B",
+          "text": "Quantitat acumulada de paquets no rebuts"
+        },
+        {
+          "key": "C",
+          "text": "Distància física entre terminals"
+        },
+        {
+          "key": "D",
+          "text": "Variabilitat temporal d’arribada dels paquets"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Es refereix a diferències de temps de trànsit entre paquets.",
+      "explanationsIncorrect": {
+        "A": "És un paràmetre de l’alimentació.",
+        "B": "És un recompte de pèrdues.",
+        "C": "Un interval variable no mesura longitud de cable."
+      },
+      "source": "RFC Editor, RFC 3550, §§ 2.1 i 6.4.1: àudio i informes de recepció — https://www.rfc-editor.org/rfc/rfc3550.html",
+      "normativeReference": null,
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t18-l03-xarxes-veu-q04",
+      "topic": 18,
+      "lessonId": "t18-l03-xarxes-veu",
+      "conceptId": "t18-l03-xarxes-veu",
+      "lessonRef": "content/especific/tema-18/llicons/03-xarxes-veu.md",
+      "difficulty": "intermediate",
+      "questionType": "case-study",
+      "prompt": "Quina associació aprèn un commutador convencional quan rep una trama d’un terminal?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Nom del terminal i ruta predeterminada"
+        },
+        {
+          "key": "B",
+          "text": "Adreça MAC d’origen i port d’entrada"
+        },
+        {
+          "key": "C",
+          "text": "Adreça MAC de destinació i port d’entrada"
+        },
+        {
+          "key": "D",
+          "text": "Adreça IP remota i pressupost PoE"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "La recepció informa per quin port és accessible l’emissor.",
+      "explanationsIncorrect": {
+        "A": "Són dades alienes a aquesta associació d’enllaç.",
+        "C": "La destinació no identifica qui ha enviat la trama.",
+        "D": "Barreja encaminament i energia amb aprenentatge local."
+      },
+      "source": "RFC Editor, RFC 4188, dot1dTpFdbEntry i dot1dTpFdbPort: adreces i ports — https://www.rfc-editor.org/rfc/rfc4188.html",
+      "normativeReference": null,
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t18-l03-xarxes-veu-q05",
+      "topic": 18,
+      "lessonId": "t18-l03-xarxes-veu",
+      "conceptId": "t18-l03-xarxes-veu",
+      "lessonRef": "content/especific/tema-18/llicons/03-xarxes-veu.md",
+      "difficulty": "intermediate",
+      "questionType": "case-study",
+      "prompt": "Un ordinador envia informació a una altra xarxa sense ruta més específica. Quin recurs local representa la sortida habitual?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Taula de correspondències del panell"
+        },
+        {
+          "key": "B",
+          "text": "Base RJ45 de la taula"
+        },
+        {
+          "key": "C",
+          "text": "Passarel·la predeterminada"
+        },
+        {
+          "key": "D",
+          "text": "Registre A del servei de noms"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Ofereix el salt següent cap a destinacions no locals.",
+      "explanationsIncorrect": {
+        "A": "Documenta unions físiques i no encaminament.",
+        "B": "És la connexió física, no una decisió de ruta.",
+        "D": "Proporciona una adreça, no el següent salt."
+      },
+      "source": "RFC Editor, RFC 1812, § 5.2.4: salt següent en IPv4 — https://www.rfc-editor.org/rfc/rfc1812.html; Cisco, Networking basics: Switches, Routers, Access Points — https://www.cisco.com/c/en/us/solutions/small-business/resource-center/networking/networking-basics.html",
+      "normativeReference": null,
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t18-l03-xarxes-veu-q06",
+      "topic": 18,
+      "lessonId": "t18-l03-xarxes-veu",
+      "conceptId": "t18-l03-xarxes-veu",
+      "lessonRef": "content/especific/tema-18/llicons/03-xarxes-veu.md",
+      "difficulty": "intermediate",
+      "questionType": "case-study",
+      "prompt": "Un telèfon rep dades i energia del commutador pel mateix parell trenat compatible. Quina tecnologia descriu el cas?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "PoE"
+        },
+        {
+          "key": "B",
+          "text": "DHCP"
+        },
+        {
+          "key": "C",
+          "text": "VoIP"
+        },
+        {
+          "key": "D",
+          "text": "DNS"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Combina transport de dades i alimentació sobre el cable Ethernet.",
+      "explanationsIncorrect": {
+        "B": "Proporciona paràmetres de xarxa.",
+        "C": "Descriu el transport de la veu, no el subministrament elèctric.",
+        "D": "És el sistema de noms."
+      },
+      "source": "Cisco, What Is Power over Ethernet (PoE)?: dades i alimentació — https://www.cisco.com/c/en/us/solutions/enterprise-networks/what-is-power-over-ethernet.html",
+      "normativeReference": null,
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t18-l03-xarxes-veu-q07",
+      "topic": 18,
+      "lessonId": "t18-l03-xarxes-veu",
+      "conceptId": "t18-l03-xarxes-veu",
+      "lessonRef": "content/especific/tema-18/llicons/03-xarxes-veu.md",
+      "difficulty": "intermediate",
+      "questionType": "case-study",
+      "prompt": "Les dues plantes d’un edifici tenen estrelles connectades a un centre superior. Quin model representa millor el conjunt sense camins alternatius?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Arbre"
+        },
+        {
+          "key": "B",
+          "text": "Anell doble"
+        },
+        {
+          "key": "C",
+          "text": "Bus únic"
+        },
+        {
+          "key": "D",
+          "text": "Malla completa"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Hi ha una relació jeràrquica entre estrelles.",
+      "explanationsIncorrect": {
+        "B": "No s’han descrit dos circuits tancats.",
+        "C": "No hi ha un sol medi lineal compartit per tots els terminals.",
+        "D": "Falten connexions directes entre tots els nodes."
+      },
+      "source": "IBM, What is network topology?: Physical topology vs. logical topology i tipus de topologia — https://www.ibm.com/think/topics/network-topology",
+      "normativeReference": null,
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t18-l03-xarxes-veu-q08",
+      "topic": 18,
+      "lessonId": "t18-l03-xarxes-veu",
+      "conceptId": "t18-l03-xarxes-veu",
+      "lessonRef": "content/especific/tema-18/llicons/03-xarxes-veu.md",
+      "difficulty": "advanced",
+      "questionType": "case-study",
+      "prompt": "Hi ha quatre ports de 15 W i 44 W totals lliures. Tres terminals reserven 12 W cadascun i un quart en reserva 10. Quin límit impedeix el conjunt?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Cap, perquè 4 × 15 = 60 W"
+        },
+        {
+          "key": "B",
+          "text": "La potència individual del quart"
+        },
+        {
+          "key": "C",
+          "text": "El total, superat en 2 W"
+        },
+        {
+          "key": "D",
+          "text": "La quantitat de ports, perquè en calen cinc"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "36 + 10 = 46 W, per sobre de 44.",
+      "explanationsIncorrect": {
+        "A": "La suma de màxims individuals no substitueix el límit global.",
+        "B": "10 W és inferior a 15 W.",
+        "D": "Són quatre terminals de port dedicat."
+      },
+      "source": "Cisco, What Is Power over Ethernet (PoE)?: dades i alimentació — https://www.cisco.com/c/en/us/solutions/enterprise-networks/what-is-power-over-ethernet.html",
+      "normativeReference": null,
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t18-l03-xarxes-veu-q09",
+      "topic": 18,
+      "lessonId": "t18-l03-xarxes-veu",
+      "conceptId": "t18-l03-xarxes-veu",
+      "lessonRef": "content/especific/tema-18/llicons/03-xarxes-veu.md",
+      "difficulty": "advanced",
+      "questionType": "case-study",
+      "prompt": "Una trama porta un paquet cap a una seu remota a través de la passarel·la local. Què diferencia les decisions dels equips?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "El panell aprèn adreces i el commutador només ordena cables"
+        },
+        {
+          "key": "B",
+          "text": "L’encaminador necessita la posició de la presa remota per reenviar"
+        },
+        {
+          "key": "C",
+          "text": "El commutador tria la ruta remota segons el panell"
+        },
+        {
+          "key": "D",
+          "text": "El commutador tracta la trama local i l’encaminador determina la sortida IP"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "La destinació d’enllaç correspon al salt local i el paquet conserva una destinació de xarxa.",
+      "explanationsIncorrect": {
+        "A": "Inverteix la funció passiva i l’activa.",
+        "B": "Decideix segons destinació i rutes, no segons l’inventari físic remot.",
+        "C": "Les posicions del panell no són rutes IP."
+      },
+      "source": "RFC Editor, RFC 4188, dot1dTpFdbEntry i dot1dTpFdbPort: adreces i ports — https://www.rfc-editor.org/rfc/rfc4188.html; RFC Editor, RFC 1812, § 5.2.4: salt següent en IPv4 — https://www.rfc-editor.org/rfc/rfc1812.html",
+      "normativeReference": null,
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t18-l03-xarxes-veu-q10",
+      "topic": 18,
+      "lessonId": "t18-l03-xarxes-veu",
+      "conceptId": "t18-l03-xarxes-veu",
+      "lessonRef": "content/especific/tema-18/llicons/03-xarxes-veu.md",
+      "difficulty": "advanced",
+      "questionType": "case-study",
+      "prompt": "En un interval, la telefonia indica zero paquets perduts i molta variació entre arribades. Els terminals estan encesos. Quina interpretació és compatible?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "L’àudio ha de ser perfecte si no falta cap paquet"
+        },
+        {
+          "key": "B",
+          "text": "La font PoE està necessàriament saturada"
+        },
+        {
+          "key": "C",
+          "text": "L’informe és impossible perquè els dos indicadors són equivalents"
+        },
+        {
+          "key": "D",
+          "text": "Pot haver-hi degradació temporal sense pèrdua"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "La irregularitat de recepció és diferent del recompte de paquets absents.",
+      "explanationsIncorrect": {
+        "A": "La temporització també pot afectar la reproducció.",
+        "B": "Els intervals d’arribada no determinen l’estat del pressupost elèctric.",
+        "C": "Pèrdua i variació temporal són mesures separades."
+      },
+      "source": "RFC Editor, RFC 3550, §§ 2.1 i 6.4.1: àudio i informes de recepció — https://www.rfc-editor.org/rfc/rfc3550.html; Cisco, What Is Power over Ethernet (PoE)?: dades i alimentació — https://www.cisco.com/c/en/us/solutions/enterprise-networks/what-is-power-over-ethernet.html",
+      "normativeReference": null,
+      "verificationStatus": "verificada"
+    }
+  ]
+}

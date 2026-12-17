@@ -1,0 +1,111 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+@theme {
+  --font-serif: "Iowan Old Style", Palatino, "Palatino Linotype", Georgia, serif;
+  --font-sans: "Avenir Next", "Segoe UI", sans-serif;
+  --color-ink: #1c1915;
+  --color-paper: #f4f0e6;
+  --color-panel: #fffdf8;
+  --color-pine: #1f4d45;
+  --color-pine-dark: #14332e;
+  --color-clay: #9a4632;
+  --color-line: #ddd4c4;
+}
+
+html {
+  background: var(--color-paper);
+  color: var(--color-ink);
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.sr-only:focus {
+  position: static;
+  width: auto;
+  height: auto;
+  margin: 0;
+  overflow: visible;
+  clip: auto;
+}
+
+.lesson-prose {
+  font-family: var(--font-serif);
+}
+
+#contingut {
+  overflow-wrap: anywhere;
+}
+
+.lesson-prose table {
+  display: block;
+  overflow-x: auto;
+}
+
+#contingut :focus-visible {
+  outline: 3px solid var(--color-clay);
+  outline-offset: 2px;
+}
+
+@layer components {
+  .study-page {
+    @apply max-w-3xl space-y-6;
+  }
+  .study-page h1 {
+    @apply font-serif text-3xl md:text-4xl text-pine-dark;
+  }
+  .study-page h2 {
+    @apply font-serif text-2xl text-pine-dark;
+  }
+  .control {
+    @apply mt-2 w-full block border border-line bg-panel p-3;
+  }
+  .nav-tools {
+    @apply grid grid-cols-2 md:grid-cols-1 mb-3;
+  }
+  .nav-tools a {
+    @apply py-2 px-2 text-sm md:text-base;
+  }
+  .nav-tools .active {
+    @apply bg-white/10 font-semibold border-l-2 border-paper;
+  }
+  .actions {
+    @apply flex flex-wrap gap-2;
+  }
+  .actions > :is(button,a), .action, input::file-selector-button {
+    @apply bg-panel px-3 py-2 border border-line text-pine-dark;
+  }
+  .actions > [aria-pressed=true], .actions .action, button.action {
+    @apply bg-pine text-paper border-pine;
+  }
+  .figures {
+    @apply grid gap-x-6 md:grid-cols-2;
+  }
+  .figures li {
+    @apply flex justify-between gap-2 py-2 border-b border-line tabular-nums;
+  }
+  .figures b {
+    @apply text-right text-pine-dark;
+  }
+  button, summary, input::file-selector-button {
+    cursor: pointer;
+  }
+  button:hover, a:hover {
+    text-decoration: underline;
+  }
+}

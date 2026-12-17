@@ -1,0 +1,356 @@
+{
+  "conceptId": "t07-l01",
+  "topic": 7,
+  "questions": [
+    {
+      "id": "t07-l01-q01",
+      "topic": 7,
+      "conceptId": "t07-l01",
+      "lessonRef": "content/general/tema-07/llicons/01-concepte-estructura.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Tema 7, lliçó 1. Quina llei regula el procediment comú?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "La Llei 40/2015, ja oberta en aquesta lliçó."
+        },
+        {
+          "key": "B",
+          "text": "El ROM de Mataró."
+        },
+        {
+          "key": "C",
+          "text": "La Llei 39/2015."
+        },
+        {
+          "key": "D",
+          "text": "El Codi civil."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Article 1. Vigor el 2 d'octubre de 2016.",
+      "explanationsIncorrect": {
+        "A": "La Llei 40/2015 no s'ha oberta.",
+        "B": "El ROM no és la llei del procediment comú.",
+        "D": "El Codi civil no regula el procediment administratiu."
+      }
+    },
+    {
+      "id": "t07-l01-q02",
+      "topic": 7,
+      "conceptId": "t07-l01",
+      "lessonRef": "content/general/tema-07/llicons/01-concepte-estructura.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Tema 7, lliçó 1. L'article 2 inclou:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "L'Administració local."
+        },
+        {
+          "key": "B",
+          "text": "Només l'Estat."
+        },
+        {
+          "key": "C",
+          "text": "Només el tècnic de manteniment."
+        },
+        {
+          "key": "D",
+          "text": "Només les universitats privades."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "L'Ajuntament és una entitat local.",
+      "explanationsIncorrect": {
+        "B": "L'àmbit és més ampli.",
+        "C": "El tècnic no és l'àmbit subjectiu.",
+        "D": "Les universitats públiques hi surten a part."
+      }
+    },
+    {
+      "id": "t07-l01-q03",
+      "topic": 7,
+      "conceptId": "t07-l01",
+      "lessonRef": "content/general/tema-07/llicons/01-concepte-estructura.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Tema 7, lliçó 1. L'article 21.1 obliga a:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "No resoldre mai per escrit."
+        },
+        {
+          "key": "B",
+          "text": "Resoldre només si el tècnic ho demana."
+        },
+        {
+          "key": "C",
+          "text": "Publicar sempre al BOE."
+        },
+        {
+          "key": "D",
+          "text": "Dictar resolució expressa i notificar-la."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Hi ha dues excepcions escrites: pacte o conveni, i declaració responsable o comunicació.",
+      "explanationsIncorrect": {
+        "A": "El precepte diu el contrari.",
+        "B": "No és una facultat del lloc.",
+        "C": "La publicació és un altre article."
+      }
+    },
+    {
+      "id": "t07-l01-q04",
+      "topic": 7,
+      "conceptId": "t07-l01",
+      "lessonRef": "content/general/tema-07/llicons/01-concepte-estructura.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 7, lliçó 1. Si la norma del procediment no fixa termini, l'article 21.3 posa:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Deu dies."
+        },
+        {
+          "key": "B",
+          "text": "Tres mesos."
+        },
+        {
+          "key": "C",
+          "text": "Sempre sis mesos, sense sostre possible."
+        },
+        {
+          "key": "D",
+          "text": "Un any."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "El de sis mesos és el sostre ordinari de l'apartat 2, no el supletori.",
+      "explanationsIncorrect": {
+        "A": "Deu dies és l'esmena.",
+        "C": "El sostre no és el termini supletori.",
+        "D": "No és la xifra de l'article."
+      }
+    },
+    {
+      "id": "t07-l01-q05",
+      "topic": 7,
+      "conceptId": "t07-l01",
+      "lessonRef": "content/general/tema-07/llicons/01-concepte-estructura.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 7, lliçó 1. Les fases de l'enunciat són:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Només el silenci i la caducitat."
+        },
+        {
+          "key": "B",
+          "text": "Tema 6 i tema 8."
+        },
+        {
+          "key": "C",
+          "text": "Iniciació, ordenació, instrucció i finalització."
+        },
+        {
+          "key": "D",
+          "text": "Només la notificació."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Els terminis no són una cinquena fase.",
+      "explanationsIncorrect": {
+        "A": "Són efectes, no les quatre fases.",
+        "B": "Són altres temes.",
+        "D": "La notificació acompanya la resolució."
+      }
+    },
+    {
+      "id": "t07-l01-q06",
+      "topic": 7,
+      "conceptId": "t07-l01",
+      "lessonRef": "content/general/tema-07/llicons/01-concepte-estructura.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 7, lliçó 1. Un principi escrit a l'article 71.1 és:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "L'impuls d'ofici."
+        },
+        {
+          "key": "B",
+          "text": "El dèficit del 3 %."
+        },
+        {
+          "key": "C",
+          "text": "La majoria de quatre cinquenes parts."
+        },
+        {
+          "key": "D",
+          "text": "El vot de Niça."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "També hi ha celeritat, transparència i publicitat.",
+      "explanationsIncorrect": {
+        "B": "No és d'aquest article.",
+        "C": "És del ROM.",
+        "D": "No és el procediment comú."
+      }
+    },
+    {
+      "id": "t07-l01-q07",
+      "topic": 7,
+      "conceptId": "t07-l01",
+      "lessonRef": "content/general/tema-07/llicons/01-concepte-estructura.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 7, lliçó 1. L'article 1.2 permet tràmits addicionals:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Per ordre verbal del tècnic."
+        },
+        {
+          "key": "B",
+          "text": "Per qualsevol circular."
+        },
+        {
+          "key": "C",
+          "text": "Sense motivació."
+        },
+        {
+          "key": "D",
+          "text": "Només per llei, quan sigui eficaç, proporcionat i necessari, i de manera motivada."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "El reglament pot fixar especialitats, no tràmits nous amb aquest rang.",
+      "explanationsIncorrect": {
+        "A": "No és la font.",
+        "B": "No és la font.",
+        "C": "La motivació és exigida."
+      }
+    },
+    {
+      "id": "t07-l01-q08",
+      "topic": 7,
+      "conceptId": "t07-l01",
+      "lessonRef": "content/general/tema-07/llicons/01-concepte-estructura.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Tema 7, lliçó 1. El sostre ordinari de l'article 21.2 és:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Tres mesos en tot cas."
+        },
+        {
+          "key": "B",
+          "text": "Sis mesos, llevat que una llei o el dret de la Unió n'estableixin un de més gran."
+        },
+        {
+          "key": "C",
+          "text": "Deu dies naturals."
+        },
+        {
+          "key": "D",
+          "text": "La meitat per urgència."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "No es confon amb el supletori.",
+      "explanationsIncorrect": {
+        "A": "Això és l'apartat 3.",
+        "C": "És el rebuig electrònic.",
+        "D": "És l'article 33."
+      }
+    },
+    {
+      "id": "t07-l01-q09",
+      "topic": 7,
+      "conceptId": "t07-l01",
+      "lessonRef": "content/general/tema-07/llicons/01-concepte-estructura.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Tema 7, lliçó 1. La nota del tècnic que ha vist una avaria:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "És la resolució de l'article 21."
+        },
+        {
+          "key": "B",
+          "text": "Tanca el procediment sense notificar."
+        },
+        {
+          "key": "C",
+          "text": "Pot ser una peça de l'expedient, no la resolució."
+        },
+        {
+          "key": "D",
+          "text": "Declara el silenci estimatori."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "L'òrgan és qui resol.",
+      "explanationsIncorrect": {
+        "A": "No ho és.",
+        "B": "L'article 21 ho impedeix.",
+        "D": "El silenci no el declara el tècnic."
+      }
+    },
+    {
+      "id": "t07-l01-q10",
+      "topic": 7,
+      "conceptId": "t07-l01",
+      "lessonRef": "content/general/tema-07/llicons/01-concepte-estructura.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Tema 7, lliçó 1. La Llei 40/2015, en aquesta lliçó:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "No s'ha oberta. No se'n pregunten principis com si fossin de la Llei 39/2015."
+        },
+        {
+          "key": "B",
+          "text": "Substitueix l'article 21."
+        },
+        {
+          "key": "C",
+          "text": "Fixa el calendari d'inhàbils de Mataró."
+        },
+        {
+          "key": "D",
+          "text": "És el tema 6."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Els principis citats surten dels articles 21, 71, 72 i 75.",
+      "explanationsIncorrect": {
+        "B": "No el substitueix.",
+        "C": "El calendari és l'article 30.7 i no s'ha obert.",
+        "D": "El tema 6 és la capacitat i els drets."
+      }
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "conceptId": "t12-l05-fitxa-repas",
+  "topic": 12,
+  "cards": [
+    {
+      "id": "t12-l05-fc01",
+      "topic": 12,
+      "lessonId": "t12-l05",
+      "front": "Enunciat",
+      "back": "Capítols I, II i III. Articles 1 a 17.",
+      "tags": [
+        "tema-12"
+      ]
+    },
+    {
+      "id": "t12-l05-fc02",
+      "topic": 12,
+      "lessonId": "t12-l05",
+      "front": "No confondre",
+      "back": "Paritat i primera renovació. Article 10 i article 11.",
+      "tags": [
+        "tema-12"
+      ]
+    },
+    {
+      "id": "t12-l05-fc03",
+      "topic": 12,
+      "lessonId": "t12-l05",
+      "front": "No llegit",
+      "back": "Pla i conveni de Mataró, contractes, Llei 5/2008 i orgànica 3/2007.",
+      "tags": [
+        "tema-12"
+      ]
+    },
+    {
+      "id": "t12-l05-fc04",
+      "topic": 12,
+      "lessonId": "t12-l05",
+      "front": "Taller",
+      "back": "No aprova el pla ni concedeix l'ajut.",
+      "tags": [
+        "tema-12"
+      ]
+    },
+    {
+      "id": "t12-l05-fc05",
+      "topic": 12,
+      "lessonId": "t12-l05",
+      "front": "Derogació",
+      "back": "Article 35.4, des del 18/03/2023. La resta no es desplega.",
+      "tags": [
+        "tema-12"
+      ]
+    }
+  ]
+}

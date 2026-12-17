@@ -1,0 +1,445 @@
+{
+  "conceptId": "t13-l06-edificis",
+  "topic": 13,
+  "questions": [
+    {
+      "id": "t13-l06-edificis-q01",
+      "topic": 13,
+      "lessonId": "t13-l06-edificis",
+      "conceptId": "t13-l06-edificis",
+      "lessonRef": "content/especific/tema-13/llicons/06-edificis.md",
+      "difficulty": "basic",
+      "questionType": "conceptual",
+      "prompt": "Quina adreça publica el directori per a «Ajuntament de Mataró»?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "La Riera, 48"
+        },
+        {
+          "key": "B",
+          "text": "Avinguda de Josep Puig i Cadafalch, 101"
+        },
+        {
+          "key": "C",
+          "text": "Carrer de Juan Sebastián Elcano, 6"
+        },
+        {
+          "key": "D",
+          "text": "Carrer de Comadaran, 1"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "La fitxa d’equipament de Ajuntament de Mataró indica La Riera, 48.",
+      "explanationsIncorrect": {
+        "B": "La fitxa d’equipament de Servei de Benestar Social indica Avinguda de Josep Puig i Cadafalch, 101.",
+        "C": "La fitxa d’equipament de Oficina d'Atenció Ciutadana (OFIAC) - Pla d'en Boet indica Carrer de Juan Sebastián Elcano, 6.",
+        "D": "La fitxa d’equipament de Servei de Mobilitat indica Carrer de Comadaran, 1."
+      },
+      "source": "Equipaments · DS_EQUIP01 (EQU) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified",
+      "territoryIds": [
+        "e0d400d02b084",
+        "ea2213f72fe2a",
+        "e4b66d2db42fd",
+        "e4316050b9dc2"
+      ],
+      "relation": "addr"
+    },
+    {
+      "id": "t13-l06-edificis-q02",
+      "topic": 13,
+      "lessonId": "t13-l06-edificis",
+      "conceptId": "t13-l06-edificis",
+      "lessonRef": "content/especific/tema-13/llicons/06-edificis.md",
+      "difficulty": "basic",
+      "questionType": "conceptual",
+      "prompt": "Quina d’aquestes fitxes correspon a Carrer de Comadaran, 1?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Servei d'Espais Públics"
+        },
+        {
+          "key": "B",
+          "text": "Ajuntament de Mataró"
+        },
+        {
+          "key": "C",
+          "text": "Servei de Llicències d'Obres i Activitats"
+        },
+        {
+          "key": "D",
+          "text": "Direcció d'Esports"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "La fitxa d’equipament de Servei d'Espais Públics indica Carrer de Comadaran, 1.",
+      "explanationsIncorrect": {
+        "B": "La fitxa d’equipament de Ajuntament de Mataró indica La Riera, 48.",
+        "C": "La fitxa d’equipament de Servei de Llicències d'Obres i Activitats indica Carrer de Pablo Iglesias, 63.",
+        "D": "La fitxa d’equipament de Direcció d'Esports indica Carrer de Sant Cugat, 169."
+      },
+      "source": "Equipaments · DS_EQUIP01 (EQU) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified",
+      "territoryIds": [
+        "eee4f5be30e49",
+        "e972ed41cface",
+        "e43b7761b32e0",
+        "e0d400d02b084"
+      ],
+      "relation": "site"
+    },
+    {
+      "id": "t13-l06-edificis-q03",
+      "topic": 13,
+      "lessonId": "t13-l06-edificis",
+      "conceptId": "t13-l06-edificis",
+      "lessonRef": "content/especific/tema-13/llicons/06-edificis.md",
+      "difficulty": "basic",
+      "questionType": "conceptual",
+      "prompt": "Quina adreça publica el directori per a «Oficina d'Atenció Ciutadana (OFIAC) - Molins»?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "La Riera, 48"
+        },
+        {
+          "key": "B",
+          "text": "Carrer de Nicolau Guañabens, 23"
+        },
+        {
+          "key": "C",
+          "text": "Avinguda de Josep Puig i Cadafalch, 101"
+        },
+        {
+          "key": "D",
+          "text": "Carrer de Juan Sebastián Elcano, 6"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "La fitxa d’equipament de Oficina d'Atenció Ciutadana (OFIAC) - Molins indica Carrer de Nicolau Guañabens, 23.",
+      "explanationsIncorrect": {
+        "A": "La fitxa d’equipament de Ajuntament de Mataró indica La Riera, 48.",
+        "C": "La fitxa d’equipament de Servei de Benestar Social indica Avinguda de Josep Puig i Cadafalch, 101.",
+        "D": "La fitxa d’equipament de Oficina d'Atenció Ciutadana (OFIAC) - Pla d'en Boet indica Carrer de Juan Sebastián Elcano, 6."
+      },
+      "source": "Equipaments · DS_EQUIP01 (EQU) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified",
+      "territoryIds": [
+        "e0b419baa286d",
+        "e4b66d2db42fd",
+        "e0d400d02b084",
+        "e4316050b9dc2"
+      ],
+      "relation": "addr"
+    },
+    {
+      "id": "t13-l06-edificis-q04",
+      "topic": 13,
+      "lessonId": "t13-l06-edificis",
+      "conceptId": "t13-l06-edificis",
+      "lessonRef": "content/especific/tema-13/llicons/06-edificis.md",
+      "difficulty": "intermediate",
+      "questionType": "conceptual",
+      "prompt": "Quin és el resultat complet del filtre espacial per a «Oficina d'Atenció Ciutadana (OFIAC) - Rocafonda»?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Pla d'en Boet"
+        },
+        {
+          "key": "B",
+          "text": "Vista Alegre"
+        },
+        {
+          "key": "C",
+          "text": "Els Molins"
+        },
+        {
+          "key": "D",
+          "text": "Rocafonda"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Oficina d'Atenció Ciutadana (OFIAC) - Rocafonda: el punt és dins de Rocafonda. És un resultat espacial, no una adscripció de servei.",
+      "explanationsIncorrect": {
+        "A": "Direcció d'Esports: el punt és dins de Pla d'en Boet. És un resultat espacial, no una adscripció de servei.",
+        "B": "Servei d'Espais Públics: el punt és dins de Vista Alegre. És un resultat espacial, no una adscripció de servei.",
+        "C": "Oficina d'Atenció Ciutadana (OFIAC) - Molins: el punt és dins de Els Molins. És un resultat espacial, no una adscripció de servei."
+      },
+      "source": "Equipaments · DS_EQUIP01 (EQU) · Límit dels barris de Mataró (BAR) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified",
+      "territoryIds": [
+        "e7f24f26472bc",
+        "e0b419baa286d",
+        "eee4f5be30e49",
+        "e972ed41cface"
+      ],
+      "relation": "zone"
+    },
+    {
+      "id": "t13-l06-edificis-q05",
+      "topic": 13,
+      "lessonId": "t13-l06-edificis",
+      "conceptId": "t13-l06-edificis",
+      "lessonRef": "content/especific/tema-13/llicons/06-edificis.md",
+      "difficulty": "intermediate",
+      "questionType": "conceptual",
+      "prompt": "Quina d’aquestes fitxes correspon a Carrer de Pablo Iglesias, 63?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Servei de Benestar Social"
+        },
+        {
+          "key": "B",
+          "text": "Servei de Llicències d'Obres i Activitats"
+        },
+        {
+          "key": "C",
+          "text": "Servei de Mobilitat"
+        },
+        {
+          "key": "D",
+          "text": "Servei d'Atenció Ciutadana"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "La fitxa d’equipament de Servei de Llicències d'Obres i Activitats indica Carrer de Pablo Iglesias, 63.",
+      "explanationsIncorrect": {
+        "A": "La fitxa d’equipament de Servei de Benestar Social indica Avinguda de Josep Puig i Cadafalch, 101.",
+        "C": "La fitxa d’equipament de Servei de Mobilitat indica Carrer de Comadaran, 1.",
+        "D": "La fitxa d’equipament de Servei d'Atenció Ciutadana indica La Riera, 48."
+      },
+      "source": "Equipaments · DS_EQUIP01 (EQU) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified",
+      "territoryIds": [
+        "e43b7761b32e0",
+        "e4957146290e8",
+        "ea2213f72fe2a",
+        "e4316050b9dc2"
+      ],
+      "relation": "site"
+    },
+    {
+      "id": "t13-l06-edificis-q06",
+      "topic": 13,
+      "lessonId": "t13-l06-edificis",
+      "conceptId": "t13-l06-edificis",
+      "lessonRef": "content/especific/tema-13/llicons/06-edificis.md",
+      "difficulty": "intermediate",
+      "questionType": "conceptual",
+      "prompt": "Quina adreça publica el directori per a «Direcció d'Esports»?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Avinguda de Josep Puig i Cadafalch, 101"
+        },
+        {
+          "key": "B",
+          "text": "Carrer de Sant Cugat, 169"
+        },
+        {
+          "key": "C",
+          "text": "Carrer de Josep Punsola, 47"
+        },
+        {
+          "key": "D",
+          "text": "Carrer de Comadaran, 1"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "La fitxa d’equipament de Direcció d'Esports indica Carrer de Sant Cugat, 169.",
+      "explanationsIncorrect": {
+        "A": "La fitxa d’equipament de Servei de Benestar Social indica Avinguda de Josep Puig i Cadafalch, 101.",
+        "C": "La fitxa d’equipament de Oficina d'Atenció Ciutadana (OFIAC) - Rocafonda indica Carrer de Josep Punsola, 47.",
+        "D": "La fitxa d’equipament de Servei d'Espais Públics indica Carrer de Comadaran, 1."
+      },
+      "source": "Equipaments · DS_EQUIP01 (EQU) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified",
+      "territoryIds": [
+        "e972ed41cface",
+        "e4316050b9dc2",
+        "e7f24f26472bc",
+        "eee4f5be30e49"
+      ],
+      "relation": "addr"
+    },
+    {
+      "id": "t13-l06-edificis-q07",
+      "topic": 13,
+      "lessonId": "t13-l06-edificis",
+      "conceptId": "t13-l06-edificis",
+      "lessonRef": "content/especific/tema-13/llicons/06-edificis.md",
+      "difficulty": "intermediate",
+      "questionType": "case-study",
+      "prompt": "Amb la categoria «Administració municipal» i el filtre de barri «Cerdanyola», quin dels quatre registres trobaràs a l’atles?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Servei de Benestar Social"
+        },
+        {
+          "key": "B",
+          "text": "Oficina d'Atenció Ciutadana (OFIAC) - Rocafonda"
+        },
+        {
+          "key": "C",
+          "text": "Servei d'Atenció Ciutadana"
+        },
+        {
+          "key": "D",
+          "text": "Servei de Mobilitat"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Servei de Benestar Social: el punt és dins de Cerdanyola. És un resultat espacial, no una adscripció de servei.",
+      "explanationsIncorrect": {
+        "B": "Oficina d'Atenció Ciutadana (OFIAC) - Rocafonda: el punt és dins de Rocafonda. És un resultat espacial, no una adscripció de servei.",
+        "C": "Servei d'Atenció Ciutadana: el punt és dins de Centre. És un resultat espacial, no una adscripció de servei.",
+        "D": "Servei de Mobilitat: el punt és dins de Vista Alegre. És un resultat espacial, no una adscripció de servei."
+      },
+      "source": "Equipaments · DS_EQUIP01 (EQU) · Límit dels barris de Mataró (BAR) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified",
+      "territoryIds": [
+        "e4316050b9dc2",
+        "ea2213f72fe2a",
+        "e7f24f26472bc",
+        "e4957146290e8"
+      ],
+      "relation": "inside"
+    },
+    {
+      "id": "t13-l06-edificis-q08",
+      "topic": 13,
+      "lessonId": "t13-l06-edificis",
+      "conceptId": "t13-l06-edificis",
+      "lessonRef": "content/especific/tema-13/llicons/06-edificis.md",
+      "difficulty": "advanced",
+      "questionType": "case-study",
+      "prompt": "Quin parell pot compartir una visita al carrer de Comadaran, 1 segons el directori?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Ajuntament i Atenció Ciutadana"
+        },
+        {
+          "key": "B",
+          "text": "Benestar Social i OSAI"
+        },
+        {
+          "key": "C",
+          "text": "Urbanisme i Llicències"
+        },
+        {
+          "key": "D",
+          "text": "Espais Públics i Mobilitat"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Tenen el mateix portal publicat.",
+      "explanationsIncorrect": {
+        "A": "Coincideixen a La Riera, 48.",
+        "B": "Coincideixen a Josep Puig i Cadafalch, 101.",
+        "C": "Coincideixen a Pablo Iglesias, 63."
+      },
+      "source": "Equipaments · DS_EQUIP01 (EQU) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "t13-l06-edificis-q09",
+      "topic": 13,
+      "lessonId": "t13-l06-edificis",
+      "conceptId": "t13-l06-edificis",
+      "lessonRef": "content/especific/tema-13/llicons/06-edificis.md",
+      "difficulty": "advanced",
+      "questionType": "case-study",
+      "prompt": "Quina precisió falta si una OT només indica «OFIAC, Rocafonda o Molins»?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Escollir Pablo Iglesias, 63"
+        },
+        {
+          "key": "B",
+          "text": "Usar la seu de La Riera, 48 per a totes dues"
+        },
+        {
+          "key": "C",
+          "text": "Canviar automàticament a Elcano, 6"
+        },
+        {
+          "key": "D",
+          "text": "Confirmar si és Josep Punsola, 47 o Nicolau Guañabens, 23"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Són portals diferents per a les dues oficines.",
+      "explanationsIncorrect": {
+        "A": "És una referència d’Urbanisme i Llicències.",
+        "B": "És un altre punt d’atenció.",
+        "C": "Aquest portal correspon a la del Pla d’en Boet."
+      },
+      "source": "Equipaments · DS_EQUIP01 (EQU) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "t13-l06-edificis-q10",
+      "topic": 13,
+      "lessonId": "t13-l06-edificis",
+      "conceptId": "t13-l06-edificis",
+      "lessonRef": "content/especific/tema-13/llicons/06-edificis.md",
+      "difficulty": "advanced",
+      "questionType": "case-study",
+      "prompt": "Quina evidència permetria passar de «dependència municipal» a «reparació assignada» en el supòsit?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "La categoria Administració municipal"
+        },
+        {
+          "key": "B",
+          "text": "El polígon que conté el punt"
+        },
+        {
+          "key": "C",
+          "text": "Un encàrrec vigent que inclogui aquell actiu i aquella feina"
+        },
+        {
+          "key": "D",
+          "text": "El número de portal coincident amb una altra OT"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Cal contrastar abast i responsabilitat.",
+      "explanationsIncorrect": {
+        "A": "Classifica el servei, no el manteniment.",
+        "B": "Localitza però no atribueix competència.",
+        "D": "Només acredita una coincidència d’adreça."
+      },
+      "source": "Equipaments · DS_EQUIP01 (EQU) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified"
+    }
+  ]
+}

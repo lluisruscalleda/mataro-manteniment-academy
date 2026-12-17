@@ -1,0 +1,1056 @@
+{
+  "conceptId": "t07-ac",
+  "topic": 7,
+  "questions": [
+    {
+      "id": "t07-ac-q01",
+      "topic": 7,
+      "conceptId": "t07-ac",
+      "lessonRef": "content/general/tema-07/llicons/06-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 7. La norma del procediment comú llegida és:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "La Llei 17/2015."
+        },
+        {
+          "key": "B",
+          "text": "El TREBEP."
+        },
+        {
+          "key": "C",
+          "text": "La Llei 39/2015, consolidat del 06/11/2024."
+        },
+        {
+          "key": "D",
+          "text": "La Llei 40/2015, ja glossada article per article."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Vigor el 02/10/2016.",
+      "explanationsIncorrect": {
+        "A": "És el tema 12 i no s'ha obert.",
+        "B": "És el tema 10 i no s'ha obert.",
+        "D": "No s'ha obert."
+      }
+    },
+    {
+      "id": "t07-ac-q02",
+      "topic": 7,
+      "conceptId": "t07-ac",
+      "lessonRef": "content/general/tema-07/llicons/06-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 7. Resoldre i notificar és:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "L'article 21."
+        },
+        {
+          "key": "B",
+          "text": "L'article 13 del tema 6, com a única obligació."
+        },
+        {
+          "key": "C",
+          "text": "L'article 62.5."
+        },
+        {
+          "key": "D",
+          "text": "Una facultat del tècnic."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "El tema 6 no substitueix aquesta obligació.",
+      "explanationsIncorrect": {
+        "B": "L'article 13 és una llista de drets.",
+        "C": "La denúncia no és la resolució.",
+        "D": "No ho és."
+      }
+    },
+    {
+      "id": "t07-ac-q03",
+      "topic": 7,
+      "conceptId": "t07-ac",
+      "lessonRef": "content/general/tema-07/llicons/06-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 7. El termini supletori per notificar la resolució és:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Deu dies."
+        },
+        {
+          "key": "B",
+          "text": "Tres mesos després d'un advertiment de caducitat."
+        },
+        {
+          "key": "C",
+          "text": "La meitat."
+        },
+        {
+          "key": "D",
+          "text": "Tres mesos, només si la norma del procediment no en fixa."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "No es confon amb l'article 95.",
+      "explanationsIncorrect": {
+        "A": "És l'esmena o el curs de la notificació.",
+        "B": "És l'article 95.1.",
+        "C": "És l'ampliació o l'urgència."
+      }
+    },
+    {
+      "id": "t07-ac-q04",
+      "topic": 7,
+      "conceptId": "t07-ac",
+      "lessonRef": "content/general/tema-07/llicons/06-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 7. La denúncia:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Fa interessat per si sola."
+        },
+        {
+          "key": "B",
+          "text": "No fa interessat per si sola."
+        },
+        {
+          "key": "C",
+          "text": "És l'esmena."
+        },
+        {
+          "key": "D",
+          "text": "És el silenci estimatori."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "Article 62.5.",
+      "explanationsIncorrect": {
+        "A": "El precepte ho nega.",
+        "C": "És l'article 68.",
+        "D": "És l'article 24."
+      }
+    },
+    {
+      "id": "t07-ac-q05",
+      "topic": 7,
+      "conceptId": "t07-ac",
+      "lessonRef": "content/general/tema-07/llicons/06-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 7. L'esmena és de:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Tres mesos."
+        },
+        {
+          "key": "B",
+          "text": "Vint dies."
+        },
+        {
+          "key": "C",
+          "text": "Deu dies, ampliables fins a cinc si hi ha dificultat especial i no és un selectiu."
+        },
+        {
+          "key": "D",
+          "text": "Deu dies naturals de rebuig."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Articles 68.1 i 68.2.",
+      "explanationsIncorrect": {
+        "A": "No és l'esmena.",
+        "B": "És la informació pública.",
+        "D": "És l'article 43.2."
+      }
+    },
+    {
+      "id": "t07-ac-q06",
+      "topic": 7,
+      "conceptId": "t07-ac",
+      "lessonRef": "content/general/tema-07/llicons/06-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 7. No esmenar comporta:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Desistiment previ resolució."
+        },
+        {
+          "key": "B",
+          "text": "Silenci estimatori automàtic."
+        },
+        {
+          "key": "C",
+          "text": "Prescripció."
+        },
+        {
+          "key": "D",
+          "text": "Interessat de l'article 62."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Article 68.1 i article 21.",
+      "explanationsIncorrect": {
+        "B": "No és l'efecte.",
+        "C": "No ho diu l'article 68.",
+        "D": "No hi ha aquesta conversió."
+      }
+    },
+    {
+      "id": "t07-ac-q07",
+      "topic": 7,
+      "conceptId": "t07-ac",
+      "lessonRef": "content/general/tema-07/llicons/06-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 7. L'audiència dura:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Menys de cinc dies."
+        },
+        {
+          "key": "B",
+          "text": "Exactament vint dies."
+        },
+        {
+          "key": "C",
+          "text": "Tres mesos."
+        },
+        {
+          "key": "D",
+          "text": "De deu a quinze dies."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Vint és el mínim de la informació pública.",
+      "explanationsIncorrect": {
+        "A": "El mínim és deu.",
+        "B": "No és la xifra de l'audiència.",
+        "C": "No és aquest tràmit."
+      }
+    },
+    {
+      "id": "t07-ac-q08",
+      "topic": 7,
+      "conceptId": "t07-ac",
+      "lessonRef": "content/general/tema-07/llicons/06-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 7. Comparèixer a la informació pública:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Dona sempre la condició d'interessat."
+        },
+        {
+          "key": "B",
+          "text": "No la dona per si sol."
+        },
+        {
+          "key": "C",
+          "text": "Notifica l'acte."
+        },
+        {
+          "key": "D",
+          "text": "Esmena la sol·licitud."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "Article 83.3.",
+      "explanationsIncorrect": {
+        "A": "El precepte diu el contrari.",
+        "C": "La notificació és l'article 40.",
+        "D": "L'esmena és l'article 68."
+      }
+    },
+    {
+      "id": "t07-ac-q09",
+      "topic": 7,
+      "conceptId": "t07-ac",
+      "lessonRef": "content/general/tema-07/llicons/06-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 7. L'avís al mòbil:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "És la notificació."
+        },
+        {
+          "key": "B",
+          "text": "Si falta, anul·la la notificació."
+        },
+        {
+          "key": "C",
+          "text": "No és la notificació, i la seva falta no impedeix la validesa."
+        },
+        {
+          "key": "D",
+          "text": "Obre la caducitat de l'article 95."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Article 41.6.",
+      "explanationsIncorrect": {
+        "A": "No ho és.",
+        "B": "El precepte diu el contrari.",
+        "D": "No és aquest efecte."
+      }
+    },
+    {
+      "id": "t07-ac-q10",
+      "topic": 7,
+      "conceptId": "t07-ac",
+      "lessonRef": "content/general/tema-07/llicons/06-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 7. Deu dies naturals sense accedir a una notificació electrònica obligatòria:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Es té per rebutjada."
+        },
+        {
+          "key": "B",
+          "text": "És l'esmena."
+        },
+        {
+          "key": "C",
+          "text": "És el termini supletori per resoldre."
+        },
+        {
+          "key": "D",
+          "text": "És un dia hàbil de més."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Article 43.2.",
+      "explanationsIncorrect": {
+        "B": "L'esmena és un altre deu dies.",
+        "C": "Són tres mesos supletoris.",
+        "D": "Són dies naturals, no una pròrroga hàbil."
+      }
+    },
+    {
+      "id": "t07-ac-q11",
+      "topic": 7,
+      "conceptId": "t07-ac",
+      "lessonRef": "content/general/tema-07/llicons/06-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 7. El silenci a sol·licitud, sense excepció legal, és:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Desestimatori sempre."
+        },
+        {
+          "key": "B",
+          "text": "Caducitat de l'article 25."
+        },
+        {
+          "key": "C",
+          "text": "Prescripció."
+        },
+        {
+          "key": "D",
+          "text": "Estimatori."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Article 24.1.",
+      "explanationsIncorrect": {
+        "A": "Això són les excepcions.",
+        "B": "L'article 25 és l'ofici.",
+        "C": "No és el silenci."
+      }
+    },
+    {
+      "id": "t07-ac-q12",
+      "topic": 7,
+      "conceptId": "t07-ac",
+      "lessonRef": "content/general/tema-07/llicons/06-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 7. La responsabilitat patrimonial, quant al silenci de l'article 24, és:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Sempre estimatòria."
+        },
+        {
+          "key": "B",
+          "text": "Desestimatòria."
+        },
+        {
+          "key": "C",
+          "text": "Una esmena."
+        },
+        {
+          "key": "D",
+          "text": "Un registre electrònic."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "És una excepció escrita.",
+      "explanationsIncorrect": {
+        "A": "L'article diu el contrari.",
+        "C": "No és l'article 68.",
+        "D": "No és l'article 31."
+      }
+    },
+    {
+      "id": "t07-ac-q13",
+      "topic": 7,
+      "conceptId": "t07-ac",
+      "lessonRef": "content/general/tema-07/llicons/06-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 7. Un sancionador d'ofici fora de termini:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "S'estima la sanció per silenci."
+        },
+        {
+          "key": "B",
+          "text": "S'aplica l'article 95.1 com si l'inculpat hagués presentat la sol·licitud."
+        },
+        {
+          "key": "C",
+          "text": "Caduca, article 25.1.b."
+        },
+        {
+          "key": "D",
+          "text": "El tècnic arxiva sense resolució."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "La resolució de caducitat ordena l'arxiu.",
+      "explanationsIncorrect": {
+        "A": "No estima la sanció.",
+        "B": "El procediment no neix de sol·licitud.",
+        "D": "Cal la resolució que declara la caducitat."
+      }
+    },
+    {
+      "id": "t07-ac-q14",
+      "topic": 7,
+      "conceptId": "t07-ac",
+      "lessonRef": "content/general/tema-07/llicons/06-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 7. La caducitat de l'article 95:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Exigeix advertiment i tres mesos, i no és prescripció."
+        },
+        {
+          "key": "B",
+          "text": "És el termini de l'article 21.3."
+        },
+        {
+          "key": "C",
+          "text": "És el rebuig electrònic."
+        },
+        {
+          "key": "D",
+          "text": "La declara el tècnic."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Article 95.3.",
+      "explanationsIncorrect": {
+        "B": "Són tres mesos d'una altra funció.",
+        "C": "Són deu dies naturals.",
+        "D": "No és el lloc."
+      }
+    },
+    {
+      "id": "t07-ac-q15",
+      "topic": 7,
+      "conceptId": "t07-ac",
+      "lessonRef": "content/general/tema-07/llicons/06-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 7. Els dies ordinaris es compten:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Com a naturals, sempre."
+        },
+        {
+          "key": "B",
+          "text": "Des del mateix dia, inclòs el dissabte."
+        },
+        {
+          "key": "C",
+          "text": "Segons el festiu que el tècnic recordi."
+        },
+        {
+          "key": "D",
+          "text": "Com a hàbils, des de l'endemà, fora dissabtes, diumenges i festius."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Si el darrer dia és inhàbil, passa al primer hàbil.",
+      "explanationsIncorrect": {
+        "A": "Els naturals són excepció.",
+        "B": "El dissabte no compta.",
+        "C": "El calendari no s'ha obert i no es recorda."
+      }
+    },
+    {
+      "id": "t07-ac-q16",
+      "topic": 7,
+      "conceptId": "t07-ac",
+      "lessonRef": "content/general/tema-07/llicons/06-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 7. El registre electrònic en dia inhàbil:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Tanca."
+        },
+        {
+          "key": "B",
+          "text": "Rep l'escrit, i per al termini hàbil es té per presentat a la primera hora del primer hàbil següent."
+        },
+        {
+          "key": "C",
+          "text": "El té per no presentat."
+        },
+        {
+          "key": "D",
+          "text": "Compta el diumenge com a hàbil."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "Article 31.2.",
+      "explanationsIncorrect": {
+        "A": "Obre les vint-i-quatre hores.",
+        "C": "No el rebutja.",
+        "D": "No el fa hàbil."
+      }
+    },
+    {
+      "id": "t07-ac-q17",
+      "topic": 7,
+      "conceptId": "t07-ac",
+      "lessonRef": "content/general/tema-07/llicons/06-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 7. Ampliar un termini vençut:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "És possible fins a la meitat."
+        },
+        {
+          "key": "B",
+          "text": "És l'article 33."
+        },
+        {
+          "key": "C",
+          "text": "No es pot, article 32.3."
+        },
+        {
+          "key": "D",
+          "text": "És el silenci estimatori."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "La petició ha de ser abans del venciment.",
+      "explanationsIncorrect": {
+        "A": "La meitat només cap abans de vèncer.",
+        "B": "L'urgència redueix, no amplia un termini vençut.",
+        "D": "No és el silenci."
+      }
+    },
+    {
+      "id": "t07-ac-q18",
+      "topic": 7,
+      "conceptId": "t07-ac",
+      "lessonRef": "content/general/tema-07/llicons/06-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 7. L'urgència no redueix:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Els terminis de sol·licituds i recursos."
+        },
+        {
+          "key": "B",
+          "text": "Cap termini."
+        },
+        {
+          "key": "C",
+          "text": "Només el de la prova, i el doble."
+        },
+        {
+          "key": "D",
+          "text": "El deure de resoldre, que desapareix."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Article 33.1.",
+      "explanationsIncorrect": {
+        "B": "Redueix la resta a la meitat.",
+        "C": "No els dobla.",
+        "D": "L'article 21 continua."
+      }
+    },
+    {
+      "id": "t07-ac-q19",
+      "topic": 7,
+      "conceptId": "t07-ac",
+      "lessonRef": "content/general/tema-07/llicons/06-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 7. Una nota interna no demanada com a informe:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "És la resolució."
+        },
+        {
+          "key": "B",
+          "text": "És l'expedient sencer."
+        },
+        {
+          "key": "C",
+          "text": "Notifica."
+        },
+        {
+          "key": "D",
+          "text": "Queda fora de l'expedient, article 70.4."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Hi entra si és un informe demanat abans de resoldre.",
+      "explanationsIncorrect": {
+        "A": "No ho és.",
+        "B": "No ho és.",
+        "C": "No notifica."
+      }
+    },
+    {
+      "id": "t07-ac-q20",
+      "topic": 7,
+      "conceptId": "t07-ac",
+      "lessonRef": "content/general/tema-07/llicons/06-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 7. El segon intent de notificació en paper:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Es repeteix cinc vegades."
+        },
+        {
+          "key": "B",
+          "text": "És un, en hora diferent dins de tres dies, amb el tall de les quinze hores."
+        },
+        {
+          "key": "C",
+          "text": "El pot rebre un infant."
+        },
+        {
+          "key": "D",
+          "text": "Evita el BOE encara que falli."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "Article 42.2. Després, article 44.",
+      "explanationsIncorrect": {
+        "A": "És un sol intent més.",
+        "C": "Cal ser major de catorze anys.",
+        "D": "Si falla, hi ha anunci al BOE."
+      }
+    },
+    {
+      "id": "t07-ac-q21",
+      "topic": 7,
+      "conceptId": "t07-ac",
+      "lessonRef": "content/general/tema-07/llicons/06-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 7. El tècnic, davant del silenci:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "El declara estimatori perquè han passat tres mesos."
+        },
+        {
+          "key": "B",
+          "text": "El declara desestimatori per costum del taller."
+        },
+        {
+          "key": "C",
+          "text": "No en declara el sentit. La norma sectorial pot no estar llegida."
+        },
+        {
+          "key": "D",
+          "text": "Arxiva sense resolució."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "L'article 24 té excepcions i l'article 21 obliga a resoldre.",
+      "explanationsIncorrect": {
+        "A": "El de tres mesos és supletori i el sentit no és automàtic.",
+        "B": "No hi ha aquest costum legal.",
+        "D": "No és la seva competència."
+      }
+    },
+    {
+      "id": "t07-ac-q22",
+      "topic": 7,
+      "conceptId": "t07-ac",
+      "lessonRef": "content/general/tema-07/llicons/06-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 7. Identificar la norma del termini vol dir:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Mirar primer la norma del procediment i, si no en fixa, l'article 21.3."
+        },
+        {
+          "key": "B",
+          "text": "Aplicar sempre deu dies."
+        },
+        {
+          "key": "C",
+          "text": "Aplicar el ROM."
+        },
+        {
+          "key": "D",
+          "text": "Aplicar el Codi civil."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "No s'ha llegit l'ordenança concreta.",
+      "explanationsIncorrect": {
+        "B": "Deu dies no és el termini màxim supletori.",
+        "C": "El ROM no és aquesta norma.",
+        "D": "El Codi civil no fixa aquest termini."
+      }
+    },
+    {
+      "id": "t07-ac-q23",
+      "topic": 7,
+      "conceptId": "t07-ac",
+      "lessonRef": "content/general/tema-07/llicons/06-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 7. L'article 23 i l'article 32:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Són el mateix."
+        },
+        {
+          "key": "B",
+          "text": "Tots dos redueixen a la meitat."
+        },
+        {
+          "key": "C",
+          "text": "Tots dos són la caducitat."
+        },
+        {
+          "key": "D",
+          "text": "El 23 amplia el termini màxim per resoldre i notificar. El 32 amplia altres terminis, com a màxim la meitat."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Cap dels dos no amplia un termini ja vençut en el cas de l'article 32.",
+      "explanationsIncorrect": {
+        "A": "No ho són.",
+        "B": "Reduir és l'article 33.",
+        "C": "La caducitat és als articles 25 i 95."
+      }
+    },
+    {
+      "id": "t07-ac-q24",
+      "topic": 7,
+      "conceptId": "t07-ac",
+      "lessonRef": "content/general/tema-07/llicons/06-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 7. Un tercer personat i el desistiment:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "No tenen cap regla."
+        },
+        {
+          "key": "B",
+          "text": "El tercer pot demanar que el procediment continuï en deu dies."
+        },
+        {
+          "key": "C",
+          "text": "El desistiment és una denúncia."
+        },
+        {
+          "key": "D",
+          "text": "El silenci estima."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "Article 94.4.",
+      "explanationsIncorrect": {
+        "A": "L'article la té.",
+        "C": "No ho és.",
+        "D": "No és l'efecte."
+      }
+    },
+    {
+      "id": "t07-ac-q25",
+      "topic": 7,
+      "conceptId": "t07-ac",
+      "lessonRef": "content/general/tema-07/llicons/06-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 7. La prova només es rebutja:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Si el tècnic no hi és."
+        },
+        {
+          "key": "B",
+          "text": "Sense motivar."
+        },
+        {
+          "key": "C",
+          "text": "Quan sigui manifestament improcedent o innecessària, amb resolució motivada."
+        },
+        {
+          "key": "D",
+          "text": "Sempre que duri més de deu dies."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Article 77.3. El període ordinari és de deu a trenta dies.",
+      "explanationsIncorrect": {
+        "A": "No és el motiu.",
+        "B": "Cal motivació.",
+        "D": "La durada no és el motiu de rebuig."
+      }
+    },
+    {
+      "id": "t07-ac-q26",
+      "topic": 7,
+      "conceptId": "t07-ac",
+      "lessonRef": "content/general/tema-07/llicons/06-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 7. Un informe preceptiu que no arriba:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Pot suspendre el termini màxim, i aquesta suspensió no passa de tres mesos."
+        },
+        {
+          "key": "B",
+          "text": "Suspèn sense límit."
+        },
+        {
+          "key": "C",
+          "text": "És la caducitat de l'interessat."
+        },
+        {
+          "key": "D",
+          "text": "Notifica la resolució."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Articles 80.3 i 22.1.d.",
+      "explanationsIncorrect": {
+        "B": "Hi ha el límit de tres mesos.",
+        "C": "No és l'article 95.",
+        "D": "No notifica."
+      }
+    },
+    {
+      "id": "t07-ac-q27",
+      "topic": 7,
+      "conceptId": "t07-ac",
+      "lessonRef": "content/general/tema-07/llicons/06-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 7. La resolució a sol·licitud:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Pot agreujar la situació inicial."
+        },
+        {
+          "key": "B",
+          "text": "Pot no decidir les qüestions plantejades."
+        },
+        {
+          "key": "C",
+          "text": "La substitueix el silenci i ja no cal expressar-la."
+        },
+        {
+          "key": "D",
+          "text": "Ha de ser congruent i no pot agreujar la situació inicial."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Article 88.2. L'obligació de resoldre continua.",
+      "explanationsIncorrect": {
+        "A": "El precepte ho prohibeix.",
+        "B": "L'apartat 1 mana decidir-les.",
+        "C": "El silenci no dispensa."
+      }
+    },
+    {
+      "id": "t07-ac-q28",
+      "topic": 7,
+      "conceptId": "t07-ac",
+      "lessonRef": "content/general/tema-07/llicons/06-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 7. Dies naturals:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Són la regla de tots els terminis de deu dies."
+        },
+        {
+          "key": "B",
+          "text": "Només si una llei o el dret de la Unió ho diuen, i la notificació ho fa constar."
+        },
+        {
+          "key": "C",
+          "text": "Inclouen el dissabte com a regla de l'article 30.2 sense més."
+        },
+        {
+          "key": "D",
+          "text": "Els fixa el taller."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "L'article 30.2.",
+      "explanationsIncorrect": {
+        "A": "L'esmena de deu dies no es declara natural per aquesta lliçó.",
+        "C": "La regla és hàbil.",
+        "D": "No els fixa."
+      }
+    },
+    {
+      "id": "t07-ac-q29",
+      "topic": 7,
+      "conceptId": "t07-ac",
+      "lessonRef": "content/general/tema-07/llicons/06-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 7. El certificat de silenci:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "El fa el tècnic el mateix dia."
+        },
+        {
+          "key": "B",
+          "text": "Substitueix l'article 21."
+        },
+        {
+          "key": "C",
+          "text": "S'expedeix d'ofici en quinze dies des que expira el termini màxim."
+        },
+        {
+          "key": "D",
+          "text": "És l'esmena."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Article 24.4.",
+      "explanationsIncorrect": {
+        "A": "No és el subjecte ni el termini.",
+        "B": "No el substitueix.",
+        "D": "No és l'article 68."
+      }
+    },
+    {
+      "id": "t07-ac-q30",
+      "topic": 7,
+      "conceptId": "t07-ac",
+      "lessonRef": "content/general/tema-07/llicons/06-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 7. Queda fora d'aquest tema, perquè no s'ha obert:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "El model català d'administració electrònica, el calendari anual d'inhàbils i la Llei 40/2015."
+        },
+        {
+          "key": "B",
+          "text": "L'article 30."
+        },
+        {
+          "key": "C",
+          "text": "L'article 68."
+        },
+        {
+          "key": "D",
+          "text": "L'article 24."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Això és el límit de la fitxa.",
+      "explanationsIncorrect": {
+        "B": "S'ha llegit.",
+        "C": "S'ha llegit.",
+        "D": "S'ha llegit."
+      }
+    }
+  ]
+}

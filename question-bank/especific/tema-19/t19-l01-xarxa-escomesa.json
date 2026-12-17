@@ -1,0 +1,156 @@
+{
+  "topic": 19,
+  "lessonId": "t19-l01-xarxa-escomesa",
+  "questions": [
+    {
+      "id": "t19-l01-q01", "topic": 19, "lessonId": "t19-l01-xarxa-escomesa",
+      "difficulty": "basic", "questionType": "conceptual",
+      "prompt": "En un edifici connectat al servei urbà, quin tram enllaça la xarxa exterior amb la instal·lació general de l’immoble?",
+      "options": [
+        {"key": "A", "text": "El distribuïdor principal de l’edifici."},
+        {"key": "B", "text": "El ramal d’escomesa."},
+        {"key": "C", "text": "La derivació particular d’un local."},
+        {"key": "D", "text": "El muntant que alimenta les plantes."}
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "L’escomesa enllaça la xarxa exterior amb la instal·lació general.",
+      "explanationsIncorrect": {"A": "El distribuïdor ja forma part de la instal·lació general.", "C": "La derivació particular serveix una unitat de consum.", "D": "El muntant distribueix aigua en altura dins l’edifici."},
+      "source": "CTE, DB HS 4, apartats 3.1 i 3.2.1.1.", "verificationStatus": "verified"
+    },
+    {
+      "id": "t19-l01-q02", "topic": 19, "lessonId": "t19-l01-xarxa-escomesa",
+      "difficulty": "basic", "questionType": "normative",
+      "prompt": "Quina parella presenta el DB HS 4 com a alternatives per fer la presa a la xarxa exterior?",
+      "options": [
+        {"key": "A", "text": "Filtre general o vàlvula de retenció."},
+        {"key": "B", "text": "Comptador general o clau de presa."},
+        {"key": "C", "text": "Clau de tall general o clau de tall exterior."},
+        {"key": "D", "text": "Clau de presa o collarí de presa en càrrega."}
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Són les dues alternatives de presa que enumera l’apartat 3.2.1.1, paràgraf 1, lletra a.",
+      "explanationsIncorrect": {"A": "Filtrar i evitar retorns no són alternatives de presa.", "B": "Mesurar el volum no substitueix la connexió.", "C": "Els dos talls tenen posicions diferenciades i no són les alternatives de presa."},
+      "source": "CTE, DB HS 4, apartat 3.2.1.1, paràgraf 1.a.", "verificationStatus": "verified"
+    },
+    {
+      "id": "t19-l01-q03", "topic": 19, "lessonId": "t19-l01-xarxa-escomesa",
+      "difficulty": "basic", "questionType": "conceptual",
+      "prompt": "Un plànol indica una clau de tall fora de la propietat. A quin conjunt l’adscriu el DB HS 4 en l’esquema de xarxa exterior?",
+      "options": [
+        {"key": "A", "text": "A l’escomesa."},
+        {"key": "B", "text": "A la derivació de l’aparell receptor."},
+        {"key": "C", "text": "Al circuit de retorn d’aigua calenta."},
+        {"key": "D", "text": "Al conjunt de claus particulars dels locals."}
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "El tall exterior és un dels mínims de l’escomesa.",
+      "explanationsIncorrect": {"B": "L’aparell receptor és al final de la distribució.", "C": "El retorn d’aigua calenta és un altre circuit.", "D": "L’aïllament d’un local no defineix el tall exterior de l’escomesa."},
+      "source": "CTE, DB HS 4, apartat 3.2.1.1, paràgraf 1.c.", "verificationStatus": "verified"
+    },
+    {
+      "id": "t19-l01-q04", "topic": 19, "lessonId": "t19-l01-xarxa-escomesa",
+      "difficulty": "intermediate", "questionType": "case-study",
+      "prompt": "Un projecte preveu un armari del comptador general. On s’ha de representar la clau de tall general segons el DB HS 4?",
+      "options": [
+        {"key": "A", "text": "A la via pública al costat de la presa."},
+        {"key": "B", "text": "En qualsevol local privatiu si és al costat de l’armari."},
+        {"key": "C", "text": "Dins l’armari, complint també les condicions d’accés i identificació."},
+        {"key": "D", "text": "Fora de l’armari en un punt comú, encara que l’armari sigui accessible."}
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Quan es disposa d’armari o arqueta del comptador general, la clau general s’hi allotja.",
+      "explanationsIncorrect": {"A": "Confondria el tall general interior amb el tall exterior.", "B": "La proximitat no substitueix la zona comuna ni la ubicació prevista.", "D": "L’existència de l’armari concreta el requisit general d’ubicació."},
+      "source": "CTE, DB HS 4, apartat 3.2.1.2.1.", "verificationStatus": "verified"
+    },
+    {
+      "id": "t19-l01-q05", "topic": 19, "lessonId": "t19-l01-xarxa-escomesa",
+      "difficulty": "intermediate", "questionType": "normative",
+      "prompt": "Al text d’AMSA de l’1/10/2008, quines dues claus queden reservades als agents de l’empresa?",
+      "options": [
+        {"key": "A", "text": "La de registre i la de pas interior."},
+        {"key": "B", "text": "La de presa i la de registre."},
+        {"key": "C", "text": "La de presa i la de pas interior."},
+        {"key": "D", "text": "La de pas interior i la particular del local."}
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "L’article 4.e es refereix expressament a la presa i al registre.",
+      "explanationsIncorrect": {"A": "Substitueix la presa per la clau de pas.", "C": "La segona clau reservada és la de registre.", "D": "La parella no correspon als dos elements que identifica la reserva."},
+      "source": "Reglament del servei d’abastament de Mataró, text d’AMSA de 2008, art. 4.e.", "verificationStatus": "partial"
+    },
+    {
+      "id": "t19-l01-q06", "topic": 19, "lessonId": "t19-l01-xarxa-escomesa",
+      "difficulty": "intermediate", "questionType": "case-study",
+      "prompt": "Al pati apareix un bassal al costat del pas de l’escomesa, sense cap altra evidència. Quina anotació separa millor observació i hipòtesi?",
+      "options": [
+        {"key": "A", "text": "Aigua al pati al costat del traçat; origen pendent de localitzar."},
+        {"key": "B", "text": "Ruptura acreditada del ramal per coincidència amb el traçat."},
+        {"key": "C", "text": "Fuita interior confirmada perquè el pati és de l’immoble."},
+        {"key": "D", "text": "Defecte del mesurador confirmat per proximitat a la façana."}
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "La ubicació observada orienta la comprovació, però no identifica el punt de sortida de l’aigua dins la instal·lació.",
+      "explanationsIncorrect": {"B": "La coincidència de traçat és un indici, no una confirmació.", "C": "El límit de propietat del paviment no identifica el conducte.", "D": "No hi ha informació sobre el mesurador."},
+      "source": "Supòsit propi de registre d’incidències sobre l’esquema del DB HS 4, apartat 3.1. Bona pràctica.", "verificationStatus": "verified"
+    },
+    {
+      "id": "t19-l01-q07", "topic": 19, "lessonId": "t19-l01-xarxa-escomesa",
+      "difficulty": "intermediate", "questionType": "normative",
+      "prompt": "Quina dada sobre el reglament d’aigua acredita el comunicat municipal del 4 de desembre de 2026?",
+      "options": [
+        {"key": "A", "text": "La publicació íntegra del text definitivament aprovat."},
+        {"key": "B", "text": "La finalització del tràmit d’informació pública sense al·legacions."},
+        {"key": "C", "text": "L’entrada en vigor del text nou el dia del Ple."},
+        {"key": "D", "text": "L’aprovació inicial i la previsió d’un tràmit d’informació pública."}
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "La notícia distingeix l’acord inicial del futur tràmit públic i de l’aprovació definitiva.",
+      "explanationsIncorrect": {"A": "La notícia no és una publicació definitiva de l’articulat.", "B": "El tràmit s’anuncia com a posterior.", "C": "La data de l’acord inicial no prova l’entrada en vigor."},
+      "source": "Ajuntament de Mataró, comunicat sobre l’actualització del reglament del servei d’aigua, 4/12/2026.", "verificationStatus": "partial"
+    },
+    {
+      "id": "t19-l01-q08", "topic": 19, "lessonId": "t19-l01-xarxa-escomesa",
+      "difficulty": "advanced", "questionType": "case-study",
+      "prompt": "Segons el text d’AMSA de 2008, si una obra causa una avaria confirmada al ramal, quina relació hi ha entre reparació i cost?",
+      "options": [
+        {"key": "A", "text": "El causant repara el ramal perquè en pot assumir el cost."},
+        {"key": "B", "text": "AMSA repara i queda exclosa la repercussió a tercers."},
+        {"key": "C", "text": "AMSA repara i el cost es pot repercutir al causant."},
+        {"key": "D", "text": "La propietat repara perquè en va pagar la instal·lació."}
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "L’article 29 separa qui efectua la reparació de la possible repercussió al causant.",
+      "explanationsIncorrect": {"A": "Assumir costos no atribueix l’execució de la reparació.", "B": "El text preveu la repercussió al causant.", "D": "El règim del cost inicial no determina l’executor de la reparació."},
+      "source": "Reglament del servei d’abastament de Mataró, text d’AMSA de 2008, art. 29.", "verificationStatus": "partial"
+    },
+    {
+      "id": "t19-l01-q09", "topic": 19, "lessonId": "t19-l01-xarxa-escomesa",
+      "difficulty": "advanced", "questionType": "normative",
+      "prompt": "Dos edificis tenen mesura en façana. El primer té un mesurador individual, el segon una bateria de divisionaris. Quins inicis de la instal·lació interior distingeix l’article 4.e del text d’AMSA de 2008?",
+      "options": [
+        {"key": "A", "text": "Primer, el mesurador; segon, la bateria."},
+        {"key": "B", "text": "Primer, la clau de registre; segon, cada aixeta particular."},
+        {"key": "C", "text": "En tots dos, cada mesurador per separat, exclosa la bateria."},
+        {"key": "D", "text": "En tots dos, la presa sobre la xarxa de distribució."}
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Els dos supòsits de mesura en façana tenen límits específics diferents.",
+      "explanationsIncorrect": {"B": "Ni el registre exterior ni l’aixeta defineixen aquests límits.", "C": "El cas divisionari es refereix a la bateria.", "D": "La presa és sobre la xarxa i no és el límit interior d’aquests casos."},
+      "source": "Reglament del servei d’abastament de Mataró, text d’AMSA de 2008, art. 4.e i 39.", "verificationStatus": "partial"
+    },
+    {
+      "id": "t19-l01-q10", "topic": 19, "lessonId": "t19-l01-xarxa-escomesa",
+      "difficulty": "advanced", "questionType": "case-study",
+      "prompt": "Una memòria dibuixa presa, tub i clau general interior, però omet el tall exterior perquè «ja es pot interrompre tot l’edifici». Quin és el defecte del raonament segons el DB HS 4?",
+      "options": [
+        {"key": "A", "text": "L’únic element que falta és un segon comptador general."},
+        {"key": "B", "text": "Confón una funció de la instal·lació general amb un mínim propi de l’escomesa."},
+        {"key": "C", "text": "La clau general interior ha d’anar sempre sobre la xarxa exterior."},
+        {"key": "D", "text": "La presència d’un tub obliga a posar simultàniament clau de presa i collarí."}
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "El tall exterior i la clau general interior són requisits diferenciats als apartats 3.2.1.1 i 3.2.1.2.1.",
+      "explanationsIncorrect": {"A": "Un altre comptador no cobreix el tall exterior.", "C": "La clau general se situa dins de la propietat.", "D": "La clau de presa i el collarí són opcions alternatives."},
+      "source": "CTE, DB HS 4, apartats 3.2.1.1 i 3.2.1.2.1.", "verificationStatus": "verified"
+    }
+  ]
+}

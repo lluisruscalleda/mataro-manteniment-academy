@@ -1,0 +1,56 @@
+{
+  "conceptId": "t10-l05-retribucions",
+  "topic": 10,
+  "cards": [
+    {
+      "id": "t10-l05-fc01",
+      "topic": 10,
+      "lessonId": "t10-l05",
+      "front": "Bàsiques",
+      "back": "Sou i triennis. Cada tres anys.",
+      "tags": [
+        "tema-10"
+      ]
+    },
+    {
+      "id": "t10-l05-fc02",
+      "topic": 10,
+      "lessonId": "t10-l05",
+      "front": "Pagues",
+      "back": "Dues. Fora: factors c i d.",
+      "tags": [
+        "tema-10"
+      ]
+    },
+    {
+      "id": "t10-l05-fc03",
+      "topic": 10,
+      "lessonId": "t10-l05",
+      "front": "Interí",
+      "back": "Article 25.1: no s'hi esmenta el factor de carrera.",
+      "tags": [
+        "tema-10"
+      ]
+    },
+    {
+      "id": "t10-l05-fc04",
+      "topic": 10,
+      "lessonId": "t10-l05",
+      "front": "Quanties",
+      "back": "Llei de pressupostos, no llegida. Cap euro d'aquesta lliçó és real.",
+      "tags": [
+        "tema-10"
+      ]
+    },
+    {
+      "id": "t10-l05-fc05",
+      "topic": 10,
+      "lessonId": "t10-l05",
+      "front": "Vigència",
+      "back": "Disposició final quarta, excepte l'article 25.2.",
+      "tags": [
+        "tema-10"
+      ]
+    }
+  ]
+}

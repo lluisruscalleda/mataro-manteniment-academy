@@ -1,0 +1,396 @@
+{
+  "conceptId": "t17-l04-ordre-coordinacio",
+  "topic": 17,
+  "questions": [
+    {
+      "id": "t17-l04-ordre-coordinacio-q01",
+      "topic": 17,
+      "conceptId": "t17-l04-ordre-coordinacio",
+      "lessonId": "t17-l04-ordre-coordinacio",
+      "lessonRef": "content/especific/tema-17/llicons/04-ordre-coordinacio.md",
+      "difficulty": "basic",
+      "questionType": "conceptual",
+      "prompt": "Què acredita per si sola l’assignació d’una ordre de treball interna?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Que hi ha un encàrrec registrat"
+        },
+        {
+          "key": "B",
+          "text": "La conformitat de la instal·lació"
+        },
+        {
+          "key": "C",
+          "text": "La qualificació especialitzada"
+        },
+        {
+          "key": "D",
+          "text": "Una autorització elèctrica general"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "El document de gestió assigna la feina però no crea competències preventives.",
+      "explanationsIncorrect": {
+        "B": "Un encàrrec no és el resultat d’una inspecció.",
+        "C": "L’OT no acredita formació ni experiència certificada.",
+        "D": "L’autorització depèn de l’empresari i de treballs determinats."
+      },
+      "source": "Aplicació didàctica: Ordre de treball, coordinació i retorn al servei, apartats C–G. Marc de referència: RD 614/2001, risc elèctric, art. 4: https://www.boe.es/buscar/act.php?id=BOE-A-2001-11881#a4 · RD 614/2001, risc elèctric, annex I, punts 13 i 14: https://www.boe.es/buscar/act.php?id=BOE-A-2001-11881#ani",
+      "normativeReference": "RD 614/2001, risc elèctric, art. 4; RD 614/2001, risc elèctric, annex I, punts 13 i 14",
+      "verificationStatus": "Aplicació pedagògica amb marc oficial consultat"
+    },
+    {
+      "id": "t17-l04-ordre-coordinacio-q02",
+      "topic": 17,
+      "conceptId": "t17-l04-ordre-coordinacio",
+      "lessonId": "t17-l04-ordre-coordinacio",
+      "lessonRef": "content/especific/tema-17/llicons/04-ordre-coordinacio.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Què delimita la categoria bàsica d’empresa instal·ladora de baixa tensió?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Només l’emissió de pressupostos"
+        },
+        {
+          "key": "B",
+          "text": "Tota instal·lació sense excepcions si és manteniment"
+        },
+        {
+          "key": "C",
+          "text": "Les instal·lacions no reservades a la categoria especialista"
+        },
+        {
+          "key": "D",
+          "text": "Només instal·lacions de titularitat privada"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "L’apartat 3.1 defineix l’abast general amb aquesta reserva.",
+      "explanationsIncorrect": {
+        "A": "La categoria permet executar, mantenir i reparar en el seu àmbit.",
+        "B": "La reserva també afecta activitats de manteniment i reparació.",
+        "D": "La classificació no depèn del caràcter públic del titular."
+      },
+      "source": "RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-03, apartats 3, 5 i 7: https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-3",
+      "normativeReference": "RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-03, apartats 3, 5 i 7",
+      "verificationStatus": "Text oficial consultat"
+    },
+    {
+      "id": "t17-l04-ordre-coordinacio-q03",
+      "topic": 17,
+      "conceptId": "t17-l04-ordre-coordinacio",
+      "lessonId": "t17-l04-ordre-coordinacio",
+      "lessonRef": "content/especific/tema-17/llicons/04-ordre-coordinacio.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Dues contractistes coincideixen al centre sense contracte entre elles. Quin principi s’aplica?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Només coopera qui hi va arribar primer"
+        },
+        {
+          "key": "B",
+          "text": "La cooperació comença després del primer accident"
+        },
+        {
+          "key": "C",
+          "text": "Només cooperen si comparteixen asseguradora"
+        },
+        {
+          "key": "D",
+          "text": "Han de cooperar en prevenció"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "La concurrència activa la cooperació encara que no hi hagi vincle contractual directe.",
+      "explanationsIncorrect": {
+        "A": "L’ordre d’arribada no elimina la reciprocitat.",
+        "B": "La informació preventiva s’ha d’intercanviar abans de començar.",
+        "C": "L’art. 4 no estableix aquesta condició."
+      },
+      "source": "RD 171/2004, coordinació d’activitats empresarials, art. 4: https://www.boe.es/buscar/act.php?id=BOE-A-2004-1848#a4",
+      "normativeReference": "RD 171/2004, coordinació d’activitats empresarials, art. 4",
+      "verificationStatus": "Text oficial consultat"
+    },
+    {
+      "id": "t17-l04-ordre-coordinacio-q04",
+      "topic": 17,
+      "conceptId": "t17-l04-ordre-coordinacio",
+      "lessonId": "t17-l04-ordre-coordinacio",
+      "lessonRef": "content/especific/tema-17/llicons/04-ordre-coordinacio.md",
+      "difficulty": "intermediate",
+      "questionType": "case-study",
+      "prompt": "La consergeria comunica «llum irregular a ponent des de les vuit». Quina anotació conserva millor la qualitat de la informació?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Defecte d’aïllament confirmat a les 08.00"
+        },
+        {
+          "key": "B",
+          "text": "Intermitència comunicada a ponent des de les 08.00, origen pendent"
+        },
+        {
+          "key": "C",
+          "text": "Comandament reparat a les 08.00"
+        },
+        {
+          "key": "D",
+          "text": "Tall total de l’edifici des de les 08.00"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "Recull símptoma, font indirecta, zona i hora sense inventar una causa.",
+      "explanationsIncorrect": {
+        "A": "L’avís no conté cap resultat d’aïllament.",
+        "C": "S’ha comunicat una incidència, no una reparació.",
+        "D": "La zona i el tipus d’afectació han estat ampliats sense dades."
+      },
+      "source": "Aplicació didàctica: Ordre de treball, coordinació i retorn al servei, apartats C–G. Marc de referència: RD 614/2001, risc elèctric, art. 4: https://www.boe.es/buscar/act.php?id=BOE-A-2001-11881#a4 · RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-03, apartats 3, 5 i 7: https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-3",
+      "normativeReference": "RD 614/2001, risc elèctric, art. 4; RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-03, apartats 3, 5 i 7",
+      "verificationStatus": "Aplicació pedagògica amb marc oficial consultat"
+    },
+    {
+      "id": "t17-l04-ordre-coordinacio-q05",
+      "topic": 17,
+      "conceptId": "t17-l04-ordre-coordinacio",
+      "lessonId": "t17-l04-ordre-coordinacio",
+      "lessonRef": "content/especific/tema-17/llicons/04-ordre-coordinacio.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Quina situació compleix la definició de treballador qualificat de l’annex I del RD 614/2001?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Empleat amb antiguitat genèrica en una oficina"
+        },
+        {
+          "key": "B",
+          "text": "Titulat sense autorització per al treball corresponent"
+        },
+        {
+          "key": "C",
+          "text": "Autoritzat amb coneixements especialitzats per formació professional acreditada"
+        },
+        {
+          "key": "D",
+          "text": "Autoritzat sense coneixements especialitzats"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Combina autorització i una via vàlida de coneixement especialitzat.",
+      "explanationsIncorrect": {
+        "A": "L’antiguitat no acredita l’experiència especialitzada requerida.",
+        "B": "La titulació sola no substitueix la condició d’autoritzat.",
+        "D": "És insuficient per a la categoria de qualificat."
+      },
+      "source": "RD 614/2001, risc elèctric, annex I, punts 13 i 14: https://www.boe.es/buscar/act.php?id=BOE-A-2001-11881#ani",
+      "normativeReference": "RD 614/2001, risc elèctric, annex I, punts 13 i 14",
+      "verificationStatus": "Text oficial consultat"
+    },
+    {
+      "id": "t17-l04-ordre-coordinacio-q06",
+      "topic": 17,
+      "conceptId": "t17-l04-ordre-coordinacio",
+      "lessonId": "t17-l04-ordre-coordinacio",
+      "lessonRef": "content/especific/tema-17/llicons/04-ordre-coordinacio.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Què ha d’incloure la informació de l’empresari titular del centre als altres empresaris segons l’art. 7?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Només els riscos que aporta cada contractista"
+        },
+        {
+          "key": "B",
+          "text": "Riscos propis que els puguin afectar, prevenció i mesures d’emergència"
+        },
+        {
+          "key": "C",
+          "text": "Només l’horari i el cost de la intervenció"
+        },
+        {
+          "key": "D",
+          "text": "Només el certificat elèctric de l’edifici"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "El deure abasta tant el risc com la resposta preventiva i d’emergència.",
+      "explanationsIncorrect": {
+        "A": "Aquesta és una part de l’intercanvi entre concurrents, no la informació pròpia del centre.",
+        "C": "Són dades organitzatives insuficients com a informació preventiva.",
+        "D": "No necessàriament descriu els riscos actuals ni les mesures d’emergència."
+      },
+      "source": "RD 171/2004, coordinació d’activitats empresarials, art. 7: https://www.boe.es/buscar/act.php?id=BOE-A-2004-1848#a7",
+      "normativeReference": "RD 171/2004, coordinació d’activitats empresarials, art. 7",
+      "verificationStatus": "Text oficial consultat"
+    },
+    {
+      "id": "t17-l04-ordre-coordinacio-q07",
+      "topic": 17,
+      "conceptId": "t17-l04-ordre-coordinacio",
+      "lessonId": "t17-l04-ordre-coordinacio",
+      "lessonRef": "content/especific/tema-17/llicons/04-ordre-coordinacio.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Quan requereix forma escrita l’intercanvi preventiu de l’art. 4.2 del RD 171/2004?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Quan alguna empresa genera riscos qualificats de greus o molt greus"
+        },
+        {
+          "key": "B",
+          "text": "Només quan els locals són de pública concurrència"
+        },
+        {
+          "key": "C",
+          "text": "Quan acaba el torn encara que ja s’hagin iniciat els treballs"
+        },
+        {
+          "key": "D",
+          "text": "Únicament després d’un accident amb baixa"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "La gravetat del risc generat determina aquesta exigència.",
+      "explanationsIncorrect": {
+        "B": "Aquest no és el criteri de l’art. 4.2.",
+        "C": "La informació inicial ha d’arribar abans de l’inici.",
+        "D": "No es condiciona a l’existència d’un dany previ."
+      },
+      "source": "RD 171/2004, coordinació d’activitats empresarials, art. 4: https://www.boe.es/buscar/act.php?id=BOE-A-2004-1848#a4",
+      "normativeReference": "RD 171/2004, coordinació d’activitats empresarials, art. 4",
+      "verificationStatus": "Text oficial consultat"
+    },
+    {
+      "id": "t17-l04-ordre-coordinacio-q08",
+      "topic": 17,
+      "conceptId": "t17-l04-ordre-coordinacio",
+      "lessonId": "t17-l04-ordre-coordinacio",
+      "lessonRef": "content/especific/tema-17/llicons/04-ordre-coordinacio.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "El titular del centre hi té treballadors propis i ja ha rebut la informació de les empreses concurrents. Què afegeix l’art. 8?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Substituir els plans preventius de cada empresa per una factura"
+        },
+        {
+          "key": "B",
+          "text": "Assumir la qualificació elèctrica del personal extern"
+        },
+        {
+          "key": "C",
+          "text": "Deixar les instruccions per al tancament de l’OT"
+        },
+        {
+          "key": "D",
+          "text": "Donar instruccions adequades de prevenció i emergència als altres empresaris"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Es compleixen els pressupòsits del deure d’instrucció del titular.",
+      "explanationsIncorrect": {
+        "A": "Cada empresa conserva les seves responsabilitats preventives.",
+        "B": "Les instruccions no acrediten qualificació tècnica.",
+        "C": "S’han de proporcionar abans de l’inici i actualitzar quan pertoqui."
+      },
+      "source": "RD 171/2004, coordinació d’activitats empresarials, art. 8: https://www.boe.es/buscar/act.php?id=BOE-A-2004-1848#a8",
+      "normativeReference": "RD 171/2004, coordinació d’activitats empresarials, art. 8",
+      "verificationStatus": "Text oficial consultat"
+    },
+    {
+      "id": "t17-l04-ordre-coordinacio-q09",
+      "topic": 17,
+      "conceptId": "t17-l04-ordre-coordinacio",
+      "lessonId": "t17-l04-ordre-coordinacio",
+      "lessonRef": "content/especific/tema-17/llicons/04-ordre-coordinacio.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Quina obligació concreta té l’empresa instal·ladora davant perill manifest segons la ITC-BT-03, 7.f?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Esperar 24 hores abans d’avisar els usuaris"
+        },
+        {
+          "key": "B",
+          "text": "Avís immediat als usuaris i, si escau, a la subministradora, i comunicació autonòmica en un màxim de 24 hores"
+        },
+        {
+          "key": "C",
+          "text": "Reparar definitivament qualsevol avaria abans de 24 hores"
+        },
+        {
+          "key": "D",
+          "text": "Informar només l’organisme a la propera inspecció"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "La norma diferencia destinataris i moments de comunicació.",
+      "explanationsIncorrect": {
+        "A": "L’avís als usuaris és immediat.",
+        "C": "El màxim de 24 hores correspon a una comunicació, no a la reparació.",
+        "D": "No compleix l’avís immediat ni la comunicació a l’òrgan competent."
+      },
+      "source": "RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-03, apartats 3, 5 i 7: https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-3",
+      "normativeReference": "RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-03, apartats 3, 5 i 7",
+      "verificationStatus": "Text oficial consultat"
+    },
+    {
+      "id": "t17-l04-ordre-coordinacio-q10",
+      "topic": 17,
+      "conceptId": "t17-l04-ordre-coordinacio",
+      "lessonId": "t17-l04-ordre-coordinacio",
+      "lessonRef": "content/especific/tema-17/llicons/04-ordre-coordinacio.md",
+      "difficulty": "advanced",
+      "questionType": "case-study",
+      "prompt": "El gestor rep una factura de modificació i un informe funcional, però l’esquema ja no representa el circuit. Què manca documentalment?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Una renúncia del titular a conèixer la modificació"
+        },
+        {
+          "key": "B",
+          "text": "Només la data de pagament"
+        },
+        {
+          "key": "C",
+          "text": "Un canvi de codi de l’OT sense revisar la documentació"
+        },
+        {
+          "key": "D",
+          "text": "El complement necessari de les instruccions i de la representació afectada"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "L’art. 19 exigeix completar la informació quan cal per modificació o ampliació.",
+      "explanationsIncorrect": {
+        "A": "No substitueix el complement documental exigit.",
+        "B": "La informació econòmica no actualitza l’esquema.",
+        "C": "Una nova referència no corregeix una representació inexacta."
+      },
+      "source": "Aplicació didàctica: Ordre de treball, coordinació i retorn al servei, apartats C–G. Marc de referència: RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-03, apartats 3, 5 i 7: https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-3 · RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), art. 19: https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#a1-11",
+      "normativeReference": "RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-03, apartats 3, 5 i 7; RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), art. 19",
+      "verificationStatus": "Aplicació pedagògica amb marc oficial consultat"
+    }
+  ]
+}

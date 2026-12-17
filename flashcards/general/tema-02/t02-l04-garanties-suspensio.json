@@ -1,0 +1,62 @@
+{
+  "conceptId": "t02-l04-garanties-suspensio",
+  "topic": 2,
+  "cards": [
+    {
+      "id": "t02-l04-fc01",
+      "topic": 2,
+      "lessonId": "t02-l04-garanties-suspensio",
+      "front": "Article 53, tres règims",
+      "back": "Capítol segon: vincula i només per llei, respectant el contingut essencial. Article 14 i secció primera, més l'objecció de consciència: procediment preferent i empara. Capítol tercer: només segons la llei de desenvolupament.",
+      "tags": ["article 53"]
+    },
+    {
+      "id": "t02-l04-fc02",
+      "topic": 2,
+      "lessonId": "t02-l04-garanties-suspensio",
+      "front": "Article 54",
+      "back": "Defensor del Poble: alt comissionat de les Corts, designat per elles, defensa els drets del títol I i pot supervisar l'Administració. L'article no fixa majoria ni mandat. La llei orgànica no s'ha obert.",
+      "tags": ["article 54"]
+    },
+    {
+      "id": "t02-l04-fc03",
+      "topic": 2,
+      "lessonId": "t02-l04-garanties-suspensio",
+      "front": "Quin estat suspèn drets",
+      "back": "L'article 55.1: excepció i setge. L'alarma no. En l'excepció no se suspèn l'article 17.3. Aquesta salvaguarda no es predica, amb les mateixes paraules, del setge.",
+      "tags": ["article 55"]
+    },
+    {
+      "id": "t02-l04-fc04",
+      "topic": 2,
+      "lessonId": "t02-l04-garanties-suspensio",
+      "front": "Llista de l'article 55.1",
+      "back": "Article 17, excepte l'apartat 3 en l'excepció; 18.2 i 18.3; 19; 20.1.a, 20.1.d i 20.5; 21; 28.2; 37.2.",
+      "tags": ["article 55"]
+    },
+    {
+      "id": "t02-l04-fc05",
+      "topic": 2,
+      "lessonId": "t02-l04-garanties-suspensio",
+      "front": "Què no se suspèn",
+      "back": "No són a la llista la llibertat sindical de l'article 28.1, la negociació col·lectiva de l'article 37.1, la llibertat de càtedra ni l'honor i la intimitat de l'article 18.1.",
+      "tags": ["article 55"]
+    },
+    {
+      "id": "t02-l04-fc06",
+      "topic": 2,
+      "lessonId": "t02-l04-garanties-suspensio",
+      "front": "Article 55.2",
+      "back": "Suspensió individual dels articles 17.2, 18.2 i 18.3, per a persones determinades, amb jutge i control parlamentari, en investigacions de bandes armades o elements terroristes.",
+      "tags": ["article 55"]
+    },
+    {
+      "id": "t02-l04-fc07",
+      "topic": 2,
+      "lessonId": "t02-l04-garanties-suspensio",
+      "front": "Abús de l'article 55.2",
+      "back": "La utilització injustificada o abusiva produeix responsabilitat penal, com a violació dels drets i llibertats reconeguts per les lleis. La llei orgànica no s'ha obert.",
+      "tags": ["article 55"]
+    }
+  ]
+}

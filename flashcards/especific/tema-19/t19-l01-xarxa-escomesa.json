@@ -1,0 +1,36 @@
+{
+  "topic": 19,
+  "lessonId": "t19-l01-xarxa-escomesa",
+  "cards": [
+    {
+      "id": "t19-l01-fc01", "topic": 19, "lessonId": "t19-l01-xarxa-escomesa",
+      "front": "Què connecta el ramal d’escomesa?",
+      "back": "La xarxa de distribució i la instal·lació general de l’immoble.",
+      "tags": ["escomesa"]
+    },
+    {
+      "id": "t19-l01-fc02", "topic": 19, "lessonId": "t19-l01-xarxa-escomesa",
+      "front": "Quins mínims descriu el DB HS 4 per a l’escomesa a la xarxa exterior?",
+      "back": "Clau de presa o collarí de presa en càrrega, tub d’escomesa i clau de tall exterior.",
+      "tags": ["CTE", "HS 4"]
+    },
+    {
+      "id": "t19-l01-fc03", "topic": 19, "lessonId": "t19-l01-xarxa-escomesa",
+      "front": "On situa el DB HS 4 la clau de tall general?",
+      "back": "Dins la propietat, en zona comuna, accessible i senyalitzada. Si hi ha armari o arqueta del comptador general, a dins.",
+      "tags": ["instal·lació general"]
+    },
+    {
+      "id": "t19-l01-fc04", "topic": 19, "lessonId": "t19-l01-xarxa-escomesa",
+      "front": "Segons l’article 4.e del text d’AMSA de 2008, on comença la instal·lació interior amb mesura en façana?",
+      "back": "Al mesurador si és individual; a la bateria si els mesuradors són divisionaris. Cal contrastar la vigència abans d’aplicar el text.",
+      "tags": ["AMSA", "façana"]
+    },
+    {
+      "id": "t19-l01-fc05", "topic": 19, "lessonId": "t19-l01-xarxa-escomesa",
+      "front": "Una taca al carrer permet assignar la reparació?",
+      "back": "No. Indica on s’observa l’aigua. Cal confirmar el tram afectat i comprovar el règim de servei aplicable.",
+      "tags": ["incidències"]
+    }
+  ]
+}

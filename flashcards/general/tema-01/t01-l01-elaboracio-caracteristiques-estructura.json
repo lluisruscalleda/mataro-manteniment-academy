@@ -1,0 +1,54 @@
+{
+  "conceptId": "t01-l01-elaboracio-caracteristiques-estructura",
+  "topic": 1,
+  "cards": [
+    {
+      "id": "t01-l01-fc01",
+      "topic": 1,
+      "lessonId": "t01-l01-elaboracio-caracteristiques-estructura",
+      "front": "Entrada en vigor de la Constitució de 1978",
+      "back": "El 29 de desembre de 1978, el mateix dia de la publicació al BOE, per la disposició final.",
+      "tags": ["cronologia", "disposició final"]
+    },
+    {
+      "id": "t01-l01-fc02",
+      "topic": 1,
+      "lessonId": "t01-l01-elaboracio-caracteristiques-estructura",
+      "front": "Recompte del text, a banda del preàmbul",
+      "back": "169 articles, 4 disposicions addicionals, 9 de transitòries, 1 de derogatòria i 1 de final.",
+      "tags": ["estructura"]
+    },
+    {
+      "id": "t01-l01-fc03",
+      "topic": 1,
+      "lessonId": "t01-l01-elaboracio-caracteristiques-estructura",
+      "front": "Què activa l'article 168?",
+      "back": "Revisió total, o parcial que afecti el títol preliminar, la secció primera del capítol segon del títol I (articles 15 a 29) o el títol II.",
+      "tags": ["reforma", "article 168"]
+    },
+    {
+      "id": "t01-l01-fc04",
+      "topic": 1,
+      "lessonId": "t01-l01-elaboracio-caracteristiques-estructura",
+      "front": "On és l'article 14 respecte de la secció primera?",
+      "back": "Obre el capítol segon del títol I. La secció primera comença a l'article 15. L'article 14 no entra a la llista de l'article 168.",
+      "tags": ["títol I", "estructura"]
+    },
+    {
+      "id": "t01-l01-fc05",
+      "topic": 1,
+      "lessonId": "t01-l01-elaboracio-caracteristiques-estructura",
+      "front": "Quatre reformes i el procediment que van seguir",
+      "back": "Article 13.2 (1992), article 135 (2011), article 49 (15 de febrer de 2024) i article 69.3 (19 de maig de 2026, Formentera). Totes pel procediment ordinari de l'article 167.",
+      "tags": ["reformes"]
+    },
+    {
+      "id": "t01-l01-fc06",
+      "topic": 1,
+      "lessonId": "t01-l01-elaboracio-caracteristiques-estructura",
+      "front": "On és l'Administració local?",
+      "back": "Capítol segon del títol VIII, articles 140 a 142. No és el títol IV ni un títol propi.",
+      "tags": ["títol VIII", "règim local"]
+    }
+  ]
+}

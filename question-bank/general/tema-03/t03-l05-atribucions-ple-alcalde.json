@@ -1,0 +1,236 @@
+{
+  "conceptId": "t03-l05-atribucions-ple-alcalde",
+  "topic": 3,
+  "questions": [
+    {
+      "id": "t03-l05-q01",
+      "topic": 3,
+      "conceptId": "t03-l05-atribucions-ple-alcalde",
+      "lessonRef": "content/general/tema-03/llicons/05-atribucions-ple-alcalde.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "L'aprovació de les ordenances i del reglament orgànic correspon:",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "A l'alcalde, per ban." },
+        { "key": "B", "text": "A la comissió informativa, que resol." },
+        { "key": "C", "text": "A la Junta de Govern, sense el Ple." },
+        { "key": "D", "text": "Al Ple, i aquesta atribució no es pot delegar." }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Article 22.2.d de la Llei 7/1985 i article 52.2.d del text refós. La lletra queda fora de la delegació.",
+      "explanationsIncorrect": {
+        "A": "El ban no aprova ordenances.",
+        "B": "Les comissions informen. No aproven el reglament.",
+        "C": "No és una atribució de la Junta."
+      }
+    },
+    {
+      "id": "t03-l05-q02",
+      "topic": 3,
+      "conceptId": "t03-l05-atribucions-ple-alcalde",
+      "lessonRef": "content/general/tema-03/llicons/05-atribucions-ple-alcalde.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "El vot de qualitat de l'alcalde:",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "El pot delegar en el tinent que el substitueix a la sessió." },
+        { "key": "B", "text": "Decideix els empats i l'article 21.3 en prohibeix la delegació." },
+        { "key": "C", "text": "Només existeix a la Comissió de Comptes." },
+        { "key": "D", "text": "Val tants vots com regidors tingui el govern." }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "Articles 21.1.c i 21.3, i article 53.1.c i 53.3 del text refós.",
+      "explanationsIncorrect": {
+        "A": "És una de les atribucions expressament indelegables.",
+        "C": "És de la presidència del Ple i de la Junta, no de la Comissió de Comptes.",
+        "D": "Això no és el vot de qualitat. El vot ponderat de la Junta de Portaveus és una regla del ROM."
+      }
+    },
+    {
+      "id": "t03-l05-q03",
+      "topic": 3,
+      "conceptId": "t03-l05-atribucions-ple-alcalde",
+      "lessonRef": "content/general/tema-03/llicons/05-atribucions-ple-alcalde.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Les llicències, segons l'article 21.1.q de la Llei 7/1985:",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "Les atorga l'alcalde, llevat que una llei sectorial les atribueixi expressament al Ple o a la Junta de Govern." },
+        { "key": "B", "text": "Les atorga sempre el Ple." },
+        { "key": "C", "text": "Són la lletra derogada ñ." },
+        { "key": "D", "text": "Les signa el tècnic de manteniment." }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Les lletres ñ i p figuren derogades. No se'n reconstrueix el text.",
+      "explanationsIncorrect": {
+        "B": "La regla general és l'alcalde, amb l'excepció de la llei sectorial.",
+        "C": "La lletra de les llicències és la q, no una lletra derogada.",
+        "D": "El tècnic no rep aquesta atribució."
+      }
+    },
+    {
+      "id": "t03-l05-q04",
+      "topic": 3,
+      "conceptId": "t03-l05-atribucions-ple-alcalde",
+      "lessonRef": "content/general/tema-03/llicons/05-atribucions-ple-alcalde.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Un crèdit previst al pressupost, que no és dels exclosos i l'acumulat del qual no supera el 10 % dels recursos ordinaris, correspon:",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "Sempre al Ple, perquè tot crèdit és plenari." },
+        { "key": "B", "text": "Al tècnic, dins del pressupost de l'obra." },
+        { "key": "C", "text": "A l'alcalde. Si l'acumulat excedeix el 10 %, correspon al Ple. La tresoreria canvia d'òrgan quan les operacions vives superen el 15 % dels ingressos corrents liquidats l'exercici anterior." },
+        { "key": "D", "text": "A la comissió informativa, per majoria simple." }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Articles 21.1.f i 22.2.m, i els paral·lels 53.1.g i 52.2.m. La llei d'hisendes no s'ha obert. El consolidat cita la Llei 39/1988.",
+      "explanationsIncorrect": {
+        "A": "El 10 % és precisament el límit que separa els dos òrgans.",
+        "B": "Ni el tècnic ni el pressupost d'obra del tema 34 reben aquesta atribució.",
+        "D": "La comissió no concerta crèdit."
+      }
+    },
+    {
+      "id": "t03-l05-q05",
+      "topic": 3,
+      "conceptId": "t03-l05-atribucions-ple-alcalde",
+      "lessonRef": "content/general/tema-03/llicons/05-atribucions-ple-alcalde.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "L'article 21.3 prohibeix a l'alcalde delegar:",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "Només els bans. La resta, inclòs el vot de qualitat i la separació dels funcionaris, es pot delegar." },
+        { "key": "B", "text": "Les llicències, que mai no es poden delegar ni tan sols per llei sectorial." },
+        { "key": "C", "text": "Qualsevol atribució, perquè l'alcalde no té potestat de delegar." },
+        { "key": "D", "text": "Convocar i presidir el Ple i la Junta, el vot de qualitat, el crèdit, la prefectura de tot el personal, la separació dels funcionaris i l'acomiadament del laboral, i les lletres a, e, j, k, l i m. Pot delegar a la Junta la lletra j." }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "L'excepció final de l'article 21.3 permet delegar la lletra j a la Junta. L'article 53.3 català no escriu l'equivalent per a la seva lletra s.",
+      "explanationsIncorrect": {
+        "A": "El vot de qualitat i la separació són indelegables. Els bans són la lletra e, també indelegable, però no l'única.",
+        "B": "Les llicències són la lletra q i no figuren en la llista d'indelegables d'aquest apartat. Una llei sectorial pot atribuir-les al Ple o a la Junta.",
+        "C": "Pot delegar el que la llei no li prohibeix."
+      }
+    },
+    {
+      "id": "t03-l05-q06",
+      "topic": 3,
+      "conceptId": "t03-l05-atribucions-ple-alcalde",
+      "lessonRef": "content/general/tema-03/llicons/05-atribucions-ple-alcalde.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "La quantia de 6.010.121,04 euros:",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "És el límit de tresoreria de l'article 22 estatal." },
+        { "key": "B", "text": "És el llindar a partir del qual l'article 52.2.n del text refós reserva al Ple les contractacions i concessions, també si no arriben al 10 % dels recursos ordinaris." },
+        { "key": "C", "text": "És el cost d'una obra de manteniment que fixa el tema 34." },
+        { "key": "D", "text": "És la quantia d'adquisició de béns, no la de contracte." }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "L'adquisició té una altra xifra: 3.005.060,52 euros, a l'article 52.2.p. L'article 22 no escriu cap de les dues.",
+      "explanationsIncorrect": {
+        "A": "La tresoreria es mesura amb el 15 %, no amb aquesta quantia.",
+        "C": "No surt del pressupost d'obra.",
+        "D": "La quantia d'adquisició és l'altra. Aquesta és de contracte i concessió."
+      }
+    },
+    {
+      "id": "t03-l05-q07",
+      "topic": 3,
+      "conceptId": "t03-l05-atribucions-ple-alcalde",
+      "lessonRef": "content/general/tema-03/llicons/05-atribucions-ple-alcalde.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Delegar atribucions del Ple a la comissió de govern exigeix, segons l'article 57 del text refós:",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "Majoria absoluta del nombre legal de membres, i només en el que l'article 52.4 no excepcia." },
+        { "key": "B", "text": "Majoria simple, i es poden delegar les ordenances." },
+        { "key": "C", "text": "Un decret de l'alcalde, sense acord del Ple." },
+        { "key": "D", "text": "La consulta prèvia a la Comissió de Comptes." }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Les ordenances, els pressupostos, la plantilla i la censura queden fora del que es pot delegar.",
+      "explanationsIncorrect": {
+        "B": "Ni la majoria és la simple ni les ordenances són delegables.",
+        "C": "Cal l'acord del Ple.",
+        "D": "L'article 57 no posa aquesta consulta."
+      }
+    },
+    {
+      "id": "t03-l05-q08",
+      "topic": 3,
+      "conceptId": "t03-l05-atribucions-ple-alcalde",
+      "lessonRef": "content/general/tema-03/llicons/05-atribucions-ple-alcalde.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "La declaració de lesivitat d'urgència sobre una competència del Ple, amb compte a la primera reunió:",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "És l'article 21.1.l de la llei estatal, que només preveu la iniciativa de proposar la lesivitat en matèries de l'alcaldia." },
+        { "key": "B", "text": "No existeix en cap dels dos textos." },
+        { "key": "C", "text": "És l'article 53.1.l del text refós. No s'ha de llegir com si l'article 21.1.l estatal digués el mateix." },
+        { "key": "D", "text": "Correspon al Defensor del Ciutadà." }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Són dues frases diferents. La llei estatal no inclou aquesta declaració d'urgència sobre competències del Ple.",
+      "explanationsIncorrect": {
+        "A": "Aquesta és precisament la frase estatal, més estreta.",
+        "B": "El text refós sí que l'escriu.",
+        "D": "El Defensor formula recomanacions. No declara la lesivitat."
+      }
+    },
+    {
+      "id": "t03-l05-q09",
+      "topic": 3,
+      "conceptId": "t03-l05-atribucions-ple-alcalde",
+      "lessonRef": "content/general/tema-03/llicons/05-atribucions-ple-alcalde.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "La plantilla de personal i la relació de llocs de treball:",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "Les aprova l'alcalde juntament amb l'oferta d'ocupació." },
+        { "key": "B", "text": "Les aprova la Junta de Govern per majoria simple." },
+        { "key": "C", "text": "Les fixa el conveni d'empresa sense òrgan municipal." },
+        { "key": "D", "text": "Les aprova el Ple. L'alcalde aprova l'oferta d'ocupació d'acord amb el pressupost i la plantilla ja aprovats." }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Article 22.2.i i article 21.1.g. Al text refós, la plantilla és de la lletra j de l'article 52 i queda fora de la delegació.",
+      "explanationsIncorrect": {
+        "A": "L'oferta no substitueix l'aprovació de la plantilla.",
+        "B": "No és una atribució ordinària de la Junta.",
+        "C": "La llei l'atribueix al Ple."
+      }
+    },
+    {
+      "id": "t03-l05-q10",
+      "topic": 3,
+      "conceptId": "t03-l05-atribucions-ple-alcalde",
+      "lessonRef": "content/general/tema-03/llicons/05-atribucions-ple-alcalde.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Les lletres n i o de l'article 22.2 i les lletres ñ i p de l'article 21.1:",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "Regulen, respectivament, els contractes de més de sis milions d'euros i les llicències." },
+        { "key": "B", "text": "Figuren derogades al consolidat. No se'n reconstrueix el text antic. Les quanties de contracte i d'adquisició es llegeixen a l'article 52 del text refós, no en aquestes lletres." },
+        { "key": "C", "text": "Són les competències pròpies de l'article 25." },
+        { "key": "D", "text": "Permeten al tècnic contractar obres no previstes al pressupost." }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "El consolidat les marca derogades. Inventar-ne el contingut seria fals.",
+      "explanationsIncorrect": {
+        "A": "Les llicències vigents són la lletra q. Les quanties no es col·loquen en lletres derogades.",
+        "C": "L'article 25 és un altre capítol.",
+        "D": "Cap d'aquestes lletres no dona la contractació al tècnic."
+      }
+    }
+  ]
+}

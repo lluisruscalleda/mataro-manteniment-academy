@@ -1,0 +1,1056 @@
+{
+  "conceptId": "t10-acumulat",
+  "topic": 10,
+  "questions": [
+    {
+      "id": "t10-acumulat-q01",
+      "topic": 10,
+      "conceptId": "t10-acumulat",
+      "lessonRef": "content/general/tema-10/llicons/08-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 10. L'enunciat del tema 10 demana:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "El pressupost local."
+        },
+        {
+          "key": "B",
+          "text": "La Llei 17/2015."
+        },
+        {
+          "key": "C",
+          "text": "Classes, drets i deures, retribucions, adquisició i pèrdua."
+        },
+        {
+          "key": "D",
+          "text": "El cadastre."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Així és la base. Els altres temes venen després o no són aquesta acadèmia.",
+      "explanationsIncorrect": {
+        "A": "És el tema 11.",
+        "B": "És el tema 12.",
+        "D": "No és l'annex C1-04."
+      }
+    },
+    {
+      "id": "t10-acumulat-q02",
+      "topic": 10,
+      "conceptId": "t10-acumulat",
+      "lessonRef": "content/general/tema-10/llicons/08-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 10. Quatre classes i el directiu:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "El directiu no és la cinquena classe."
+        },
+        {
+          "key": "B",
+          "text": "L'article 8 el llista."
+        },
+        {
+          "key": "C",
+          "text": "És sempre eventual de manteniment."
+        },
+        {
+          "key": "D",
+          "text": "Adquireix la condició per l'article 62 sense procés."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Article 13, a part de l'article 8.2.",
+      "explanationsIncorrect": {
+        "B": "No el llista.",
+        "C": "No és la definició de l'article 12.",
+        "D": "El nomenament directiu no és l'article 62."
+      }
+    },
+    {
+      "id": "t10-acumulat-q03",
+      "topic": 10,
+      "conceptId": "t10-acumulat",
+      "lessonRef": "content/general/tema-10/llicons/08-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 10. Tres anys, nou mesos i dos anys:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Són el mateix termini."
+        },
+        {
+          "key": "B",
+          "text": "Són edats de jubilació."
+        },
+        {
+          "key": "C",
+          "text": "Són pagues extraordinàries."
+        },
+        {
+          "key": "D",
+          "text": "Són la vacant d'interí, l'excés de tasques i la promoció interna."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Articles 10.1, 10.1.d i 18.2.",
+      "explanationsIncorrect": {
+        "A": "No coincideixen.",
+        "B": "La jubilació és un altre article.",
+        "C": "Les pagues són dues."
+      }
+    },
+    {
+      "id": "t10-acumulat-q04",
+      "topic": 10,
+      "conceptId": "t10-acumulat",
+      "lessonRef": "content/general/tema-10/llicons/08-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 10. La plaça d'aquesta convocatòria:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "És d'eventual."
+        },
+        {
+          "key": "B",
+          "text": "És de funcionari, codi 48, subgrup C1."
+        },
+        {
+          "key": "C",
+          "text": "És del grup B perquè les bases admeten el CFGS."
+        },
+        {
+          "key": "D",
+          "text": "És laboral per definició."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "L'article 76 manté el C1 en batxillerat o tècnic. Les bases, ja extractades, admeten també FPII o CFGS.",
+      "explanationsIncorrect": {
+        "A": "L'eventual no és la plaça convocada.",
+        "C": "El CFGS no canvia el subgrup.",
+        "D": "El laboral és una altra classe."
+      }
+    },
+    {
+      "id": "t10-acumulat-q05",
+      "topic": 10,
+      "conceptId": "t10-acumulat",
+      "lessonRef": "content/general/tema-10/llicons/08-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 10. Concurs-oposició:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "És un concurs pur de mèrits."
+        },
+        {
+          "key": "B",
+          "text": "No té proves."
+        },
+        {
+          "key": "C",
+          "text": "Encaixa amb les fases ja extractades i els mèrits no decideixen sols."
+        },
+        {
+          "key": "D",
+          "text": "És el nomenament d'interí."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Articles 61.3 i 61.6.",
+      "explanationsIncorrect": {
+        "A": "El concurs pur és excepcional.",
+        "B": "Les proves hi són.",
+        "D": "L'interí és un altre nomenament."
+      }
+    },
+    {
+      "id": "t10-acumulat-q06",
+      "topic": 10,
+      "conceptId": "t10-acumulat",
+      "lessonRef": "content/general/tema-10/llicons/08-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 10. Quatre passos i cinc causes:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Són l'adquisició i la pèrdua."
+        },
+        {
+          "key": "B",
+          "text": "Són les classes de personal."
+        },
+        {
+          "key": "C",
+          "text": "Són els factors retributius."
+        },
+        {
+          "key": "D",
+          "text": "Són els principis de l'article 52."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Articles 62 i 63.",
+      "explanationsIncorrect": {
+        "B": "Les classes són quatre, no aquests passos.",
+        "C": "Els factors de l'article 24 també són quatre, però no són passos.",
+        "D": "L'article 52 és el codi."
+      }
+    },
+    {
+      "id": "t10-acumulat-q07",
+      "topic": 10,
+      "conceptId": "t10-acumulat",
+      "lessonRef": "content/general/tema-10/llicons/08-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 10. Sou, trienni i factor c:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Tots tres entren a la paga extra."
+        },
+        {
+          "key": "B",
+          "text": "Cap no és retribució."
+        },
+        {
+          "key": "C",
+          "text": "El trienni entra a la indemnització."
+        },
+        {
+          "key": "D",
+          "text": "Els dos primers són bàsics i entren a la paga. El factor c no hi entra."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Articles 22.4, 23 i 24.c.",
+      "explanationsIncorrect": {
+        "A": "El factor c en queda exclòs.",
+        "B": "Són retribucions.",
+        "C": "La indemnització és l'article 28."
+      }
+    },
+    {
+      "id": "t10-acumulat-q08",
+      "topic": 10,
+      "conceptId": "t10-acumulat",
+      "lessonRef": "content/general/tema-10/llicons/08-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 10. Cap import d'aquest tema:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "És el sou de Mataró."
+        },
+        {
+          "key": "B",
+          "text": "No és un sou real ni una llei de pressupostos."
+        },
+        {
+          "key": "C",
+          "text": "És el trienni oficial del C1."
+        },
+        {
+          "key": "D",
+          "text": "És la massa salarial de l'any."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "L'article 21 remet a normes no obertes.",
+      "explanationsIncorrect": {
+        "A": "No s'ha llegit.",
+        "C": "La unitat dels exercicis és hipotètica.",
+        "D": "El límit anual no s'ha obert."
+      }
+    },
+    {
+      "id": "t10-acumulat-q09",
+      "topic": 10,
+      "conceptId": "t10-acumulat",
+      "lessonRef": "content/general/tema-10/llicons/08-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 10. Vehicle, empresa i informe:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Són causes de pèrdua de la condició."
+        },
+        {
+          "key": "B",
+          "text": "Són classes de personal."
+        },
+        {
+          "key": "C",
+          "text": "Es jutgen pels articles 54.5, 53.5 i 53.12."
+        },
+        {
+          "key": "D",
+          "text": "Són pagues extraordinàries."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "No s'inventa la sanció.",
+      "explanationsIncorrect": {
+        "A": "No són l'article 63.",
+        "B": "No són l'article 8.",
+        "D": "No són l'article 22."
+      }
+    },
+    {
+      "id": "t10-acumulat-q10",
+      "topic": 10,
+      "conceptId": "t10-acumulat",
+      "lessonRef": "content/general/tema-10/llicons/08-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 10. L'article 49:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "És el modificat el 25 de novembre de 2026, en vigor des del 26. No se'n transcriuen les durades."
+        },
+        {
+          "key": "B",
+          "text": "És la classe d'interí."
+        },
+        {
+          "key": "C",
+          "text": "Fixa el C1."
+        },
+        {
+          "key": "D",
+          "text": "Encara no és en vigor."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "El Reial decret llei 42/2026 en modifica el contingut. L'enunciat no demana el catàleg.",
+      "explanationsIncorrect": {
+        "B": "L'interí és l'article 10.",
+        "C": "El C1 és l'article 76.",
+        "D": "El 16 de desembre de 2026 ja és posterior."
+      }
+    },
+    {
+      "id": "t10-acumulat-q11",
+      "topic": 10,
+      "conceptId": "t10-acumulat",
+      "lessonRef": "content/general/tema-10/llicons/08-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 10. La llei catalana de funció pública:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Ja s'ha aplicat article per article a Mataró."
+        },
+        {
+          "key": "B",
+          "text": "Deroga l'article 8."
+        },
+        {
+          "key": "C",
+          "text": "És el ROM."
+        },
+        {
+          "key": "D",
+          "text": "No s'ha llegida. No se'n cita cap article."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "L'article 3.1 la preveu i l'article 6 en reserva l'aprovació al Parlament.",
+      "explanationsIncorrect": {
+        "A": "No s'ha obert.",
+        "B": "No deroga les classes.",
+        "C": "El ROM és organització municipal."
+      }
+    },
+    {
+      "id": "t10-acumulat-q12",
+      "topic": 10,
+      "conceptId": "t10-acumulat",
+      "lessonRef": "content/general/tema-10/llicons/08-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 10. Serveis essencials i prevenció:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "L'article 15 no parla de la vaga."
+        },
+        {
+          "key": "B",
+          "text": "No s'ha llegit quins serveis de manteniment són essencials ni la Llei 31/1995."
+        },
+        {
+          "key": "C",
+          "text": "L'article 14.l no existeix."
+        },
+        {
+          "key": "D",
+          "text": "Es pot treballar en tensió si l'ordre ho diu."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "El dret de vaga i la protecció eficaç sí que s'han llegit.",
+      "explanationsIncorrect": {
+        "A": "La lletra c existeix.",
+        "C": "La lletra l existeix.",
+        "D": "L'ordre manifestament il·legal no s'obeeix."
+      }
+    },
+    {
+      "id": "t10-acumulat-q13",
+      "topic": 10,
+      "conceptId": "t10-acumulat",
+      "lessonRef": "content/general/tema-10/llicons/08-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 10. Setze anys i seixanta-cinc:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Són el mateix."
+        },
+        {
+          "key": "B",
+          "text": "Són triennis."
+        },
+        {
+          "key": "C",
+          "text": "Són l'edat mínima d'accés i l'edat de l'article 67.3, amb l'apartat 4 al costat."
+        },
+        {
+          "key": "D",
+          "text": "Són el 7 % i el 2 %."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "No es respon la jubilació del règim general sense la norma d'aquell règim.",
+      "explanationsIncorrect": {
+        "A": "No coincideixen.",
+        "B": "Els triennis són cada tres anys de servei.",
+        "D": "Els percentatges són de l'article 59."
+      }
+    },
+    {
+      "id": "t10-acumulat-q14",
+      "topic": 10,
+      "conceptId": "t10-acumulat",
+      "lessonRef": "content/general/tema-10/llicons/08-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 10. La rehabilitació:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "És deguda si desapareix la causa de nacionalitat o d'incapacitat, i excepcional si hi va haver inhabilitació."
+        },
+        {
+          "key": "B",
+          "text": "És sempre automàtica."
+        },
+        {
+          "key": "C",
+          "text": "El silenci de l'article 68.2 estima."
+        },
+        {
+          "key": "D",
+          "text": "La fa l'empresa."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Article 68.",
+      "explanationsIncorrect": {
+        "B": "La de l'apartat 2 no és automàtica.",
+        "C": "El silenci desestima.",
+        "D": "No és l'adjudicatari."
+      }
+    },
+    {
+      "id": "t10-acumulat-q15",
+      "topic": 10,
+      "conceptId": "t10-acumulat",
+      "lessonRef": "content/general/tema-10/llicons/08-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 10. Un any de servei actiu al C1:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Compleix l'article 18.2."
+        },
+        {
+          "key": "B",
+          "text": "Fa perdre la condició."
+        },
+        {
+          "key": "C",
+          "text": "Converteix el funcionari en interí."
+        },
+        {
+          "key": "D",
+          "text": "No compleix la promoció interna."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Calen dos anys.",
+      "explanationsIncorrect": {
+        "A": "En falta un.",
+        "B": "No és l'article 63.",
+        "C": "No canvia la classe."
+      }
+    },
+    {
+      "id": "t10-acumulat-q16",
+      "topic": 10,
+      "conceptId": "t10-acumulat",
+      "lessonRef": "content/general/tema-10/llicons/08-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 10. L'òrgan de selecció i l'eventual:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "L'eventual el presideix."
+        },
+        {
+          "key": "B",
+          "text": "L'eventual no en pot formar part."
+        },
+        {
+          "key": "C",
+          "text": "Hi participa en representació de l'alcaldia."
+        },
+        {
+          "key": "D",
+          "text": "El substitueix l'empresa."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "Article 60.2. La pertinença és individual.",
+      "explanationsIncorrect": {
+        "A": "Ho prohibeix.",
+        "C": "No és representació.",
+        "D": "L'empresa no el compon."
+      }
+    },
+    {
+      "id": "t10-acumulat-q17",
+      "topic": 10,
+      "conceptId": "t10-acumulat",
+      "lessonRef": "content/general/tema-10/llicons/08-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 10. Article 25.2:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Està diferit amb tot el capítol."
+        },
+        {
+          "key": "B",
+          "text": "Fixa euros."
+        },
+        {
+          "key": "C",
+          "text": "És l'excepció de vigència: els triennis anteriors tenen efecte des de l'entrada en vigor de l'Estatut."
+        },
+        {
+          "key": "D",
+          "text": "És la pèrdua de nacionalitat."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "La disposició final quarta l'exceptua.",
+      "explanationsIncorrect": {
+        "A": "Precisament no queda diferit.",
+        "B": "No hi ha quantia.",
+        "D": "La nacionalitat és l'article 65."
+      }
+    },
+    {
+      "id": "t10-acumulat-q18",
+      "topic": 10,
+      "conceptId": "t10-acumulat",
+      "lessonRef": "content/general/tema-10/llicons/08-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 10. Article 22.5:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Prohibeix participar en tributs o en multes com a retribució del servei."
+        },
+        {
+          "key": "B",
+          "text": "Crea una paga de productivitat municipal."
+        },
+        {
+          "key": "C",
+          "text": "És el trienni."
+        },
+        {
+          "key": "D",
+          "text": "És el vehicle."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "No s'inventa una participació en ingressos de manteniment.",
+      "explanationsIncorrect": {
+        "B": "No és un concepte que es pugui cobrar.",
+        "C": "El trienni és l'article 23.",
+        "D": "El vehicle és un bé de l'article 54.5."
+      }
+    },
+    {
+      "id": "t10-acumulat-q19",
+      "topic": 10,
+      "conceptId": "t10-acumulat",
+      "lessonRef": "content/general/tema-10/llicons/08-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 10. La presa de possessió:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "És el primer."
+        },
+        {
+          "key": "B",
+          "text": "Substitueix la titulació."
+        },
+        {
+          "key": "C",
+          "text": "És la renúncia."
+        },
+        {
+          "key": "D",
+          "text": "És el darrer pas de l'article 62. Sense ella no hi ha condició."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Els passos són successius.",
+      "explanationsIncorrect": {
+        "A": "Abans hi ha procés, nomenament i acatament.",
+        "B": "L'article 62.2 manté la titulació.",
+        "C": "La renúncia és l'article 64."
+      }
+    },
+    {
+      "id": "t10-acumulat-q20",
+      "topic": 10,
+      "conceptId": "t10-acumulat",
+      "lessonRef": "content/general/tema-10/llicons/08-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 10. Dues llengües oficials:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "L'article 76 fixa el nivell C1 de català."
+        },
+        {
+          "key": "B",
+          "text": "L'article 56.2 en preveu la capacitació. El nivell C1 d'aquesta plaça consta a les bases ja extractades."
+        },
+        {
+          "key": "C",
+          "text": "El C1 de llengua és el subgrup."
+        },
+        {
+          "key": "D",
+          "text": "No s'ha extractat."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "No es confon el subgrup C1 amb el nivell de llengua.",
+      "explanationsIncorrect": {
+        "A": "L'article 76 és titulació acadèmica.",
+        "C": "Són coses diferents amb el mateix nom.",
+        "D": "SOURCES.md ja ho recull."
+      }
+    },
+    {
+      "id": "t10-acumulat-q21",
+      "topic": 10,
+      "conceptId": "t10-acumulat",
+      "lessonRef": "content/general/tema-10/llicons/08-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 10. Programa temporal:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Nou mesos dins de divuit."
+        },
+        {
+          "key": "B",
+          "text": "Indefinit."
+        },
+        {
+          "key": "C",
+          "text": "Màxim tres anys, més dotze mesos si ho diu la llei de funció pública."
+        },
+        {
+          "key": "D",
+          "text": "És eventual."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Article 10.1.c.",
+      "explanationsIncorrect": {
+        "A": "Això és l'excés de tasques.",
+        "B": "Té límit.",
+        "D": "L'eventual és l'article 12."
+      }
+    },
+    {
+      "id": "t10-acumulat-q22",
+      "topic": 10,
+      "conceptId": "t10-acumulat",
+      "lessonRef": "content/general/tema-10/llicons/08-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 10. Article 9.2:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Reserva certes funcions de potestat pública als funcionaris, en els termes de la llei de desplegament no llegida."
+        },
+        {
+          "key": "B",
+          "text": "Ja diu quines avaries de Mataró són potestat."
+        },
+        {
+          "key": "C",
+          "text": "Converteix tot el laboral en funcionari."
+        },
+        {
+          "key": "D",
+          "text": "És la jubilació."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "No es decideix la frontera concreta del manteniment.",
+      "explanationsIncorrect": {
+        "B": "La llei de desplegament no s'ha llegida.",
+        "C": "L'article 11 manté el laboral.",
+        "D": "La jubilació és l'article 67."
+      }
+    },
+    {
+      "id": "t10-acumulat-q23",
+      "topic": 10,
+      "conceptId": "t10-acumulat",
+      "lessonRef": "content/general/tema-10/llicons/08-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 10. Article 30.2:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Perd la condició."
+        },
+        {
+          "key": "B",
+          "text": "Cobra la paga sencera."
+        },
+        {
+          "key": "C",
+          "text": "Rep un trienni addicional."
+        },
+        {
+          "key": "D",
+          "text": "Qui fa vaga no merita les retribucions d'aquell temps i la deducció no és sanció."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Tampoc no afecta les prestacions socials.",
+      "explanationsIncorrect": {
+        "A": "No és l'article 63.",
+        "B": "No merita aquell temps.",
+        "C": "El trienni no neix de la vaga."
+      }
+    },
+    {
+      "id": "t10-acumulat-q24",
+      "topic": 10,
+      "conceptId": "t10-acumulat",
+      "lessonRef": "content/general/tema-10/llicons/08-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 10. Relació complementària d'aprovats:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Permet aprovar més places de les convocades sense previsió."
+        },
+        {
+          "key": "B",
+          "text": "Es pot demanar si hi ha renúncies abans del nomenament o de la possessió, un cop proposats tants com places."
+        },
+        {
+          "key": "C",
+          "text": "És la promoció interna."
+        },
+        {
+          "key": "D",
+          "text": "És l'article 68."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "Article 61.8.",
+      "explanationsIncorrect": {
+        "A": "La regla general és no proposar-ne més.",
+        "C": "No és l'article 18.",
+        "D": "La rehabilitació és una altra cosa."
+      }
+    },
+    {
+      "id": "t10-acumulat-q25",
+      "topic": 10,
+      "conceptId": "t10-acumulat",
+      "lessonRef": "content/general/tema-10/llicons/08-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 10. Antic grup C:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "S'integra al grup B."
+        },
+        {
+          "key": "B",
+          "text": "S'integra al C2."
+        },
+        {
+          "key": "C",
+          "text": "S'integra al subgrup C1, disposició transitòria tercera."
+        },
+        {
+          "key": "D",
+          "text": "Desapareix sense equivalència."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "L'antic grup B passa a A2. L'antic D, a C2.",
+      "explanationsIncorrect": {
+        "A": "El grup B antic no és el C.",
+        "B": "El D és el C2.",
+        "D": "La taula d'equivalències existeix."
+      }
+    },
+    {
+      "id": "t10-acumulat-q26",
+      "topic": 10,
+      "conceptId": "t10-acumulat",
+      "lessonRef": "content/general/tema-10/llicons/08-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 10. Funcionari en pràctiques:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Percep com a mínim el sou del subgrup a què aspira."
+        },
+        {
+          "key": "B",
+          "text": "No percep res."
+        },
+        {
+          "key": "C",
+          "text": "Percep els quatre factors sense límit."
+        },
+        {
+          "key": "D",
+          "text": "Ja és funcionari de carrera."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Article 26. La condició de carrera encara no s'ha adquirit.",
+      "explanationsIncorrect": {
+        "B": "L'article fixa un mínim.",
+        "C": "No són tots els factors.",
+        "D": "Falta l'article 62."
+      }
+    },
+    {
+      "id": "t10-acumulat-q27",
+      "topic": 10,
+      "conceptId": "t10-acumulat",
+      "lessonRef": "content/general/tema-10/llicons/08-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 10. Article 12.2:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "El nombre de Mataró ja s'ha llegit."
+        },
+        {
+          "key": "B",
+          "text": "L'eventual és secret."
+        },
+        {
+          "key": "C",
+          "text": "És el trienni."
+        },
+        {
+          "key": "D",
+          "text": "El nombre màxim d'eventuals i les condicions retributives són públiques."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "No s'ha llegit l'acord municipal que fixi el nombre.",
+      "explanationsIncorrect": {
+        "A": "No s'inventa el nombre.",
+        "B": "L'apartat imposa publicitat.",
+        "C": "El trienni és l'article 23."
+      }
+    },
+    {
+      "id": "t10-acumulat-q28",
+      "topic": 10,
+      "conceptId": "t10-acumulat",
+      "lessonRef": "content/general/tema-10/llicons/08-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 10. Ordre manifestament il·legal i trasllat d'edifici:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Les dues fan perdre la condició."
+        },
+        {
+          "key": "B",
+          "text": "La primera no s'obeeix. El segon no fa perdre la condició."
+        },
+        {
+          "key": "C",
+          "text": "Les dues s'obeeixen sense matís."
+        },
+        {
+          "key": "D",
+          "text": "Les dues són retribucions."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "Articles 54.3 i 63.",
+      "explanationsIncorrect": {
+        "A": "El trasllat no és causa de pèrdua.",
+        "C": "L'excepció de l'ordre existeix.",
+        "D": "No són conceptes de nòmina."
+      }
+    },
+    {
+      "id": "t10-acumulat-q29",
+      "topic": 10,
+      "conceptId": "t10-acumulat",
+      "lessonRef": "content/general/tema-10/llicons/08-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 10. Article 70 i article 10.4:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "L'interí continua sempre."
+        },
+        {
+          "key": "B",
+          "text": "L'oferta no té termini."
+        },
+        {
+          "key": "C",
+          "text": "L'oferta s'executa en tres anys improrrogables. L'interí pot continuar si la convocatòria es va publicar dins dels tres anys i es resol en aquests terminis."
+        },
+        {
+          "key": "D",
+          "text": "Són imports."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Sense convocatòria publicada, als tres anys la relació s'acaba.",
+      "explanationsIncorrect": {
+        "A": "No és indefinit.",
+        "B": "L'article 70.1 fixa els tres anys.",
+        "D": "No són euros."
+      }
+    },
+    {
+      "id": "t10-acumulat-q30",
+      "topic": 10,
+      "conceptId": "t10-acumulat",
+      "lessonRef": "content/general/tema-10/llicons/08-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 10. Tancar el tema exigeix recordar:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Que no hi ha euros, ni llei catalana llegida, ni durades de l'article 49, ni sanció inventada."
+        },
+        {
+          "key": "B",
+          "text": "Que tot això s'ha transcrit."
+        },
+        {
+          "key": "C",
+          "text": "Que el directiu és la cinquena classe."
+        },
+        {
+          "key": "D",
+          "text": "Que l'interí esdevé carrera als tres anys."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "El límit de lectura forma part de la resposta.",
+      "explanationsIncorrect": {
+        "B": "No s'ha transcrit.",
+        "C": "L'article 8 en té quatre.",
+        "D": "L'article 10.2 ho impedeix."
+      }
+    }
+  ]
+}

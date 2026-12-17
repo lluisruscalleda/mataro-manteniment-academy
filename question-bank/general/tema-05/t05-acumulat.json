@@ -1,0 +1,1056 @@
+{
+  "conceptId": "t05-acumulat",
+  "topic": 5,
+  "questions": [
+    {
+      "id": "t05-ac-q01",
+      "topic": 5,
+      "conceptId": "t05-acumulat",
+      "lessonRef": "content/general/tema-05/llicons/04-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 5. El reglament de l'article 288:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Obliga només quant al resultat."
+        },
+        {
+          "key": "B",
+          "text": "No vincula."
+        },
+        {
+          "key": "C",
+          "text": "És general, obligatori sencer i directament aplicable."
+        },
+        {
+          "key": "D",
+          "text": "És el Consell d'Europa."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "La directiva és la que obliga quant al resultat.",
+      "explanationsIncorrect": {
+        "A": "Això és la directiva.",
+        "B": "Això és la recomanació.",
+        "D": "No és una institució."
+      }
+    },
+    {
+      "id": "t05-ac-q02",
+      "topic": 5,
+      "conceptId": "t05-acumulat",
+      "lessonRef": "content/general/tema-05/llicons/04-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 5. La recomanació:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "No vincula."
+        },
+        {
+          "key": "B",
+          "text": "És directament aplicable."
+        },
+        {
+          "key": "C",
+          "text": "És un acte legislatiu ordinari sempre."
+        },
+        {
+          "key": "D",
+          "text": "Obliga l'Ajuntament en tots els elements."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "No fonamenta sola una ordre de reparació.",
+      "explanationsIncorrect": {
+        "B": "Això és el reglament.",
+        "C": "L'article 289 parla de reglament, directiva o decisió.",
+        "D": "Això no és la força de la recomanació."
+      }
+    },
+    {
+      "id": "t05-ac-q03",
+      "topic": 5,
+      "conceptId": "t05-acumulat",
+      "lessonRef": "content/general/tema-05/llicons/04-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 5. El procediment legislatiu ordinari:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Es diu codecisió al tractat consolidat."
+        },
+        {
+          "key": "B",
+          "text": "És el vot ponderat de Niça."
+        },
+        {
+          "key": "C",
+          "text": "El fa només el Consell d'Europa."
+        },
+        {
+          "key": "D",
+          "text": "És l'adopció conjunta del Parlament i del Consell, a proposta de la Comissió."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "El nom antic no és el de l'article 289.",
+      "explanationsIncorrect": {
+        "A": "El tractat no en diu codecisió.",
+        "B": "No és la regla de vot actual de l'article.",
+        "C": "El Consell d'Europa no és a l'article 13."
+      }
+    },
+    {
+      "id": "t05-ac-q04",
+      "topic": 5,
+      "conceptId": "t05-acumulat",
+      "lessonRef": "content/general/tema-05/llicons/04-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 5. La majoria qualificada de l'article 16.4 és:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "La majoria simple."
+        },
+        {
+          "key": "B",
+          "text": "El 55 % dels membres, almenys quinze, i el 65 % de la població."
+        },
+        {
+          "key": "C",
+          "text": "El vot ponderat."
+        },
+        {
+          "key": "D",
+          "text": "El 72 % en tots els casos."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "La minoria de bloqueig és d'almenys quatre. El quinze és la xifra del consolidat de 2016.",
+      "explanationsIncorrect": {
+        "A": "No és la regla general.",
+        "C": "Niça no és aquesta definició.",
+        "D": "El 72 % és l'excepció de l'article 238.2."
+      }
+    },
+    {
+      "id": "t05-ac-q05",
+      "topic": 5,
+      "conceptId": "t05-acumulat",
+      "lessonRef": "content/general/tema-05/llicons/04-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 5. El 72 %:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "És la regla de tots els vots del Consell."
+        },
+        {
+          "key": "B",
+          "text": "És la del Parlament."
+        },
+        {
+          "key": "C",
+          "text": "S'aplica quan el Consell no actua a proposta de la Comissió ni de l'Alt Representant."
+        },
+        {
+          "key": "D",
+          "text": "És el crèdit de l'alcalde."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "També cal el 65 % de la població.",
+      "explanationsIncorrect": {
+        "A": "La regla general és la de l'article 16.4.",
+        "B": "El Parlament no vota així.",
+        "D": "El 10 % és municipal."
+      }
+    },
+    {
+      "id": "t05-ac-q06",
+      "topic": 5,
+      "conceptId": "t05-acumulat",
+      "lessonRef": "content/general/tema-05/llicons/04-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 5. El Consell Europeu:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "No exerceix funció legislativa."
+        },
+        {
+          "key": "B",
+          "text": "És el Consell d'Europa."
+        },
+        {
+          "key": "C",
+          "text": "Vota sempre per majoria simple."
+        },
+        {
+          "key": "D",
+          "text": "Aprova reglaments amb el Parlament."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Dona orientacions i es pronuncia per consens, llevat d'una altra regla.",
+      "explanationsIncorrect": {
+        "B": "No és a l'article 13.",
+        "C": "El consens és la regla, no la majoria simple.",
+        "D": "Aquesta funció és del Consell i del Parlament."
+      }
+    },
+    {
+      "id": "t05-ac-q07",
+      "topic": 5,
+      "conceptId": "t05-acumulat",
+      "lessonRef": "content/general/tema-05/llicons/04-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 5. L'Alt Representant:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "És el secretari general del Consell."
+        },
+        {
+          "key": "B",
+          "text": "Presideix totes les formacions."
+        },
+        {
+          "key": "C",
+          "text": "És el Tribunal General."
+        },
+        {
+          "key": "D",
+          "text": "Presideix Afers Exteriors i és vicepresident de la Comissió."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Els apunts confonien el secretari general amb aquest càrrec.",
+      "explanationsIncorrect": {
+        "A": "El tractat no els identifica.",
+        "B": "La resta de formacions roten.",
+        "C": "És un òrgan judicial."
+      }
+    },
+    {
+      "id": "t05-ac-q08",
+      "topic": 5,
+      "conceptId": "t05-acumulat",
+      "lessonRef": "content/general/tema-05/llicons/04-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 5. El sostre del Parlament Europeu:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "És 720 escons, escrit a l'article 14."
+        },
+        {
+          "key": "B",
+          "text": "No passa de 750 més el president, amb un mínim de sis i un màxim de noranta-sis per Estat."
+        },
+        {
+          "key": "C",
+          "text": "És 135."
+        },
+        {
+          "key": "D",
+          "text": "És el del Congrés dels Diputats."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "L'article 14 del Tractat fixa el sostre: 750 més el president, mínim 6 i màxim 96. Els 720 escons i els 61 d'Espanya són de la Decisió (UE) 2023/2061 per al mandat 2024-2029, no d'aquest article.",
+      "explanationsIncorrect": {
+        "A": "720 no és la xifra de l'article.",
+        "C": "No és la forquilla de l'Estatut ni aquest sostre.",
+        "D": "Són cambres diferents."
+      }
+    },
+    {
+      "id": "t05-ac-q09",
+      "topic": 5,
+      "conceptId": "t05-acumulat",
+      "lessonRef": "content/general/tema-05/llicons/04-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 5. La Comissió des de l'1 de novembre de 2014:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Té 27 membres perquè l'article 17.5 ho escriu."
+        },
+        {
+          "key": "B",
+          "text": "Té sempre un nacional per Estat, sense excepció possible."
+        },
+        {
+          "key": "C",
+          "text": "És de dos terços, llevat d'una decisió unànime del Consell Europeu que no s'ha llegit."
+        },
+        {
+          "key": "D",
+          "text": "No té mandat."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "El mandat és de cinc anys. No es respon 27.",
+      "explanationsIncorrect": {
+        "A": "L'article no escriu 27.",
+        "B": "Un per Estat és la regla anterior al 31 d'octubre de 2014.",
+        "D": "L'apartat 3 fixa cinc anys."
+      }
+    },
+    {
+      "id": "t05-ac-q10",
+      "topic": 5,
+      "conceptId": "t05-acumulat",
+      "lessonRef": "content/general/tema-05/llicons/04-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 5. El Tribunal de Justícia de la Unió Europea comprèn:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "El Tribunal de Justícia, el Tribunal General i els tribunals especialitzats."
+        },
+        {
+          "key": "B",
+          "text": "Només el Tribunal de Primera Instància."
+        },
+        {
+          "key": "C",
+          "text": "El Tribunal de Comptes."
+        },
+        {
+          "key": "D",
+          "text": "El Consell d'Europa."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "El nom antic no és el de l'article 19.",
+      "explanationsIncorrect": {
+        "B": "El Tribunal General és un dels òrgans i no porta el nom antic.",
+        "C": "És una altra institució.",
+        "D": "No és de l'article 13."
+      }
+    },
+    {
+      "id": "t05-ac-q11",
+      "topic": 5,
+      "conceptId": "t05-acumulat",
+      "lessonRef": "content/general/tema-05/llicons/04-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 5. Els advocats generals de l'article llegit:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Són onze, com a xifra ja oberta."
+        },
+        {
+          "key": "B",
+          "text": "No existeixen."
+        },
+        {
+          "key": "C",
+          "text": "Són un per Estat."
+        },
+        {
+          "key": "D",
+          "text": "Són vuit, i el Consell pot augmentar-los. L'augment no s'ha llegit."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "No es converteix en nombre la frase defectuosa dels apunts.",
+      "explanationsIncorrect": {
+        "A": "Aquesta xifra no s'ha obert.",
+        "B": "L'article en regula la funció.",
+        "C": "Un jutge per Estat és la composició del Tribunal, no la dels advocats generals."
+      }
+    },
+    {
+      "id": "t05-ac-q12",
+      "topic": 5,
+      "conceptId": "t05-acumulat",
+      "lessonRef": "content/general/tema-05/llicons/04-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 5. La qüestió prejudicial és obligatòria:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Per a qualsevol ajuntament."
+        },
+        {
+          "key": "B",
+          "text": "Per a l'òrgan jurisdiccional contra el qual no hi ha recurs intern."
+        },
+        {
+          "key": "C",
+          "text": "Per al tècnic de manteniment."
+        },
+        {
+          "key": "D",
+          "text": "Per al Tribunal de Comptes."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "Els altres òrgans poden plantejar-la si la necessiten per sentenciar.",
+      "explanationsIncorrect": {
+        "A": "La via és judicial.",
+        "C": "No és el subjecte de l'article 267.",
+        "D": "El Tribunal de Comptes no la resol."
+      }
+    },
+    {
+      "id": "t05-ac-q13",
+      "topic": 5,
+      "conceptId": "t05-acumulat",
+      "lessonRef": "content/general/tema-05/llicons/04-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 5. El Tribunal de Comptes de la Unió:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Jutja la qüestió prejudicial."
+        },
+        {
+          "key": "B",
+          "text": "És el de la Constitució espanyola, ja identificat."
+        },
+        {
+          "key": "C",
+          "text": "Fiscalitza els comptes, amb un nacional per Estat i mandat de sis anys renovable."
+        },
+        {
+          "key": "D",
+          "text": "Legisla amb el Parlament."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "La presidència és de tres anys renovables.",
+      "explanationsIncorrect": {
+        "A": "Això és el Tribunal de Justícia.",
+        "B": "No s'han identificat.",
+        "D": "No legisla."
+      }
+    },
+    {
+      "id": "t05-ac-q14",
+      "topic": 5,
+      "conceptId": "t05-acumulat",
+      "lessonRef": "content/general/tema-05/llicons/04-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 5. Una persona jurídica, en un tràmit del procediment municipal, i una recomanació europea:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Són normes diferents: l'obligació electrònica és de la Llei 39/2015 i la recomanació no vincula per l'article 288."
+        },
+        {
+          "key": "B",
+          "text": "La recomanació obliga com el reglament."
+        },
+        {
+          "key": "C",
+          "text": "Les dues són codecisió."
+        },
+        {
+          "key": "D",
+          "text": "Les dues les aprova el Consell d'Europa."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "No es barregen els temes 5 i 6, però la força de la recomanació és la de l'article 288.",
+      "explanationsIncorrect": {
+        "B": "L'article 288 ho impedeix.",
+        "C": "Codecisió no és el nom vigent.",
+        "D": "El Consell d'Europa no adopta el dret de la Unió."
+      }
+    },
+    {
+      "id": "t05-ac-q15",
+      "topic": 5,
+      "conceptId": "t05-acumulat",
+      "lessonRef": "content/general/tema-05/llicons/04-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 5. El Consell d'Europa:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "És el Consell de l'article 16."
+        },
+        {
+          "key": "B",
+          "text": "Legisla reglaments de la Unió."
+        },
+        {
+          "key": "C",
+          "text": "És el Consell Europeu."
+        },
+        {
+          "key": "D",
+          "text": "No és a l'article 13."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "L'enunciat diu «el Consell» i cal separar els tres noms.",
+      "explanationsIncorrect": {
+        "A": "El Consell de la Unió és un altre.",
+        "B": "No adopta aquests reglaments.",
+        "C": "El Consell Europeu tampoc no és el Consell d'Europa."
+      }
+    },
+    {
+      "id": "t05-ac-q16",
+      "topic": 5,
+      "conceptId": "t05-acumulat",
+      "lessonRef": "content/general/tema-05/llicons/04-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 5. Els terminis de l'article 294:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "No existeixen."
+        },
+        {
+          "key": "B",
+          "text": "Són de tres mesos i de sis setmanes, ampliables com a màxim un mes i dues setmanes."
+        },
+        {
+          "key": "C",
+          "text": "Són deu dies de la representació administrativa."
+        },
+        {
+          "key": "D",
+          "text": "Són cinc anys del poder."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "Deu dies i cinc anys són de la Llei 39/2015.",
+      "explanationsIncorrect": {
+        "A": "L'article els escriu.",
+        "C": "És l'article 5.6 de la llei administrativa.",
+        "D": "És l'article 6.6 d'aquesta llei."
+      }
+    },
+    {
+      "id": "t05-ac-q17",
+      "topic": 5,
+      "conceptId": "t05-acumulat",
+      "lessonRef": "content/general/tema-05/llicons/04-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 5. La directiva:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "És directament aplicable pel sol article 288."
+        },
+        {
+          "key": "B",
+          "text": "No obliga."
+        },
+        {
+          "key": "C",
+          "text": "Obliga l'Estat quant al resultat i li deixa la forma i els mitjans."
+        },
+        {
+          "key": "D",
+          "text": "És el Tribunal General."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "No s'obre la jurisprudència de l'efecte directe.",
+      "explanationsIncorrect": {
+        "A": "L'aplicació directa és la frase del reglament.",
+        "B": "Sí que obliga quant al resultat.",
+        "D": "No és un òrgan."
+      }
+    },
+    {
+      "id": "t05-ac-q18",
+      "topic": 5,
+      "conceptId": "t05-acumulat",
+      "lessonRef": "content/general/tema-05/llicons/04-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 5. El nom vigent de l'òrgan de primera instància:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "És Tribunal General."
+        },
+        {
+          "key": "B",
+          "text": "És Tribunal de Primera Instància."
+        },
+        {
+          "key": "C",
+          "text": "És Tribunal de Comptes."
+        },
+        {
+          "key": "D",
+          "text": "És codecisió."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "La cassació davant el Tribunal de Justícia és en dret.",
+      "explanationsIncorrect": {
+        "B": "És el nom antic.",
+        "C": "Fiscalitza, no jutja aquesta instància.",
+        "D": "És un nom de procediment, no d'òrgan."
+      }
+    },
+    {
+      "id": "t05-ac-q19",
+      "topic": 5,
+      "conceptId": "t05-acumulat",
+      "lessonRef": "content/general/tema-05/llicons/04-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 5. Si una persona està privada de llibertat, l'article 267:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Impedeix la qüestió."
+        },
+        {
+          "key": "B",
+          "text": "Dona el termini a l'Ajuntament."
+        },
+        {
+          "key": "C",
+          "text": "La passa al Tribunal de Comptes."
+        },
+        {
+          "key": "D",
+          "text": "Mana al Tribunal pronunciar-se amb la màxima brevetat, sense fixar un nombre de dies."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "No s'inventa el nombre de dies.",
+      "explanationsIncorrect": {
+        "A": "El precepte preveu el supòsit.",
+        "B": "No és competència municipal.",
+        "C": "No és l'òrgan de la qüestió."
+      }
+    },
+    {
+      "id": "t05-ac-q20",
+      "topic": 5,
+      "conceptId": "t05-acumulat",
+      "lessonRef": "content/general/tema-05/llicons/04-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 5. Qui percep fons del pressupost de la Unió:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Queda fora de tot control."
+        },
+        {
+          "key": "B",
+          "text": "Pot ser controlat pel Tribunal de Comptes, article 287."
+        },
+        {
+          "key": "C",
+          "text": "Esdevé comissari."
+        },
+        {
+          "key": "D",
+          "text": "Aprova l'informe anual."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "El tècnic conserva els justificants. No decideix la fiscalització.",
+      "explanationsIncorrect": {
+        "A": "L'article l'inclou.",
+        "C": "No és l'article 17.",
+        "D": "L'informe l'aprova el Tribunal, per majoria dels seus membres."
+      }
+    },
+    {
+      "id": "t05-ac-q21",
+      "topic": 5,
+      "conceptId": "t05-acumulat",
+      "lessonRef": "content/general/tema-05/llicons/04-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 5. La decisió de l'article 288:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "No existeix."
+        },
+        {
+          "key": "B",
+          "text": "Mai no obliga."
+        },
+        {
+          "key": "C",
+          "text": "Obliga en tots els elements i, si designa destinataris, només a ells."
+        },
+        {
+          "key": "D",
+          "text": "És sempre una recomanació."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "L'enunciat no l'anomena, però és al mateix article.",
+      "explanationsIncorrect": {
+        "A": "L'article la inclou.",
+        "B": "El tractat la declara obligatòria.",
+        "D": "La recomanació és una altra categoria."
+      }
+    },
+    {
+      "id": "t05-ac-q22",
+      "topic": 5,
+      "conceptId": "t05-acumulat",
+      "lessonRef": "content/general/tema-05/llicons/04-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 5. Un acte delegat:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Completa o modifica elements no essencials i porta al títol la paraula delegat."
+        },
+        {
+          "key": "B",
+          "text": "És una directiva sense transposició."
+        },
+        {
+          "key": "C",
+          "text": "El dicta el Tribunal de Comptes."
+        },
+        {
+          "key": "D",
+          "text": "És el vot de Niça."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Els elements essencials no es deleguen.",
+      "explanationsIncorrect": {
+        "B": "No és la definició de la directiva.",
+        "C": "La delegació és a la Comissió.",
+        "D": "No és una regla de vot."
+      }
+    },
+    {
+      "id": "t05-ac-q23",
+      "topic": 5,
+      "conceptId": "t05-acumulat",
+      "lessonRef": "content/general/tema-05/llicons/04-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 5. El president del Consell Europeu:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Pot acumular un mandat nacional."
+        },
+        {
+          "key": "B",
+          "text": "S'elegeix per a quatre anys per majoria simple."
+        },
+        {
+          "key": "C",
+          "text": "És el secretari general."
+        },
+        {
+          "key": "D",
+          "text": "S'elegeix per majoria qualificada per a dos anys i mig, renovables una sola vegada, i no pot tenir mandat nacional."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "No es confon amb l'Alt Representant.",
+      "explanationsIncorrect": {
+        "A": "L'article ho prohibeix.",
+        "B": "Ni la majoria ni el mandat coincideixen.",
+        "C": "Són càrrecs diferents."
+      }
+    },
+    {
+      "id": "t05-ac-q24",
+      "topic": 5,
+      "conceptId": "t05-acumulat",
+      "lessonRef": "content/general/tema-05/llicons/04-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 5. La regla general del Consell no és:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "La majoria qualificada, llevat que els tractats diguin una altra cosa."
+        },
+        {
+          "key": "B",
+          "text": "La majoria simple ni el vot ponderat de Niça."
+        },
+        {
+          "key": "C",
+          "text": "La que l'article 16.3 escriu."
+        },
+        {
+          "key": "D",
+          "text": "Distinta de la del Consell Europeu."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "La majoria simple només quan els tractats la demanen.",
+      "explanationsIncorrect": {
+        "A": "Això sí que és la regla.",
+        "C": "L'apartat 3 la escriu.",
+        "D": "El Consell Europeu es pronuncia per consens."
+      }
+    },
+    {
+      "id": "t05-ac-q25",
+      "topic": 5,
+      "conceptId": "t05-acumulat",
+      "lessonRef": "content/general/tema-05/llicons/04-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 5. El consolidat dels tractats usat:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "És posterior a un cens de 27 que la fitxa fixa."
+        },
+        {
+          "key": "B",
+          "text": "És la Llei 39/2015."
+        },
+        {
+          "key": "C",
+          "text": "És el DOUE C 202 de 2016 i no recalcula el nombre d'estats."
+        },
+        {
+          "key": "D",
+          "text": "És el ROM."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "El DOUE C 202 de 2016 no recalcula el cens. Els 27 estats, els 720 escons i els 61 d'Espanya consten a la Decisió (UE) 2023/2061, no en aquest consolidat. El nombre de comissaris no és aquesta xifra.",
+      "explanationsIncorrect": {
+        "A": "La fitxa no fixa 27.",
+        "B": "És una llei espanyola.",
+        "D": "És municipal."
+      }
+    },
+    {
+      "id": "t05-ac-q26",
+      "topic": 5,
+      "conceptId": "t05-acumulat",
+      "lessonRef": "content/general/tema-05/llicons/04-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 5. El Comitè de Conciliació:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Té sis setmanes i vota per majoria qualificada del costat del Consell i per majoria dels representants del Parlament."
+        },
+        {
+          "key": "B",
+          "text": "Vota per Niça."
+        },
+        {
+          "key": "C",
+          "text": "El presideix el tècnic."
+        },
+        {
+          "key": "D",
+          "text": "Aprova recomanacions no vinculants com a única funció."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Si no hi ha text conjunt, l'acte no s'adopta.",
+      "explanationsIncorrect": {
+        "B": "No és el sistema de l'article.",
+        "C": "No és un òrgan municipal.",
+        "D": "No és la funció de l'article 294."
+      }
+    },
+    {
+      "id": "t05-ac-q27",
+      "topic": 5,
+      "conceptId": "t05-acumulat",
+      "lessonRef": "content/general/tema-05/llicons/04-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 5. Una empresa obligada al canal electrònic:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Ho és per l'article 288."
+        },
+        {
+          "key": "B",
+          "text": "Ho és perquè el Consell Europeu legisla."
+        },
+        {
+          "key": "C",
+          "text": "Ho és pel vot ponderat."
+        },
+        {
+          "key": "D",
+          "text": "Ho és per l'article 14.2 de la Llei 39/2015, no pel tractat."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "El tema 5 no converteix aquesta obligació en un reglament.",
+      "explanationsIncorrect": {
+        "A": "L'article 288 no és aquesta obligació municipal.",
+        "B": "El Consell Europeu no legisla.",
+        "C": "Niça no és la regla."
+      }
+    },
+    {
+      "id": "t05-ac-q28",
+      "topic": 5,
+      "conceptId": "t05-acumulat",
+      "lessonRef": "content/general/tema-05/llicons/04-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 5. El Tribunal General:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Fiscalitza el pressupost de la Unió."
+        },
+        {
+          "key": "B",
+          "text": "Coneix en primera instància dels recursos que indica l'article 256."
+        },
+        {
+          "key": "C",
+          "text": "Té, segons l'article 19, exactament dos jutges per Estat."
+        },
+        {
+          "key": "D",
+          "text": "Es diu Primera Instància a l'article 19."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "El nombre exacte és a l'Estatut, no obert. L'article 19 diu almenys un per Estat.",
+      "explanationsIncorrect": {
+        "A": "Això és el Tribunal de Comptes.",
+        "C": "El tractat obert no escriu aquesta xifra.",
+        "D": "Diu Tribunal General."
+      }
+    },
+    {
+      "id": "t05-ac-q29",
+      "topic": 5,
+      "conceptId": "t05-acumulat",
+      "lessonRef": "content/general/tema-05/llicons/04-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 5. La minoria de bloqueig de l'article 16.4:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "És d'un sol membre."
+        },
+        {
+          "key": "B",
+          "text": "És del 72 %."
+        },
+        {
+          "key": "C",
+          "text": "És d'almenys quatre membres. Si no s'hi arriba, la majoria qualificada s'entén assolida."
+        },
+        {
+          "key": "D",
+          "text": "És de tres cinquenes parts del Síndic."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "No es recalcula després de la retirada.",
+      "explanationsIncorrect": {
+        "A": "El precepte diu quatre.",
+        "B": "És una altra majoria.",
+        "D": "És una institució estatutària."
+      }
+    },
+    {
+      "id": "t05-ac-q30",
+      "topic": 5,
+      "conceptId": "t05-acumulat",
+      "lessonRef": "content/general/tema-05/llicons/04-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 5. El test acumulat no pot donar per vigent:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Niça, la codecisió i el Tribunal de Primera Instància. 720 i 61 no són xifres del tractat: són de la Decisió (UE) 2023/2061."
+        },
+        {
+          "key": "B",
+          "text": "L'article 288."
+        },
+        {
+          "key": "C",
+          "text": "Que el Consell Europeu no legisla."
+        },
+        {
+          "key": "D",
+          "text": "Els vuit advocats generals de l'article, amb la reserva de l'augment."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Niça, la codecisió i el Tribunal de Primera Instància no són el dret vigent. Els 720 escons i els 61 d'Espanya són de la Decisió (UE) 2023/2061, no del tractat de 2016. El nombre de comissaris no s'ha obert.",
+      "explanationsIncorrect": {
+        "B": "És el precepte de les fonts.",
+        "C": "És l'article 15.",
+        "D": "El vuit és la xifra de l'article, no el cens posterior."
+      }
+    }
+  ]
+}

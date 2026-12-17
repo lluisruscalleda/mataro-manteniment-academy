@@ -1,0 +1,1406 @@
+{
+  "source": "Bases específiques, base 17 i annex C1-04. El temari general coincideix amb l'annex 3 de les BGRALS per al subgrup C1.",
+  "generalRange": [
+    1,
+    11
+  ],
+  "specificRange": [
+    12,
+    40
+  ],
+  "pedagogicalBlocksNote": "L'agrupació en blocs és pedagògica. La distinció oficial és temari general (1-11) i temari específic (12-40).",
+  "topics": [
+    {
+      "number": 1,
+      "scope": "general",
+      "pedagogicalBlock": 1,
+      "pedagogicalBlockTitle": "Dret administratiu i Administració pública",
+      "officialText": "La Constitució espanyola de 1978: estructura i contingut. El títol preliminar: principis generals.",
+      "studyDocument": "T1-LA-CONSTITUCIO-ESPANYOLA-DE-1978 (2).odt",
+      "studyDocumentNote": "Coincideix temàticament amb el tema oficial 1. Apunts genèrics marcats (A1 i A2) (C1).",
+      "status": "completat",
+      "lessons": [
+        {
+          "id": "t01-l01-elaboracio-caracteristiques-estructura",
+          "title": "Elaboració, característiques i estructura de la Constitució",
+          "file": "content/general/tema-01/llicons/01-elaboracio-caracteristiques-estructura.md",
+          "questions": "question-bank/general/tema-01/t01-l01-elaboracio-caracteristiques-estructura.json",
+          "flashcards": "flashcards/general/tema-01/t01-l01-elaboracio-caracteristiques-estructura.json",
+          "status": "redactada",
+          "officialOrExpansion": "Desenvolupa l'enunciat oficial «estructura i contingut» i la característica de rigidesa. El títol preliminar és la lliçó 2."
+        },
+        {
+          "id": "t01-l02-titol-preliminar",
+          "title": "Títol preliminar: principis generals",
+          "file": "content/general/tema-01/llicons/02-titol-preliminar.md",
+          "questions": "question-bank/general/tema-01/t01-l02-titol-preliminar.json",
+          "flashcards": "flashcards/general/tema-01/t01-l02-titol-preliminar.json",
+          "status": "redactada",
+          "officialOrExpansion": "Desenvolupa l'enunciat oficial «El títol preliminar: principis generals», articles 1 a 9 del text consolidat."
+        },
+        {
+          "id": "t01-l03-organitzacio-constitucional",
+          "title": "Organització constitucional: Corona, Corts, Govern, poder judicial i Tribunal Constitucional",
+          "file": "content/general/tema-01/llicons/03-organitzacio-constitucional.md",
+          "questions": "question-bank/general/tema-01/t01-l03-organitzacio-constitucional.json",
+          "flashcards": "flashcards/general/tema-01/t01-l03-organitzacio-constitucional.json",
+          "status": "redactada",
+          "officialOrExpansion": "Desenvolupa el contingut institucional de l'enunciat «estructura i contingut»: títols II, III, IV, V, VI i IX. No és un enunciat oficial a part. El títol I és el tema 2. El títol X és a la lliçó 1."
+        },
+        {
+          "id": "t01-l04-organitzacio-territorial",
+          "title": "Organització territorial de l'Estat",
+          "file": "content/general/tema-01/llicons/04-organitzacio-territorial.md",
+          "questions": "question-bank/general/tema-01/t01-l04-organitzacio-territorial.json",
+          "flashcards": "flashcards/general/tema-01/t01-l04-organitzacio-territorial.json",
+          "status": "redactada",
+          "officialOrExpansion": "Desenvolupa el títol VIII de l'enunciat «estructura i contingut», articles 137 a 158. No és el tema 4 ni el tema 11."
+        },
+        {
+          "id": "t01-l05-economia-hisenda",
+          "title": "Economia i hisenda",
+          "file": "content/general/tema-01/llicons/05-economia-hisenda.md",
+          "questions": "question-bank/general/tema-01/t01-l05-economia-hisenda.json",
+          "flashcards": "flashcards/general/tema-01/t01-l05-economia-hisenda.json",
+          "status": "redactada",
+          "officialOrExpansion": "Desenvolupa el títol VII de l'enunciat «estructura i contingut», articles 128 a 136. No és el pressupost municipal del tema 11 ni el pressupost d'obra del tema 34."
+        },
+        {
+          "id": "t01-l06-fitxa-repas",
+          "title": "Fitxa de repàs del tema 1",
+          "file": "content/general/tema-01/llicons/06-fitxa-repas.md",
+          "questions": "question-bank/general/tema-01/t01-acumulat.json",
+          "flashcards": "flashcards/general/tema-01/t01-l06-fitxa-repas.json",
+          "status": "redactada",
+          "officialOrExpansion": "Fitxa de repàs i test acumulat de trenta preguntes en un sol fitxer."
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "scope": "general",
+      "pedagogicalBlock": 1,
+      "pedagogicalBlockTitle": "Dret administratiu i Administració pública",
+      "officialText": "Els drets fonamentals i les llibertats públiques. Supòsits de suspensió. Garanties. Els deures.",
+      "studyDocument": "2 TEMA Els drets fonamentals.odt",
+      "studyDocumentNote": "Coincideix amb el tema oficial 2.",
+      "status": "completat",
+      "lessons": [
+        {
+          "id": "t02-l01-drets-fonamentals-llibertats",
+          "title": "Drets fonamentals i llibertats públiques",
+          "file": "content/general/tema-02/llicons/01-drets-fonamentals-llibertats.md",
+          "questions": "question-bank/general/tema-02/t02-l01-drets-fonamentals-llibertats.json",
+          "flashcards": "flashcards/general/tema-02/t02-l01-drets-fonamentals-llibertats.json",
+          "status": "redactada",
+          "officialOrExpansion": "Desenvolupa l'enunciat oficial «Els drets fonamentals i les llibertats públiques», articles 10 a 29."
+        },
+        {
+          "id": "t02-l02-drets-deures-ciutadans",
+          "title": "Drets i deures dels ciutadans",
+          "file": "content/general/tema-02/llicons/02-drets-deures-ciutadans.md",
+          "questions": "question-bank/general/tema-02/t02-l02-drets-deures-ciutadans.json",
+          "flashcards": "flashcards/general/tema-02/t02-l02-drets-deures-ciutadans.json",
+          "status": "redactada",
+          "officialOrExpansion": "Desenvolupa l'enunciat oficial «Els deures», articles 30 a 38. No és el pressupost del tema 11."
+        },
+        {
+          "id": "t02-l03-principis-rectors",
+          "title": "Principis rectors de la política social i econòmica",
+          "file": "content/general/tema-02/llicons/03-principis-rectors.md",
+          "questions": "question-bank/general/tema-02/t02-l03-principis-rectors.json",
+          "flashcards": "flashcards/general/tema-02/t02-l03-principis-rectors.json",
+          "status": "redactada",
+          "officialOrExpansion": "Desenvolupa els articles 39 a 52 per separar-los dels drets fonamentals. No són un enunciat oficial a part."
+        },
+        {
+          "id": "t02-l04-garanties-suspensio",
+          "title": "Garanties i suspensió dels drets",
+          "file": "content/general/tema-02/llicons/04-garanties-suspensio.md",
+          "questions": "question-bank/general/tema-02/t02-l04-garanties-suspensio.json",
+          "flashcards": "flashcards/general/tema-02/t02-l04-garanties-suspensio.json",
+          "status": "redactada",
+          "officialOrExpansion": "Desenvolupa l'enunciat oficial «Supòsits de suspensió. Garanties», articles 53, 54 i 55."
+        },
+        {
+          "id": "t02-l05-fitxa-repas",
+          "title": "Fitxa de repàs del tema 2",
+          "file": "content/general/tema-02/llicons/05-fitxa-repas.md",
+          "questions": "question-bank/general/tema-02/t02-acumulat.json",
+          "flashcards": "flashcards/general/tema-02/t02-l05-fitxa-repas.json",
+          "status": "redactada",
+          "officialOrExpansion": "Fitxa de repàs i test acumulat de trenta preguntes en un sol fitxer."
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "scope": "general",
+      "pedagogicalBlock": 1,
+      "pedagogicalBlockTitle": "Dret administratiu i Administració pública",
+      "officialText": "El Reglament Orgànic Municipal. Els òrgans de representació política i la seva designació. Òrgans necessaris i òrgans complementaris. Organització i competències municipals.",
+      "studyDocument": "3. TEMA Reglament Organic Municipal.odt",
+      "studyDocumentNote": "Els apunts coincideixen amb el text municipal de 2017 en la data, els 98 articles i els títols. El catàleg de competències de la llei no és al ROM.",
+      "status": "completat",
+      "lessons": [
+        {
+          "id": "t03-l01-rom-organs-govern",
+          "title": "El ROM i els òrgans de govern",
+          "file": "content/general/tema-03/llicons/01-rom-organs-govern.md",
+          "questions": "question-bank/general/tema-03/t03-l01-rom-organs-govern.json",
+          "flashcards": "flashcards/general/tema-03/t03-l01-rom-organs-govern.json",
+          "status": "redactada",
+          "officialOrExpansion": "Desenvolupa el ROM vigent: naturalesa, article 6 i funcionament del Ple. La data del 3 d'abril de 2017 i els 98 articles surten del text municipal, no dels apunts."
+        },
+        {
+          "id": "t03-l02-junta-delegacions-comissions",
+          "title": "Junta de Govern, delegacions i comissions",
+          "file": "content/general/tema-03/llicons/02-junta-delegacions-comissions.md",
+          "questions": "question-bank/general/tema-03/t03-l02-junta-delegacions-comissions.json",
+          "flashcards": "flashcards/general/tema-03/t03-l02-junta-delegacions-comissions.json",
+          "status": "redactada",
+          "officialOrExpansion": "Desenvolupa la designació de la Junta, les tinences, les delegacions i les comissions. No copia el catàleg legal d'òrgans necessaris."
+        },
+        {
+          "id": "t03-l03-grups-participacio-competencies",
+          "title": "Grups, participació i el límit de les competències",
+          "file": "content/general/tema-03/llicons/03-grups-participacio-competencies.md",
+          "questions": "question-bank/general/tema-03/t03-l03-grups-participacio-competencies.json",
+          "flashcards": "flashcards/general/tema-03/t03-l03-grups-participacio-competencies.json",
+          "status": "redactada",
+          "officialOrExpansion": "Desenvolupa grups, Junta de Portaveus, Defensor del Ciutadà i consulta. Les competències materials queden pendents de la Llei 7/1985 i del Decret legislatiu 2/2003."
+        },
+        {
+          "id": "t03-l04-organs-necessaris-llei",
+          "title": "Òrgans necessaris i complementaris segons la llei",
+          "file": "content/general/tema-03/llicons/04-organs-necessaris-llei.md",
+          "questions": "question-bank/general/tema-03/t03-l04-organs-necessaris-llei.json",
+          "flashcards": "flashcards/general/tema-03/t03-l04-organs-necessaris-llei.json",
+          "status": "redactada",
+          "officialOrExpansion": "Desenvolupa els articles 19 i 20 de la Llei 7/1985 i els articles 48, 50, 59 i 60 del text refós. No repeteix el funcionament del ROM."
+        },
+        {
+          "id": "t03-l05-atribucions-ple-alcalde",
+          "title": "Atribucions del Ple i de l'alcalde",
+          "file": "content/general/tema-03/llicons/05-atribucions-ple-alcalde.md",
+          "questions": "question-bank/general/tema-03/t03-l05-atribucions-ple-alcalde.json",
+          "flashcards": "flashcards/general/tema-03/t03-l05-atribucions-ple-alcalde.json",
+          "status": "redactada",
+          "officialOrExpansion": "Desenvolupa els articles 21 a 23 de la Llei 7/1985 i els articles 52 a 57 del text refós. No és el pressupost del tema 11 ni el d'obra del tema 34."
+        },
+        {
+          "id": "t03-l06-competencies-serveis-minims",
+          "title": "Competències pròpies i serveis mínims",
+          "file": "content/general/tema-03/llicons/06-competencies-serveis-minims.md",
+          "questions": "question-bank/general/tema-03/t03-l06-competencies-serveis-minims.json",
+          "flashcards": "flashcards/general/tema-03/t03-l06-competencies-serveis-minims.json",
+          "status": "redactada",
+          "officialOrExpansion": "Desenvolupa els articles 25 a 27 de la Llei 7/1985 i els articles 66 a 68 del text refós. No assigna Mataró a cap tram de població."
+        },
+        {
+          "id": "t03-l07-fitxa-repas",
+          "title": "Fitxa de repàs del tema 3",
+          "file": "content/general/tema-03/llicons/07-fitxa-repas.md",
+          "questions": "question-bank/general/tema-03/t03-acumulat.json",
+          "flashcards": "flashcards/general/tema-03/t03-l07-fitxa-repas.json",
+          "status": "redactada",
+          "officialOrExpansion": "Fitxa de repàs i test acumulat de trenta preguntes en un sol fitxer."
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "scope": "general",
+      "pedagogicalBlock": 1,
+      "pedagogicalBlockTitle": "Dret administratiu i Administració pública",
+      "officialText": "L'Estatut d'autonomia de Catalunya; estructura, contingut essencial i principis fonamentals. Competències de la Generalitat de Catalunya: exclusives, compartides i executives.",
+      "studyDocument": "4. TEMA L'Estatut d'Autonomia.odt",
+      "studyDocumentNote": "L'Estatut s'ha llegit al consolidat de la Llei orgànica 6/2006 i a la STC 31/2010. Les matèries 116 a 173 no s'han desplegat una per una.",
+      "status": "completat",
+      "lessons": [
+        {
+          "id": "t04-l01-estructura-principis",
+          "title": "Estructura i principis de l'Estatut",
+          "file": "content/general/tema-04/llicons/01-estructura-principis.md",
+          "questions": "question-bank/general/tema-04/t04-l01-estructura-principis.json",
+          "flashcards": "flashcards/general/tema-04/t04-l01-estructura-principis.json",
+          "status": "redactada",
+          "officialOrExpansion": "Desenvolupa l'estructura, el títol preliminar i la reforma. No converteix els articles 148 i 149 en competències de la Generalitat."
+        },
+        {
+          "id": "t04-l02-institucions",
+          "title": "Institucions de la Generalitat",
+          "file": "content/general/tema-04/llicons/02-institucions.md",
+          "questions": "question-bank/general/tema-04/t04-l02-institucions.json",
+          "flashcards": "flashcards/general/tema-04/t04-l02-institucions.json",
+          "status": "redactada",
+          "officialOrExpansion": "Desenvolupa el contingut institucional essencial: Parlament, Presidència, Govern, Síndic i Consell de Garanties."
+        },
+        {
+          "id": "t04-l03-competencies-tipus",
+          "title": "Competències exclusives, compartides i executives",
+          "file": "content/general/tema-04/llicons/03-competencies-tipus.md",
+          "questions": "question-bank/general/tema-04/t04-l03-competencies-tipus.json",
+          "flashcards": "flashcards/general/tema-04/t04-l03-competencies-tipus.json",
+          "status": "redactada",
+          "officialOrExpansion": "Desenvolupa els articles 110 a 112 i la STC 31/2010. Les matèries dels articles 116 a 173 no es copien des de la Constitució."
+        },
+        {
+          "id": "t04-l04-fitxa-repas",
+          "title": "Fitxa de repàs del tema 4",
+          "file": "content/general/tema-04/llicons/04-fitxa-repas.md",
+          "questions": "question-bank/general/tema-04/t04-acumulat.json",
+          "flashcards": "flashcards/general/tema-04/t04-l04-fitxa-repas.json",
+          "status": "redactada",
+          "officialOrExpansion": "Fitxa de repàs i test acumulat de trenta preguntes en un sol fitxer."
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "scope": "general",
+      "pedagogicalBlock": 1,
+      "pedagogicalBlockTitle": "Dret administratiu i Administració pública",
+      "officialText": "Fonts del dret comunitari. Els tractats. Els reglaments. Les directives. Les institucions comunitàries. La Comissió. El Consell. El Parlament Europeu. El Tribunal de Justícia. El Tribunal de Comptes.",
+      "studyDocument": "5. Tema Les fonts del Dret Comunitari.odt",
+      "studyDocumentNote": "Els apunts queden desautoritzats on contradiuen el DOUE C 202 de 2016: Niça, codecisió, Tribunal de Primera Instància i secretari general com a Alt Representant.",
+      "status": "completat",
+      "lessons": [
+        {
+          "id": "t05-l01-fonts-reglaments-directives",
+          "title": "Tractats, reglaments i directives",
+          "file": "content/general/tema-05/llicons/01-fonts-reglaments-directives.md",
+          "questions": "question-bank/general/tema-05/t05-l01-fonts-reglaments-directives.json",
+          "flashcards": "flashcards/general/tema-05/t05-l01-fonts-reglaments-directives.json",
+          "status": "redactada",
+          "officialOrExpansion": "Desenvolupa l'article 288 i el procediment legislatiu ordinari. La decisió, la recomanació i el dictamen es veuen perquè són al mateix article."
+        },
+        {
+          "id": "t05-l02-institucions-comissio-consell-parlament",
+          "title": "Comissió, Consell i Parlament Europeu",
+          "file": "content/general/tema-05/llicons/02-institucions-comissio-consell-parlament.md",
+          "questions": "question-bank/general/tema-05/t05-l02-institucions-comissio-consell-parlament.json",
+          "flashcards": "flashcards/general/tema-05/t05-l02-institucions-comissio-consell-parlament.json",
+          "status": "redactada",
+          "officialOrExpansion": "Desenvolupa els articles 13 a 18 i separa el Consell, el Consell Europeu i el Consell d'Europa."
+        },
+        {
+          "id": "t05-l03-tribunals-justicia-comptes",
+          "title": "Tribunal de Justícia i Tribunal de Comptes",
+          "file": "content/general/tema-05/llicons/03-tribunals-justicia-comptes.md",
+          "questions": "question-bank/general/tema-05/t05-l03-tribunals-justicia-comptes.json",
+          "flashcards": "flashcards/general/tema-05/t05-l03-tribunals-justicia-comptes.json",
+          "status": "redactada",
+          "officialOrExpansion": "Desenvolupa l'article 19 i els articles 252, 267 i 285 a 287. No fixa el cens actual d'advocats generals ni de jutges del Tribunal General."
+        },
+        {
+          "id": "t05-l04-fitxa-repas",
+          "title": "Fitxa de repàs del tema 5",
+          "file": "content/general/tema-05/llicons/04-fitxa-repas.md",
+          "questions": "question-bank/general/tema-05/t05-acumulat.json",
+          "flashcards": "flashcards/general/tema-05/t05-l04-fitxa-repas.json",
+          "status": "redactada",
+          "officialOrExpansion": "Fitxa de repàs i test acumulat de trenta preguntes en un sol fitxer."
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "scope": "general",
+      "pedagogicalBlock": 1,
+      "pedagogicalBlockTitle": "Dret administratiu i Administració pública",
+      "officialText": "El ciutadà com a titular de drets davant l'Administració. Els drets públics subjectius. Els interessos legítims. Capacitat jurídica i capacitat d'obrar.",
+      "studyDocument": "6. TEMA  EL CIUTADÀ COM A TITULAR DE DRETS DAVANT L'ADMINISTRACIÓ.odt",
+      "studyDocumentNote": "Les lliçons segueixen la Llei 39/2015 i el Codi civil, no els apunts. L'article 3.b encara parla d'incapacitació.",
+      "status": "completat",
+      "lessons": [
+        {
+          "id": "t06-l01-titular-drets",
+          "title": "La persona titular de drets davant l'Administració",
+          "file": "content/general/tema-06/llicons/01-titular-drets.md",
+          "questions": "question-bank/general/tema-06/t06-l01-titular-drets.json",
+          "flashcards": "flashcards/general/tema-06/t06-l01-titular-drets.json",
+          "status": "redactada",
+          "officialOrExpansion": "Desenvolupa l'article 13 i el separa de l'article 53. El procediment queda per al tema 7."
+        },
+        {
+          "id": "t06-l02-drets-interessos",
+          "title": "Drets subjectius i interessos legítims",
+          "file": "content/general/tema-06/llicons/02-drets-interessos.md",
+          "questions": "question-bank/general/tema-06/t06-l02-drets-interessos.json",
+          "flashcards": "flashcards/general/tema-06/t06-l02-drets-interessos.json",
+          "status": "redactada",
+          "officialOrExpansion": "Desenvolupa l'article 4. La definició doctrinal no es presenta com a article. L'acció popular no s'ha obert."
+        },
+        {
+          "id": "t06-l03-capacitat",
+          "title": "Capacitat jurídica i capacitat d'obrar",
+          "file": "content/general/tema-06/llicons/03-capacitat.md",
+          "questions": "question-bank/general/tema-06/t06-l03-capacitat.json",
+          "flashcards": "flashcards/general/tema-06/t06-l03-capacitat.json",
+          "status": "redactada",
+          "officialOrExpansion": "Desenvolupa l'article 3 i els articles 29, 240, 246, 247, 249 i 250 del Codi civil."
+        },
+        {
+          "id": "t06-l04-fitxa-repas",
+          "title": "Fitxa de repàs del tema 6",
+          "file": "content/general/tema-06/llicons/04-fitxa-repas.md",
+          "questions": "question-bank/general/tema-06/t06-acumulat.json",
+          "flashcards": "flashcards/general/tema-06/t06-l04-fitxa-repas.json",
+          "status": "redactada",
+          "officialOrExpansion": "Fitxa de repàs i test acumulat de trenta preguntes en un sol fitxer."
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "scope": "general",
+      "pedagogicalBlock": 1,
+      "pedagogicalBlockTitle": "Dret administratiu i Administració pública",
+      "officialText": "El procediment administratiu: regulació, concepte, principis i estructura. Iniciació, ordenació, instrucció i finalització. Els terminis administratius i el còmput dels terminis.",
+      "studyDocument": "7. TEMA PROCEDIMENT ADMINISTRATIU.odt",
+      "studyDocumentNote": "Coincideix amb el tema oficial 7. Les lliçons segueixen la Llei 39/2015, consolidat del 06/11/2024, no els apunts.",
+      "status": "completat",
+      "lessons": [
+        {
+          "id": "t07-l01-concepte-estructura",
+          "title": "Concepte, principis i estructura del procediment",
+          "file": "content/general/tema-07/llicons/01-concepte-estructura.md",
+          "questions": "question-bank/general/tema-07/t07-l01-concepte-estructura.json",
+          "flashcards": "flashcards/general/tema-07/t07-l01-concepte-estructura.json",
+          "status": "redactada",
+          "officialOrExpansion": "Desenvolupa la regulació, el concepte, els principis llegits a la llei i les quatre fases. La Llei 40/2015 no s'ha oberta."
+        },
+        {
+          "id": "t07-l02-iniciacio-esmena",
+          "title": "Iniciació i esmena de la sol·licitud",
+          "file": "content/general/tema-07/llicons/02-iniciacio-esmena.md",
+          "questions": "question-bank/general/tema-07/t07-l02-iniciacio-esmena.json",
+          "flashcards": "flashcards/general/tema-07/t07-l02-iniciacio-esmena.json",
+          "status": "redactada",
+          "officialOrExpansion": "Desenvolupa la iniciació i l'esmena. No repeteix l'article 4."
+        },
+        {
+          "id": "t07-l03-ordenacio-instruccio-notificacio",
+          "title": "Ordenació, instrucció i notificació",
+          "file": "content/general/tema-07/llicons/03-ordenacio-instruccio-notificacio.md",
+          "questions": "question-bank/general/tema-07/t07-l03-ordenacio-instruccio-notificacio.json",
+          "flashcards": "flashcards/general/tema-07/t07-l03-ordenacio-instruccio-notificacio.json",
+          "status": "redactada",
+          "officialOrExpansion": "Desenvolupa l'ordenació i la instrucció. La notificació s'hi inclou perquè l'article 21 obliga a notificar."
+        },
+        {
+          "id": "t07-l04-finalitzacio-silenci-caducitat",
+          "title": "Finalització, silenci i caducitat",
+          "file": "content/general/tema-07/llicons/04-finalitzacio-silenci-caducitat.md",
+          "questions": "question-bank/general/tema-07/t07-l04-finalitzacio-silenci-caducitat.json",
+          "flashcards": "flashcards/general/tema-07/t07-l04-finalitzacio-silenci-caducitat.json",
+          "status": "redactada",
+          "officialOrExpansion": "Desenvolupa la finalització, el silenci i la caducitat. No es tanca el sentit del silenci d'una ordenança no llegida."
+        },
+        {
+          "id": "t07-l05-terminis-comput",
+          "title": "Terminis administratius i còmput",
+          "file": "content/general/tema-07/llicons/05-terminis-comput.md",
+          "questions": "question-bank/general/tema-07/t07-l05-terminis-comput.json",
+          "flashcards": "flashcards/general/tema-07/t07-l05-terminis-comput.json",
+          "status": "redactada",
+          "officialOrExpansion": "Desenvolupa els terminis i el còmput. El calendari anual d'inhàbils no s'ha obert."
+        },
+        {
+          "id": "t07-l06-fitxa-repas",
+          "title": "Fitxa de repàs del tema 7",
+          "file": "content/general/tema-07/llicons/06-fitxa-repas.md",
+          "questions": "question-bank/general/tema-07/t07-acumulat.json",
+          "flashcards": "flashcards/general/tema-07/t07-l06-fitxa-repas.json",
+          "status": "redactada",
+          "officialOrExpansion": "Fitxa de repàs i test acumulat de trenta preguntes en un sol fitxer."
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "scope": "general",
+      "pedagogicalBlock": 1,
+      "pedagogicalBlockTitle": "Dret administratiu i Administració pública",
+      "officialText": "Les administracions públiques i la societat de la informació. L'administració electrònica: pilars i principis. El model d'administració electrònica de Catalunya.",
+      "studyDocument": "8. TEMA Administració electrònica.odt",
+      "studyDocumentNote": "Coincideix amb el tema oficial 8. La part de signatura electrònica cita la Llei 59/2003.",
+      "status": "completat",
+      "lessons": [
+        {
+          "id": "t08-l01-concepte-model-catala",
+          "title": "Concepte i model català d'administració electrònica",
+          "file": "content/general/tema-08/llicons/01-concepte-model-catala.md",
+          "questions": "question-bank/general/tema-08/t08-l01-concepte-model-catala.json",
+          "flashcards": "flashcards/general/tema-08/t08-l01-concepte-model-catala.json",
+          "status": "redactada",
+          "officialOrExpansion": "Desenvolupa l'enunciat. El Decret 76/2020 no s'aplica a l'Ajuntament. El portal jurídic no ha retornat el cos català consolidat."
+        },
+        {
+          "id": "t08-l02-identificacio-signatura",
+          "title": "Identificació, signatura i assistència",
+          "file": "content/general/tema-08/llicons/02-identificacio-signatura.md",
+          "questions": "question-bank/general/tema-08/t08-l02-identificacio-signatura.json",
+          "flashcards": "flashcards/general/tema-08/t08-l02-identificacio-signatura.json",
+          "status": "redactada",
+          "officialOrExpansion": "Articles 9 a 12 de la Llei 39/2015 i disposició addicional primera de la Llei 29/2010. La Llei 59/2003 no s'ensenya com a vigent."
+        },
+        {
+          "id": "t08-l03-document-interoperabilitat",
+          "title": "Document, expedient, arxiu i interoperabilitat",
+          "file": "content/general/tema-08/llicons/03-document-interoperabilitat.md",
+          "questions": "question-bank/general/tema-08/t08-l03-document-interoperabilitat.json",
+          "flashcards": "flashcards/general/tema-08/t08-l03-document-interoperabilitat.json",
+          "status": "redactada",
+          "officialOrExpansion": "Articles 17, 26 i 27 de la Llei 39/2015 i articles 19 a 24 de la Llei 29/2010. Els esquemes nacionals no s'han obert."
+        },
+        {
+          "id": "t08-l04-relacions-casos-manteniment",
+          "title": "Relacions electròniques i casos de manteniment",
+          "file": "content/general/tema-08/llicons/04-relacions-casos-manteniment.md",
+          "questions": "question-bank/general/tema-08/t08-l04-relacions-casos-manteniment.json",
+          "flashcards": "flashcards/general/tema-08/t08-l04-relacions-casos-manteniment.json",
+          "status": "redactada",
+          "officialOrExpansion": "Casos ficticis de manteniment. El registre i la notificació es remeten al tema 7."
+        },
+        {
+          "id": "t08-l05-fitxa-repas",
+          "title": "Fitxa de repàs del tema 8",
+          "file": "content/general/tema-08/llicons/05-fitxa-repas.md",
+          "questions": "question-bank/general/tema-08/t08-acumulat.json",
+          "flashcards": "flashcards/general/tema-08/t08-l05-fitxa-repas.json",
+          "status": "redactada",
+          "officialOrExpansion": "Fitxa de repàs i test acumulat de trenta preguntes en un sol fitxer."
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "scope": "general",
+      "pedagogicalBlock": 1,
+      "pedagogicalBlockTitle": "Dret administratiu i Administració pública",
+      "officialText": "La transparència dels poders públics. La transparència i l'accés a la informació pública. La protecció de dades de caràcter personal.",
+      "studyDocument": "10. TEMA La llei de Transparència.odt",
+      "studyDocumentNote": "El fitxer es numera com a tema 10. El contingut correspon al tema oficial 9.",
+      "status": "completat",
+      "lessons": [
+        {
+          "id": "t09-l01-transparencia-publicitat",
+          "title": "Transparència i publicitat activa",
+          "file": "content/general/tema-09/llicons/01-transparencia-publicitat.md",
+          "questions": "question-bank/general/tema-09/t09-l01-transparencia-publicitat.json",
+          "flashcards": "flashcards/general/tema-09/t09-l01-transparencia-publicitat.json",
+          "status": "redactada",
+          "officialOrExpansion": "Llei 19/2014, consolidat del BOE. L'article 13 inclou els contractes menors."
+        },
+        {
+          "id": "t09-l02-acces-limits",
+          "title": "Dret d'accés i límits",
+          "file": "content/general/tema-09/llicons/02-acces-limits.md",
+          "questions": "question-bank/general/tema-09/t09-l02-acces-limits.json",
+          "flashcards": "flashcards/general/tema-09/t09-l02-acces-limits.json",
+          "status": "redactada",
+          "officialOrExpansion": "Articles 18 a 37. La norma organitzativa de Mataró no s'ha llegida."
+        },
+        {
+          "id": "t09-l03-dades-personals",
+          "title": "Informació pública i dades personals",
+          "file": "content/general/tema-09/llicons/03-dades-personals.md",
+          "questions": "question-bank/general/tema-09/t09-l03-dades-personals.json",
+          "flashcards": "flashcards/general/tema-09/t09-l03-dades-personals.json",
+          "status": "redactada",
+          "officialOrExpansion": "No es fusionen l'article 23 català i l'article 15 estatal. Del Reglament, considerant 26 i article 4."
+        },
+        {
+          "id": "t09-l04-casos-manteniment",
+          "title": "Casos de manteniment: accés, contractes i fotografies",
+          "file": "content/general/tema-09/llicons/04-casos-manteniment.md",
+          "questions": "question-bank/general/tema-09/t09-l04-casos-manteniment.json",
+          "flashcards": "flashcards/general/tema-09/t09-l04-casos-manteniment.json",
+          "status": "redactada",
+          "officialOrExpansion": "Casos ficticis de manteniment. Cap import municipal inventat."
+        },
+        {
+          "id": "t09-l05-fitxa-repas",
+          "title": "Fitxa de repàs del tema 9",
+          "file": "content/general/tema-09/llicons/05-fitxa-repas.md",
+          "questions": "question-bank/general/tema-09/t09-acumulat.json",
+          "flashcards": "flashcards/general/tema-09/t09-l05-fitxa-repas.json",
+          "status": "redactada",
+          "officialOrExpansion": "Fitxa de repàs i test acumulat de trenta preguntes en un sol fitxer."
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "scope": "general",
+      "pedagogicalBlock": 1,
+      "pedagogicalBlockTitle": "Dret administratiu i Administració pública",
+      "officialText": "Les classes de personal al servei de l'Administració pública local. Drets i deures del personal al servei de l'Administració pública. El sistema retributiu. Adquisició i pèrdua de la condició de funcionari.",
+      "studyDocument": null,
+      "studyDocumentNote": "No hi ha apunts específics. Desenvolupat amb el TREBEP consolidat. La llei catalana de funció pública no s'ha llegida.",
+      "status": "completat",
+      "lessons": [
+        {
+          "id": "t10-l01-marc-juridic",
+          "title": "Marc jurídic de l'ocupació pública",
+          "file": "content/general/tema-10/llicons/01-marc-juridic.md",
+          "questions": "question-bank/general/tema-10/t10-l01-marc-juridic.json",
+          "flashcards": "flashcards/general/tema-10/t10-l01-marc-juridic.json",
+          "status": "redactada",
+          "officialOrExpansion": "Articles 1 a 7. L'actualització del 25/11/2026 modifica l'article 49 i és en vigor des del 26/11/2026."
+        },
+        {
+          "id": "t10-l02-classes-personal",
+          "title": "Classes de personal",
+          "file": "content/general/tema-10/llicons/02-classes-personal.md",
+          "questions": "question-bank/general/tema-10/t10-l02-classes-personal.json",
+          "flashcards": "flashcards/general/tema-10/t10-l02-classes-personal.json",
+          "status": "redactada",
+          "officialOrExpansion": "Articles 8 a 13. El directiu no és una cinquena classe."
+        },
+        {
+          "id": "t10-l03-drets",
+          "title": "Drets dels empleats públics",
+          "file": "content/general/tema-10/llicons/03-drets.md",
+          "questions": "question-bank/general/tema-10/t10-l03-drets.json",
+          "flashcards": "flashcards/general/tema-10/t10-l03-drets.json",
+          "status": "redactada",
+          "officialOrExpansion": "Articles 14 a 20 i 31. Les durades de l'article 49 no es transcriuen."
+        },
+        {
+          "id": "t10-l04-deures-conducta",
+          "title": "Deures i codi de conducta",
+          "file": "content/general/tema-10/llicons/04-deures-conducta.md",
+          "questions": "question-bank/general/tema-10/t10-l04-deures-conducta.json",
+          "flashcards": "flashcards/general/tema-10/t10-l04-deures-conducta.json",
+          "status": "redactada",
+          "officialOrExpansion": "Articles 52 a 54. La Llei 40/2015 no s'ha llegida."
+        },
+        {
+          "id": "t10-l05-retribucions",
+          "title": "Retribucions",
+          "file": "content/general/tema-10/llicons/05-retribucions.md",
+          "questions": "question-bank/general/tema-10/t10-l05-retribucions.json",
+          "flashcards": "flashcards/general/tema-10/t10-l05-retribucions.json",
+          "status": "redactada",
+          "officialOrExpansion": "Articles 21 a 30. Cap import real. Disposició final quarta, excepte l'article 25.2."
+        },
+        {
+          "id": "t10-l06-acces",
+          "title": "Accés a l'ocupació pública i condició de funcionari",
+          "file": "content/general/tema-10/llicons/06-acces.md",
+          "questions": "question-bank/general/tema-10/t10-l06-acces.json",
+          "flashcards": "flashcards/general/tema-10/t10-l06-acces.json",
+          "status": "redactada",
+          "officialOrExpansion": "Articles 55 a 62 i 76. La titulació de la convocatòria es pren de l'extracte de les bases."
+        },
+        {
+          "id": "t10-l07-perdua",
+          "title": "Pèrdua de la condició de funcionari",
+          "file": "content/general/tema-10/llicons/07-perdua.md",
+          "questions": "question-bank/general/tema-10/t10-l07-perdua.json",
+          "flashcards": "flashcards/general/tema-10/t10-l07-perdua.json",
+          "status": "redactada",
+          "officialOrExpansion": "Articles 63 a 68. L'edat del règim general no s'ha oberta."
+        },
+        {
+          "id": "t10-l08-fitxa-repas",
+          "title": "Fitxa de repàs del tema 10",
+          "file": "content/general/tema-10/llicons/08-fitxa-repas.md",
+          "questions": "question-bank/general/tema-10/t10-acumulat.json",
+          "flashcards": "flashcards/general/tema-10/t10-l08-fitxa-repas.json",
+          "status": "redactada",
+          "officialOrExpansion": "Fitxa de repàs i test acumulat de trenta preguntes en un sol fitxer."
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "scope": "general",
+      "pedagogicalBlock": 1,
+      "pedagogicalBlockTitle": "Dret administratiu i Administració pública",
+      "officialText": "El pressupost com a instrument de planificació, d'administració i de gestió i com a mecanisme general de coordinació. Finalitats del pressupost.",
+      "studyDocument": "14. TEMA  PPTO El presupost general de les entitats locasl I Concepte i característiues. Principis pressupostaris. Excepsions al principis pressupostaris..odt",
+      "studyDocumentNote": "Material de partida. No se'n copia l'atribució de l'article 31.2. El pressupost municipal no s'ha obert. No és el pressupost d'obra del tema 34.",
+      "status": "completat",
+      "lessons": [
+        {
+          "id": "t11-l01-concepte-finalitats",
+          "title": "Concepte i finalitats del pressupost local",
+          "file": "content/general/tema-11/llicons/01-concepte-finalitats.md",
+          "questions": "question-bank/general/tema-11/t11-l01-concepte-finalitats.json",
+          "flashcards": "flashcards/general/tema-11/t11-l01-concepte-finalitats.json",
+          "status": "redactada",
+          "officialOrExpansion": "Articles 162 a 166, 169 i 194. L'actualització del 07/10/2026 és de l'IBI."
+        },
+        {
+          "id": "t11-l02-estructura",
+          "title": "Estructura, ingressos i despeses",
+          "file": "content/general/tema-11/llicons/02-estructura.md",
+          "questions": "question-bank/general/tema-11/t11-l02-estructura.json",
+          "flashcards": "flashcards/general/tema-11/t11-l02-estructura.json",
+          "status": "redactada",
+          "officialOrExpansion": "Article 167 i Ordre EHA/3565/2008, modificada per l'Ordre HAP/419/2014."
+        },
+        {
+          "id": "t11-l03-aplicacions-classificacio",
+          "title": "Aplicacions i classificació de les actuacions de manteniment",
+          "file": "content/general/tema-11/llicons/03-aplicacions-classificacio.md",
+          "questions": "question-bank/general/tema-11/t11-l03-aplicacions-classificacio.json",
+          "flashcards": "flashcards/general/tema-11/t11-l03-aplicacions-classificacio.json",
+          "status": "redactada",
+          "officialOrExpansion": "Article 21 i capítol 6 de l'ordre. El títol de l'actuació no tanca el capítol."
+        },
+        {
+          "id": "t11-l04-execucio",
+          "title": "Execució i liquidació del pressupost",
+          "file": "content/general/tema-11/llicons/04-execucio.md",
+          "questions": "question-bank/general/tema-11/t11-l04-execucio.json",
+          "flashcards": "flashcards/general/tema-11/t11-l04-execucio.json",
+          "status": "redactada",
+          "officialOrExpansion": "Articles 172 a 193 i articles 52 a 60 del Reial decret 500/1990."
+        },
+        {
+          "id": "t11-l05-fitxa-repas",
+          "title": "Fitxa de repàs del tema 11",
+          "file": "content/general/tema-11/llicons/05-fitxa-repas.md",
+          "questions": "question-bank/general/tema-11/t11-acumulat.json",
+          "flashcards": "flashcards/general/tema-11/t11-l05-fitxa-repas.json",
+          "status": "redactada",
+          "officialOrExpansion": "Fitxa de repàs i test acumulat de trenta preguntes en un sol fitxer."
+        }
+      ]
+    },
+    {
+      "number": 12,
+      "scope": "specific",
+      "pedagogicalBlock": 1,
+      "pedagogicalBlockTitle": "Dret administratiu i Administració pública",
+      "officialText": "Polítiques d'Igualtat de Gènere: La llei 17/2015, de 21 de juliol, d'igualtat efectiva de dones i homes. Capítol I: Disposicions generals; Capítol II: Competència i organització administrativa i Capítol III: Mecanismes per a garantir la igualtat efectiva de dones i homes en el sector públic.",
+      "studyDocument": null,
+      "studyDocumentNote": "Sense apunts. Redactat amb el text català consolidat, vigència 18/03/2023, i el BOE-A-2015-9676. La disposició transitòria primera s'ha llegit al castellà del BOE.",
+      "status": "completat",
+      "lessons": [
+        {
+          "id": "t12-l01-objecte-definiticions",
+          "title": "Objecte, finalitats i definicions",
+          "file": "content/general/tema-12/llicons/01-objecte-definiticions.md",
+          "questions": "question-bank/general/tema-12/t12-l01-objecte-definiticions.json",
+          "flashcards": "flashcards/general/tema-12/t12-l01-objecte-definiticions.json",
+          "status": "redactada",
+          "officialOrExpansion": "Articles 1 i 2. El 40 % i el 60 % són paritat, no una reserva de tasques."
+        },
+        {
+          "id": "t12-l02-principis",
+          "title": "Principis d'actuació",
+          "file": "content/general/tema-12/llicons/02-principis.md",
+          "questions": "question-bank/general/tema-12/t12-l02-principis.json",
+          "flashcards": "flashcards/general/tema-12/t12-l02-principis.json",
+          "status": "redactada",
+          "officialOrExpansion": "Articles 3 i 4. L'article 4 encara cita la Llei 30/1992."
+        },
+        {
+          "id": "t12-l03-competencies-organitzacio",
+          "title": "Competències i organització administrativa",
+          "file": "content/general/tema-12/llicons/03-competencies-organitzacio.md",
+          "questions": "question-bank/general/tema-12/t12-l03-competencies-organitzacio.json",
+          "flashcards": "flashcards/general/tema-12/t12-l03-competencies-organitzacio.json",
+          "status": "redactada",
+          "officialOrExpansion": "Articles 5 a 9. L'Institut, des de l'01/01/2022, depèn del departament d'igualtat i feminismes."
+        },
+        {
+          "id": "t12-l04-mecanismes",
+          "title": "Mecanismes per garantir la igualtat en el sector públic",
+          "file": "content/general/tema-12/llicons/04-mecanismes.md",
+          "questions": "question-bank/general/tema-12/t12-l04-mecanismes.json",
+          "flashcards": "flashcards/general/tema-12/t12-l04-mecanismes.json",
+          "status": "redactada",
+          "officialOrExpansion": "Articles 10 a 17 i disposició transitòria primera. La Llei de contractes no s'ha oberta."
+        },
+        {
+          "id": "t12-l05-fitxa-repas",
+          "title": "Fitxa de repàs del tema 12",
+          "file": "content/general/tema-12/llicons/05-fitxa-repas.md",
+          "questions": "question-bank/general/tema-12/t12-acumulat.json",
+          "flashcards": "flashcards/general/tema-12/t12-l05-fitxa-repas.json",
+          "status": "redactada",
+          "officialOrExpansion": "Fitxa de repàs i test acumulat de trenta preguntes en un sol fitxer."
+        }
+      ]
+    },
+    {
+      "number": 13,
+      "scope": "specific",
+      "pedagogicalBlock": 2,
+      "pedagogicalBlockTitle": "Coneixement de Mataró",
+      "officialText": "Coneixement del municipi de Mataró: carrers, places, parcs, edificis municipals, etc.",
+      "studyDocument": null,
+      "studyDocumentNote": "Atles local: cartografia de barris i dades obertes de l’Ajuntament de Mataró. Els barris dels punts i de les traces són resultats calculats.",
+      "status": "completat",
+      "lessons": [
+        {
+          "id": "t13-l01-territori",
+          "title": "Context territorial de Mataró",
+          "file": "content/especific/tema-13/llicons/01-territori.md",
+          "questions": "question-bank/especific/tema-13/t13-l01-territori.json",
+          "flashcards": "flashcards/especific/tema-13/t13-l01-territori.json",
+          "status": "redactada",
+          "officialOrExpansion": "Situar el municipi, descriure el relleu i distingir les xifres del cens de les del padró."
+        },
+        {
+          "id": "t13-l02-barris",
+          "title": "Els barris de Mataró",
+          "file": "content/especific/tema-13/llicons/02-barris.md",
+          "questions": "question-bank/especific/tema-13/t13-l02-barris.json",
+          "flashcards": "flashcards/especific/tema-13/t13-l02-barris.json",
+          "status": "redactada",
+          "officialOrExpansion": "Reconèixer els onze polígons municipals, situar els sectors urbans i interpretar una assignació espacial."
+        },
+        {
+          "id": "t13-l03-vials",
+          "title": "Carrers, vies urbanes i nomenclàtor",
+          "file": "content/especific/tema-13/llicons/03-vials.md",
+          "questions": "question-bank/especific/tema-13/t13-l03-vials.json",
+          "flashcards": "flashcards/especific/tema-13/t13-l03-vials.json",
+          "status": "redactada",
+          "officialOrExpansion": "Interpretar el nom llarg i el codi d’un vial, distingir tipus de via i reconstruir els grans eixos."
+        },
+        {
+          "id": "t13-l04-places",
+          "title": "Places i espais públics",
+          "file": "content/especific/tema-13/llicons/04-places.md",
+          "questions": "question-bank/especific/tema-13/t13-l04-places.json",
+          "flashcards": "flashcards/especific/tema-13/t13-l04-places.json",
+          "status": "redactada",
+          "officialOrExpansion": "Identificar places per les vies que hi contacten i localitzar un element dins un espai amb diversos accessos."
+        },
+        {
+          "id": "t13-l05-parcs",
+          "title": "Parcs, jardins i espais de lleure",
+          "file": "content/especific/tema-13/llicons/05-parcs.md",
+          "questions": "question-bank/especific/tema-13/t13-l05-parcs.json",
+          "flashcards": "flashcards/especific/tema-13/t13-l05-parcs.json",
+          "status": "redactada",
+          "officialOrExpansion": "Diferenciar l’espai verd del punt d’activitat, reconèixer parcs per sectors i preparar una inspecció sense inventar actius."
+        },
+        {
+          "id": "t13-l06-edificis",
+          "title": "Edificis municipals i atenció ciutadana",
+          "file": "content/especific/tema-13/llicons/06-edificis.md",
+          "questions": "question-bank/especific/tema-13/t13-l06-edificis.json",
+          "flashcards": "flashcards/especific/tema-13/t13-l06-edificis.json",
+          "status": "redactada",
+          "officialOrExpansion": "Localitzar seus i oficines, contrastar adreces compartides i distingir l’edifici del servei allotjat."
+        },
+        {
+          "id": "t13-l07-equipaments",
+          "title": "Equipaments educatius, culturals i socials",
+          "file": "content/especific/tema-13/llicons/07-equipaments.md",
+          "questions": "question-bank/especific/tema-13/t13-l07-equipaments.json",
+          "flashcards": "flashcards/especific/tema-13/t13-l07-equipaments.json",
+          "status": "redactada",
+          "officialOrExpansion": "Relacionar usos i adreces, distingir seus d’una mateixa institució i preparar una visita compatible amb el servei."
+        },
+        {
+          "id": "t13-l08-esports",
+          "title": "Equipaments esportius",
+          "file": "content/especific/tema-13/llicons/08-esports.md",
+          "questions": "question-bank/especific/tema-13/t13-l08-esports.json",
+          "flashcards": "flashcards/especific/tema-13/t13-l08-esports.json",
+          "status": "redactada",
+          "officialOrExpansion": "Identificar palaus i pavellons poliesportius, instal·lacions aquàtiques, camps i pistes per la denominació i l’adreça publicada."
+        },
+        {
+          "id": "t13-l09-ordres",
+          "title": "Del plànol a l’ordre de treball",
+          "file": "content/especific/tema-13/llicons/09-ordres.md",
+          "questions": "question-bank/especific/tema-13/t13-l09-ordres.json",
+          "flashcards": "flashcards/especific/tema-13/t13-l09-ordres.json",
+          "status": "redactada",
+          "officialOrExpansion": "Transformar una notificació en una ordre de treball traçable i ordenar inspeccions amb criteris de risc, competència i disponibilitat."
+        },
+        {
+          "id": "t13-l10-fitxa-repas",
+          "title": "Fitxa de repàs del tema 13",
+          "file": "content/especific/tema-13/llicons/10-fitxa-repas.md",
+          "questions": "question-bank/especific/tema-13/t13-acumulat.json",
+          "flashcards": "flashcards/especific/tema-13/t13-l10-fitxa-repas.json",
+          "status": "redactada",
+          "officialOrExpansion": "Recuperar sense apunts els eixos, els onze barris i les adreces clau; resoldre un cas que combini les diverses capes."
+        }
+      ]
+    },
+    {
+      "number": 14,
+      "scope": "specific",
+      "pedagogicalBlock": 3,
+      "pedagogicalBlockTitle": "Electricitat, il·luminació i telecomunicacions",
+      "officialText": "Instal·lacions elèctriques (I). Conceptes generals. Magnituds i unitats.",
+      "studyDocument": null,
+      "studyDocumentNote": "Sense apunts.",
+      "status": "completat",
+      "lessons": [
+        {
+          "id": "t14-l01-carrega-tensio-intensitat",
+          "title": "Càrrega, tensió, intensitat i unitats",
+          "file": "content/especific/tema-14/llicons/01-carrega-tensio-intensitat.md",
+          "questions": "question-bank/especific/tema-14/t14-l01-carrega-tensio-intensitat.json",
+          "flashcards": "flashcards/especific/tema-14/t14-l01-carrega-tensio-intensitat.json",
+          "status": "redactada",
+          "officialOrExpansion": "El tema oficial demana magnituds i unitats. La lectura de registres per intervals és una aplicació didàctica."
+        },
+        {
+          "id": "t14-l02-ohm-conductancia-mesura",
+          "title": "Resistència, conductància, llei d’Ohm i instruments",
+          "file": "content/especific/tema-14/llicons/02-ohm-conductancia-mesura.md",
+          "questions": "question-bank/especific/tema-14/t14-l02-ohm-conductancia-mesura.json",
+          "flashcards": "flashcards/especific/tema-14/t14-l02-ohm-conductancia-mesura.json",
+          "status": "redactada",
+          "officialOrExpansion": "La resistència i la conductància són magnituds. Els instruments ideals amplien el tema per aprendre a interpretar esquemes."
+        },
+        {
+          "id": "t14-l03-potencia-energia-joule",
+          "title": "Potència, energia i efecte Joule",
+          "file": "content/especific/tema-14/llicons/03-potencia-energia-joule.md",
+          "questions": "question-bank/especific/tema-14/t14-l03-potencia-energia-joule.json",
+          "flashcards": "flashcards/especific/tema-14/t14-l03-potencia-energia-joule.json",
+          "status": "redactada",
+          "officialOrExpansion": "Potència i energia formen part de les magnituds generals. El balanç per franges i l'efecte tèrmic són aplicacions."
+        },
+        {
+          "id": "t14-l04-serie-parallel-mixtos",
+          "title": "Resistors en sèrie, en paral·lel i en circuits mixtos",
+          "file": "content/especific/tema-14/llicons/04-serie-parallel-mixtos.md",
+          "questions": "question-bank/especific/tema-14/t14-l04-serie-parallel-mixtos.json",
+          "flashcards": "flashcards/especific/tema-14/t14-l04-serie-parallel-mixtos.json",
+          "status": "redactada",
+          "officialOrExpansion": "Les associacions de resistors són una ampliació de càlcul per consolidar les magnituds elèctriques del tema."
+        },
+        {
+          "id": "t14-l05-alterna-fases-potencies",
+          "title": "CC i CA, freqüència, fases i factor de potència",
+          "file": "content/especific/tema-14/llicons/05-alterna-fases-potencies.md",
+          "questions": "question-bank/especific/tema-14/t14-l05-alterna-fases-potencies.json",
+          "flashcards": "flashcards/especific/tema-14/t14-l05-alterna-fases-potencies.json",
+          "status": "redactada",
+          "officialOrExpansion": "La freqüència i les magnituds de corrent altern desenvolupen el tema. El triangle de potències i el trifàsic equilibrat en són ampliacions pedagògiques."
+        },
+        {
+          "id": "t14-l06-fitxa-repas",
+          "title": "Fitxa de repàs del tema 14",
+          "file": "content/especific/tema-14/llicons/06-fitxa-repas.md",
+          "questions": "question-bank/especific/tema-14/t14-acumulat.json",
+          "flashcards": "flashcards/especific/tema-14/t14-l06-fitxa-repas.json",
+          "status": "redactada",
+          "officialOrExpansion": "Síntesi del tema oficial i de les ampliacions de càlcul. El test acumulat és únic i independent dels cinc tests individuals."
+        }
+      ]
+    },
+    {
+      "number": 15,
+      "scope": "specific",
+      "pedagogicalBlock": 3,
+      "pedagogicalBlockTitle": "Electricitat, il·luminació i telecomunicacions",
+      "officialText": "Instal·lacions elèctriques (II). Elements de les instal·lacions: cablejat, tubs i canals, proteccions contra sobreintensitats i sobretensions, proteccions contra contactes directes i indirectes.",
+      "studyDocument": null,
+      "studyDocumentNote": "Sense apunts.",
+      "status": "completat",
+      "lessons": [
+        {
+          "id": "t15-l01-cablejat",
+          "title": "Cablejat: conductors, aïllaments, seccions i identificació",
+          "file": "content/especific/tema-15/llicons/01-cablejat.md",
+          "questions": "question-bank/especific/tema-15/t15-l01-cablejat.json",
+          "flashcards": "flashcards/especific/tema-15/t15-l01-cablejat.json",
+          "status": "redactada",
+          "officialOrExpansion": "ITC-BT-01, definicions de cable, conductor, coberta i aïllaments; ITC-BT-19, 2.2.1–2.2.4 i 2.3. Lectura de fitxes, sense dimensionament."
+        },
+        {
+          "id": "t15-l02-tubs-canals",
+          "title": "Canalitzacions: tubs, canals i registres",
+          "file": "content/especific/tema-15/llicons/02-tubs-canals.md",
+          "questions": "question-bank/especific/tema-15/t15-l02-tubs-canals.json",
+          "flashcards": "flashcards/especific/tema-15/t15-l02-tubs-canals.json",
+          "status": "redactada",
+          "officialOrExpansion": "ITC-BT-01, canalització elèctrica; ITC-BT-20, 2.1–2.2, especialment 2.2.1, 2.2.7 i 2.2.9; ITC-BT-21, 1.1, 2.1, 3.1, 3.2 i 4.1."
+        },
+        {
+          "id": "t15-l03-sobreintensitats",
+          "title": "Sobreintensitats: magnetotèrmics i fusibles",
+          "file": "content/especific/tema-15/llicons/03-sobreintensitats.md",
+          "questions": "question-bank/especific/tema-15/t15-l03-sobreintensitats.json",
+          "flashcards": "flashcards/especific/tema-15/t15-l03-sobreintensitats.json",
+          "status": "redactada",
+          "officialOrExpansion": "ITC-BT-01, sobreintensitat, corrents de sobrecàrrega i curtcircuit franc, fusible, interruptors, tall omnipolar i poder de tall; ITC-BT-17, 1.2 i 1.3; ITC-BT-22, 1.1 i 1.2."
+        },
+        {
+          "id": "t15-l04-sobretensions",
+          "title": "Sobretensions transitòries: origen, categories i protecció",
+          "file": "content/especific/tema-15/llicons/04-sobretensions.md",
+          "questions": "question-bank/especific/tema-15/t15-l04-sobretensions.json",
+          "flashcards": "flashcards/especific/tema-15/t15-l04-sobretensions.json",
+          "status": "redactada",
+          "officialOrExpansion": "ITC-BT-17, 1.2; ITC-BT-23, 1, 2.1, 2.2, 3, 3.1, 3.2 i 4, taula 1. Distinció pedagògica respecte de les sobretensions sostingudes."
+        },
+        {
+          "id": "t15-l05-contactes-terra",
+          "title": "Contactes directes i indirectes: diferencial i posada a terra",
+          "file": "content/especific/tema-15/llicons/05-contactes-terra.md",
+          "questions": "question-bank/especific/tema-15/t15-l05-contactes-terra.json",
+          "flashcards": "flashcards/especific/tema-15/t15-l05-contactes-terra.json",
+          "status": "redactada",
+          "officialOrExpansion": "ITC-BT-01, contacte directe i indirecte, massa i corrent diferencial residual; ITC-BT-08, 1.1 i 1.2; ITC-BT-17, 1.2; ITC-BT-18, 1, 2 i 3.1–3.4; ITC-BT-24, 2, 3.1–3.5, 4.1–4.1.2 i 4.2."
+        },
+        {
+          "id": "t15-l06-fitxa-repas",
+          "title": "Fitxa de repàs del tema 15",
+          "file": "content/especific/tema-15/llicons/06-fitxa-repas.md",
+          "questions": "question-bank/especific/tema-15/t15-acumulat.json",
+          "flashcards": "flashcards/especific/tema-15/t15-l06-fitxa-repas.json",
+          "status": "redactada",
+          "officialOrExpansion": "ITC-BT-01, terminologia; ITC-BT-08, 1.1–1.2; ITC-BT-17, 1.2–1.3; ITC-BT-18, 1–3; ITC-BT-19, 2.2–2.3; ITC-BT-20, 2.1–2.2; ITC-BT-21, 1.1, 2.1, 3 i 4.1; ITC-BT-22, 1.1; ITC-BT-23, 1–4; ITC-BT-24, 2–4. Fitxa i test acumulat únic."
+        }
+      ]
+    },
+    {
+      "number": 16,
+      "scope": "specific",
+      "pedagogicalBlock": 3,
+      "pedagogicalBlockTitle": "Electricitat, il·luminació i telecomunicacions",
+      "officialText": "Il·luminació. Conceptes bàsics de luminotècnia, il·luminació d'interiors.",
+      "studyDocument": null,
+      "studyDocumentNote": "Sense apunts.",
+      "status": "completat",
+      "lessons": [
+        {
+          "id": "t16-l01-magnituds",
+          "title": "De la font a la mirada: magnituds fotomètriques",
+          "file": "content/especific/tema-16/llicons/01-magnituds.md",
+          "questions": "question-bank/especific/tema-16/t16-l01-magnituds.json",
+          "flashcards": "flashcards/especific/tema-16/t16-l01-magnituds.json",
+          "status": "redactada",
+          "officialOrExpansion": "Nucli oficial: conceptes bàsics de luminotècnia. Ampliació de càlcul: angle sòlid, projecció i incidència obliqua."
+        },
+        {
+          "id": "t16-l02-fonts-color",
+          "title": "Làmpades, lluminàries i qualitat del color",
+          "file": "content/especific/tema-16/llicons/02-fonts-color.md",
+          "questions": "question-bank/especific/tema-16/t16-l02-fonts-color.json",
+          "flashcards": "flashcards/especific/tema-16/t16-l02-fonts-color.json",
+          "status": "redactada",
+          "officialOrExpansion": "Nucli oficial: fonts, distribució i percepció del color. Ampliació aplicada: tecnologia LED i comparació d’ofertes."
+        },
+        {
+          "id": "t16-l03-interiors",
+          "title": "Interiors: pla de treball, uniformitat i confort",
+          "file": "content/especific/tema-16/llicons/03-interiors.md",
+          "questions": "question-bank/especific/tema-16/t16-l03-interiors.json",
+          "flashcards": "flashcards/especific/tema-16/t16-l03-interiors.json",
+          "status": "redactada",
+          "officialOrExpansion": "Nucli oficial: il·luminació d’interiors. Ampliació aplicada: mínims segons l’ús i estimació simplificada pel mètode dels lúmens."
+        },
+        {
+          "id": "t16-l04-emergencia-exterior",
+          "title": "Ampliació: emergència i enllumenat exterior",
+          "file": "content/especific/tema-16/llicons/04-emergencia-exterior.md",
+          "questions": "question-bank/especific/tema-16/t16-l04-emergencia-exterior.json",
+          "flashcards": "flashcards/especific/tema-16/t16-l04-emergencia-exterior.json",
+          "status": "redactada",
+          "officialOrExpansion": "Ampliació pedagògica: emergència, exterior i protecció del medi nocturn no són epígrafs literals del tema 16."
+        },
+        {
+          "id": "t16-l05-energia-manteniment",
+          "title": "Ampliació: consum, estalvi i manteniment",
+          "file": "content/especific/tema-16/llicons/05-energia-manteniment.md",
+          "questions": "question-bank/especific/tema-16/t16-l05-energia-manteniment.json",
+          "flashcards": "flashcards/especific/tema-16/t16-l05-energia-manteniment.json",
+          "status": "redactada",
+          "officialOrExpansion": "Ampliació pedagògica: eficiència energètica, control i manteniment. No amplia l’enunciat oficial."
+        },
+        {
+          "id": "t16-l06-fitxa-repas",
+          "title": "Fitxa de repàs del tema 16",
+          "file": "content/especific/tema-16/llicons/06-fitxa-repas.md",
+          "questions": "question-bank/especific/tema-16/t16-acumulat.json",
+          "flashcards": "flashcards/especific/tema-16/t16-l06-fitxa-repas.json",
+          "status": "redactada",
+          "officialOrExpansion": "Nucli: luminotècnia i interiors. Ampliacions identificades: aplicació normativa, exterior, emergència, energia i manteniment. Un sol test acumulat."
+        }
+      ]
+    },
+    {
+      "number": 17,
+      "scope": "specific",
+      "pedagogicalBlock": 3,
+      "pedagogicalBlockTitle": "Electricitat, il·luminació i telecomunicacions",
+      "officialText": "Manteniment d'instal·lacions elèctriques i d'il·luminació. Principals avaries i reparacions.",
+      "studyDocument": null,
+      "studyDocumentNote": "Sense apunts.",
+      "status": "completat",
+      "lessons": [
+        {
+          "id": "t17-l01-pla-inspeccions",
+          "title": "Pla de manteniment, verificacions i inspeccions",
+          "file": "content/especific/tema-17/llicons/01-pla-inspeccions.md",
+          "questions": "question-bank/especific/tema-17/t17-l01-pla-inspeccions.json",
+          "flashcards": "flashcards/especific/tema-17/t17-l01-pla-inspeccions.json",
+          "status": "redactada",
+          "officialOrExpansion": "Manteniment elèctric: obligacions del titular i control reglamentari. La priorització dels avisos és una proposta didàctica."
+        },
+        {
+          "id": "t17-l02-avaries-electriques",
+          "title": "Proteccions disparades, aïllament i connexions deteriorades",
+          "file": "content/especific/tema-17/llicons/02-avaries-electriques.md",
+          "questions": "question-bank/especific/tema-17/t17-l02-avaries-electriques.json",
+          "flashcards": "flashcards/especific/tema-17/t17-l02-avaries-electriques.json",
+          "status": "redactada",
+          "officialOrExpansion": "Interpretació de símptomes elèctrics i criteris professionals de reparació. Els patrons de fallada són hipòtesis tècniques, no diagnòstics reglamentaris."
+        },
+        {
+          "id": "t17-l03-avaries-illuminacio",
+          "title": "Avaries de l’enllumenat normal, d’evacuació i exterior",
+          "file": "content/especific/tema-17/llicons/03-avaries-illuminacio.md",
+          "questions": "question-bank/especific/tema-17/t17-l03-avaries-illuminacio.json",
+          "flashcards": "flashcards/especific/tema-17/t17-l03-avaries-illuminacio.json",
+          "status": "redactada",
+          "officialOrExpansion": "Diagnosi documental per funció, abast i horari. Es diferencien les prestacions d’evacuació i el règim específic de l’enllumenat exterior."
+        },
+        {
+          "id": "t17-l04-ordre-coordinacio",
+          "title": "Ordre de treball, coordinació i retorn al servei",
+          "file": "content/especific/tema-17/llicons/04-ordre-coordinacio.md",
+          "questions": "question-bank/especific/tema-17/t17-l04-ordre-coordinacio.json",
+          "flashcards": "flashcards/especific/tema-17/t17-l04-ordre-coordinacio.json",
+          "status": "redactada",
+          "officialOrExpansion": "Seguiment documental de les reparacions i límits de responsabilitat. El model d’ordre de treball és fictici, no un procediment aprovat de l’Ajuntament."
+        },
+        {
+          "id": "t17-l05-fitxa-repas",
+          "title": "Fitxa de repàs del tema 17",
+          "file": "content/especific/tema-17/llicons/05-fitxa-repas.md",
+          "questions": "question-bank/especific/tema-17/t17-acumulat.json",
+          "flashcards": "flashcards/especific/tema-17/t17-l05-fitxa-repas.json",
+          "status": "redactada",
+          "officialOrExpansion": "Síntesi de manteniment, avaries, reparacions i seguiment documental. Casos ficticis i test acumulat únic."
+        }
+      ]
+    },
+    {
+      "number": 18,
+      "scope": "specific",
+      "pedagogicalBlock": 3,
+      "pedagogicalBlockTitle": "Electricitat, il·luminació i telecomunicacions",
+      "officialText": "Instal·lacions de veu i dades. Conceptes generals. Components i materials.",
+      "studyDocument": null,
+      "studyDocumentNote": "Sense apunts.",
+      "status": "completat",
+      "lessons": [
+        {
+          "id": "t18-l01-cablejat-estructurat",
+          "title": "Del lloc de treball a l’armari: cablejat estructurat",
+          "file": "content/especific/tema-18/llicons/01-cablejat-estructurat.md",
+          "questions": "question-bank/especific/tema-18/t18-l01-cablejat-estructurat.json",
+          "flashcards": "flashcards/especific/tema-18/t18-l01-cablejat-estructurat.json",
+          "status": "redactada",
+          "officialOrExpansion": "Conceptes generals i components. La traçabilitat i la delimitació de l’àmbit de les ICT són aplicacions de suport."
+        },
+        {
+          "id": "t18-l02-coure-fibra",
+          "title": "Parell trenat, fibra òptica i connectors",
+          "file": "content/especific/tema-18/llicons/02-coure-fibra.md",
+          "questions": "question-bank/especific/tema-18/t18-l02-coure-fibra.json",
+          "flashcards": "flashcards/especific/tema-18/t18-l02-coure-fibra.json",
+          "status": "redactada",
+          "officialOrExpansion": "Materials i terminacions. Els càlculs són exemples tècnics, no prescripcions legals."
+        },
+        {
+          "id": "t18-l03-xarxes-veu",
+          "title": "Xarxes locals, topologies i telefonia IP",
+          "file": "content/especific/tema-18/llicons/03-xarxes-veu.md",
+          "questions": "question-bank/especific/tema-18/t18-l03-xarxes-veu.json",
+          "flashcards": "flashcards/especific/tema-18/t18-l03-xarxes-veu.json",
+          "status": "redactada",
+          "officialOrExpansion": "Conceptes generals de veu i dades i equips actius. L’adreçament, la qualitat de veu i el dimensionament de potència són ampliacions pràctiques."
+        },
+        {
+          "id": "t18-l04-diagnosi-manteniment",
+          "title": "Identificació, diagnosi bàsica i manteniment",
+          "file": "content/especific/tema-18/llicons/04-diagnosi-manteniment.md",
+          "questions": "question-bank/especific/tema-18/t18-l04-diagnosi-manteniment.json",
+          "flashcards": "flashcards/especific/tema-18/t18-l04-diagnosi-manteniment.json",
+          "status": "redactada",
+          "officialOrExpansion": "Aplicació pràctica dels components a incidències de connectivitat. Les pautes de registre són bones pràctiques, no terminis reglamentaris."
+        },
+        {
+          "id": "t18-l05-fitxa-repas",
+          "title": "Fitxa de repàs del tema 18",
+          "file": "content/especific/tema-18/llicons/05-fitxa-repas.md",
+          "questions": "question-bank/especific/tema-18/t18-acumulat.json",
+          "flashcards": "flashcards/especific/tema-18/t18-l05-fitxa-repas.json",
+          "status": "redactada",
+          "officialOrExpansion": "Síntesi del tema i test acumulat únic de trenta preguntes. La diagnosi i els càlculs ajuden a aplicar els conceptes."
+        }
+      ]
+    },
+    {
+      "number": 19,
+      "scope": "specific",
+      "pedagogicalBlock": 4,
+      "pedagogicalBlockTitle": "Fontaneria, ACS, climatització i incendis",
+      "officialText": "Instal·lacions de fontaneria (I). Conceptes generals. Escomeses.",
+      "studyDocument": null,
+      "studyDocumentNote": "Sense apunts.",
+      "status": "parcial",
+      "lessons": [
+        {
+          "id": "t19-l01-xarxa-escomesa",
+          "title": "De la xarxa a l’edifici: on acaba l’escomesa?",
+          "file": "content/especific/tema-19/llicons/01-xarxa-escomesa.md",
+          "questions": "question-bank/especific/tema-19/t19-l01-xarxa-escomesa.json",
+          "flashcards": "flashcards/especific/tema-19/t19-l01-xarxa-escomesa.json",
+          "status": "redactada",
+          "officialOrExpansion": "Escomeses i límits del servei. Resta desenvolupar els conceptes hidràulics generals i el repàs acumulatiu."
+        }
+      ]
+    },
+    {
+      "number": 20,
+      "scope": "specific",
+      "pedagogicalBlock": 4,
+      "pedagogicalBlockTitle": "Fontaneria, ACS, climatització i incendis",
+      "officialText": "Instal·lacions de fontaneria (II). Elements de la instal·lació interior d'aigua freda.",
+      "studyDocument": null,
+      "studyDocumentNote": "Sense apunts.",
+      "status": "pendent",
+      "lessons": []
+    },
+    {
+      "number": 21,
+      "scope": "specific",
+      "pedagogicalBlock": 4,
+      "pedagogicalBlockTitle": "Fontaneria, ACS, climatització i incendis",
+      "officialText": "Instal·lacions de fontaneria (III). Sistemes de producció d'aigua calenta sanitària. Tipologies.",
+      "studyDocument": null,
+      "studyDocumentNote": "Sense apunts.",
+      "status": "pendent",
+      "lessons": []
+    },
+    {
+      "number": 22,
+      "scope": "specific",
+      "pedagogicalBlock": 4,
+      "pedagogicalBlockTitle": "Fontaneria, ACS, climatització i incendis",
+      "officialText": "Manteniment d'instal·lacions de fontaneria. Principals avaries i reparacions.",
+      "studyDocument": null,
+      "studyDocumentNote": "Sense apunts.",
+      "status": "pendent",
+      "lessons": []
+    },
+    {
+      "number": 23,
+      "scope": "specific",
+      "pedagogicalBlock": 4,
+      "pedagogicalBlockTitle": "Fontaneria, ACS, climatització i incendis",
+      "officialText": "Instal·lacions de calefacció, climatització i ventilació. Conceptes generals. Tipus, sistemes, components, elements de regulació i control.",
+      "studyDocument": null,
+      "studyDocumentNote": "Sense apunts.",
+      "status": "pendent",
+      "lessons": []
+    },
+    {
+      "number": 24,
+      "scope": "specific",
+      "pedagogicalBlock": 4,
+      "pedagogicalBlockTitle": "Fontaneria, ACS, climatització i incendis",
+      "officialText": "Sistemes de protecció activa contra incendis. Tipus i manteniment bàsic.",
+      "studyDocument": null,
+      "studyDocumentNote": "Sense apunts.",
+      "status": "pendent",
+      "lessons": []
+    },
+    {
+      "number": 25,
+      "scope": "specific",
+      "pedagogicalBlock": 5,
+      "pedagogicalBlockTitle": "Construcció, cobertes, sanejament i serralleria",
+      "officialText": "Materials emprats en la construcció: ciment, guix, àrids, morters, formigó, materials de d'argila cuita i formigó. Tipus, característiques i aplicacions.",
+      "studyDocument": null,
+      "studyDocumentNote": "Enunciat literal, amb la redacció «materials de d'argila cuita» tal com surt a les bases. Sense apunts.",
+      "status": "pendent",
+      "lessons": []
+    },
+    {
+      "number": 26,
+      "scope": "specific",
+      "pedagogicalBlock": 5,
+      "pedagogicalBlockTitle": "Construcció, cobertes, sanejament i serralleria",
+      "officialText": "Cobertes inclinades, planes transitables i no transitables. Característiques i manteniment.",
+      "studyDocument": null,
+      "studyDocumentNote": "Sense apunts.",
+      "status": "pendent",
+      "lessons": []
+    },
+    {
+      "number": 27,
+      "scope": "specific",
+      "pedagogicalBlock": 5,
+      "pedagogicalBlockTitle": "Construcció, cobertes, sanejament i serralleria",
+      "officialText": "Instal·lacions de sanejament de l'edifici. Xarxa d'evacuació i desguassos. Elements de connexió, arquetes. Manteniment bàsic.",
+      "studyDocument": null,
+      "studyDocumentNote": "Sense apunts.",
+      "status": "pendent",
+      "lessons": []
+    },
+    {
+      "number": 28,
+      "scope": "specific",
+      "pedagogicalBlock": 5,
+      "pedagogicalBlockTitle": "Construcció, cobertes, sanejament i serralleria",
+      "officialText": "Serralleria. Coneixements generals de muntatge, manteniment i reparació de panys i fusteria metàl·lica.",
+      "studyDocument": null,
+      "studyDocumentNote": "Sense apunts.",
+      "status": "pendent",
+      "lessons": []
+    },
+    {
+      "number": 29,
+      "scope": "specific",
+      "pedagogicalBlock": 6,
+      "pedagogicalBlockTitle": "Patologies i via pública",
+      "officialText": "Identificació de patologies en la construcció de les edificacions: esquerdes, fissures, filtracions, manca d'aïllament, despreniment de revestiments, degradació de materials, etc.",
+      "studyDocument": null,
+      "studyDocumentNote": "Sense apunts.",
+      "status": "pendent",
+      "lessons": []
+    },
+    {
+      "number": 30,
+      "scope": "specific",
+      "pedagogicalBlock": 6,
+      "pedagogicalBlockTitle": "Patologies i via pública",
+      "officialText": "Identificació de patologies en calçades i voreres de la via pública: fissures, deformacions, enfonsaments, esvorancs, aixecament de panots, etc.",
+      "studyDocument": null,
+      "studyDocumentNote": "Enunciat literal, amb «esvorancs». Sense apunts.",
+      "status": "pendent",
+      "lessons": []
+    },
+    {
+      "number": 31,
+      "scope": "specific",
+      "pedagogicalBlock": 6,
+      "pedagogicalBlockTitle": "Patologies i via pública",
+      "officialText": "Pautes generals per a la senyalització de petites obres de manteniment a la via pública. Treballs previs a l'execució per garantir la seguretat dels vianants.",
+      "studyDocument": null,
+      "studyDocumentNote": "Sense apunts.",
+      "status": "pendent",
+      "lessons": []
+    },
+    {
+      "number": 32,
+      "scope": "specific",
+      "pedagogicalBlock": 7,
+      "pedagogicalBlockTitle": "Manteniment, plànols i pressupostos",
+      "officialText": "Tipus de manteniment: preventiu, normatiu i correctiu. Definició i criteris d'aplicació.",
+      "studyDocument": null,
+      "studyDocumentNote": "Sense apunts.",
+      "status": "pendent",
+      "lessons": []
+    },
+    {
+      "number": 33,
+      "scope": "specific",
+      "pedagogicalBlock": 7,
+      "pedagogicalBlockTitle": "Manteniment, plànols i pressupostos",
+      "officialText": "Lectura i interpretació de plànols i esquemes unifilars i hidràulics: escales de dibuix, unitats, cotes, simbologia, croquis.",
+      "studyDocument": null,
+      "studyDocumentNote": "Sense apunts.",
+      "status": "pendent",
+      "lessons": []
+    },
+    {
+      "number": 34,
+      "scope": "specific",
+      "pedagogicalBlock": 7,
+      "pedagogicalBlockTitle": "Manteniment, plànols i pressupostos",
+      "officialText": "El pressupost d'obra. Nocions generals. Preus unitaris. Preus auxiliars. Costos directes i indirectes. Despeses generals i benefici industrial.",
+      "studyDocument": null,
+      "studyDocumentNote": "Sense apunts. Diferent del pressupost municipal del tema 11.",
+      "status": "pendent",
+      "lessons": []
+    },
+    {
+      "number": 35,
+      "scope": "specific",
+      "pedagogicalBlock": 8,
+      "pedagogicalBlockTitle": "Prevenció de riscos laborals",
+      "officialText": "Prevenció de riscos laborals (I) Aspectes generals. Drets i obligacions dels treballadors. Consulta i participació dels treballadors. Risc laboral. Accident laboral.",
+      "studyDocument": null,
+      "studyDocumentNote": "Sense apunts.",
+      "status": "pendent",
+      "lessons": []
+    },
+    {
+      "number": 36,
+      "scope": "specific",
+      "pedagogicalBlock": 8,
+      "pedagogicalBlockTitle": "Prevenció de riscos laborals",
+      "officialText": "Prevenció de riscos laborals (II). Seguretat en la utilització d'eines manuals i mecàniques. Manipulació i transport manual de càrregues",
+      "studyDocument": null,
+      "studyDocumentNote": "Sense apunts. Enunciat sense punt final, com a les bases.",
+      "status": "pendent",
+      "lessons": []
+    },
+    {
+      "number": 37,
+      "scope": "specific",
+      "pedagogicalBlock": 8,
+      "pedagogicalBlockTitle": "Prevenció de riscos laborals",
+      "officialText": "Prevenció de riscos laborals (III). Mesures de protecció individuals i col·lectives.",
+      "studyDocument": null,
+      "studyDocumentNote": "Sense apunts.",
+      "status": "pendent",
+      "lessons": []
+    },
+    {
+      "number": 38,
+      "scope": "specific",
+      "pedagogicalBlock": 8,
+      "pedagogicalBlockTitle": "Prevenció de riscos laborals",
+      "officialText": "Prevenció de riscos laborals (IV). Condicions generals de seguretat en la utilització d'escales de ma i bastides.",
+      "studyDocument": null,
+      "studyDocumentNote": "Enunciat literal, amb «escales de ma». Sense apunts.",
+      "status": "pendent",
+      "lessons": []
+    },
+    {
+      "number": 39,
+      "scope": "specific",
+      "pedagogicalBlock": 8,
+      "pedagogicalBlockTitle": "Prevenció de riscos laborals",
+      "officialText": "Coordinació d'activitats empresarials. Concurrència de treballadors de vàries empreses en un mateix lloc de treball. Mitjans de coordinació.",
+      "studyDocument": null,
+      "studyDocumentNote": "Enunciat literal, amb «vàries». Sense apunts.",
+      "status": "pendent",
+      "lessons": []
+    },
+    {
+      "number": 40,
+      "scope": "specific",
+      "pedagogicalBlock": 9,
+      "pedagogicalBlockTitle": "Conducció i seguretat viària",
+      "officialText": "Conducció de vehicles i seguretat viària.",
+      "studyDocument": null,
+      "studyDocumentNote": "Sense apunts.",
+      "status": "pendent",
+      "lessons": []
+    }
+  ],
+  "notOfficial": [
+    {
+      "file": "9. TEMA  La contractació administrativa.odt",
+      "reason": "A l'annex 3 de les BGRALS la contractació administrativa és temari d'A1 i A2, no de C1. No és un tema de l'annex C1-04. Material complementari, sense preguntes d'examen oficial generades a partir d'aquest document."
+    }
+  ]
+}

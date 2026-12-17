@@ -1,0 +1,445 @@
+{
+  "conceptId": "t13-l04-places",
+  "topic": 13,
+  "questions": [
+    {
+      "id": "t13-l04-places-q01",
+      "topic": 13,
+      "lessonId": "t13-l04-places",
+      "conceptId": "t13-l04-places",
+      "lessonRef": "content/especific/tema-13/llicons/04-places.md",
+      "difficulty": "basic",
+      "questionType": "conceptual",
+      "prompt": "Quina de les quatre traces té una intersecció amb «Carrer El Carreró» al fitxer de carrers?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Plaça de les Tereses"
+        },
+        {
+          "key": "B",
+          "text": "Plaça de Cuba"
+        },
+        {
+          "key": "C",
+          "text": "Plaça de l'Ajuntament"
+        },
+        {
+          "key": "D",
+          "text": "Plaça de Sant Simó"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "El CSV mostra un contacte entre Plaça de l'Ajuntament i Carrer El Carreró.",
+      "explanationsIncorrect": {
+        "A": "La traça de Plaça de les Tereses no intersecta Carrer El Carreró en aquesta versió; no es pregunta per proximitat.",
+        "B": "La traça de Plaça de Cuba no intersecta Carrer El Carreró en aquesta versió; no es pregunta per proximitat.",
+        "D": "La traça de Plaça de Sant Simó no intersecta Carrer El Carreró en aquesta versió; no es pregunta per proximitat."
+      },
+      "source": "Carrers · DS_CARRER01 (VIA) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified",
+      "territoryIds": [
+        "v1260",
+        "v1180",
+        "v1410",
+        "v4885"
+      ],
+      "relation": "touch"
+    },
+    {
+      "id": "t13-l04-places-q02",
+      "topic": 13,
+      "lessonId": "t13-l04-places",
+      "conceptId": "t13-l04-places",
+      "lessonRef": "content/especific/tema-13/llicons/04-places.md",
+      "difficulty": "basic",
+      "questionType": "conceptual",
+      "prompt": "Quina de les quatre traces té una intersecció amb «Carrer de Cuba» al fitxer de carrers?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Plaça de Cuba"
+        },
+        {
+          "key": "B",
+          "text": "Plaça de Santa Anna"
+        },
+        {
+          "key": "C",
+          "text": "Plaça Gran"
+        },
+        {
+          "key": "D",
+          "text": "Plaça de Manuel Serra i Xifra"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "El CSV mostra un contacte entre Plaça de Cuba i Carrer de Cuba.",
+      "explanationsIncorrect": {
+        "B": "La traça de Plaça de Santa Anna no intersecta Carrer de Cuba en aquesta versió; no es pregunta per proximitat.",
+        "C": "La traça de Plaça Gran no intersecta Carrer de Cuba en aquesta versió; no es pregunta per proximitat.",
+        "D": "La traça de Plaça de Manuel Serra i Xifra no intersecta Carrer de Cuba en aquesta versió; no es pregunta per proximitat."
+      },
+      "source": "Carrers · DS_CARRER01 (VIA) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified",
+      "territoryIds": [
+        "v1180",
+        "v4900",
+        "v2280",
+        "v90"
+      ],
+      "relation": "touch"
+    },
+    {
+      "id": "t13-l04-places-q03",
+      "topic": 13,
+      "lessonId": "t13-l04-places",
+      "conceptId": "t13-l04-places",
+      "lessonRef": "content/especific/tema-13/llicons/04-places.md",
+      "difficulty": "basic",
+      "questionType": "conceptual",
+      "prompt": "Quina de les quatre traces té una intersecció amb «Avinguda del Maresme» al fitxer de carrers?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Plaça de Santa Maria"
+        },
+        {
+          "key": "B",
+          "text": "Plaça de l'Ajuntament"
+        },
+        {
+          "key": "C",
+          "text": "Plaça de Sant Simó"
+        },
+        {
+          "key": "D",
+          "text": "Plaça de les Tereses"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "El CSV mostra un contacte entre Plaça de Sant Simó i Avinguda del Maresme.",
+      "explanationsIncorrect": {
+        "A": "La traça de Plaça de Santa Maria no intersecta Avinguda del Maresme en aquesta versió; no es pregunta per proximitat.",
+        "B": "La traça de Plaça de l'Ajuntament no intersecta Avinguda del Maresme en aquesta versió; no es pregunta per proximitat.",
+        "D": "La traça de Plaça de les Tereses no intersecta Avinguda del Maresme en aquesta versió; no es pregunta per proximitat."
+      },
+      "source": "Carrers · DS_CARRER01 (VIA) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified",
+      "territoryIds": [
+        "v4885",
+        "v4970",
+        "v1260",
+        "v1410"
+      ],
+      "relation": "touch"
+    },
+    {
+      "id": "t13-l04-places-q04",
+      "topic": 13,
+      "lessonId": "t13-l04-places",
+      "conceptId": "t13-l04-places",
+      "lessonRef": "content/especific/tema-13/llicons/04-places.md",
+      "difficulty": "intermediate",
+      "questionType": "conceptual",
+      "prompt": "Quina de les quatre traces té una intersecció amb «Avinguda de la Gatassa» al fitxer de carrers?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Plaça Gran"
+        },
+        {
+          "key": "B",
+          "text": "Plaça de Santa Anna"
+        },
+        {
+          "key": "C",
+          "text": "Plaça de Santa Maria"
+        },
+        {
+          "key": "D",
+          "text": "Plaça de Manuel Serra i Xifra"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "El CSV mostra un contacte entre Plaça de Manuel Serra i Xifra i Avinguda de la Gatassa.",
+      "explanationsIncorrect": {
+        "A": "La traça de Plaça Gran no intersecta Avinguda de la Gatassa en aquesta versió; no es pregunta per proximitat.",
+        "B": "La traça de Plaça de Santa Anna no intersecta Avinguda de la Gatassa en aquesta versió; no es pregunta per proximitat.",
+        "C": "La traça de Plaça de Santa Maria no intersecta Avinguda de la Gatassa en aquesta versió; no es pregunta per proximitat."
+      },
+      "source": "Carrers · DS_CARRER01 (VIA) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified",
+      "territoryIds": [
+        "v90",
+        "v4900",
+        "v2280",
+        "v4970"
+      ],
+      "relation": "touch"
+    },
+    {
+      "id": "t13-l04-places-q05",
+      "topic": 13,
+      "lessonId": "t13-l04-places",
+      "conceptId": "t13-l04-places",
+      "lessonRef": "content/especific/tema-13/llicons/04-places.md",
+      "difficulty": "intermediate",
+      "questionType": "conceptual",
+      "prompt": "Quina de les quatre traces té una intersecció amb «Carrer Nou» al fitxer de carrers?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Plaça de les Tereses"
+        },
+        {
+          "key": "B",
+          "text": "Plaça de Santa Maria"
+        },
+        {
+          "key": "C",
+          "text": "Plaça de Cuba"
+        },
+        {
+          "key": "D",
+          "text": "Plaça de Sant Simó"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "El CSV mostra un contacte entre Plaça de Santa Maria i Carrer Nou.",
+      "explanationsIncorrect": {
+        "A": "La traça de Plaça de les Tereses no intersecta Carrer Nou en aquesta versió; no es pregunta per proximitat.",
+        "C": "La traça de Plaça de Cuba no intersecta Carrer Nou en aquesta versió; no es pregunta per proximitat.",
+        "D": "La traça de Plaça de Sant Simó no intersecta Carrer Nou en aquesta versió; no es pregunta per proximitat."
+      },
+      "source": "Carrers · DS_CARRER01 (VIA) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified",
+      "territoryIds": [
+        "v4970",
+        "v1180",
+        "v1410",
+        "v4885"
+      ],
+      "relation": "touch"
+    },
+    {
+      "id": "t13-l04-places-q06",
+      "topic": 13,
+      "lessonId": "t13-l04-places",
+      "conceptId": "t13-l04-places",
+      "lessonRef": "content/especific/tema-13/llicons/04-places.md",
+      "difficulty": "intermediate",
+      "questionType": "conceptual",
+      "prompt": "Quina de les quatre traces té una intersecció amb «Carrer de Barcelona» al fitxer de carrers?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Plaça de Santa Anna"
+        },
+        {
+          "key": "B",
+          "text": "Plaça de l'Ajuntament"
+        },
+        {
+          "key": "C",
+          "text": "Plaça de Santa Maria"
+        },
+        {
+          "key": "D",
+          "text": "Plaça de Cuba"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "El CSV mostra un contacte entre Plaça de Santa Anna i Carrer de Barcelona.",
+      "explanationsIncorrect": {
+        "B": "La traça de Plaça de l'Ajuntament no intersecta Carrer de Barcelona en aquesta versió; no es pregunta per proximitat.",
+        "C": "La traça de Plaça de Santa Maria no intersecta Carrer de Barcelona en aquesta versió; no es pregunta per proximitat.",
+        "D": "La traça de Plaça de Cuba no intersecta Carrer de Barcelona en aquesta versió; no es pregunta per proximitat."
+      },
+      "source": "Carrers · DS_CARRER01 (VIA) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified",
+      "territoryIds": [
+        "v4900",
+        "v1180",
+        "v4970",
+        "v1260"
+      ],
+      "relation": "touch"
+    },
+    {
+      "id": "t13-l04-places-q07",
+      "topic": 13,
+      "lessonId": "t13-l04-places",
+      "conceptId": "t13-l04-places",
+      "lessonRef": "content/especific/tema-13/llicons/04-places.md",
+      "difficulty": "intermediate",
+      "questionType": "case-study",
+      "prompt": "Quin és el resultat complet del filtre espacial per a «Plaça de Manuel Serra i Xifra»?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Eixample"
+        },
+        {
+          "key": "B",
+          "text": "El Palau-Escorxador"
+        },
+        {
+          "key": "C",
+          "text": "Pla d'en Boet, Peramàs"
+        },
+        {
+          "key": "D",
+          "text": "Centre"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Plaça de Manuel Serra i Xifra: la traça coincideix amb Pla d'en Boet, Peramàs. És un resultat espacial, no una adscripció de servei.",
+      "explanationsIncorrect": {
+        "A": "Plaça de Cuba: la traça coincideix amb Eixample. És un resultat espacial, no una adscripció de servei.",
+        "B": "Plaça de Sant Simó: la traça coincideix amb El Palau-Escorxador. És un resultat espacial, no una adscripció de servei.",
+        "D": "Plaça Gran: la traça coincideix amb Centre. És un resultat espacial, no una adscripció de servei."
+      },
+      "source": "Carrers · DS_CARRER01 (VIA) · Límit dels barris de Mataró (BAR) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified",
+      "territoryIds": [
+        "v90",
+        "v2280",
+        "v1180",
+        "v4885"
+      ],
+      "relation": "zone"
+    },
+    {
+      "id": "t13-l04-places-q08",
+      "topic": 13,
+      "lessonId": "t13-l04-places",
+      "conceptId": "t13-l04-places",
+      "lessonRef": "content/especific/tema-13/llicons/04-places.md",
+      "difficulty": "advanced",
+      "questionType": "case-study",
+      "prompt": "Quines places de la selecció comparteixen contacte amb el carrer del Deu de Gener?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Cuba i les Tereses"
+        },
+        {
+          "key": "B",
+          "text": "Gran i de l’Ajuntament"
+        },
+        {
+          "key": "C",
+          "text": "Santa Maria i Gran"
+        },
+        {
+          "key": "D",
+          "text": "Les Tereses i Santa Anna"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Les dues traces contacten amb aquest carrer.",
+      "explanationsIncorrect": {
+        "B": "Comparteixen el carrer d’En Palau.",
+        "C": "Comparteixen el carrer de Santa Maria.",
+        "D": "Comparteixen el carrer de Santa Teresa, no el del Deu de Gener com a parella."
+      },
+      "source": "Carrers · DS_CARRER01 (VIA) · La riera de Sant Simó (RIU) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "t13-l04-places-q09",
+      "topic": 13,
+      "lessonId": "t13-l04-places",
+      "conceptId": "t13-l04-places",
+      "lessonRef": "content/especific/tema-13/llicons/04-places.md",
+      "difficulty": "advanced",
+      "questionType": "case-study",
+      "prompt": "Si l’avís cita el carrer d’En Palau, quina segona pista diferencia la plaça Gran de la de l’Ajuntament?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Camí Ral"
+        },
+        {
+          "key": "B",
+          "text": "Carrer de Santa Maria"
+        },
+        {
+          "key": "C",
+          "text": "Carrer El Carreró"
+        },
+        {
+          "key": "D",
+          "text": "Carrer de Cuba"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "Contacta amb la plaça Gran i no amb la de l’Ajuntament.",
+      "explanationsIncorrect": {
+        "A": "És la referència de Sant Simó entre les treballades.",
+        "C": "Orienta a la de l’Ajuntament.",
+        "D": "Orienta a la plaça de Cuba."
+      },
+      "source": "Carrers · DS_CARRER01 (VIA) · La riera de Sant Simó (RIU) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "t13-l04-places-q10",
+      "topic": 13,
+      "lessonId": "t13-l04-places",
+      "conceptId": "t13-l04-places",
+      "lessonRef": "content/especific/tema-13/llicons/04-places.md",
+      "difficulty": "advanced",
+      "questionType": "case-study",
+      "prompt": "Què falta per estimar els metres quadrats de paviment d’una plaça a partir del CSV viari?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "La suma de longituds dels carrers adjacents"
+        },
+        {
+          "key": "B",
+          "text": "Una delimitació superficial vàlida i l’abast de l’actuació"
+        },
+        {
+          "key": "C",
+          "text": "El codi de via com a mesura"
+        },
+        {
+          "key": "D",
+          "text": "La superfície total del barri"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "La traça és lineal i no delimita la superfície a reparar.",
+      "explanationsIncorrect": {
+        "A": "No és una àrea ni necessàriament un perímetre.",
+        "C": "El codi és un identificador.",
+        "D": "Inclou molts altres espais."
+      },
+      "source": "Carrers · DS_CARRER01 (VIA) · La riera de Sant Simó (RIU) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified"
+    }
+  ]
+}

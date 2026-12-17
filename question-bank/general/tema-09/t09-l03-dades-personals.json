@@ -1,0 +1,356 @@
+{
+  "conceptId": "t09-l03-dades-personals",
+  "topic": 9,
+  "questions": [
+    {
+      "id": "t09-l03-dades-personals-q01",
+      "topic": 9,
+      "conceptId": "t09-l03-dades-personals",
+      "lessonRef": "content/general/tema-09/llicons/03-dades-personals.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Tema 9, lliçó 3. Una dada personal és:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Qualsevol dada d'una instal·lació."
+        },
+        {
+          "key": "B",
+          "text": "Només el nom i els cognoms."
+        },
+        {
+          "key": "C",
+          "text": "Informació sobre una persona física identificada o identificable."
+        },
+        {
+          "key": "D",
+          "text": "Només una dada de salut."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Article 4.1 del Reglament. La identificació pot ser indirecta.",
+      "explanationsIncorrect": {
+        "A": "La instal·lació no és, per si sola, una persona.",
+        "B": "També identifica un número o una localització.",
+        "D": "La salut és un exemple de categoria, no la definició."
+      }
+    },
+    {
+      "id": "t09-l03-dades-personals-q02",
+      "topic": 9,
+      "conceptId": "t09-l03-dades-personals",
+      "lessonRef": "content/general/tema-09/llicons/03-dades-personals.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Tema 9, lliçó 3. La seudonimització:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Continua sent dada personal si la persona es pot identificar amb informació addicional."
+        },
+        {
+          "key": "B",
+          "text": "És informació anònima."
+        },
+        {
+          "key": "C",
+          "text": "Fa inaplicable el Reglament."
+        },
+        {
+          "key": "D",
+          "text": "És el mateix que esborrar el document."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Article 4.5 i considerant 26.",
+      "explanationsIncorrect": {
+        "B": "L'anonimat exigeix que ja no sigui identificable.",
+        "C": "El considerant manté el Reglament.",
+        "D": "No és la supressió."
+      }
+    },
+    {
+      "id": "t09-l03-dades-personals-q03",
+      "topic": 9,
+      "conceptId": "t09-l03-dades-personals",
+      "lessonRef": "content/general/tema-09/llicons/03-dades-personals.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Tema 9, lliçó 3. La informació anònima:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "És qualsevol foto amb el nom tapat i la cara visible."
+        },
+        {
+          "key": "B",
+          "text": "És una dada seudonimitzada."
+        },
+        {
+          "key": "C",
+          "text": "Obliga a demanar consentiment."
+        },
+        {
+          "key": "D",
+          "text": "Queda fora del Reglament, considerant 26."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Cal que la persona no sigui identificable.",
+      "explanationsIncorrect": {
+        "A": "La cara visible encara identifica.",
+        "B": "El seudònim continua dins del Reglament.",
+        "C": "En quedar fora, el Reglament no el regula."
+      }
+    },
+    {
+      "id": "t09-l03-dades-personals-q04",
+      "topic": 9,
+      "conceptId": "t09-l03-dades-personals",
+      "lessonRef": "content/general/tema-09/llicons/03-dades-personals.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 9, lliçó 3. L'article 23 de la Llei 19/2014:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Admet la dada d'ideologia si s'ha fet manifestament pública."
+        },
+        {
+          "key": "B",
+          "text": "Denega l'accés a dades especialment protegides sense consentiment exprés per escrit."
+        },
+        {
+          "key": "C",
+          "text": "És l'article 15 de la Llei 19/2013."
+        },
+        {
+          "key": "D",
+          "text": "Publica la salut del personal."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "El supòsit de dada feta pública és de la llei estatal, no d'aquest article.",
+      "explanationsIncorrect": {
+        "A": "Aquest matís és de l'article 15 estatal.",
+        "C": "Són textos diferents.",
+        "D": "L'article en denega l'accés."
+      }
+    },
+    {
+      "id": "t09-l03-dades-personals-q05",
+      "topic": 9,
+      "conceptId": "t09-l03-dades-personals",
+      "lessonRef": "content/general/tema-09/llicons/03-dades-personals.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 9, lliçó 3. L'article 15 de la Llei 19/2013:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "És idèntic a l'article 23 català."
+        },
+        {
+          "key": "B",
+          "text": "No parla de dades."
+        },
+        {
+          "key": "C",
+          "text": "Separa la ideologia i creences d'un altre grup, que inclou salut, genètiques i biomètriques."
+        },
+        {
+          "key": "D",
+          "text": "Només s'aplica a l'Estat i no s'ha llegit."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "S'ha llegit i no es fusiona amb el català.",
+      "explanationsIncorrect": {
+        "A": "La redacció no coincideix.",
+        "B": "L'article és de protecció de dades en l'accés.",
+        "D": "S'ha llegit el precepte."
+      }
+    },
+    {
+      "id": "t09-l03-dades-personals-q06",
+      "topic": 9,
+      "conceptId": "t09-l03-dades-personals",
+      "lessonRef": "content/general/tema-09/llicons/03-dades-personals.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 9, lliçó 3. Si algú demana només les seves dades:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Es resol per la legislació de protecció de dades, article 24.3 de la llei catalana."
+        },
+        {
+          "key": "B",
+          "text": "Sempre pel silenci de l'article 35."
+        },
+        {
+          "key": "C",
+          "text": "Com una publicitat activa."
+        },
+        {
+          "key": "D",
+          "text": "La denega l'article 18."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "No és el règim general d'accés a informació pública.",
+      "explanationsIncorrect": {
+        "B": "El silenci general no substitueix aquest apartat.",
+        "C": "La publicitat activa és d'ofici.",
+        "D": "L'article 18 reconeix l'accés, no denega les dades pròpies."
+      }
+    },
+    {
+      "id": "t09-l03-dades-personals-q07",
+      "topic": 9,
+      "conceptId": "t09-l03-dades-personals",
+      "lessonRef": "content/general/tema-09/llicons/03-dades-personals.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 9, lliçó 3. Una dada merament identificativa de l'activitat pública:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Es denega sempre."
+        },
+        {
+          "key": "B",
+          "text": "És sempre una dada de l'article 23."
+        },
+        {
+          "key": "C",
+          "text": "No pot ser informació pública."
+        },
+        {
+          "key": "D",
+          "text": "S'hi accedeix, llevat que en el cas concret prevalgui la protecció de dades."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Article 24.1.",
+      "explanationsIncorrect": {
+        "A": "La regla és l'accés, amb l'excepció del cas concret.",
+        "B": "El nom d'un càrrec no és, per si sol, la salut.",
+        "C": "Pot ser les dues coses."
+      }
+    },
+    {
+      "id": "t09-l03-dades-personals-q08",
+      "topic": 9,
+      "conceptId": "t09-l03-dades-personals",
+      "lessonRef": "content/general/tema-09/llicons/03-dades-personals.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Tema 9, lliçó 3. La Llei orgànica 3/2018 llegida en aquest tema:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Regula la videovigilància municipal, ja transcrita."
+        },
+        {
+          "key": "B",
+          "text": "Adapta el Reglament i, als articles 1 i 2, fixa l'objecte i l'àmbit."
+        },
+        {
+          "key": "C",
+          "text": "Substitueix l'article 23."
+        },
+        {
+          "key": "D",
+          "text": "És la llei de transparència."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "No s'ha llegit l'article de videovigilància.",
+      "explanationsIncorrect": {
+        "A": "No se n'ha transcrit l'article.",
+        "C": "No substitueix la llei d'accés.",
+        "D": "És la llei de protecció de dades."
+      }
+    },
+    {
+      "id": "t09-l03-dades-personals-q09",
+      "topic": 9,
+      "conceptId": "t09-l03-dades-personals",
+      "lessonRef": "content/general/tema-09/llicons/03-dades-personals.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Tema 9, lliçó 3. Dissociar, a l'article 15.4 estatal:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Basta tapar el nom encara que la foto identifiqui."
+        },
+        {
+          "key": "B",
+          "text": "És obligatori publicar la salut."
+        },
+        {
+          "key": "C",
+          "text": "Fa inaplicables els apartats anteriors si impedeix identificar."
+        },
+        {
+          "key": "D",
+          "text": "No s'ha llegit."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "El considerant 26 continua exigint que no sigui identificable.",
+      "explanationsIncorrect": {
+        "A": "La identificabilitat es manté.",
+        "B": "És el contrari de publicar la salut.",
+        "D": "L'apartat s'ha llegit."
+      }
+    },
+    {
+      "id": "t09-l03-dades-personals-q10",
+      "topic": 9,
+      "conceptId": "t09-l03-dades-personals",
+      "lessonRef": "content/general/tema-09/llicons/03-dades-personals.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Tema 9, lliçó 3. El tècnic davant del justificant mèdic d'un company:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "No el lliura sense el consentiment exprés per escrit de l'article 23."
+        },
+        {
+          "key": "B",
+          "text": "El publica amb la relació de llocs."
+        },
+        {
+          "key": "C",
+          "text": "Aplica el «manifestament públic» de la llei estatal."
+        },
+        {
+          "key": "D",
+          "text": "El considera informació anònima."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "La salut és un exemple de l'article 23 català.",
+      "explanationsIncorrect": {
+        "B": "La relació de llocs no inclou la salut.",
+        "C": "Aquest matís no és el text català.",
+        "D": "El justificant identifica una dada de salut."
+      }
+    }
+  ]
+}

@@ -1,0 +1,236 @@
+{
+  "conceptId": "t03-l02-junta-delegacions-comissions",
+  "module": 3,
+  "questions": [
+    {
+      "id": "t03-l02-q01",
+      "topic": 3,
+      "conceptId": "t03-l02-junta-delegacions-comissions",
+      "lessonRef": "content/general/tema-03/llicons/02-junta-delegacions-comissions.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "La Junta de Govern, segons l'article 32:",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "La integren tots els regidors i la designa el Ple." },
+        { "key": "B", "text": "La presideix l'alcalde i la integren regidors en nombre no superior a un terç del nombre legal, nomenats i separats lliurement per l'alcalde." },
+        { "key": "C", "text": "És un òrgan complementari sense presidència." },
+        { "key": "D", "text": "El càrrec de membre és obligatori i irrevocable durant el mandat." }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "El càrrec és voluntari. El decret té efectes l'endemà de la comunicació a la persona interessada.",
+      "explanationsIncorrect": {
+        "A": "No són tots els regidors ni els designa el Ple. Se'n dona compte al Ple.",
+        "C": "L'article 6.1 la posa entre els òrgans de govern i la presideix l'alcalde.",
+        "D": "És voluntari, i l'alcalde pot nomenar i separar en qualsevol moment."
+      }
+    },
+    {
+      "id": "t03-l02-q02",
+      "topic": 3,
+      "conceptId": "t03-l02-junta-delegacions-comissions",
+      "lessonRef": "content/general/tema-03/llicons/02-junta-delegacions-comissions.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Els tinents d'alcalde:",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "Els elegeix el Ple entre tots els regidors, també els que no són de la Junta de Govern." },
+        { "key": "B", "text": "Només substitueixen l'alcalde en la presidència del Ple, sense les altres atribucions." },
+        { "key": "C", "text": "Són un òrgan complementari de l'article 6.2." },
+        { "key": "D", "text": "Els nomena lliurement l'alcalde entre els membres de la Junta de Govern i en fixa l'ordre de substitució." }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Article 41. En la substitució assumeixen la totalitat de les atribucions, article 40.",
+      "explanationsIncorrect": {
+        "A": "No els elegeix el Ple i han de ser de la Junta. Perdre aquesta condició fa perdre la tinença.",
+        "B": "La substitució abasta la totalitat de les atribucions i prerrogatives.",
+        "C": "L'article 6.1 els inclou entre els òrgans de govern."
+      }
+    },
+    {
+      "id": "t03-l02-q03",
+      "topic": 3,
+      "conceptId": "t03-l02-junta-delegacions-comissions",
+      "lessonRef": "content/general/tema-03/llicons/02-junta-delegacions-comissions.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Un ban de l'alcalde, article 30:",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "Fa públiques decisions o recomanacions i es col·loca als espais d'informació i al tauler. No és, per això sol, un decret." },
+        { "key": "B", "text": "És la forma obligatòria de totes les llicències." },
+        { "key": "C", "text": "El dicta la Comissió Especial de Comptes." },
+        { "key": "D", "text": "Substitueix l'acta del Ple." }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "L'article 30 els separa de la forma dels decrets, regulada als articles 28 i 29.",
+      "explanationsIncorrect": {
+        "B": "El ban no és la forma de la llicència.",
+        "C": "El subjecte és l'alcalde.",
+        "D": "L'acta és funció del secretari, article 24. El ban no la substitueix."
+      }
+    },
+    {
+      "id": "t03-l02-q04",
+      "topic": 3,
+      "conceptId": "t03-l02-junta-delegacions-comissions",
+      "lessonRef": "content/general/tema-03/llicons/02-junta-delegacions-comissions.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "La revocació d'una delegació, article 51:",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "Exigeix un acord del Ple per majoria absoluta i és efectiva al cap d'un mes." },
+        { "key": "B", "text": "Només es pot fer si el regidor delegat hi consent." },
+        { "key": "C", "text": "L'alcalde la fa per resolució escrita. No és efectiva fins que passen cinc dies hàbils des de la comunicació a l'òrgan delegat, i se'n dona compte al Ple." },
+        { "key": "D", "text": "És efectiva el mateix instant de la signatura, sense comunicació." }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Article 51.",
+      "explanationsIncorrect": {
+        "A": "No cal l'acord del Ple. Se'n dona compte.",
+        "B": "L'alcalde les pot recuperar sense aquest consentiment.",
+        "D": "Hi ha un termini de cinc dies hàbils des de la comunicació."
+      }
+    },
+    {
+      "id": "t03-l02-q05",
+      "topic": 3,
+      "conceptId": "t03-l02-junta-delegacions-comissions",
+      "lessonRef": "content/general/tema-03/llicons/02-junta-delegacions-comissions.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Les comissions informatives:",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "Resolen els expedients amb el mateix valor que el Ple." },
+        { "key": "B", "text": "Són deliberants, sense atribucions resolutòries, i el vot que s'hi emet no lliga el vot del mateix assumpte al Ple." },
+        { "key": "C", "text": "Les crea l'alcalde sense consulta ni acord del Ple." },
+        { "key": "D", "text": "Són òrgans de govern de l'article 6.1." }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "Articles 52 i 56. El nombre i l'especialitat els fixa el Ple a proposta de l'alcalde, prèvia consulta a la Junta de Portaveus.",
+      "explanationsIncorrect": {
+        "A": "No tenen atribucions resolutòries.",
+        "C": "Cal la proposta, la consulta i l'acord del Ple.",
+        "D": "L'article 6.2 les posa entre els complementaris."
+      }
+    },
+    {
+      "id": "t03-l02-q06",
+      "topic": 3,
+      "conceptId": "t03-l02-junta-delegacions-comissions",
+      "lessonRef": "content/general/tema-03/llicons/02-junta-delegacions-comissions.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "La Comissió Especial de Comptes i l'aprovació dels comptes:",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "És voluntària, la presideix qualsevol regidor i els comptes s'aproven per majoria simple al desembre." },
+        { "key": "B", "text": "Les sessions són públiques i no hi assisteix l'interventor." },
+        { "key": "C", "text": "Només examina els comptes de l'Ajuntament, no els dels organismes autònoms." },
+        { "key": "D", "text": "És necessària. S'ha de poder reunir abans de l'1 de juny. Els comptes s'exposen quinze dies, amb vuit dies més d'objeccions, i el Ple els aprova per majoria absoluta del nombre legal abans de l'1 de setembre." }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Articles 57 i 59. La presideix el regidor d'Hisenda i hi assisteix l'interventor.",
+      "explanationsIncorrect": {
+        "A": "És necessària, la presideix Hisenda i la majoria del Ple és l'absoluta del nombre legal, abans de l'1 de setembre.",
+        "B": "Article 61: les sessions no són públiques. L'interventor hi assisteix.",
+        "C": "També els organismes autònoms i les societats de capital íntegrament municipal."
+      }
+    },
+    {
+      "id": "t03-l02-q07",
+      "topic": 3,
+      "conceptId": "t03-l02-junta-delegacions-comissions",
+      "lessonRef": "content/general/tema-03/llicons/02-junta-delegacions-comissions.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Per constituir la Junta de Govern i adoptar-hi acords:",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "Cal la majoria absoluta dels seus membres durant tota la sessió. La sessió no és pública. Els acords es prenen per majoria simple. La convocatòria ordinària es tramet amb dos dies hàbils." },
+        { "key": "B", "text": "N'hi ha prou amb un terç, la sessió és pública i els acords exigeixen majoria absoluta." },
+        { "key": "C", "text": "El quòrum és el mateix del Ple i no cal secretari." },
+        { "key": "D", "text": "Només es reuneix si ho demana la quarta part dels regidors." }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Articles 36 i 37. En urgència n'hi ha prou amb la convocatòria oral. El secretari o el substitut hi ha d'assistir.",
+      "explanationsIncorrect": {
+        "B": "El terç és el quòrum del Ple, no el de la Junta. La Junta no és pública i l'acord és per majoria simple.",
+        "C": "El quòrum és la majoria absoluta dels seus membres, i el secretari hi assisteix.",
+        "D": "La convocatòria la decideix l'alcalde. La quarta part és una regla del Ple extraordinari."
+      }
+    },
+    {
+      "id": "t03-l02-q08",
+      "topic": 3,
+      "conceptId": "t03-l02-junta-delegacions-comissions",
+      "lessonRef": "content/general/tema-03/llicons/02-junta-delegacions-comissions.md",
+      "difficulty": "advanced",
+      "questionType": "case-study",
+      "prompt": "L'alcalde delega sense límit temporal, a un regidor que no és de la Junta, la gestió d'un tipus d'assumptes. Aquest regidor vol atorgar una llicència que afecta un tercer. El ROM ho permet?",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "Sí, perquè tota delegació inclou les llicències." },
+        { "key": "B", "text": "Sí, si la comissió informativa ha votat a favor." },
+        { "key": "C", "text": "No. En la comesa específica sense límit temporal no hi ha la facultat d'emetre actes que afectin tercers. Aquesta facultat queda a l'alcalde o al regidor amb delegació genèrica de l'àrea." },
+        { "key": "D", "text": "No, perquè només es pot delegar en els tinents i mai en un altre regidor." }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Article 45. La delegació genèrica, article 44, sí que pot incloure llicències, però es fa a membres de la Junta de Govern.",
+      "explanationsIncorrect": {
+        "A": "La inclusió de les llicències no és comuna a totes les delegacions.",
+        "B": "La comissió no resol ni completa una facultat que el ROM exclou.",
+        "D": "La comesa específica es pot fer a qualsevol regidor. El límit és el contingut, no el fet de delegar."
+      }
+    },
+    {
+      "id": "t03-l02-q09",
+      "topic": 3,
+      "conceptId": "t03-l02-junta-delegacions-comissions",
+      "lessonRef": "content/general/tema-03/llicons/02-junta-delegacions-comissions.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Una competència rebuda per delegació:",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "Es pot tornar a delegar en un cap de servei si el regidor ho creu convenient." },
+        { "key": "B", "text": "No es pot delegar a un tercer. L'article 48 ho prohibeix." },
+        { "key": "C", "text": "Passa automàticament al tècnic de manteniment de l'àrea." },
+        { "key": "D", "text": "Només la pot revocar el Ple, mai l'alcalde." }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "Article 48. L'alcalde pot revocar per resolució escrita, article 51.",
+      "explanationsIncorrect": {
+        "A": "La prohibició de subdelegar no té aquesta excepció al ROM.",
+        "C": "El tècnic no rep la competència delegada.",
+        "D": "La revocació és de l'alcalde. Del Ple se'n dona compte."
+      }
+    },
+    {
+      "id": "t03-l02-q10",
+      "topic": 3,
+      "conceptId": "t03-l02-junta-delegacions-comissions",
+      "lessonRef": "content/general/tema-03/llicons/02-junta-delegacions-comissions.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "L'article 27 cita l'article 54 de la Llei 8/1987 municipal de Catalunya. Quina conseqüència se'n treu en aquesta lliçó?",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "Que aquella llei està vigent i el seu article 54 s'ha de memoritzar com a text comprovat." },
+        { "key": "B", "text": "Que el ROM queda derogat en tot el que no coincideixi amb la llei de 1987." },
+        { "key": "C", "text": "Que les delegacions de Mataró les aprova el Parlament." },
+        { "key": "D", "text": "Que el ROM hi remet, però aquesta lliçó no ha obert la llei de 1987 ni ha comprovat si el precepte continua vigent després del Decret legislatiu 2/2003." }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "La cita es llegeix com a remissió. No es converteix en una afirmació sobre la vigència d'una llei no oberta.",
+      "explanationsIncorrect": {
+        "A": "No s'ha obert el text ni la taula de derogacions.",
+        "B": "El ROM no diu això. L'article 3 parla de la norma superior obligatòria, no d'una derogació automàtica per la cita.",
+        "C": "La delegació la fa l'alcalde, dins el ROM i la llei. No l'aprova el Parlament cas per cas."
+      }
+    }
+  ]
+}

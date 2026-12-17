@@ -1,0 +1,13 @@
+{
+  "conceptId": "t06-l03-capacitat",
+  "topic": 6,
+  "cards": [
+    {"id": "t06-l03-fc01", "topic": 6, "lessonId": "t06-l03-capacitat", "front": "Personalitat", "back": "Articles 29 i 30: neix amb vida, un cop desprès del si matern.", "tags": ["persona"]},
+    {"id": "t06-l03-fc02", "topic": 6, "lessonId": "t06-l03-capacitat", "front": "Majoria", "back": "Article 240: divuit anys complerts. Article 246: actes de la vida civil, amb excepcions.", "tags": ["edat"]},
+    {"id": "t06-l03-fc03", "topic": 6, "lessonId": "t06-l03-capacitat", "front": "Emancipació", "back": "Article 247: com un major, però no aliena ni grava sols immobles fins a la majoria. Sí que pot comparèixer en judici.", "tags": ["menor"]},
+    {"id": "t06-l03-fc04", "topic": 6, "lessonId": "t06-l03-capacitat", "front": "Suports", "back": "Article 249 i 250: guarda de fet, curatela i defensor judicial, més les mesures voluntàries. Ajuden a exercir la capacitat jurídica.", "tags": ["suport"]},
+    {"id": "t06-l03-fc05", "topic": 6, "lessonId": "t06-l03-capacitat", "front": "Article 3", "back": "Capacitat civil, menors en certs drets, i ens sense personalitat només si una llei ho diu.", "tags": ["administració"]},
+    {"id": "t06-l03-fc06", "topic": 6, "lessonId": "t06-l03-capacitat", "front": "Incapacitació", "back": "L'article 3.b encara la escriu el 06/11/2024. El Codi, des del 03/09/2021, parla de suports. No es corregeix en silenci.", "tags": ["discrepància"]},
+    {"id": "t06-l03-fc07", "topic": 6, "lessonId": "t06-l03-capacitat", "front": "Representació", "back": "Cal acreditar-la per sol·licitar. Esmena: deu dies o més. Poder inscrit: màxim cinc anys.", "tags": ["representació"]}
+  ]
+}

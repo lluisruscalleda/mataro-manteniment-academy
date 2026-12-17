@@ -1,0 +1,236 @@
+{
+  "conceptId": "t03-l04-organs-necessaris-llei",
+  "topic": 3,
+  "questions": [
+    {
+      "id": "t03-l04-q01",
+      "topic": 3,
+      "conceptId": "t03-l04-organs-necessaris-llei",
+      "lessonRef": "content/general/tema-03/llicons/04-organs-necessaris-llei.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Segons l'article 20.1.a de la Llei 7/1985 i l'article 48.1.a del text refós, a tots els ajuntaments existeixen:",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "Només el Ple i l'alcalde. Els tinents depenen de superar els 5.000 habitants." },
+        { "key": "B", "text": "La Junta de Govern, encara que el municipi tingui menys de 5.000 habitants i ni el ROM ni el Ple la creïn." },
+        { "key": "C", "text": "L'alcalde, els tinents d'alcalde i el Ple." },
+        { "key": "D", "text": "El síndic de greuges i la junta local de seguretat." }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Les dues normes ho escriuen així. El llindar de 5.000 és de la Junta o comissió de govern, no dels tinents.",
+      "explanationsIncorrect": {
+        "A": "Els tinents són a tots els ajuntaments.",
+        "B": "Per sota de 5.000 la Junta només hi és si ho diu el ROM o el Ple, llevat de la capital de comarca al text refós.",
+        "D": "Són complements possibles, no òrgans de tots els ajuntaments."
+      }
+    },
+    {
+      "id": "t03-l04-q02",
+      "topic": 3,
+      "conceptId": "t03-l04-organs-necessaris-llei",
+      "lessonRef": "content/general/tema-03/llicons/04-organs-necessaris-llei.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "La Comissió Especial de Comptes:",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "Existeix a tots els municipis, segons l'article 20.1.e i l'article 48.1.c." },
+        { "key": "B", "text": "Només existeix per sobre de 20.000 habitants." },
+        { "key": "C", "text": "La crea el ROM i la llei no l'imposa." },
+        { "key": "D", "text": "Substitueix el Ple en l'aprovació dels comptes." }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "La llei estatal remet l'estructura a l'article 116, que no s'ha obert. L'existència sí que és a tots.",
+      "explanationsIncorrect": {
+        "B": "El tram de 20.000 és el dels grups obligatoris, no el de la Comissió de Comptes.",
+        "C": "La llei la imposa. El ROM en regula el funcionament a Mataró.",
+        "D": "Informa. L'aprovació dels comptes continua sent del Ple."
+      }
+    },
+    {
+      "id": "t03-l04-q03",
+      "topic": 3,
+      "conceptId": "t03-l04-organs-necessaris-llei",
+      "lessonRef": "content/general/tema-03/llicons/04-organs-necessaris-llei.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Una capital de comarca de menys de 5.000 habitants, segons l'article 48.1.b del text refós:",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "No té comissió de govern, perquè el llindar de 5.000 és absolut." },
+        { "key": "B", "text": "Només en té si el ROM la crea. La capitalitat no hi afegeix res." },
+        { "key": "C", "text": "Té Ple, però no alcalde." },
+        { "key": "D", "text": "Té comissió de govern amb independència del nombre d'habitants." }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "És l'afegit català. La llei estatal no escriu la capital de comarca en aquest apartat.",
+      "explanationsIncorrect": {
+        "A": "El text refós fa una excepció expressa per a les capitals de comarca.",
+        "B": "La capitalitat n'imposa l'existència, sense esperar el ROM.",
+        "C": "L'alcalde és a tots els ajuntaments."
+      }
+    },
+    {
+      "id": "t03-l04-q04",
+      "topic": 3,
+      "conceptId": "t03-l04-organs-necessaris-llei",
+      "lessonRef": "content/general/tema-03/llicons/04-organs-necessaris-llei.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Les comissions d'estudi, informe o consulta de l'article 60 del text refós:",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "Són optatives a tot arreu i resolen els contractes." },
+        { "key": "B", "text": "S'han de constituir a tots els municipis de més de 5.000 habitants i, en tot cas, a les capitals de comarca. Fan estudi i dictamen previs, no resolen." },
+        { "key": "C", "text": "Només existeixen si ho demana una quarta part dels regidors." },
+        { "key": "D", "text": "Substitueixen la Comissió de Comptes." }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "El nombre i la denominació els fixa el Ple. Poden ser temporals.",
+      "explanationsIncorrect": {
+        "A": "Són obligatòries en els supòsits de l'article i no resolen.",
+        "C": "La quarta part és una regla del Ple extraordinari del ROM, no d'aquest article.",
+        "D": "Són òrgans diferents. La de Comptes és a tots els ajuntaments."
+      }
+    },
+    {
+      "id": "t03-l04-q05",
+      "topic": 3,
+      "conceptId": "t03-l04-organs-necessaris-llei",
+      "lessonRef": "content/general/tema-03/llicons/04-organs-necessaris-llei.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "El síndic municipal de greuges de l'article 59 del text refós s'escull:",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "Per quatre cinquenes parts, la mateixa majoria del Defensor del ROM de Mataró." },
+        { "key": "B", "text": "Per majoria simple, i el mandat és d'un any." },
+        { "key": "C", "text": "Per tres cinquenes parts a la primera votació i, si no s'hi arriba, per majoria absoluta. El nomena l'alcalde. El mandat és de cinc anys." },
+        { "key": "D", "text": "Pel Govern de la Generalitat, sense el Ple." }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "La majoria de quatre cinquenes parts és la del Defensor del ROM. No es donen per la mateixa institució sense una comprovació que aquesta lliçó no fa.",
+      "explanationsIncorrect": {
+        "A": "L'article 59 diu tres cinquenes parts, no quatre.",
+        "B": "Ni la majoria ni el mandat coincideixen amb aquesta frase.",
+        "D": "L'escull el Ple i el nomena l'alcalde."
+      }
+    },
+    {
+      "id": "t03-l04-q06",
+      "topic": 3,
+      "conceptId": "t03-l04-organs-necessaris-llei",
+      "lessonRef": "content/general/tema-03/llicons/04-organs-necessaris-llei.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Els grups municipals, segons l'article 50.1 del text refós:",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "S'han de constituir als municipis de més de 20.000 habitants." },
+        { "key": "B", "text": "Són obligatoris només a les capitals de comarca." },
+        { "key": "C", "text": "No es poden crear si el municipi té ROM." },
+        { "key": "D", "text": "S'han de constituir a tots els municipis, també als de menys de 20.000." }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "El Ple en pot acordar la creació. L'obligació expressa és per sobre de 20.000 habitants. El padró de Mataró no s'ha obert.",
+      "explanationsIncorrect": {
+        "B": "El precepte no lliga l'obligació a la capitalitat de comarca.",
+        "C": "El ROM no deroga aquesta regla.",
+        "D": "L'obligació escrita és el tram de més de 20.000. Per sota, el Ple pot acordar-los."
+      }
+    },
+    {
+      "id": "t03-l04-q07",
+      "topic": 3,
+      "conceptId": "t03-l04-organs-necessaris-llei",
+      "lessonRef": "content/general/tema-03/llicons/04-organs-necessaris-llei.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Un regidor que abandona el grup de la candidatura per la qual es va presentar:",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "Passa automàticament al grup mixt." },
+        { "key": "B", "text": "Perd la condició de regidor." },
+        { "key": "C", "text": "Es pot integrar en qualsevol altre grup de la corporació." },
+        { "key": "D", "text": "Queda no adscrit i no s'integra al grup mixt, llevat del trencament d'una coalició." }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Article 50.6. Qui simplement no s'integra en cap grup sí que passa al mixt, article 50.5.",
+      "explanationsIncorrect": {
+        "A": "Aquest és el supòsit de qui no queda integrat, no el de qui abandona.",
+        "B": "No perd l'acta. Conserva els drets i deures individuals.",
+        "C": "L'article 50.3 limita el grup als regidors d'una mateixa llista, i el 50.6 fixa la condició de no adscrit."
+      }
+    },
+    {
+      "id": "t03-l04-q08",
+      "topic": 3,
+      "conceptId": "t03-l04-organs-necessaris-llei",
+      "lessonRef": "content/general/tema-03/llicons/04-organs-necessaris-llei.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Si el Ple no disposa el contrari, l'article 50.2 diu que:",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "Cada llista pot constituir tants grups com regidors tingui." },
+        { "key": "B", "text": "Per cada llista electoral només es pot constituir un grup, i només amb regidors d'aquella llista." },
+        { "key": "C", "text": "Els regidors de llistes diferents han de compartir grup." },
+        { "key": "D", "text": "El grup el nomena l'alcalde per decret, sense declaració dels regidors." }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "L'apartat 3 reitera que només els regidors d'una mateixa llista poden constituir grup.",
+      "explanationsIncorrect": {
+        "A": "La regla supletòria és un grup per llista.",
+        "C": "El precepte ho impedeix.",
+        "D": "Cada regidor presenta a l'alcaldia una declaració signada del grup al qual vol adscriure's."
+      }
+    },
+    {
+      "id": "t03-l04-q09",
+      "topic": 3,
+      "conceptId": "t03-l04-organs-necessaris-llei",
+      "lessonRef": "content/general/tema-03/llicons/04-organs-necessaris-llei.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "L'article 19.2 de la Llei 7/1985 diu que l'alcalde és elegit:",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "Sempre pels veïns, en una volta, i el nombre de regidors el fixa el ROM." },
+        { "key": "B", "text": "Pel Govern de l'Estat." },
+        { "key": "C", "text": "Pels regidors o pels veïns, en els termes de la legislació electoral general, que aquesta lliçó no ha obert." },
+        { "key": "D", "text": "Per la Junta de Govern, entre els tinents." }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Per això no es fixa aquí ni el nombre de regidors ni el sistema electoral.",
+      "explanationsIncorrect": {
+        "A": "El precepte no tanca una sola via ni remet el nombre al ROM.",
+        "B": "No és un nomenament del Govern.",
+        "D": "La Junta no elegeix l'alcalde. L'alcalde designa els membres de la Junta."
+      }
+    },
+    {
+      "id": "t03-l04-q10",
+      "topic": 3,
+      "conceptId": "t03-l04-organs-necessaris-llei",
+      "lessonRef": "content/general/tema-03/llicons/04-organs-necessaris-llei.md",
+      "difficulty": "advanced",
+      "questionType": "case-study",
+      "prompt": "Per decidir si Mataró està obligat per un tram de 5.000 o de 20.000 habitants, què es pot afirmar amb el material d'aquesta lliçó?",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "Res sobre la xifra d'habitants de Mataró: el padró no s'ha obert. Els llindars es poden explicar com a regles." },
+        { "key": "B", "text": "Que té menys de 5.000 habitants, perquè el ROM crea la Junta de manera voluntària." },
+        { "key": "C", "text": "Que el ROM deroga els llindars de la llei." },
+        { "key": "D", "text": "Que tot municipi amb ROM queda automàticament al tram de més de 50.000." }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "El ROM regula una Junta i uns grups, però la lliçó no converteix aquesta regulació en una dada de padró.",
+      "explanationsIncorrect": {
+        "B": "La existència de la Junta al ROM no prova el tram de població.",
+        "C": "El ROM no deroga la llei. L'article 3 del ROM cedeix davant la norma superior.",
+        "D": "Cap precepte no fa aquest salt."
+      }
+    }
+  ]
+}

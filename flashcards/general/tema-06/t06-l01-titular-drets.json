@@ -1,0 +1,13 @@
+{
+  "conceptId": "t06-l01-titular-drets",
+  "topic": 6,
+  "cards": [
+    {"id": "t06-l01-fc01", "topic": 6, "lessonId": "t06-l01-titular-drets", "front": "Titular de l'article 13", "back": "Qui té capacitat d'obrar segons l'article 3.", "tags": ["drets"]},
+    {"id": "t06-l01-fc02", "topic": 6, "lessonId": "t06-l01-titular-drets", "front": "Article 13.e", "back": "Respecte i deferència. L'empleat facilita els drets i les obligacions.", "tags": ["tracte"]},
+    {"id": "t06-l01-fc03", "topic": 6, "lessonId": "t06-l01-titular-drets", "front": "Article 14.1", "back": "La persona física tria el mitjà, i el pot canviar, si no està obligada.", "tags": ["canal"]},
+    {"id": "t06-l01-fc04", "topic": 6, "lessonId": "t06-l01-titular-drets", "front": "Article 14.2.a", "back": "La persona jurídica es relaciona electrònicament en els tràmits del procediment.", "tags": ["canal"]},
+    {"id": "t06-l01-fc05", "topic": 6, "lessonId": "t06-l01-titular-drets", "front": "Article 15.2", "back": "La llengua de l'Administració local segueix la legislació autonòmica.", "tags": ["llengua"]},
+    {"id": "t06-l01-fc06", "topic": 6, "lessonId": "t06-l01-titular-drets", "front": "Article 13 i article 53", "back": "El 13 és la relació general. El 53 afegeix drets de l'interessat. El procediment és el tema 7.", "tags": ["procediment"]},
+    {"id": "t06-l01-fc07", "topic": 6, "lessonId": "t06-l01-titular-drets", "front": "Article 13.h", "back": "El consolidat de 06/11/2024 encara protegeix les dades dels fitxers, sistemes i aplicacions.", "tags": ["dades"]}
+  ]
+}

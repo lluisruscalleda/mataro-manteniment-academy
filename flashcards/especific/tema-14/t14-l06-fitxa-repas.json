@@ -1,0 +1,66 @@
+{
+  "conceptId": "t14-l06-fitxa-repas",
+  "topic": 14,
+  "cards": [
+    {
+      "id": "t14-l06-fc01",
+      "lessonId": "t14-l06",
+      "topic": 14,
+      "conceptId": "t14-l06-fitxa-repas",
+      "front": "Quina comprovació uneix V, A, s i J en CC constant?",
+      "back": "Volts per amperes donen watts; multiplicant per segons s'obtenen joules.",
+      "tags": [
+        "tema-14",
+        "fitxa-repas"
+      ]
+    },
+    {
+      "id": "t14-l06-fc02",
+      "lessonId": "t14-l06",
+      "topic": 14,
+      "conceptId": "t14-l06-fitxa-repas",
+      "front": "Si la lectura és en mS, què revises abans d'invertir-la?",
+      "back": "És conductància en mil·lisiemens. Passa a siemens per obtenir ohms.",
+      "tags": [
+        "tema-14",
+        "fitxa-repas"
+      ]
+    },
+    {
+      "id": "t14-l06-fc03",
+      "lessonId": "t14-l06",
+      "topic": 14,
+      "conceptId": "t14-l06-fitxa-repas",
+      "front": "Quin control doble convé en un circuit mixt?",
+      "back": "Suma de corrents als nodes i suma de caigudes a cada camí.",
+      "tags": [
+        "tema-14",
+        "fitxa-repas"
+      ]
+    },
+    {
+      "id": "t14-l06-fc04",
+      "lessonId": "t14-l06",
+      "topic": 14,
+      "conceptId": "t14-l06-fitxa-repas",
+      "front": "Per què no és equivalent 1 kVA durant 1 h a 1 kWh en tots els casos?",
+      "back": "Cal FP unitari i valors constants per obtenir aquest consum actiu.",
+      "tags": [
+        "tema-14",
+        "fitxa-repas"
+      ]
+    },
+    {
+      "id": "t14-l06-fc05",
+      "lessonId": "t14-l06",
+      "topic": 14,
+      "conceptId": "t14-l06-fitxa-repas",
+      "front": "Quin error uneix un període de 20 ms i una freqüència de 0,05 Hz?",
+      "back": "S'han tractat els mil·lisegons com a segons: la freqüència correcta és 50 Hz.",
+      "tags": [
+        "tema-14",
+        "fitxa-repas"
+      ]
+    }
+  ]
+}

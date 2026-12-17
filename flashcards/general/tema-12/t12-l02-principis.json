@@ -1,0 +1,56 @@
+{
+  "conceptId": "t12-l02-principis",
+  "topic": 12,
+  "cards": [
+    {
+      "id": "t12-l02-fc01",
+      "topic": 12,
+      "lessonId": "t12-l02",
+      "front": "Vuit principis",
+      "back": "El vuitè és el llenguatge no sexista.",
+      "tags": [
+        "tema-12"
+      ]
+    },
+    {
+      "id": "t12-l02-fc02",
+      "topic": 12,
+      "lessonId": "t12-l02",
+      "front": "Transversalitat",
+      "back": "Totes les etapes. No substitueix l'article 6.",
+      "tags": [
+        "tema-12"
+      ]
+    },
+    {
+      "id": "t12-l02-fc03",
+      "topic": 12,
+      "lessonId": "t12-l02",
+      "front": "Article 4",
+      "back": "Cita la Llei 30/1992. No es reescriu.",
+      "tags": [
+        "tema-12"
+      ]
+    },
+    {
+      "id": "t12-l02-fc04",
+      "topic": 12,
+      "lessonId": "t12-l02",
+      "front": "Associacions",
+      "back": "Persona interessada, amb consentiment en l'apartat 2.",
+      "tags": [
+        "tema-12"
+      ]
+    },
+    {
+      "id": "t12-l02-fc05",
+      "topic": 12,
+      "lessonId": "t12-l02",
+      "front": "Pla",
+      "back": "El principi no l'aprova. El pla és l'article 15.",
+      "tags": [
+        "tema-12"
+      ]
+    }
+  ]
+}

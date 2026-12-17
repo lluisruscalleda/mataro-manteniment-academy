@@ -1,0 +1,56 @@
+{
+  "conceptId": "t10-l06-acces",
+  "topic": 10,
+  "cards": [
+    {
+      "id": "t10-l06-fc01",
+      "topic": 10,
+      "lessonId": "t10-l06",
+      "front": "C1",
+      "back": "Batxillerat o tècnic. El tècnic superior és el grup B.",
+      "tags": [
+        "tema-10"
+      ]
+    },
+    {
+      "id": "t10-l06-fc02",
+      "topic": 10,
+      "lessonId": "t10-l06",
+      "front": "Sistemes",
+      "back": "Oposició i concurs-oposició. El concurs pur, només per llei.",
+      "tags": [
+        "tema-10"
+      ]
+    },
+    {
+      "id": "t10-l06-fc03",
+      "topic": 10,
+      "lessonId": "t10-l06",
+      "front": "Quatre passos",
+      "back": "Procés, nomenament publicat, acatament i possessió.",
+      "tags": [
+        "tema-10"
+      ]
+    },
+    {
+      "id": "t10-l06-fc04",
+      "topic": 10,
+      "lessonId": "t10-l06",
+      "front": "Mèrits",
+      "back": "No decideixen sols si hi ha proves.",
+      "tags": [
+        "tema-10"
+      ]
+    },
+    {
+      "id": "t10-l06-fc05",
+      "topic": 10,
+      "lessonId": "t10-l06",
+      "front": "Òrgan",
+      "back": "Col·legiat. Fora: polítics, interins i eventuals.",
+      "tags": [
+        "tema-10"
+      ]
+    }
+  ]
+}

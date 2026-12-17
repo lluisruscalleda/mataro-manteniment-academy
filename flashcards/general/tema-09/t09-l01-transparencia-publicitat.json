@@ -1,0 +1,56 @@
+{
+  "conceptId": "t09-l01-transparencia-publicitat",
+  "topic": 9,
+  "cards": [
+    {
+      "id": "t09-l01-fc01",
+      "topic": 9,
+      "lessonId": "t09-l01",
+      "front": "Transparència",
+      "back": "Article 2.a: d'ofici, permanent i actualitzada.",
+      "tags": [
+        "tema-9"
+      ]
+    },
+    {
+      "id": "t09-l01-fc02",
+      "topic": 9,
+      "lessonId": "t09-l01",
+      "front": "Ens local",
+      "back": "Article 3.1.a de la Llei 19/2014.",
+      "tags": [
+        "tema-9"
+      ]
+    },
+    {
+      "id": "t09-l01-fc03",
+      "topic": 9,
+      "lessonId": "t09-l01",
+      "front": "Contracte menor",
+      "back": "Article 13.1: també es publica. Dades dels darrers cinc anys.",
+      "tags": [
+        "tema-9"
+      ]
+    },
+    {
+      "id": "t09-l01-fc04",
+      "topic": 9,
+      "lessonId": "t09-l01",
+      "front": "Llindars privats",
+      "back": "Més de 100.000 euros, o 40 % si passen de 5.000.",
+      "tags": [
+        "tema-9"
+      ]
+    },
+    {
+      "id": "t09-l01-fc05",
+      "topic": 9,
+      "lessonId": "t09-l01",
+      "front": "Text",
+      "back": "BOE-A-2015-470, actualització publicada el 13/07/2026.",
+      "tags": [
+        "tema-9"
+      ]
+    }
+  ]
+}

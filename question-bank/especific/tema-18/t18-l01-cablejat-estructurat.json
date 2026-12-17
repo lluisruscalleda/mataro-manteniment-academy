@@ -1,0 +1,396 @@
+{
+  "topic": 18,
+  "conceptId": "t18-l01-cablejat-estructurat",
+  "questions": [
+    {
+      "id": "t18-l01-cablejat-estructurat-q01",
+      "topic": 18,
+      "lessonId": "t18-l01-cablejat-estructurat",
+      "conceptId": "t18-l01-cablejat-estructurat",
+      "lessonRef": "content/especific/tema-18/llicons/01-cablejat-estructurat.md",
+      "difficulty": "basic",
+      "questionType": "conceptual",
+      "prompt": "Quin element concentra les terminacions fixes de coure dins l’armari sense decidir on van les trames?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Commutador"
+        },
+        {
+          "key": "B",
+          "text": "Bastidor"
+        },
+        {
+          "key": "C",
+          "text": "Guia de cordons"
+        },
+        {
+          "key": "D",
+          "text": "Panell de connexions"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Ofereix posicions passives per als extrems dels cables.",
+      "explanationsIncorrect": {
+        "A": "Reenvia dades amb electrònica activa.",
+        "B": "Sosté els elements muntats, no n’assumeix les terminacions.",
+        "C": "Ordena físicament els cordons però no acaba els cables."
+      },
+      "source": "The Fiber Optic Association (FOA), Designing Premises Cabling Systems: sales, bastidors i Documentation — https://www.thefoa.org/tech/ref/premises/design.html; The Fiber Optic Association (FOA), UTP Termination: plugs, jacks, T568A i T568B — https://www.thefoa.org/tech/ref/premises/term.html",
+      "normativeReference": null,
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t18-l01-cablejat-estructurat-q02",
+      "topic": 18,
+      "lessonId": "t18-l01-cablejat-estructurat",
+      "conceptId": "t18-l01-cablejat-estructurat",
+      "lessonRef": "content/especific/tema-18/llicons/01-cablejat-estructurat.md",
+      "difficulty": "basic",
+      "questionType": "conceptual",
+      "prompt": "Quin recorregut correspon al subsistema horitzontal de l’oficina?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Entre el distribuïdor principal i el d’un edifici annex"
+        },
+        {
+          "key": "B",
+          "text": "Entre dos distribuïdors de planta"
+        },
+        {
+          "key": "C",
+          "text": "Del telèfon a la presa de la taula exclusivament"
+        },
+        {
+          "key": "D",
+          "text": "Del distribuïdor de planta a la presa del despatx"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Dona servei a l’àrea de treball des del distribuïdor.",
+      "explanationsIncorrect": {
+        "A": "És una interconnexió troncal entre edificis.",
+        "B": "La interconnexió de distribuïdors correspon al troncal.",
+        "C": "És només el cordó de l’àrea de treball."
+      },
+      "source": "The Fiber Optic Association (FOA), Overview of Premises Cabling: horitzontal, troncal i telefonia — https://www.thefoa.org/tech/ref/premises/overview.html",
+      "normativeReference": null,
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t18-l01-cablejat-estructurat-q03",
+      "topic": 18,
+      "lessonId": "t18-l01-cablejat-estructurat",
+      "conceptId": "t18-l01-cablejat-estructurat",
+      "lessonRef": "content/especific/tema-18/llicons/01-cablejat-estructurat.md",
+      "difficulty": "basic",
+      "questionType": "conceptual",
+      "prompt": "Quin component de l’armari necessita alimentació per fer la seva funció ordinària?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Commutador de planta"
+        },
+        {
+          "key": "B",
+          "text": "Organitzador de cordons"
+        },
+        {
+          "key": "C",
+          "text": "Bastidor metàl·lic"
+        },
+        {
+          "key": "D",
+          "text": "Panell passiu"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Processa i transfereix trames mitjançant electrònica.",
+      "explanationsIncorrect": {
+        "B": "Fa una funció mecànica.",
+        "C": "Dona suport físic als equips.",
+        "D": "Presenta terminacions sense processar dades."
+      },
+      "source": "The Fiber Optic Association (FOA), Designing Premises Cabling Systems: sales, bastidors i Documentation — https://www.thefoa.org/tech/ref/premises/design.html; Cisco, Networking basics: Switches, Routers, Access Points — https://www.cisco.com/c/en/us/solutions/small-business/resource-center/networking/networking-basics.html",
+      "normativeReference": null,
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t18-l01-cablejat-estructurat-q04",
+      "topic": 18,
+      "lessonId": "t18-l01-cablejat-estructurat",
+      "conceptId": "t18-l01-cablejat-estructurat",
+      "lessonRef": "content/especific/tema-18/llicons/01-cablejat-estructurat.md",
+      "difficulty": "intermediate",
+      "questionType": "case-study",
+      "prompt": "El canal del despatx mesura 78 m i inclou dos cordons de 3 i 4 m. Quin és el tram permanent en aquest model?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "74 m"
+        },
+        {
+          "key": "B",
+          "text": "71 m"
+        },
+        {
+          "key": "C",
+          "text": "85 m"
+        },
+        {
+          "key": "D",
+          "text": "75 m"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "Es descompten tots dos cordons: 78 − 3 − 4.",
+      "explanationsIncorrect": {
+        "A": "Falta restar el cordó de 3 m.",
+        "C": "Els cordons ja estaven inclosos en els 78 m.",
+        "D": "Només s’ha descomptat el de 3 m."
+      },
+      "source": "The Fiber Optic Association (FOA), Overview of Premises Cabling: horitzontal, troncal i telefonia — https://www.thefoa.org/tech/ref/premises/overview.html; The Fiber Optic Association (FOA), Designing Premises Cabling Systems: sales, bastidors i Documentation — https://www.thefoa.org/tech/ref/premises/design.html",
+      "normativeReference": null,
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t18-l01-cablejat-estructurat-q05",
+      "topic": 18,
+      "lessonId": "t18-l01-cablejat-estructurat",
+      "conceptId": "t18-l01-cablejat-estructurat",
+      "lessonRef": "content/especific/tema-18/llicons/01-cablejat-estructurat.md",
+      "difficulty": "intermediate",
+      "questionType": "case-study",
+      "prompt": "La presa N-03 consta a R/P/12 i el registre de servei diu R/P/12 → C/05. Quin camp descriu la destinació activa?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "C/05"
+        },
+        {
+          "key": "B",
+          "text": "N-03"
+        },
+        {
+          "key": "C",
+          "text": "C/12"
+        },
+        {
+          "key": "D",
+          "text": "R/P/12"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "La segona relació vincula la posició passiva al commutador C.",
+      "explanationsIncorrect": {
+        "B": "És la referència de la presa de treball.",
+        "C": "S’ha copiat la posició del panell sense evidència.",
+        "D": "És el punt de terminació fix, no l’equip actiu."
+      },
+      "source": "The Fiber Optic Association (FOA), Designing Premises Cabling Systems: sales, bastidors i Documentation — https://www.thefoa.org/tech/ref/premises/design.html",
+      "normativeReference": null,
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t18-l01-cablejat-estructurat-q06",
+      "topic": 18,
+      "lessonId": "t18-l01-cablejat-estructurat",
+      "conceptId": "t18-l01-cablejat-estructurat",
+      "lessonRef": "content/especific/tema-18/llicons/01-cablejat-estructurat.md",
+      "difficulty": "intermediate",
+      "questionType": "case-study",
+      "prompt": "Una sala nova té vuit preses i sis assignacions documentades a ports actius diferents. Què consta amb certesa?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Dos enllaços físics avariats"
+        },
+        {
+          "key": "B",
+          "text": "Vuit ports actius ocupats"
+        },
+        {
+          "key": "C",
+          "text": "Dues preses sense assignació documentada"
+        },
+        {
+          "key": "D",
+          "text": "Sis terminals en funcionament"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "La diferència és 8 − 6; no se’n coneix la causa.",
+      "explanationsIncorrect": {
+        "A": "Una manca d’assignació no demostra avaria.",
+        "B": "Les preses no impliquen la mateixa ocupació del commutador.",
+        "D": "L’assignació no és una comprovació de servei."
+      },
+      "source": "The Fiber Optic Association (FOA), Designing Premises Cabling Systems: sales, bastidors i Documentation — https://www.thefoa.org/tech/ref/premises/design.html; The Fiber Optic Association (FOA), UTP Termination: plugs, jacks, T568A i T568B — https://www.thefoa.org/tech/ref/premises/term.html",
+      "normativeReference": null,
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t18-l01-cablejat-estructurat-q07",
+      "topic": 18,
+      "lessonId": "t18-l01-cablejat-estructurat",
+      "conceptId": "t18-l01-cablejat-estructurat",
+      "lessonRef": "content/especific/tema-18/llicons/01-cablejat-estructurat.md",
+      "difficulty": "intermediate",
+      "questionType": "case-study",
+      "prompt": "S’ha conservat l’enllaç fix però ha canviat el port de servei. Quina anotació preserva millor la traçabilitat?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Reanomenar la presa amb el nou port i esborrar l’antic"
+        },
+        {
+          "key": "B",
+          "text": "Anotar només el color del nou cordó"
+        },
+        {
+          "key": "C",
+          "text": "Conservar presa i panell i datar el canvi de port"
+        },
+        {
+          "key": "D",
+          "text": "Modificar només el plànol de distribució de sales"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Manté la identitat estable i l’històric de l’assignació.",
+      "explanationsIncorrect": {
+        "A": "Es perd la relació històrica del tram fix.",
+        "B": "El color pot repetir-se i no identifica els extrems.",
+        "D": "No ha canviat la ubicació del punt."
+      },
+      "source": "The Fiber Optic Association (FOA), Designing Premises Cabling Systems: sales, bastidors i Documentation — https://www.thefoa.org/tech/ref/premises/design.html",
+      "normativeReference": null,
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t18-l01-cablejat-estructurat-q08",
+      "topic": 18,
+      "lessonId": "t18-l01-cablejat-estructurat",
+      "conceptId": "t18-l01-cablejat-estructurat",
+      "lessonRef": "content/especific/tema-18/llicons/01-cablejat-estructurat.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Un edifici no residencial existent té continuïtat edificatòria i està en règim de propietat horitzontal. Quin judici encaixa amb l’art. 3.1 del Reglament d’ICT?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Entra en aquest supòsit encara que no sigui residencial"
+        },
+        {
+          "key": "B",
+          "text": "Queda exclòs per ser anterior a la reforma"
+        },
+        {
+          "key": "C",
+          "text": "Queda exclòs si no té habitatges"
+        },
+        {
+          "key": "D",
+          "text": "Cal afegir-hi un lloguer superior a un any"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "El precepte inclou usos residencials o no, tant nous com existents.",
+      "explanationsIncorrect": {
+        "B": "La nova construcció no és condició del 3.1.",
+        "C": "El 3.1 no exigeix ús residencial.",
+        "D": "El lloguer és una altra via de l’article 3."
+      },
+      "source": "BOE, RD 346/2011, Reglament annex, articles 2.1 i 3 (ICT) — https://www.boe.es/buscar/act.php?id=BOE-A-2011-5834#a3",
+      "normativeReference": "RD 346/2011, Reglament, art. 2.1 i 3",
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t18-l01-cablejat-estructurat-q09",
+      "topic": 18,
+      "lessonId": "t18-l01-cablejat-estructurat",
+      "conceptId": "t18-l01-cablejat-estructurat",
+      "lessonRef": "content/especific/tema-18/llicons/01-cablejat-estructurat.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Quin cas encaixa per si mateix en la via de l’art. 3.2 del Reglament d’ICT, sense recórrer al 3.1?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Edifici d’oficines llogat exactament un any"
+        },
+        {
+          "key": "B",
+          "text": "Edifici d’oficines amb una part arrendada durant dos anys"
+        },
+        {
+          "key": "C",
+          "text": "Edifici que allotja un sol habitatge llogat tres anys"
+        },
+        {
+          "key": "D",
+          "text": "Equipament municipal sense cap arrendament"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "Admet arrendament parcial superior a un any i no hi ha habitatge únic.",
+      "explanationsIncorrect": {
+        "A": "La durada exigida és superior a un any.",
+        "C": "Opera l’excepció expressa d’aquest apartat.",
+        "D": "La titularitat pública no supleix el requisit d’arrendament."
+      },
+      "source": "BOE, RD 346/2011, Reglament annex, articles 2.1 i 3 (ICT) — https://www.boe.es/buscar/act.php?id=BOE-A-2011-5834#a3",
+      "normativeReference": "RD 346/2011, Reglament, art. 2.1 i 3",
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t18-l01-cablejat-estructurat-q10",
+      "topic": 18,
+      "lessonId": "t18-l01-cablejat-estructurat",
+      "conceptId": "t18-l01-cablejat-estructurat",
+      "lessonRef": "content/especific/tema-18/llicons/01-cablejat-estructurat.md",
+      "difficulty": "advanced",
+      "questionType": "case-study",
+      "prompt": "Dues seus tenen la posició P/08 i cadascuna un armari anomenat R1. Quina clau del registre és inequívoca si cada seu té un únic R1 i un únic P dins seu?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Panell i posició"
+        },
+        {
+          "key": "B",
+          "text": "Seu, armari, panell i posició"
+        },
+        {
+          "key": "C",
+          "text": "Armari, panell i posició"
+        },
+        {
+          "key": "D",
+          "text": "Armari i posició"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "La jerarquia completa distingeix fins i tot les numeracions reutilitzades.",
+      "explanationsIncorrect": {
+        "A": "P/08 designa dos punts en el conjunt.",
+        "C": "R1/P/08 encara es repeteix a les dues seus.",
+        "D": "R1 i 08 es repeteixen entre seus."
+      },
+      "source": "The Fiber Optic Association (FOA), Designing Premises Cabling Systems: sales, bastidors i Documentation — https://www.thefoa.org/tech/ref/premises/design.html",
+      "normativeReference": null,
+      "verificationStatus": "verificada"
+    }
+  ]
+}

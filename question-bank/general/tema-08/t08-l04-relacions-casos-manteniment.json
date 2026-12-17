@@ -1,0 +1,356 @@
+{
+  "conceptId": "t08-l04-relacions-casos-manteniment",
+  "topic": 8,
+  "questions": [
+    {
+      "id": "t08-l04-relacions-casos-manteniment-q01",
+      "topic": 8,
+      "conceptId": "t08-l04-relacions-casos-manteniment",
+      "lessonRef": "content/general/tema-08/llicons/04-relacions-casos-manteniment.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Tema 8, lliçó 4. Què és una empresa, article 16.2 de la Llei 29/2010?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Només una societat anònima."
+        },
+        {
+          "key": "B",
+          "text": "Qualsevol veí que avisa d'una incidència."
+        },
+        {
+          "key": "C",
+          "text": "L'entitat que exerceix una activitat econòmica, sigui quina sigui la forma jurídica."
+        },
+        {
+          "key": "D",
+          "text": "El Consorci AOC."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "La forma jurídica no és el criteri.",
+      "explanationsIncorrect": {
+        "A": "No es limita a una forma.",
+        "B": "El veí no exerceix per això una activitat econòmica.",
+        "D": "El Consorci és l'ens de cooperació."
+      }
+    },
+    {
+      "id": "t08-l04-relacions-casos-manteniment-q02",
+      "topic": 8,
+      "conceptId": "t08-l04-relacions-casos-manteniment",
+      "lessonRef": "content/general/tema-08/llicons/04-relacions-casos-manteniment.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Tema 8, lliçó 4. La preferència dels mitjans electrònics amb les empreses:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Hi és sempre que, globalment, no els representi un cost més gran."
+        },
+        {
+          "key": "B",
+          "text": "És absoluta, encara que el cost global sigui més alt."
+        },
+        {
+          "key": "C",
+          "text": "No existeix a la Llei 29/2010."
+        },
+        {
+          "key": "D",
+          "text": "La decideix el tècnic en cada avaria."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "És la condició de l'article 16.1.",
+      "explanationsIncorrect": {
+        "B": "La condició de cost hi és.",
+        "C": "L'article 16 l'escriu.",
+        "D": "No és una decisió d'obra."
+      }
+    },
+    {
+      "id": "t08-l04-relacions-casos-manteniment-q03",
+      "topic": 8,
+      "conceptId": "t08-l04-relacions-casos-manteniment",
+      "lessonRef": "content/general/tema-08/llicons/04-relacions-casos-manteniment.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Tema 8, lliçó 4. Una persona jurídica, en un tràmit del procediment:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Pot imposar el paper perquè el Decret 76/2020 no s'aplica a l'Ajuntament."
+        },
+        {
+          "key": "B",
+          "text": "Només hi està obligada si és un veí."
+        },
+        {
+          "key": "C",
+          "text": "Signa el tècnic per ella."
+        },
+        {
+          "key": "D",
+          "text": "Està obligada a relacionar-se electrònicament, article 14.2.a de la Llei 39/2015."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "L'obligació estatal completa la preferència catalana.",
+      "explanationsIncorrect": {
+        "A": "El decret no treu l'obligació de l'article 14.",
+        "B": "El veí persona física no és la lletra a.",
+        "C": "El tècnic no signa per l'empresa."
+      }
+    },
+    {
+      "id": "t08-l04-relacions-casos-manteniment-q04",
+      "topic": 8,
+      "conceptId": "t08-l04-relacions-casos-manteniment",
+      "lessonRef": "content/general/tema-08/llicons/04-relacions-casos-manteniment.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 8, lliçó 4. Registrar la comunicació de l'empresa:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Es fa amb un missatge sense registre."
+        },
+        {
+          "key": "B",
+          "text": "Exigeix la constància de l'article 16 de la Llei 39/2015, explicada al tema 7, sense repetir-ne el còmput."
+        },
+        {
+          "key": "C",
+          "text": "El tema 8 torna a explicar els deu dies de la notificació."
+        },
+        {
+          "key": "D",
+          "text": "No cal si hi ha una fotografia."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "El tema 8 hi remet i no recalcula el termini.",
+      "explanationsIncorrect": {
+        "A": "L'article 24 no substitueix el registre d'entrada.",
+        "C": "La notificació no es repeteix.",
+        "D": "La fotografia és un document, no el registre."
+      }
+    },
+    {
+      "id": "t08-l04-relacions-casos-manteniment-q05",
+      "topic": 8,
+      "conceptId": "t08-l04-relacions-casos-manteniment",
+      "lessonRef": "content/general/tema-08/llicons/04-relacions-casos-manteniment.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 8, lliçó 4. L'assistència de l'article 17 de la Llei 29/2010 inclou:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Signar l'informe de l'empresa."
+        },
+        {
+          "key": "B",
+          "text": "Fixar un percentatge de reducció de taxes."
+        },
+        {
+          "key": "C",
+          "text": "Telecentres, formació, assistència, xarxes ciutadanes i eines en les llengües oficials a Catalunya."
+        },
+        {
+          "key": "D",
+          "text": "Crear la seu de Mataró amb una adreça inventada."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Són les lletres de l'article. L'article 18 no fixa un percentatge.",
+      "explanationsIncorrect": {
+        "A": "Signar per l'empresa no és assistència.",
+        "B": "La reducció ha de seguir la legislació vigent i no se n'inventa el percentatge.",
+        "D": "L'adreça de la seu no s'ha llegit."
+      }
+    },
+    {
+      "id": "t08-l04-relacions-casos-manteniment-q06",
+      "topic": 8,
+      "conceptId": "t08-l04-relacions-casos-manteniment",
+      "lessonRef": "content/general/tema-08/llicons/04-relacions-casos-manteniment.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 8, lliçó 4. La seu electrònica, article 11 de la Llei 29/2010:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "És el mitjà de la informació general de les lletres a, b i c de l'article 10."
+        },
+        {
+          "key": "B",
+          "text": "És l'arxiu dels procediments acabats."
+        },
+        {
+          "key": "C",
+          "text": "És el Decret 76/2020."
+        },
+        {
+          "key": "D",
+          "text": "És el telèfon particular del tècnic."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "L'article 11.1 ho diu. No se n'ha llegit l'ordre municipal.",
+      "explanationsIncorrect": {
+        "B": "L'arxiu és l'article 17 de la Llei 39/2015.",
+        "C": "El decret no crea la seu municipal.",
+        "D": "Un telèfon no és la seu."
+      }
+    },
+    {
+      "id": "t08-l04-relacions-casos-manteniment-q07",
+      "topic": 8,
+      "conceptId": "t08-l04-relacions-casos-manteniment",
+      "lessonRef": "content/general/tema-08/llicons/04-relacions-casos-manteniment.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 8, lliçó 4. El nom de l'aplicació municipal de manteniment:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "És sempre el mateix producte de l'AOC, encara que el catàleg no s'hagi llegit."
+        },
+        {
+          "key": "B",
+          "text": "El fixa l'empresa contractista."
+        },
+        {
+          "key": "C",
+          "text": "Surt de l'article 5 com a marca."
+        },
+        {
+          "key": "D",
+          "text": "No s'inventa: no s'ha llegit el protocol intern."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Es respon amb l'article, no amb una eina no llegida.",
+      "explanationsIncorrect": {
+        "A": "El catàleg comercial no s'ha llegit.",
+        "B": "L'empresa no tria l'eina interna.",
+        "C": "L'article 5 no dona cap marca."
+      }
+    },
+    {
+      "id": "t08-l04-relacions-casos-manteniment-q08",
+      "topic": 8,
+      "conceptId": "t08-l04-relacions-casos-manteniment",
+      "lessonRef": "content/general/tema-08/llicons/04-relacions-casos-manteniment.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Tema 8, lliçó 4. Si l'empresa obligada presenta la comunicació en paper:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "La data és la del paper i el tràmit queda vàlid."
+        },
+        {
+          "key": "B",
+          "text": "La data és la de l'esmena electrònica, article 68.4, ja explicat al tema 7."
+        },
+        {
+          "key": "C",
+          "text": "El tècnic la signa i la dona per electrònica."
+        },
+        {
+          "key": "D",
+          "text": "No hi ha esmena possible."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "No es torna a desenvolupar tot l'article 68.",
+      "explanationsIncorrect": {
+        "A": "L'article 68.4 no convalida el paper de qui hi està obligat.",
+        "C": "El tècnic no signa per l'empresa.",
+        "D": "L'esmena existeix."
+      }
+    },
+    {
+      "id": "t08-l04-relacions-casos-manteniment-q09",
+      "topic": 8,
+      "conceptId": "t08-l04-relacions-casos-manteniment",
+      "lessonRef": "content/general/tema-08/llicons/04-relacions-casos-manteniment.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Tema 8, lliçó 4. L'espai personalitzat i la base de dades de l'article 13:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Obliguen l'Ajuntament a crear la mateixa base amb sexe i data de naixement."
+        },
+        {
+          "key": "B",
+          "text": "Són el catàleg de l'article 21."
+        },
+        {
+          "key": "C",
+          "text": "En els apartats 2 i 3 s'escriuen per a la Generalitat, no com un deure copiat de Mataró."
+        },
+        {
+          "key": "D",
+          "text": "Són la signatura del funcionari habilitat."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "El text llegit ho predica de la Generalitat.",
+      "explanationsIncorrect": {
+        "A": "No es copia com a deure municipal.",
+        "B": "El catàleg és un altre article.",
+        "D": "La signatura assistida és l'article 12."
+      }
+    },
+    {
+      "id": "t08-l04-relacions-casos-manteniment-q10",
+      "topic": 8,
+      "conceptId": "t08-l04-relacions-casos-manteniment",
+      "lessonRef": "content/general/tema-08/llicons/04-relacions-casos-manteniment.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Tema 8, lliçó 4. Un avís intern que no és sol·licitud:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "No obre ell sol el procediment."
+        },
+        {
+          "key": "B",
+          "text": "És sempre una sol·licitud de l'article 66."
+        },
+        {
+          "key": "C",
+          "text": "Notifica la resolució."
+        },
+        {
+          "key": "D",
+          "text": "Substitueix l'arxiu."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Cal distingir la nota interna de la sol·licitud.",
+      "explanationsIncorrect": {
+        "B": "La sol·licitud té els seus requisits.",
+        "C": "La notificació és un tràmit posterior.",
+        "D": "L'arxiu arriba quan el procediment ha acabat."
+      }
+    }
+  ]
+}

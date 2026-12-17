@@ -1,0 +1,51 @@
+{
+  "topic": 13,
+  "conceptId": "t13-l02-barris",
+  "cards": [
+    {
+      "id": "t13-l02-fc01",
+      "front": "Què representa El Palau-Escorxador a la capa?",
+      "back": "Un dels onze polígons de barri, no dues files diferents.",
+      "tags": [
+        "Mataró",
+        "barris"
+      ]
+    },
+    {
+      "id": "t13-l02-fc02",
+      "front": "Per què no pots assignar un barri llegint només el nom del centre?",
+      "back": "El punt del Centre Cívic Pla d’en Boet cau a l’Eixample a la intersecció calculada.",
+      "tags": [
+        "Mataró",
+        "barris"
+      ]
+    },
+    {
+      "id": "t13-l02-fc03",
+      "front": "Què canvia de la plana als turons?",
+      "back": "De la trama més regular de la plana es passa a barris adaptats al relleu, amb accessos condicionats pels pendents.",
+      "tags": [
+        "Mataró",
+        "barris"
+      ]
+    },
+    {
+      "id": "t13-l02-fc04",
+      "front": "Quins barris associa el pla a ponent?",
+      "back": "Cerdanyola, Peramàs i La Llàntia formen el grup occidental de l’esquema.",
+      "tags": [
+        "Mataró",
+        "barris"
+      ]
+    },
+    {
+      "id": "t13-l02-fc05",
+      "front": "Què vol dir barri calculat?",
+      "back": "Una intersecció espacial no equival a l’adscripció administrativa d’un servei.",
+      "tags": [
+        "Mataró",
+        "barris"
+      ]
+    }
+  ]
+}

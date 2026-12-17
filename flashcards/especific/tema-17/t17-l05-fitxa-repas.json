@@ -1,0 +1,61 @@
+{
+  "conceptId": "t17-l05-fitxa-repas",
+  "topic": 17,
+  "cards": [
+    {
+      "id": "t17-l05-fc01",
+      "topic": 17,
+      "lessonId": "t17-l05-fitxa-repas",
+      "front": "Quins cinc elements estructuren una resposta de cas?",
+      "back": "Risc, fets, hipòtesis, responsable i evidència de resultat.",
+      "tags": [
+        "tema-17",
+        "fitxa-repas"
+      ]
+    },
+    {
+      "id": "t17-l05-fc02",
+      "topic": 17,
+      "lessonId": "t17-l05-fitxa-repas",
+      "front": "Què diferencia els llindars exteriors d’1 i 5 kW?",
+      "back": "Més d’1 kW és el criteri de potència d’eficiència en l’àmbit corresponent; més de 5 kW, el d’inspecció inicial exterior de baixa tensió.",
+      "tags": [
+        "tema-17",
+        "fitxa-repas"
+      ]
+    },
+    {
+      "id": "t17-l05-fc03",
+      "topic": 17,
+      "lessonId": "t17-l05-fitxa-repas",
+      "front": "Quins dos rellotges de cinc anys cal separar?",
+      "back": "La inspecció periòdica de les instal·lacions que van requerir inicial i la conservació mínima del registre exterior des de cada operació.",
+      "tags": [
+        "tema-17",
+        "fitxa-repas"
+      ]
+    },
+    {
+      "id": "t17-l05-fc04",
+      "topic": 17,
+      "lessonId": "t17-l05-fitxa-repas",
+      "front": "Per què «torna a haver-hi llum» no resol una avaria d’evacuació?",
+      "back": "No acredita il·luminància, distribució i durada quan falla el servei normal.",
+      "tags": [
+        "tema-17",
+        "fitxa-repas"
+      ]
+    },
+    {
+      "id": "t17-l05-fc05",
+      "topic": 17,
+      "lessonId": "t17-l05-fitxa-repas",
+      "front": "Què cal transmetre al relleu si la causa és incerta?",
+      "back": "Fets confirmats, risc i restriccions, destinatari de la derivació i validacions pendents, sense inventar el diagnòstic.",
+      "tags": [
+        "tema-17",
+        "fitxa-repas"
+      ]
+    }
+  ]
+}

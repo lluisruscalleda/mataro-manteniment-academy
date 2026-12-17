@@ -1,0 +1,51 @@
+{
+  "topic": 13,
+  "conceptId": "t13-l08-esports",
+  "cards": [
+    {
+      "id": "t13-l08-fc01",
+      "front": "Per què cal el portal al passeig de Carles Padrós?",
+      "back": "El Palau Josep Mora figura al 12 i el Camp del Centenari al 14.",
+      "tags": [
+        "Mataró",
+        "esports"
+      ]
+    },
+    {
+      "id": "t13-l08-fc02",
+      "front": "Com situaries la Piscina Municipal?",
+      "back": "Avinguda del Velòdrom, 25; el punt cau al polígon d’Els Molins.",
+      "tags": [
+        "Mataró",
+        "esports"
+      ]
+    },
+    {
+      "id": "t13-l08-fc03",
+      "front": "Què separa el Poliesportiu Eusebi Millán de la Direcció d’Esports?",
+      "back": "El poliesportiu és al carrer de Sant Cugat, 146 i la dependència administrativa al 169.",
+      "tags": [
+        "Mataró",
+        "esports"
+      ]
+    },
+    {
+      "id": "t13-l08-fc04",
+      "front": "On consta la Pista Municipal Remigio Herrero?",
+      "back": "La pista figura al carrer de l’Estadi, 5.",
+      "tags": [
+        "Mataró",
+        "esports"
+      ]
+    },
+    {
+      "id": "t13-l08-fc05",
+      "front": "Què indica una categoria esportiva?",
+      "back": "La categoria descriu l’ús, no acredita la instal·lació tècnica, el gestor ni el contracte.",
+      "tags": [
+        "Mataró",
+        "esports"
+      ]
+    }
+  ]
+}

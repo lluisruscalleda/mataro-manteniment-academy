@@ -1,0 +1,356 @@
+{
+  "conceptId": "t10-l03-drets",
+  "topic": 10,
+  "questions": [
+    {
+      "id": "t10-l03-drets-q01",
+      "topic": 10,
+      "conceptId": "t10-l03-drets",
+      "lessonRef": "content/general/tema-10/llicons/03-drets.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Tema 10, lliçó 3. La inamovibilitat de l'article 14.a és:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "De tot interí."
+        },
+        {
+          "key": "B",
+          "text": "De l'eventual."
+        },
+        {
+          "key": "C",
+          "text": "De la condició de funcionari de carrera."
+        },
+        {
+          "key": "D",
+          "text": "Del vehicle."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Els altres drets depenen de la naturalesa del vincle.",
+      "explanationsIncorrect": {
+        "A": "L'interí és temporal.",
+        "B": "L'eventual cessa amb l'autoritat.",
+        "D": "El vehicle no té aquest dret."
+      }
+    },
+    {
+      "id": "t10-l03-drets-q02",
+      "topic": 10,
+      "conceptId": "t10-l03-drets",
+      "lessonRef": "content/general/tema-10/llicons/03-drets.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Tema 10, lliçó 3. La formació contínua:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "És un dret, preferentment en horari laboral."
+        },
+        {
+          "key": "B",
+          "text": "És només un deure, sense dret."
+        },
+        {
+          "key": "C",
+          "text": "No existeix a l'article 14."
+        },
+        {
+          "key": "D",
+          "text": "Substitueix les proves de promoció."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Article 14.g. L'article 54.8 hi afegeix el deure de mantenir-la.",
+      "explanationsIncorrect": {
+        "B": "També és deure, però el dret hi és.",
+        "C": "La lletra g existeix.",
+        "D": "La promoció continua exigint proves."
+      }
+    },
+    {
+      "id": "t10-l03-drets-q03",
+      "topic": 10,
+      "conceptId": "t10-l03-drets",
+      "lessonRef": "content/general/tema-10/llicons/03-drets.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Tema 10, lliçó 3. La vaga:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Està prohibida al personal de manteniment per l'article 14."
+        },
+        {
+          "key": "B",
+          "text": "No té límit llegit."
+        },
+        {
+          "key": "C",
+          "text": "És un dret només del personal laboral."
+        },
+        {
+          "key": "D",
+          "text": "És un dret de l'article 15.c, amb garantia dels serveis essencials."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "No s'ha llegit quins serveis municipals s'han declarat essencials.",
+      "explanationsIncorrect": {
+        "A": "L'article 14 no la prohibeix.",
+        "B": "El límit dels serveis essencials hi és.",
+        "C": "L'article 15 no la reserva al laboral."
+      }
+    },
+    {
+      "id": "t10-l03-drets-q04",
+      "topic": 10,
+      "conceptId": "t10-l03-drets",
+      "lessonRef": "content/general/tema-10/llicons/03-drets.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 10, lliçó 3. La promoció interna vertical:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "És canviar d'edifici sense procés."
+        },
+        {
+          "key": "B",
+          "text": "És l'ascens a un cos o escala d'un subgrup superior."
+        },
+        {
+          "key": "C",
+          "text": "És l'accés lliure."
+        },
+        {
+          "key": "D",
+          "text": "No exigeix antiguitat."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "Article 16.3.c i article 18.",
+      "explanationsIncorrect": {
+        "A": "Cal un procés selectiu.",
+        "C": "L'accés lliure no demana els dos anys de servei.",
+        "D": "L'article 18.2 exigeix dos anys."
+      }
+    },
+    {
+      "id": "t10-l03-drets-q05",
+      "topic": 10,
+      "conceptId": "t10-l03-drets",
+      "lessonRef": "content/general/tema-10/llicons/03-drets.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 10, lliçó 3. L'antiguitat per promocionar és:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Un any."
+        },
+        {
+          "key": "B",
+          "text": "Cap."
+        },
+        {
+          "key": "C",
+          "text": "Almenys dos anys de servei actiu en el subgrup o grup inferior."
+        },
+        {
+          "key": "D",
+          "text": "Deu anys."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Article 18.2. També calen els requisits d'ingrés i les proves.",
+      "explanationsIncorrect": {
+        "A": "Un any no basta.",
+        "B": "L'antiguitat hi és.",
+        "D": "No és deu anys."
+      }
+    },
+    {
+      "id": "t10-l03-drets-q06",
+      "topic": 10,
+      "conceptId": "t10-l03-drets",
+      "lessonRef": "content/general/tema-10/llicons/03-drets.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 10, lliçó 3. La carrera horitzontal:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Progressa sense necessitat de canviar de lloc."
+        },
+        {
+          "key": "B",
+          "text": "És la promoció a un altre grup."
+        },
+        {
+          "key": "C",
+          "text": "És l'accés lliure."
+        },
+        {
+          "key": "D",
+          "text": "És la pèrdua de la condició."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Article 16.3.a.",
+      "explanationsIncorrect": {
+        "B": "Això és la vertical interna.",
+        "C": "No parteix de fora de l'Administració.",
+        "D": "La pèrdua és l'article 63."
+      }
+    },
+    {
+      "id": "t10-l03-drets-q07",
+      "topic": 10,
+      "conceptId": "t10-l03-drets",
+      "lessonRef": "content/general/tema-10/llicons/03-drets.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 10, lliçó 3. L'avaluació de l'acompliment:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Ja s'ha comprovat que Mataró l'aplica."
+        },
+        {
+          "key": "B",
+          "text": "Substitueix l'oposició."
+        },
+        {
+          "key": "C",
+          "text": "És una sanció."
+        },
+        {
+          "key": "D",
+          "text": "Mesura la conducta i el rendiment, amb criteris de transparència i objectivitat."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "És al capítol diferit per la disposició final quarta. No s'afirma l'aplicació municipal.",
+      "explanationsIncorrect": {
+        "A": "La llei de desplegament no s'ha llegida.",
+        "B": "No substitueix el procés selectiu.",
+        "C": "L'article 20 no la defineix com a sanció."
+      }
+    },
+    {
+      "id": "t10-l03-drets-q08",
+      "topic": 10,
+      "conceptId": "t10-l03-drets",
+      "lessonRef": "content/general/tema-10/llicons/03-drets.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Tema 10, lliçó 3. La protecció en seguretat i salut:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Permet treballar en tensió si ho mana una ordre."
+        },
+        {
+          "key": "B",
+          "text": "És l'article 14.l. La Llei 31/1995 no s'ha oberta."
+        },
+        {
+          "key": "C",
+          "text": "No és un dret."
+        },
+        {
+          "key": "D",
+          "text": "És només de l'article 49."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "No s'ensenya una intervenció real en tensió.",
+      "explanationsIncorrect": {
+        "A": "L'ordre no anul·la el dret.",
+        "C": "La lletra l existeix.",
+        "D": "L'article 49 és de permisos."
+      }
+    },
+    {
+      "id": "t10-l03-drets-q09",
+      "topic": 10,
+      "conceptId": "t10-l03-drets",
+      "lessonRef": "content/general/tema-10/llicons/03-drets.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Tema 10, lliçó 3. La negociació col·lectiva de l'article 31.2:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Fixa el sou del C1."
+        },
+        {
+          "key": "B",
+          "text": "Inclou les condicions del personal directiu."
+        },
+        {
+          "key": "C",
+          "text": "És el dret a negociar la determinació de les condicions de treball."
+        },
+        {
+          "key": "D",
+          "text": "Substitueix l'article 55."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "No s'ha llegit la resta del capítol. L'article 13.4 treu el directiu d'aquesta negociació.",
+      "explanationsIncorrect": {
+        "A": "No hi ha quantia.",
+        "B": "L'article 13.4 ho exclou.",
+        "D": "L'accés és un altre títol."
+      }
+    },
+    {
+      "id": "t10-l03-drets-q10",
+      "topic": 10,
+      "conceptId": "t10-l03-drets",
+      "lessonRef": "content/general/tema-10/llicons/03-drets.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Tema 10, lliçó 3. L'article 15 no inclou:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "La inamovibilitat."
+        },
+        {
+          "key": "B",
+          "text": "La llibertat sindical."
+        },
+        {
+          "key": "C",
+          "text": "La vaga."
+        },
+        {
+          "key": "D",
+          "text": "La negociació col·lectiva."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "La inamovibilitat és l'article 14.a.",
+      "explanationsIncorrect": {
+        "B": "La lletra a de l'article 15 és la llibertat sindical.",
+        "C": "La vaga és la lletra c.",
+        "D": "La negociació és la lletra b."
+      }
+    }
+  ]
+}

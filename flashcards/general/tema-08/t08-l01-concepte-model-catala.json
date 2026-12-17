@@ -1,0 +1,56 @@
+{
+  "conceptId": "t08-l01-concepte-model-catala",
+  "topic": 8,
+  "cards": [
+    {
+      "id": "t08-l01-fc01",
+      "topic": 8,
+      "lessonId": "t08-l01",
+      "front": "Llei i decret",
+      "back": "La Llei 29/2010 inclou els ens locals. El Decret 76/2020, no.",
+      "tags": [
+        "tema-8"
+      ]
+    },
+    {
+      "id": "t08-l01-fc02",
+      "topic": 8,
+      "lessonId": "t08-l01",
+      "front": "Deu principis",
+      "back": "Article 4 de la Llei 29/2010. No són els sis del Reial decret 203/2021.",
+      "tags": [
+        "tema-8"
+      ]
+    },
+    {
+      "id": "t08-l01-fc03",
+      "topic": 8,
+      "lessonId": "t08-l01",
+      "front": "Model",
+      "back": "Article 5: activitat ordinària, serveis comuns i reutilització.",
+      "tags": [
+        "tema-8"
+      ]
+    },
+    {
+      "id": "t08-l01-fc04",
+      "topic": 8,
+      "lessonId": "t08-l01",
+      "front": "Consorci",
+      "back": "Article 7: cooperació voluntària. No resol l'expedient.",
+      "tags": [
+        "tema-8"
+      ]
+    },
+    {
+      "id": "t08-l01-fc05",
+      "topic": 8,
+      "lessonId": "t08-l01",
+      "front": "Text llegit",
+      "back": "Consolidat BOE-A-2010-13843. El portal català no ha retornat el cos.",
+      "tags": [
+        "tema-8"
+      ]
+    }
+  ]
+}

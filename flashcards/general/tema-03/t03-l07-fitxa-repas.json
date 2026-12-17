@@ -1,0 +1,11 @@
+{
+  "conceptId": "t03-l07-fitxa-repas",
+  "topic": 3,
+  "cards": [
+    {"id": "t03-l07-fc01", "topic": 3, "lessonId": "t03-l07-fitxa-repas", "front": "ROM", "back": "98 articles. BOPB del 10 de març de 2017. Vigor el 3 d'abril de 2017. L'article 71.3.d cita el 14, però el secret és el 15.", "tags": ["repàs"]},
+    {"id": "t03-l07-fc02", "topic": 3, "lessonId": "t03-l07-fitxa-repas", "front": "10 % i 15 %", "back": "El crèdit de l'alcalde arriba al 10 % dels recursos ordinaris, amb consignació. La tresoreria, mentre les operacions vives no superin el 15 % dels ingressos corrents liquidats de l'any anterior.", "tags": ["xifres"]},
+    {"id": "t03-l07-fc03", "topic": 3, "lessonId": "t03-l07-fitxa-repas", "front": "Quanties del text refós", "back": "Contractes del Ple: 10 % o 6.010.121,04 euros. Adquisicions: 10 % o 3.005.060,52 euros. No s'arrodoneixen.", "tags": ["xifres"]},
+    {"id": "t03-l07-fc04", "topic": 3, "lessonId": "t03-l07-fitxa-repas", "front": "STC 111/2016", "back": "Només anul·la dos incisos de l'article 26.2. No s'ensenya que el Ministeri decideix la forma de prestació.", "tags": ["repàs"]},
+    {"id": "t03-l07-fc05", "topic": 3, "lessonId": "t03-l07-fitxa-repas", "front": "Majories i padró", "back": "Defensor del ROM: quatre cinquenes parts. Síndic de l'article 59: tres cinquenes parts. No s'ha decidit si són el mateix càrrec. L'INE situa Mataró per sobre de 50.000 habitants: 131.683 a 1 de gener de 2025, amb efectes des del 31 de desembre de 2025.", "tags": ["límit"]}
+  ]
+}

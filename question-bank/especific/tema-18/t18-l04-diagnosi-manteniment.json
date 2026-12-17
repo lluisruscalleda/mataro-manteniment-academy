@@ -1,0 +1,396 @@
+{
+  "topic": 18,
+  "conceptId": "t18-l04-diagnosi-manteniment",
+  "questions": [
+    {
+      "id": "t18-l04-diagnosi-manteniment-q01",
+      "topic": 18,
+      "lessonId": "t18-l04-diagnosi-manteniment",
+      "conceptId": "t18-l04-diagnosi-manteniment",
+      "lessonRef": "content/especific/tema-18/llicons/04-diagnosi-manteniment.md",
+      "difficulty": "basic",
+      "questionType": "conceptual",
+      "prompt": "Què acredita per si sol un LED que el manual identifica com a enllaç actiu?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "La disponibilitat de la xarxa remota"
+        },
+        {
+          "key": "B",
+          "text": "El funcionament de totes les aplicacions"
+        },
+        {
+          "key": "C",
+          "text": "L’estat d’enllaç local indicat pel dispositiu"
+        },
+        {
+          "key": "D",
+          "text": "El compliment de la categoria de cablejat"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "És un indici de capa física, no una certificació.",
+      "explanationsIncorrect": {
+        "A": "Un enllaç local no inclou tot el recorregut.",
+        "B": "No informa de la resposta dels serveis.",
+        "D": "Calen assajos de prestacions del tram."
+      },
+      "source": "Cisco, Troubleshoot Switch Port and Interface Problems: Troubleshoot the Physical Layer, Use the LEDs to Troubleshoot — https://www.cisco.com/c/en/us/support/docs/switches/catalyst-6500-series-switches/12027-53.html",
+      "normativeReference": null,
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t18-l04-diagnosi-manteniment-q02",
+      "topic": 18,
+      "lessonId": "t18-l04-diagnosi-manteniment",
+      "conceptId": "t18-l04-diagnosi-manteniment",
+      "lessonRef": "content/especific/tema-18/llicons/04-diagnosi-manteniment.md",
+      "difficulty": "basic",
+      "questionType": "conceptual",
+      "prompt": "Què significa «circuit obert» en el mapa de fils d’un cable de coure?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Excés de diafonia"
+        },
+        {
+          "key": "B",
+          "text": "Intercanvi complet de dos parells"
+        },
+        {
+          "key": "C",
+          "text": "Unió entre dos fils independents"
+        },
+        {
+          "key": "D",
+          "text": "Un recorregut interromput"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Falta continuïtat en el camí esperat.",
+      "explanationsIncorrect": {
+        "A": "És un problema d’acoblament, no la definició de circuit obert.",
+        "B": "Hi pot haver continuïtat amb correspondència intercanviada.",
+        "C": "Descriu un curtcircuit."
+      },
+      "source": "The Fiber Optic Association (FOA), Testing UTP Premises Cabling: Wiremap, Length i Performance Testing for Certification — https://www.thefoa.org/tech/ref/premises/test.html",
+      "normativeReference": null,
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t18-l04-diagnosi-manteniment-q03",
+      "topic": 18,
+      "lessonId": "t18-l04-diagnosi-manteniment",
+      "conceptId": "t18-l04-diagnosi-manteniment",
+      "lessonRef": "content/especific/tema-18/llicons/04-diagnosi-manteniment.md",
+      "difficulty": "basic",
+      "questionType": "conceptual",
+      "prompt": "Quin motiu impedeix considerar inactiva una fibra perquè no s’hi veu llum?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Pot transmetre radiació infraroja invisible"
+        },
+        {
+          "key": "B",
+          "text": "La coberta identifica l’estat actual de la font"
+        },
+        {
+          "key": "C",
+          "text": "La transmissió només existeix si el connector és LC"
+        },
+        {
+          "key": "D",
+          "text": "La multimode sempre és visible a ull nu"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "L’absència de llum visible no és una comprovació; no s’hi ha de mirar.",
+      "explanationsIncorrect": {
+        "B": "Una característica del cable no indica si la font emet.",
+        "C": "Altres formats també transmeten potència òptica.",
+        "D": "El nombre de modes no garanteix visibilitat."
+      },
+      "source": "FOA, Safety in Fiber Optic Installations: llum infraroja — https://www.thefoa.org/tech/safety.htm",
+      "normativeReference": null,
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t18-l04-diagnosi-manteniment-q04",
+      "topic": 18,
+      "lessonId": "t18-l04-diagnosi-manteniment",
+      "conceptId": "t18-l04-diagnosi-manteniment",
+      "lessonRef": "content/especific/tema-18/llicons/04-diagnosi-manteniment.md",
+      "difficulty": "intermediate",
+      "questionType": "case-study",
+      "prompt": "Quin registre és més útil per derivar una incidència intermitent?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Presa, port documentat, hores de canvi d’estat i punts comparables"
+        },
+        {
+          "key": "B",
+          "text": "Darrera lectura favorable sense hora"
+        },
+        {
+          "key": "C",
+          "text": "Nom de l’edifici i recompte total d’armaris"
+        },
+        {
+          "key": "D",
+          "text": "Color del cordó i antiguitat de l’edifici"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Permet relacionar ubicació, temps i abast sense imposar una causa.",
+      "explanationsIncorrect": {
+        "B": "Amaga la intermitència i impedeix la comparació.",
+        "C": "No localitza el ramal afectat ni la franja.",
+        "D": "No aporta una correspondència inequívoca ni l’històric."
+      },
+      "source": "The Fiber Optic Association (FOA), Designing Premises Cabling Systems: sales, bastidors i Documentation — https://www.thefoa.org/tech/ref/premises/design.html; Cisco, Troubleshoot Switch Port and Interface Problems: Troubleshoot the Physical Layer, Use the LEDs to Troubleshoot — https://www.cisco.com/c/en/us/support/docs/switches/catalyst-6500-series-switches/12027-53.html",
+      "normativeReference": null,
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t18-l04-diagnosi-manteniment-q05",
+      "topic": 18,
+      "lessonId": "t18-l04-diagnosi-manteniment",
+      "conceptId": "t18-l04-diagnosi-manteniment",
+      "lessonRef": "content/especific/tema-18/llicons/04-diagnosi-manteniment.md",
+      "difficulty": "intermediate",
+      "questionType": "case-study",
+      "prompt": "L’enllaç és actiu però el registre no mostra la concessió dinàmica prevista. Quina funció cal prioritzar en la derivació?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Classificació del connector òptic"
+        },
+        {
+          "key": "B",
+          "text": "Assignació de paràmetres per DHCP"
+        },
+        {
+          "key": "C",
+          "text": "Alimentació del commutador com a causa confirmada"
+        },
+        {
+          "key": "D",
+          "text": "Resolució d’un nom per DNS"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "La concessió temporal d’adreça és una funció d’assignació dinàmica.",
+      "explanationsIncorrect": {
+        "A": "No descriu l’assignació de paràmetres.",
+        "C": "La manca de concessió no identifica una fallada elèctrica.",
+        "D": "No assigna la concessió de xarxa al terminal."
+      },
+      "source": "RFC Editor, RFC 2131, § 1: assignació dinàmica — https://www.rfc-editor.org/rfc/rfc2131.html",
+      "normativeReference": null,
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t18-l04-diagnosi-manteniment-q06",
+      "topic": 18,
+      "lessonId": "t18-l04-diagnosi-manteniment",
+      "conceptId": "t18-l04-diagnosi-manteniment",
+      "lessonRef": "content/especific/tema-18/llicons/04-diagnosi-manteniment.md",
+      "difficulty": "intermediate",
+      "questionType": "case-study",
+      "prompt": "Un informe confirma accés per adreça i error explícit en resoldre el nom del mateix recurs. Quina línia d’estudi és prioritària?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Absència total d’alimentació del terminal"
+        },
+        {
+          "key": "B",
+          "text": "Resolució de noms"
+        },
+        {
+          "key": "C",
+          "text": "Canvi de bastidor com a causa demostrada"
+        },
+        {
+          "key": "D",
+          "text": "Interrupció completa del cable d’usuari"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "La diferència entre els dos resultats apunta a la conversió del nom en adreça.",
+      "explanationsIncorrect": {
+        "A": "És incompatible amb la comunicació acreditada.",
+        "C": "No hi ha dades de cap canvi mecànic.",
+        "D": "No explicaria l’accés per adreça en la mateixa franja."
+      },
+      "source": "RFC Editor, RFC 1034, § 3.6: registres de recursos, tipus A — https://www.rfc-editor.org/rfc/rfc1034.html",
+      "normativeReference": null,
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t18-l04-diagnosi-manteniment-q07",
+      "topic": 18,
+      "lessonId": "t18-l04-diagnosi-manteniment",
+      "conceptId": "t18-l04-diagnosi-manteniment",
+      "lessonRef": "content/especific/tema-18/llicons/04-diagnosi-manteniment.md",
+      "difficulty": "intermediate",
+      "questionType": "case-study",
+      "prompt": "Quina acció és preventiva en un centre sense avaria comunicada?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Contrastar inventari, codis de presa i versions de plànols"
+        },
+        {
+          "key": "B",
+          "text": "Tramitar la reparació d’un enllaç interromput"
+        },
+        {
+          "key": "C",
+          "text": "Restituir una aplicació que ha deixat de respondre"
+        },
+        {
+          "key": "D",
+          "text": "Confirmar la recuperació després d’una incidència"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Redueix errors futurs d’identificació abans d’una incidència.",
+      "explanationsIncorrect": {
+        "B": "És una actuació correctiva.",
+        "C": "Respon a una avaria existent.",
+        "D": "És una comprovació de tancament."
+      },
+      "source": "The Fiber Optic Association (FOA), Designing Premises Cabling Systems: sales, bastidors i Documentation — https://www.thefoa.org/tech/ref/premises/design.html",
+      "normativeReference": null,
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t18-l04-diagnosi-manteniment-q08",
+      "topic": 18,
+      "lessonId": "t18-l04-diagnosi-manteniment",
+      "conceptId": "t18-l04-diagnosi-manteniment",
+      "lessonRef": "content/especific/tema-18/llicons/04-diagnosi-manteniment.md",
+      "difficulty": "advanced",
+      "questionType": "case-study",
+      "prompt": "Fa mesos es va certificar el tram permanent. Avui el canal presenta errors després d’un canvi de cordons. Quina conclusió és defensable?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "El tram fix no pot haver canviat d’estat"
+        },
+        {
+          "key": "B",
+          "text": "Els cordons nous estan demostrats com a únics responsables"
+        },
+        {
+          "key": "C",
+          "text": "Els cordons actuals no quedaven coberts pel certificat del tram fix"
+        },
+        {
+          "key": "D",
+          "text": "La certificació antiga inclou tot el canal d’avui"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Cal distingir l’abast i la data de l’evidència.",
+      "explanationsIncorrect": {
+        "A": "Un resultat històric no garanteix l’estat actual.",
+        "B": "La coincidència temporal no prova causalitat.",
+        "D": "Extrapola indegudament tant el tram com el moment."
+      },
+      "source": "The Fiber Optic Association (FOA), Testing UTP Premises Cabling: Wiremap, Length i Performance Testing for Certification — https://www.thefoa.org/tech/ref/premises/test.html; Cisco, Troubleshoot Switch Port and Interface Problems: Troubleshoot the Physical Layer, Use the LEDs to Troubleshoot — https://www.cisco.com/c/en/us/support/docs/switches/catalyst-6500-series-switches/12027-53.html",
+      "normativeReference": null,
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t18-l04-diagnosi-manteniment-q09",
+      "topic": 18,
+      "lessonId": "t18-l04-diagnosi-manteniment",
+      "conceptId": "t18-l04-diagnosi-manteniment",
+      "lessonRef": "content/especific/tema-18/llicons/04-diagnosi-manteniment.md",
+      "difficulty": "advanced",
+      "questionType": "case-study",
+      "prompt": "Les pèrdues totals d’una línia òptica són superiors a les estimades. No hi ha dades per trams. Què s’ha de comunicar?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "La fibra és necessàriament d’un altre mode"
+        },
+        {
+          "key": "B",
+          "text": "La darrera corba és necessàriament excessiva"
+        },
+        {
+          "key": "C",
+          "text": "La cara del primer connector està bruta amb certesa"
+        },
+        {
+          "key": "D",
+          "text": "La desviació global i la necessitat de localització especialitzada"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Diverses causes poden sumar pèrdua; el total no situa el defecte.",
+      "explanationsIncorrect": {
+        "A": "El total no permet identificar el tipus de fibra instal·lada.",
+        "B": "No hi ha informació geomètrica ni per trams.",
+        "C": "La contaminació és possible però no localitzada."
+      },
+      "source": "The Fiber Optic Association (FOA), Optical Fiber: nucli, modes, dispersió i Bend Insensitive Fibers — https://www.thefoa.org/tech/ref/basic/fiber.html; The Fiber Optic Association (FOA), Fiber Optic Terminations: unions, neteja i Styles of Fiber Optic Connectors — https://www.thefoa.org/tech/ref/basic/term.html; The Fiber Optic Association (FOA), Fiber Optic Network Design: Cable Plant Link Loss Budget Analysis i Project Documentation — https://www.thefoa.org/tech/ref/basic/design.html",
+      "normativeReference": null,
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t18-l04-diagnosi-manteniment-q10",
+      "topic": 18,
+      "lessonId": "t18-l04-diagnosi-manteniment",
+      "conceptId": "t18-l04-diagnosi-manteniment",
+      "lessonRef": "content/especific/tema-18/llicons/04-diagnosi-manteniment.md",
+      "difficulty": "advanced",
+      "questionType": "case-study",
+      "prompt": "El problema original eren talls de veu recurrents. Quin retorn permet valorar millor el tancament?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Una lectura d’enllaç actiu anterior als talls"
+        },
+        {
+          "key": "B",
+          "text": "Un instant amb el telèfon encès"
+        },
+        {
+          "key": "C",
+          "text": "Una impressió correcta a la mateixa planta"
+        },
+        {
+          "key": "D",
+          "text": "Trucades estables en condicions comparables i registre temporal posterior"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Contrasta el símptoma original durant un període informatiu.",
+      "explanationsIncorrect": {
+        "A": "No acredita l’evolució posterior.",
+        "B": "L’energia no confirma continuïtat de l’àudio.",
+        "C": "Valida un servei diferent."
+      },
+      "source": "Cisco, Troubleshoot Switch Port and Interface Problems: Troubleshoot the Physical Layer, Use the LEDs to Troubleshoot — https://www.cisco.com/c/en/us/support/docs/switches/catalyst-6500-series-switches/12027-53.html; RFC Editor, RFC 3550, §§ 2.1 i 6.4.1: àudio i informes de recepció — https://www.rfc-editor.org/rfc/rfc3550.html",
+      "normativeReference": null,
+      "verificationStatus": "verificada"
+    }
+  ]
+}

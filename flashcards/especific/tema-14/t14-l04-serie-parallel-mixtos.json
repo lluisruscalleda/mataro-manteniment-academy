@@ -1,0 +1,66 @@
+{
+  "conceptId": "t14-l04-serie-parallel-mixtos",
+  "topic": 14,
+  "cards": [
+    {
+      "id": "t14-l04-fc01",
+      "lessonId": "t14-l04",
+      "topic": 14,
+      "conceptId": "t14-l04-serie-parallel-mixtos",
+      "front": "Què comparteixen els elements en sèrie?",
+      "back": "Corrent, perquè no hi ha derivacions intermèdies.",
+      "tags": [
+        "tema-14",
+        "serie-parallel-mixtos"
+      ]
+    },
+    {
+      "id": "t14-l04-fc02",
+      "lessonId": "t14-l04",
+      "topic": 14,
+      "conceptId": "t14-l04-serie-parallel-mixtos",
+      "front": "Què comparteixen els elements en paral·lel?",
+      "back": "Els dos nodes i, per tant, la tensió.",
+      "tags": [
+        "tema-14",
+        "serie-parallel-mixtos"
+      ]
+    },
+    {
+      "id": "t14-l04-fc03",
+      "lessonId": "t14-l04",
+      "topic": 14,
+      "conceptId": "t14-l04-serie-parallel-mixtos",
+      "front": "Què representa la suma dels inversos de R en paral·lel?",
+      "back": "La conductància equivalent en siemens.",
+      "tags": [
+        "tema-14",
+        "serie-parallel-mixtos"
+      ]
+    },
+    {
+      "id": "t14-l04-fc04",
+      "lessonId": "t14-l04",
+      "topic": 14,
+      "conceptId": "t14-l04-serie-parallel-mixtos",
+      "front": "Quin és l'equivalent de quatre resistors de 20 Ω en paral·lel?",
+      "back": "5 Ω: quatre vegades la conductància d'un.",
+      "tags": [
+        "tema-14",
+        "serie-parallel-mixtos"
+      ]
+    },
+    {
+      "id": "t14-l04-fc05",
+      "lessonId": "t14-l04",
+      "topic": 14,
+      "conceptId": "t14-l04-serie-parallel-mixtos",
+      "front": "Què queda ocult en substituir una xarxa per Rₑ?",
+      "back": "El repartiment intern de tensions, corrents i potències.",
+      "tags": [
+        "tema-14",
+        "serie-parallel-mixtos"
+      ]
+    }
+  ]
+}

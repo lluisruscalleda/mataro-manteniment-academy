@@ -1,0 +1,13 @@
+{
+  "conceptId": "t05-l03-tribunals-justicia-comptes",
+  "topic": 5,
+  "cards": [
+    { "id": "t05-l03-fc01", "topic": 5, "lessonId": "t05-l03-tribunals-justicia-comptes", "front": "Article 19", "back": "Tribunal de Justícia, Tribunal General i tribunals especialitzats. No es diu Tribunal de Primera Instància.", "tags": ["justícia"] },
+    { "id": "t05-l03-fc02", "topic": 5, "lessonId": "t05-l03-tribunals-justicia-comptes", "front": "Advocats generals", "back": "Article 252: vuit. El Consell pot augmentar-los per unanimitat si el Tribunal ho demana. L'augment no s'ha llegit.", "tags": ["advocats generals"] },
+    { "id": "t05-l03-fc03", "topic": 5, "lessonId": "t05-l03-tribunals-justicia-comptes", "front": "Qüestió prejudicial", "back": "Article 267: pot preguntar qui necessita la decisió per sentenciar. Ha de preguntar l'òrgan contra el qual no hi ha recurs intern.", "tags": ["prejudicial"] },
+    { "id": "t05-l03-fc04", "topic": 5, "lessonId": "t05-l03-tribunals-justicia-comptes", "front": "Tribunal General", "back": "Primera instància dels recursos de l'article 256. Cassació davant el Tribunal de Justícia, només en dret. El nombre exacte és a l'Estatut, no obert.", "tags": ["Tribunal General"] },
+    { "id": "t05-l03-fc05", "topic": 5, "lessonId": "t05-l03-tribunals-justicia-comptes", "front": "Tribunal de Comptes", "back": "Un nacional per Estat. Sis anys renovables. Presidència de tres anys renovable. Fiscalitza; no jutja la qüestió prejudicial.", "tags": ["comptes"] },
+    { "id": "t05-l03-fc06", "topic": 5, "lessonId": "t05-l03-tribunals-justicia-comptes", "front": "Informe i declaració", "back": "Declaració de fiabilitat al Parlament i al Consell, publicada al Diari Oficial. Informe anual també publicat, amb les respostes.", "tags": ["comptes"] },
+    { "id": "t05-l03-fc07", "topic": 5, "lessonId": "t05-l03-tribunals-justicia-comptes", "front": "Fons europeus en una obra", "back": "L'article 287 permet controlar qui rep fons del pressupost de la Unió. No converteix el tècnic en el Tribunal ni en el jutge de la qüestió.", "tags": ["manteniment"] }
+  ]
+}

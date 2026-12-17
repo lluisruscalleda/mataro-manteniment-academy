@@ -1,0 +1,56 @@
+{
+  "conceptId": "t07-l04",
+  "topic": 7,
+  "cards": [
+    {
+      "id": "t07-l04-fc01",
+      "topic": 7,
+      "lessonId": "t07-l04",
+      "front": "Article 84",
+      "back": "Resolució, desistiment, renúncia i caducitat.",
+      "tags": [
+        "final"
+      ]
+    },
+    {
+      "id": "t07-l04-fc02",
+      "topic": 7,
+      "lessonId": "t07-l04",
+      "front": "Silenci a sol·licitud",
+      "back": "Estimatori, amb les excepcions de l'article 24.1.",
+      "tags": [
+        "silenci"
+      ]
+    },
+    {
+      "id": "t07-l04-fc03",
+      "topic": 7,
+      "lessonId": "t07-l04",
+      "front": "Sanció d'ofici",
+      "back": "Caducitat, article 25.1.b. No és silenci estimatori.",
+      "tags": [
+        "caducitat"
+      ]
+    },
+    {
+      "id": "t07-l04-fc04",
+      "topic": 7,
+      "lessonId": "t07-l04",
+      "front": "Article 95",
+      "back": "Advertiment i tres mesos. No és prescripció.",
+      "tags": [
+        "caducitat"
+      ]
+    },
+    {
+      "id": "t07-l04-fc05",
+      "topic": 7,
+      "lessonId": "t07-l04",
+      "front": "Després del silenci",
+      "back": "Cal resolució expressa. Si estima, només pot confirmar.",
+      "tags": [
+        "silenci"
+      ]
+    }
+  ]
+}

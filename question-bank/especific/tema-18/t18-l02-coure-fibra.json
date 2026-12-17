@@ -1,0 +1,396 @@
+{
+  "topic": 18,
+  "conceptId": "t18-l02-coure-fibra",
+  "questions": [
+    {
+      "id": "t18-l02-coure-fibra-q01",
+      "topic": 18,
+      "lessonId": "t18-l02-coure-fibra",
+      "conceptId": "t18-l02-coure-fibra",
+      "lessonRef": "content/especific/tema-18/llicons/02-coure-fibra.md",
+      "difficulty": "basic",
+      "questionType": "conceptual",
+      "prompt": "Quin fenomen es vol limitar variant el pas de trenat entre parells?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Variació dels intervals dels paquets de veu"
+        },
+        {
+          "key": "B",
+          "text": "Pèrdua en un empalmament òptic"
+        },
+        {
+          "key": "C",
+          "text": "Diafonia"
+        },
+        {
+          "key": "D",
+          "text": "Dispersió modal"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Es redueix l’acoblament de senyal entre parells.",
+      "explanationsIncorrect": {
+        "A": "És una magnitud temporal del trànsit, no la funció directa del trenat.",
+        "B": "Depèn de la unió entre fibres.",
+        "D": "Descriu propagació de modes òptics."
+      },
+      "source": "The Fiber Optic Association (FOA), UTP Cables for Premises Cabling: transmissió equilibrada, pantalles i conductors — https://www.thefoa.org/tech/ref/premises/cable.html",
+      "normativeReference": null,
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t18-l02-coure-fibra-q02",
+      "topic": 18,
+      "lessonId": "t18-l02-coure-fibra",
+      "conceptId": "t18-l02-coure-fibra",
+      "lessonRef": "content/especific/tema-18/llicons/02-coure-fibra.md",
+      "difficulty": "basic",
+      "questionType": "conceptual",
+      "prompt": "Com s’anomena habitualment la interfície modular de vuit contactes d’una presa Ethernet de coure?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "LC"
+        },
+        {
+          "key": "B",
+          "text": "SC"
+        },
+        {
+          "key": "C",
+          "text": "T568B"
+        },
+        {
+          "key": "D",
+          "text": "RJ45"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "És la denominació habitual de la clavilla i la base modulars.",
+      "explanationsIncorrect": {
+        "A": "És un format òptic compacte.",
+        "B": "Designa un altre connector de fibra.",
+        "C": "Descriu una assignació de parells, no el format de la base."
+      },
+      "source": "The Fiber Optic Association (FOA), UTP Termination: plugs, jacks, T568A i T568B — https://www.thefoa.org/tech/ref/premises/term.html",
+      "normativeReference": null,
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t18-l02-coure-fibra-q03",
+      "topic": 18,
+      "lessonId": "t18-l02-coure-fibra",
+      "conceptId": "t18-l02-coure-fibra",
+      "lessonRef": "content/especific/tema-18/llicons/02-coure-fibra.md",
+      "difficulty": "basic",
+      "questionType": "conceptual",
+      "prompt": "Quin element envolta el nucli i participa en el guiatge òptic?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Pantalla metàl·lica"
+        },
+        {
+          "key": "B",
+          "text": "Revestiment òptic"
+        },
+        {
+          "key": "C",
+          "text": "Fèrula del connector"
+        },
+        {
+          "key": "D",
+          "text": "Coberta exterior del cable"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "El contrast d’índexs permet confinar la llum.",
+      "explanationsIncorrect": {
+        "A": "És una protecció davant interferències de certs cables elèctrics.",
+        "C": "Alinea l’extrem de la fibra a la unió.",
+        "D": "La coberta protegeix el conjunt davant l’entorn."
+      },
+      "source": "The Fiber Optic Association (FOA), Optical Fiber: nucli, modes, dispersió i Bend Insensitive Fibers — https://www.thefoa.org/tech/ref/basic/fiber.html",
+      "normativeReference": null,
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t18-l02-coure-fibra-q04",
+      "topic": 18,
+      "lessonId": "t18-l02-coure-fibra",
+      "conceptId": "t18-l02-coure-fibra",
+      "lessonRef": "content/especific/tema-18/llicons/02-coure-fibra.md",
+      "difficulty": "intermediate",
+      "questionType": "case-study",
+      "prompt": "El magatzem separa cable fix i cordons flexibles. Quina combinació és típica?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Cordó amb pantalla perquè això el fa multifilar"
+        },
+        {
+          "key": "B",
+          "text": "Fix massís i cordó multifilar"
+        },
+        {
+          "key": "C",
+          "text": "Tots dos massissos perquè l’UTP exclou fils múltiples"
+        },
+        {
+          "key": "D",
+          "text": "Fix multifilar i cordó massís per guanyar flexibilitat"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "El conductor multifilar facilita la flexibilitat del cordó.",
+      "explanationsIncorrect": {
+        "A": "Pantalla i composició del conductor són propietats diferents.",
+        "C": "UTP indica absència de pantalla, no construcció massissa.",
+        "D": "Atribueix el guany de flexibilitat al conductor equivocat."
+      },
+      "source": "The Fiber Optic Association (FOA), UTP Cables for Premises Cabling: transmissió equilibrada, pantalles i conductors — https://www.thefoa.org/tech/ref/premises/cable.html",
+      "normativeReference": null,
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t18-l02-coure-fibra-q05",
+      "topic": 18,
+      "lessonId": "t18-l02-coure-fibra",
+      "conceptId": "t18-l02-coure-fibra",
+      "lessonRef": "content/especific/tema-18/llicons/02-coure-fibra.md",
+      "difficulty": "intermediate",
+      "questionType": "case-study",
+      "prompt": "Un informe descriu T568A en un extrem i T568B a l’altre. Què s’espera respecte d’un enllaç directe convencional?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Una categoria de transmissió superior"
+        },
+        {
+          "key": "B",
+          "text": "Dos parells intercanviats"
+        },
+        {
+          "key": "C",
+          "text": "Una pantalla addicional"
+        },
+        {
+          "key": "D",
+          "text": "Tots els conductors oberts"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "Les dues assignacions inverteixen la posició relativa de dos parells.",
+      "explanationsIncorrect": {
+        "A": "Canviar la distribució no millora la categoria.",
+        "C": "El codi de terminació no altera la construcció del cable.",
+        "D": "Les assignacions diferents no impliquen interrupció elèctrica."
+      },
+      "source": "The Fiber Optic Association (FOA), UTP Termination: plugs, jacks, T568A i T568B — https://www.thefoa.org/tech/ref/premises/term.html; The Fiber Optic Association (FOA), Testing UTP Premises Cabling: Wiremap, Length i Performance Testing for Certification — https://www.thefoa.org/tech/ref/premises/test.html",
+      "normativeReference": null,
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t18-l02-coure-fibra-q06",
+      "topic": 18,
+      "lessonId": "t18-l02-coure-fibra",
+      "conceptId": "t18-l02-coure-fibra",
+      "lessonRef": "content/especific/tema-18/llicons/02-coure-fibra.md",
+      "difficulty": "intermediate",
+      "questionType": "case-study",
+      "prompt": "Una fitxa només diu «connector SC». Què se’n pot inferir?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "La potència disponible al receptor"
+        },
+        {
+          "key": "B",
+          "text": "La longitud màxima del recorregut"
+        },
+        {
+          "key": "C",
+          "text": "El funcionament exclusiu en monomode"
+        },
+        {
+          "key": "D",
+          "text": "El format de connexió òptica"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "SC identifica una família de connectors utilitzada amb diferents fibres.",
+      "explanationsIncorrect": {
+        "A": "Caldrien emissió i pèrdues de la línia.",
+        "B": "Depèn de l’aplicació, la fibra i les òptiques.",
+        "C": "SC també existeix per a multimode."
+      },
+      "source": "The Fiber Optic Association (FOA), Optical Fiber: nucli, modes, dispersió i Bend Insensitive Fibers — https://www.thefoa.org/tech/ref/basic/fiber.html; The Fiber Optic Association (FOA), Fiber Optic Terminations: unions, neteja i Styles of Fiber Optic Connectors — https://www.thefoa.org/tech/ref/basic/term.html",
+      "normativeReference": null,
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t18-l02-coure-fibra-q07",
+      "topic": 18,
+      "lessonId": "t18-l02-coure-fibra",
+      "conceptId": "t18-l02-coure-fibra",
+      "lessonRef": "content/especific/tema-18/llicons/02-coure-fibra.md",
+      "difficulty": "intermediate",
+      "questionType": "case-study",
+      "prompt": "Segons el model 90 m fixos, 10 m conjunts de cordons i 100 m totals, quin canal hi encaixa?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "82 m fixos i cordons de 6 i 6 m"
+        },
+        {
+          "key": "B",
+          "text": "91 m fixos i cordons de 3 i 4 m"
+        },
+        {
+          "key": "C",
+          "text": "89 m fixos i cordons de 4 i 6 m"
+        },
+        {
+          "key": "D",
+          "text": "90 m fixos i cordons de 5 i 6 m"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "89, 10 i 99 m compleixen les tres condicions.",
+      "explanationsIncorrect": {
+        "A": "Els cordons sumen 12 m.",
+        "B": "El tram fix supera 90 m malgrat sumar 98 m.",
+        "D": "Se superen tant el límit de cordons com el total."
+      },
+      "source": "The Fiber Optic Association (FOA), Overview of Premises Cabling: horitzontal, troncal i telefonia — https://www.thefoa.org/tech/ref/premises/overview.html",
+      "normativeReference": null,
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t18-l02-coure-fibra-q08",
+      "topic": 18,
+      "lessonId": "t18-l02-coure-fibra",
+      "conceptId": "t18-l02-coure-fibra",
+      "lessonRef": "content/especific/tema-18/llicons/02-coure-fibra.md",
+      "difficulty": "advanced",
+      "questionType": "case-study",
+      "prompt": "Una verificació simple dona continuïtat correcta, però l’informe de prestacions indica forta diafonia. Quin defecte ho pot explicar sense perdre correspondència contacte a contacte?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Parell dividit als dos extrems"
+        },
+        {
+          "key": "B",
+          "text": "Curtcircuit permanent entre dos contactes detectables"
+        },
+        {
+          "key": "C",
+          "text": "Tall complet d’un conductor"
+        },
+        {
+          "key": "D",
+          "text": "Canvi de categoria per la lectura de l’etiqueta"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "La continuïtat pot ser correcta però els fils d’un senyal pertanyen a parells físics diferents.",
+      "explanationsIncorrect": {
+        "B": "Afegiria una unió indeguda al mapa elèctric.",
+        "C": "Produiria una discontinuïtat detectable.",
+        "D": "Una dada d’inventari no produeix acoblament físic."
+      },
+      "source": "The Fiber Optic Association (FOA), Testing UTP Premises Cabling: Wiremap, Length i Performance Testing for Certification — https://www.thefoa.org/tech/ref/premises/test.html; The Fiber Optic Association (FOA), UTP Cables for Premises Cabling: transmissió equilibrada, pantalles i conductors — https://www.thefoa.org/tech/ref/premises/cable.html",
+      "normativeReference": null,
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t18-l02-coure-fibra-q09",
+      "topic": 18,
+      "lessonId": "t18-l02-coure-fibra",
+      "conceptId": "t18-l02-coure-fibra",
+      "lessonRef": "content/especific/tema-18/llicons/02-coure-fibra.md",
+      "difficulty": "advanced",
+      "questionType": "case-study",
+      "prompt": "Un projecte disposa de 4,2 dB i reserva 0,8 dB. La fibra aporta 2,0 dB i quatre unions 0,4 dB cadascuna. Quin és el resultat?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Sobren 1,0 dB després de reservar"
+        },
+        {
+          "key": "B",
+          "text": "Sobren 0,6 dB després de reservar"
+        },
+        {
+          "key": "C",
+          "text": "Falten 0,2 dB per a la reserva"
+        },
+        {
+          "key": "D",
+          "text": "Falten 0,8 dB de potència abans de reservar"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "La pèrdua és 3,6 dB i el marge 0,6 dB, inferior a 0,8.",
+      "explanationsIncorrect": {
+        "A": "Només s’ha comptat una de les quatre unions.",
+        "B": "0,6 és el marge abans de comptar la reserva.",
+        "D": "La pèrdua total no supera els 4,2 dB disponibles."
+      },
+      "source": "The Fiber Optic Association (FOA), Fiber Optic Network Design: Cable Plant Link Loss Budget Analysis i Project Documentation — https://www.thefoa.org/tech/ref/basic/design.html",
+      "normativeReference": null,
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t18-l02-coure-fibra-q10",
+      "topic": 18,
+      "lessonId": "t18-l02-coure-fibra",
+      "conceptId": "t18-l02-coure-fibra",
+      "lessonRef": "content/especific/tema-18/llicons/02-coure-fibra.md",
+      "difficulty": "advanced",
+      "questionType": "case-study",
+      "prompt": "Un informe descriu impulsos més amples a la sortida d’una fibra multimode però potència rebuda suficient. Quina explicació és més específica?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Temps de trànsit diferents entre modes"
+        },
+        {
+          "key": "B",
+          "text": "Pressupost de pèrdues necessàriament exhaurit"
+        },
+        {
+          "key": "C",
+          "text": "Absència de revestiment demostrada"
+        },
+        {
+          "key": "D",
+          "text": "Augment de diafonia entre parells de coure"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "La dispersió modal estén l’impuls en el temps fins i tot amb potència suficient.",
+      "explanationsIncorrect": {
+        "B": "L’enunciat confirma potència suficient.",
+        "C": "L’eixamplament no acredita que falti cap capa.",
+        "D": "No és el medi descrit a l’informe."
+      },
+      "source": "The Fiber Optic Association (FOA), Optical Fiber: nucli, modes, dispersió i Bend Insensitive Fibers — https://www.thefoa.org/tech/ref/basic/fiber.html; The Fiber Optic Association (FOA), Fiber Optic Network Design: Cable Plant Link Loss Budget Analysis i Project Documentation — https://www.thefoa.org/tech/ref/basic/design.html",
+      "normativeReference": null,
+      "verificationStatus": "verificada"
+    }
+  ]
+}

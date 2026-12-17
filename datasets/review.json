@@ -1,0 +1,27 @@
+{
+  "topics": {
+    "1": "Parcial: resten remissions a lleis orgàniques.",
+    "2": "Parcial: falten lleis orgàniques de desenvolupament.",
+    "3": "En revisió: remissió interna de l’article 71.3.d del ROM.",
+    "4": "En revisió: falta contrastar el castellà oficial dels fonaments 59 i 61 de la STC 31/2010.",
+    "5": "Parcial: no s’ha contrastat el nombre vigent de comissaris.",
+    "6": "Parcial: cal distingir el literal de l’article 3.b i el règim civil.",
+    "7": "Parcial: resten el calendari i les normes sectorials de silenci.",
+    "8": "Parcial: no s’han verificat els esquemes nacionals.",
+    "9": "Parcial: la revisió de protecció de dades no és exhaustiva.",
+    "10": "Parcial: no inclou el conveni ni imports salarials vigents.",
+    "11": "Parcial: pressupost i bases d’execució locals pendents.",
+    "12": "Parcial: falta contrastar el pla d’igualtat municipal.",
+    "13": "Fonts municipals consultades. Hi ha fitxes sense geometria.",
+    "19": "Parcial. El 4/12/2026 l’Ajuntament va anunciar l’aprovació inicial del nou reglament d’aigua. Les preguntes locals sobre el text de 2008 i la tramitació queden fora dels simulacres."
+  },
+  "excluded": {
+    "t03-l03-q05": "Remissió del ROM 71.3.d pendent de contrast.",
+    "t03-ac-q02": "Remissió del ROM 71.3.d pendent de contrast.",
+    "t04-l03-q01": "STC 31/2010, fonament 59 pendent de contrast.",
+    "t04-l03-q02": "STC 31/2010, fonament 61 pendent de contrast.",
+    "t04-ac-q09": "STC 31/2010, fonament 59 pendent de contrast.",
+    "t04-ac-q10": "STC 31/2010, fonament 61 pendent de contrast.",
+    "t04-ac-q30": "STC 31/2010, fonaments 59 i 61 pendents de contrast."
+  }
+}

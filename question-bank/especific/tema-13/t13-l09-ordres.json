@@ -1,0 +1,396 @@
+{
+  "conceptId": "t13-l09-ordres",
+  "topic": 13,
+  "questions": [
+    {
+      "id": "t13-l09-ordres-q01",
+      "topic": 13,
+      "lessonId": "t13-l09-ordres",
+      "conceptId": "t13-l09-ordres",
+      "lessonRef": "content/especific/tema-13/llicons/09-ordres.md",
+      "difficulty": "basic",
+      "questionType": "conceptual",
+      "prompt": "Quin camp de l’OT identifica la peça concreta quan en un edifici hi ha diversos elements iguals?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Nom de l’oficina"
+        },
+        {
+          "key": "B",
+          "text": "Codi de barri"
+        },
+        {
+          "key": "C",
+          "text": "Codi de vial"
+        },
+        {
+          "key": "D",
+          "text": "Identificador d’actiu contrastat"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Permet seguir l’historial de la peça.",
+      "explanationsIncorrect": {
+        "A": "Identifica l’usuari del servei, no la peça.",
+        "B": "Agrupa molts edificis.",
+        "C": "Identifica el carrer."
+      },
+      "source": "Equipaments · DS_EQUIP01 (EQU) · Carrers · DS_CARRER01 (VIA) · Límit dels barris de Mataró (BAR) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "t13-l09-ordres-q02",
+      "topic": 13,
+      "lessonId": "t13-l09-ordres",
+      "conceptId": "t13-l09-ordres",
+      "lessonRef": "content/especific/tema-13/llicons/09-ordres.md",
+      "difficulty": "basic",
+      "questionType": "conceptual",
+      "prompt": "Quina pregunta resol la titularitat en la fitxa proposada?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Qui té contractada la reparació?"
+        },
+        {
+          "key": "B",
+          "text": "A quin barri cau el punt?"
+        },
+        {
+          "key": "C",
+          "text": "Qui facilita l’accés?"
+        },
+        {
+          "key": "D",
+          "text": "De qui és el bé?"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "És el camp de titularitat.",
+      "explanationsIncorrect": {
+        "A": "És l’abast de manteniment.",
+        "B": "És una consulta territorial.",
+        "C": "És una qüestió de coordinació amb la gestió."
+      },
+      "source": "Equipaments · DS_EQUIP01 (EQU) · Carrers · DS_CARRER01 (VIA) · Límit dels barris de Mataró (BAR) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "t13-l09-ordres-q03",
+      "topic": 13,
+      "lessonId": "t13-l09-ordres",
+      "conceptId": "t13-l09-ordres",
+      "lessonRef": "content/especific/tema-13/llicons/09-ordres.md",
+      "difficulty": "basic",
+      "questionType": "conceptual",
+      "prompt": "Quina dada convé preservar en normalitzar un avís?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Només la forma abreujada"
+        },
+        {
+          "key": "B",
+          "text": "Només la conclusió de la brigada"
+        },
+        {
+          "key": "C",
+          "text": "El text original al costat de la versió contrastada"
+        },
+        {
+          "key": "D",
+          "text": "Només el barri calculat"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Permet investigar una discrepància posterior.",
+      "explanationsIncorrect": {
+        "A": "Pot perdre precisió del nom original.",
+        "B": "No deixa reconstruir l’entrada inicial.",
+        "D": "S’eliminen portal i element."
+      },
+      "source": "Equipaments · DS_EQUIP01 (EQU) · Carrers · DS_CARRER01 (VIA) · Límit dels barris de Mataró (BAR) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "t13-l09-ordres-q04",
+      "topic": 13,
+      "lessonId": "t13-l09-ordres",
+      "conceptId": "t13-l09-ordres",
+      "lessonRef": "content/especific/tema-13/llicons/09-ordres.md",
+      "difficulty": "intermediate",
+      "questionType": "conceptual",
+      "prompt": "Hi ha un perill immediat al Palau i una revisió rutinària al Centenari. Què fas primer en el cas simulat?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Esperar a saber el titular abans d’avisar"
+        },
+        {
+          "key": "B",
+          "text": "Comunicar el perill i activar la resposta prevista"
+        },
+        {
+          "key": "C",
+          "text": "Completar l’inventari del 14"
+        },
+        {
+          "key": "D",
+          "text": "Tancar les dues OT per compartir carrer"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "El risc preval sobre l’agrupació de visites.",
+      "explanationsIncorrect": {
+        "A": "La consulta documental no ha de retardar la comunicació del risc.",
+        "C": "És programable i retardaria l’alerta.",
+        "D": "No hi ha reparació verificada ni és el mateix portal."
+      },
+      "source": "Equipaments · DS_EQUIP01 (EQU) · Carrers · DS_CARRER01 (VIA) · Límit dels barris de Mataró (BAR) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "t13-l09-ordres-q05",
+      "topic": 13,
+      "lessonId": "t13-l09-ordres",
+      "conceptId": "t13-l09-ordres",
+      "lessonRef": "content/especific/tema-13/llicons/09-ordres.md",
+      "difficulty": "intermediate",
+      "questionType": "conceptual",
+      "prompt": "Quina agrupació redueix parades potencials sense perdre la identitat de les sol·licituds?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Mobilitat i Espais Públics al mateix portal amb dues referències"
+        },
+        {
+          "key": "B",
+          "text": "Palau i Centenari com un únic actiu"
+        },
+        {
+          "key": "C",
+          "text": "Les dues biblioteques com un únic edifici"
+        },
+        {
+          "key": "D",
+          "text": "Les dues seus de Germanes Bertomeu com una sola entrada"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Comadaran, 1 permet estudiar la visita conjunta.",
+      "explanationsIncorrect": {
+        "B": "Són dos recintes.",
+        "C": "La funció comuna no implica adreça comuna.",
+        "D": "Són portals diferents."
+      },
+      "source": "Equipaments · DS_EQUIP01 (EQU) · Carrers · DS_CARRER01 (VIA) · Límit dels barris de Mataró (BAR) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "t13-l09-ordres-q06",
+      "topic": 13,
+      "lessonId": "t13-l09-ordres",
+      "conceptId": "t13-l09-ordres",
+      "lessonRef": "content/especific/tema-13/llicons/09-ordres.md",
+      "difficulty": "intermediate",
+      "questionType": "conceptual",
+      "prompt": "Què aporta una distància geodèsica entre dos punts del mapa?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "El temps complet d’una inspecció"
+        },
+        {
+          "key": "B",
+          "text": "La porta d’accés operativa"
+        },
+        {
+          "key": "C",
+          "text": "Una separació sobre la superfície de referència"
+        },
+        {
+          "key": "D",
+          "text": "La longitud del trajecte autoritzat"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "No utilitza la xarxa de carrers.",
+      "explanationsIncorrect": {
+        "A": "També dependria del treball i les esperes.",
+        "B": "La distància no informa de l’estat de l’accés.",
+        "D": "Caldria una xarxa i restriccions de pas."
+      },
+      "source": "Equipaments · DS_EQUIP01 (EQU) · Carrers · DS_CARRER01 (VIA) · Límit dels barris de Mataró (BAR) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "t13-l09-ordres-q07",
+      "topic": 13,
+      "lessonId": "t13-l09-ordres",
+      "conceptId": "t13-l09-ordres",
+      "lessonRef": "content/especific/tema-13/llicons/09-ordres.md",
+      "difficulty": "intermediate",
+      "questionType": "case-study",
+      "prompt": "Qui ha de confirmar en el supòsit la disponibilitat d’un accés quan el titular i el gestor no coincideixen?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "La unitat que gestiona l’ús i controla l’accés"
+        },
+        {
+          "key": "B",
+          "text": "El titular pel sol fet de ser-ho"
+        },
+        {
+          "key": "C",
+          "text": "El contractista sense encàrrec confirmat"
+        },
+        {
+          "key": "D",
+          "text": "El proveïdor del mapa"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "La disponibilitat operativa s’hi ha de coordinar.",
+      "explanationsIncorrect": {
+        "B": "La propietat no acredita el control diari de l’accés.",
+        "C": "Encara no s’ha acreditat que tingui cap funció.",
+        "D": "Només aporta localització."
+      },
+      "source": "Equipaments · DS_EQUIP01 (EQU) · Carrers · DS_CARRER01 (VIA) · Límit dels barris de Mataró (BAR) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "t13-l09-ordres-q08",
+      "topic": 13,
+      "lessonId": "t13-l09-ordres",
+      "conceptId": "t13-l09-ordres",
+      "lessonRef": "content/especific/tema-13/llicons/09-ordres.md",
+      "difficulty": "advanced",
+      "questionType": "case-study",
+      "prompt": "Una visita sense risc al número 14 només és possible a partir de les 12 h. Són les 9 h i ja ets al 12. Com ho tractes?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Conservar la franja i confirmar la cita abans de tornar-hi"
+        },
+        {
+          "key": "B",
+          "text": "Intercanviar els portals a la fitxa"
+        },
+        {
+          "key": "C",
+          "text": "Registrar la visita del 14 com a feta"
+        },
+        {
+          "key": "D",
+          "text": "Anul·lar la cita de les 11 h sense valorar-la"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "La proximitat no autoritza l’accés anticipat.",
+      "explanationsIncorrect": {
+        "B": "Són localitzacions reals diferents.",
+        "C": "No s’ha comprovat l’actiu.",
+        "D": "La coincidència de carrer no justifica alterar la resta."
+      },
+      "source": "Equipaments · DS_EQUIP01 (EQU) · Carrers · DS_CARRER01 (VIA) · Límit dels barris de Mataró (BAR) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "t13-l09-ordres-q09",
+      "topic": 13,
+      "lessonId": "t13-l09-ordres",
+      "conceptId": "t13-l09-ordres",
+      "lessonRef": "content/especific/tema-13/llicons/09-ordres.md",
+      "difficulty": "advanced",
+      "questionType": "case-study",
+      "prompt": "Una empresa ha rebut la comunicació però no ha retornat evidència d’actuació. Quin estat reflecteix millor el cas?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Reparada i comprovada"
+        },
+        {
+          "key": "B",
+          "text": "Sense cap actuació administrativa"
+        },
+        {
+          "key": "C",
+          "text": "Duplicada per defecte"
+        },
+        {
+          "key": "D",
+          "text": "Derivada, pendent de resultat"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Registra el pas real i deixa visible el seguiment.",
+      "explanationsIncorrect": {
+        "A": "No consta verificació.",
+        "B": "Sí que hi ha una comunicació documentable.",
+        "C": "Una derivació no acredita duplicitat."
+      },
+      "source": "Equipaments · DS_EQUIP01 (EQU) · Carrers · DS_CARRER01 (VIA) · Límit dels barris de Mataró (BAR) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "t13-l09-ordres-q10",
+      "topic": 13,
+      "lessonId": "t13-l09-ordres",
+      "conceptId": "t13-l09-ordres",
+      "lessonRef": "content/especific/tema-13/llicons/09-ordres.md",
+      "difficulty": "advanced",
+      "questionType": "case-study",
+      "prompt": "Dues incidències coincideixen en portal i dia però una és de la porta comuna i l’altra d’un despatx. Què justifica conservar dues OT?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "S’ha de reservar un vehicle diferent per servei"
+        },
+        {
+          "key": "B",
+          "text": "Un canviarà necessàriament de titular"
+        },
+        {
+          "key": "C",
+          "text": "Els elements i possiblement els encàrrecs són diferents"
+        },
+        {
+          "key": "D",
+          "text": "La coincidència de barri obliga a separar-les"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Es pot compartir desplaçament sense perdre la història de cada actiu.",
+      "explanationsIncorrect": {
+        "A": "El cas no imposa aquesta condició.",
+        "B": "No hi ha cap evidència d’un canvi de propietat.",
+        "D": "El barri no determina el nombre d’OT."
+      },
+      "source": "Equipaments · DS_EQUIP01 (EQU) · Carrers · DS_CARRER01 (VIA) · Límit dels barris de Mataró (BAR) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified"
+    }
+  ]
+}

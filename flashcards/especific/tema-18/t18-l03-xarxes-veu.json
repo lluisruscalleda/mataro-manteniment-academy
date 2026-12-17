@@ -1,0 +1,66 @@
+{
+  "conceptId": "t18-l03-xarxes-veu",
+  "topic": 18,
+  "cards": [
+    {
+      "id": "t18-l03-fc01",
+      "topic": 18,
+      "lessonId": "t18-l03",
+      "conceptId": "t18-l03-xarxes-veu",
+      "front": "Per què pot funcionar la LAN sense Internet?",
+      "back": "Una comunicació local pot no passar per la sortida exterior.",
+      "tags": [
+        "tema-18",
+        "xarxes-veu"
+      ]
+    },
+    {
+      "id": "t18-l03-fc02",
+      "topic": 18,
+      "lessonId": "t18-l03",
+      "conceptId": "t18-l03-xarxes-veu",
+      "front": "Quin equip decideix el salt IP següent?",
+      "back": "L’encaminador, a partir de la destinació i les rutes.",
+      "tags": [
+        "tema-18",
+        "xarxes-veu"
+      ]
+    },
+    {
+      "id": "t18-l03-fc03",
+      "topic": 18,
+      "lessonId": "t18-l03",
+      "conceptId": "t18-l03-xarxes-veu",
+      "front": "Com es forma una estrella jeràrquica?",
+      "back": "Diversos centres de ramals depenen d’un node superior.",
+      "tags": [
+        "tema-18",
+        "xarxes-veu"
+      ]
+    },
+    {
+      "id": "t18-l03-fc04",
+      "topic": 18,
+      "lessonId": "t18-l03",
+      "conceptId": "t18-l03-xarxes-veu",
+      "front": "Què significa VoIP?",
+      "back": "Transport de veu codificada en paquets sobre una xarxa IP.",
+      "tags": [
+        "tema-18",
+        "xarxes-veu"
+      ]
+    },
+    {
+      "id": "t18-l03-fc05",
+      "topic": 18,
+      "lessonId": "t18-l03",
+      "conceptId": "t18-l03-xarxes-veu",
+      "front": "Dos límits de potència PoE?",
+      "back": "L’assignació per port i el pressupost total disponible a la font.",
+      "tags": [
+        "tema-18",
+        "xarxes-veu"
+      ]
+    }
+  ]
+}

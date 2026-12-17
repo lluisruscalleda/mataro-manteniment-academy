@@ -1,0 +1,396 @@
+{
+  "conceptId": "t14-l04-serie-parallel-mixtos",
+  "topic": 14,
+  "questions": [
+    {
+      "id": "t14-l04-serie-parallel-mixtos-q01",
+      "topic": 14,
+      "lessonId": "t14-l04-serie-parallel-mixtos",
+      "conceptId": "t14-l04-serie-parallel-mixtos",
+      "lessonRef": "content/especific/tema-14/llicons/04-serie-parallel-mixtos.md",
+      "difficulty": "basic",
+      "questionType": "conceptual",
+      "prompt": "Quin detall de l'esquema garanteix que dos resistors comparteixin tensió per construcció?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Tenen el mateix valor en ohms"
+        },
+        {
+          "key": "B",
+          "text": "Comparteixen un únic node"
+        },
+        {
+          "key": "C",
+          "text": "Estan dibuixats a la mateixa altura"
+        },
+        {
+          "key": "D",
+          "text": "Comparteixen els dos nodes"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "És la definició del paral·lel.",
+      "explanationsIncorrect": {
+        "A": "La igualtat dels valors no garanteix la mateixa tensió en xarxes diferents.",
+        "B": "L'altre extrem pot tenir potencial diferent.",
+        "C": "La geometria no defineix els nodes."
+      },
+      "source": "OpenStax, College Physics 2e, §21.1 https://openstax.org/books/college-physics-2e/pages/21-1-resistors-in-series-and-parallel",
+      "normativeReference": null,
+      "verificationStatus": "Font tècnica consultada; exercici propi."
+    },
+    {
+      "id": "t14-l04-serie-parallel-mixtos-q02",
+      "topic": 14,
+      "lessonId": "t14-l04-serie-parallel-mixtos",
+      "conceptId": "t14-l04-serie-parallel-mixtos",
+      "lessonRef": "content/especific/tema-14/llicons/04-serie-parallel-mixtos.md",
+      "difficulty": "basic",
+      "questionType": "conceptual",
+      "prompt": "En una sèrie de tres resistors diferents sense derivacions, què és comú?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "La intensitat"
+        },
+        {
+          "key": "B",
+          "text": "La potència per a qualsevol corrent"
+        },
+        {
+          "key": "C",
+          "text": "La conductància de cada element"
+        },
+        {
+          "key": "D",
+          "text": "La caiguda de tensió per resistor"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Només hi ha un camí estacionari.",
+      "explanationsIncorrect": {
+        "B": "A corrent no nul, les potències varien amb R.",
+        "C": "Resistències diferents tenen recíprocs diferents.",
+        "D": "A corrent no nul, les caigudes depenen de R."
+      },
+      "source": "OpenStax, College Physics 2e, §21.1 https://openstax.org/books/college-physics-2e/pages/21-1-resistors-in-series-and-parallel",
+      "normativeReference": null,
+      "verificationStatus": "Font tècnica consultada; exercici propi."
+    },
+    {
+      "id": "t14-l04-serie-parallel-mixtos-q03",
+      "topic": 14,
+      "lessonId": "t14-l04-serie-parallel-mixtos",
+      "conceptId": "t14-l04-serie-parallel-mixtos",
+      "lessonRef": "content/especific/tema-14/llicons/04-serie-parallel-mixtos.md",
+      "difficulty": "basic",
+      "questionType": "case-study",
+      "prompt": "Amb resistors de 5 i 15 Ω en paral·lel, en quin interval queda l'equivalent?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Exactament 5 Ω"
+        },
+        {
+          "key": "B",
+          "text": "Per damunt de 15 Ω"
+        },
+        {
+          "key": "C",
+          "text": "Entre 0 i 5 Ω sense incloure extrems"
+        },
+        {
+          "key": "D",
+          "text": "Entre 5 i 15 Ω"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Les conductàncies positives se sumen.",
+      "explanationsIncorrect": {
+        "A": "La segona branca sí que aporta conductància.",
+        "B": "Aquest seria el cas de la sèrie.",
+        "D": "El paral·lel no és una mitjana dels dos valors."
+      },
+      "source": "OpenStax, College Physics 2e, §21.1 https://openstax.org/books/college-physics-2e/pages/21-1-resistors-in-series-and-parallel",
+      "normativeReference": null,
+      "verificationStatus": "Font tècnica consultada; exercici propi."
+    },
+    {
+      "id": "t14-l04-serie-parallel-mixtos-q04",
+      "topic": 14,
+      "lessonId": "t14-l04-serie-parallel-mixtos",
+      "conceptId": "t14-l04-serie-parallel-mixtos",
+      "lessonRef": "content/especific/tema-14/llicons/04-serie-parallel-mixtos.md",
+      "difficulty": "intermediate",
+      "questionType": "case-study",
+      "prompt": "Dos resistors de 3 i 9 Ω en sèrie tenen 16 V en total. Quina caiguda hi ha al de 9 Ω?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "4 V"
+        },
+        {
+          "key": "B",
+          "text": "8 V"
+        },
+        {
+          "key": "C",
+          "text": "16 V"
+        },
+        {
+          "key": "D",
+          "text": "12 V"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Rep 9 de les 12 parts de la tensió.",
+      "explanationsIncorrect": {
+        "A": "És la caiguda al de 3 Ω.",
+        "B": "La divisió igualitària requeriria resistències iguals.",
+        "C": "El de 3 Ω també té caiguda."
+      },
+      "source": "OpenStax, College Physics 2e, §21.1 https://openstax.org/books/college-physics-2e/pages/21-1-resistors-in-series-and-parallel",
+      "normativeReference": null,
+      "verificationStatus": "Font tècnica consultada; exercici propi."
+    },
+    {
+      "id": "t14-l04-serie-parallel-mixtos-q05",
+      "topic": 14,
+      "lessonId": "t14-l04-serie-parallel-mixtos",
+      "conceptId": "t14-l04-serie-parallel-mixtos",
+      "lessonRef": "content/especific/tema-14/llicons/04-serie-parallel-mixtos.md",
+      "difficulty": "intermediate",
+      "questionType": "case-study",
+      "prompt": "Quin equivalent tenen tres branques de 6, 12 i 12 Ω en paral·lel?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "30 Ω"
+        },
+        {
+          "key": "B",
+          "text": "3 Ω"
+        },
+        {
+          "key": "C",
+          "text": "4 Ω"
+        },
+        {
+          "key": "D",
+          "text": "0,333 Ω aproximadament"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "La suma dels recíprocs és 4/12 S i cal invertir-la.",
+      "explanationsIncorrect": {
+        "A": "És el valor en sèrie.",
+        "C": "Seria el resultat de tres branques de 12 Ω.",
+        "D": "El valor 0,333 correspon a la conductància en S."
+      },
+      "source": "OpenStax, College Physics 2e, §21.1 https://openstax.org/books/college-physics-2e/pages/21-1-resistors-in-series-and-parallel",
+      "normativeReference": null,
+      "verificationStatus": "Font tècnica consultada; exercici propi."
+    },
+    {
+      "id": "t14-l04-serie-parallel-mixtos-q06",
+      "topic": 14,
+      "lessonId": "t14-l04-serie-parallel-mixtos",
+      "conceptId": "t14-l04-serie-parallel-mixtos",
+      "lessonRef": "content/especific/tema-14/llicons/04-serie-parallel-mixtos.md",
+      "difficulty": "intermediate",
+      "questionType": "case-study",
+      "prompt": "Amb 24 V entre nodes hi ha branques de 8 Ω i 12 Ω. Quant subministra la font ideal?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "2,5 A"
+        },
+        {
+          "key": "B",
+          "text": "3 A"
+        },
+        {
+          "key": "C",
+          "text": "1,2 A"
+        },
+        {
+          "key": "D",
+          "text": "5 A"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Les branques prenen 3 A i 2 A.",
+      "explanationsIncorrect": {
+        "A": "Cal sumar els corrents, no fer-ne la mitjana.",
+        "B": "Només s'ha comptat la branca de 8 Ω.",
+        "C": "S'han sumat els ohms com en sèrie."
+      },
+      "source": "OpenStax, College Physics 2e, §21.1 https://openstax.org/books/college-physics-2e/pages/21-1-resistors-in-series-and-parallel",
+      "normativeReference": null,
+      "verificationStatus": "Font tècnica consultada; exercici propi."
+    },
+    {
+      "id": "t14-l04-serie-parallel-mixtos-q07",
+      "topic": 14,
+      "lessonId": "t14-l04-serie-parallel-mixtos",
+      "conceptId": "t14-l04-serie-parallel-mixtos",
+      "lessonRef": "content/especific/tema-14/llicons/04-serie-parallel-mixtos.md",
+      "difficulty": "intermediate",
+      "questionType": "case-study",
+      "prompt": "En una xarxa de 7 Ω en sèrie amb el paral·lel de 10 i 10 Ω, quin valor veu la font?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "27 Ω"
+        },
+        {
+          "key": "B",
+          "text": "12 Ω"
+        },
+        {
+          "key": "C",
+          "text": "17 Ω"
+        },
+        {
+          "key": "D",
+          "text": "5 Ω"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "Les dues branques equivalen a 5 Ω, en sèrie amb 7 Ω.",
+      "explanationsIncorrect": {
+        "A": "S'han sumat tots els resistors.",
+        "C": "El paral·lel de dues resistències iguals no conserva el valor individual.",
+        "D": "Falta la sèrie exterior."
+      },
+      "source": "OpenStax, College Physics 2e, §21.1 https://openstax.org/books/college-physics-2e/pages/21-1-resistors-in-series-and-parallel",
+      "normativeReference": null,
+      "verificationStatus": "Font tècnica consultada; exercici propi."
+    },
+    {
+      "id": "t14-l04-serie-parallel-mixtos-q08",
+      "topic": 14,
+      "lessonId": "t14-l04-serie-parallel-mixtos",
+      "conceptId": "t14-l04-serie-parallel-mixtos",
+      "lessonRef": "content/especific/tema-14/llicons/04-serie-parallel-mixtos.md",
+      "difficulty": "advanced",
+      "questionType": "case-study",
+      "prompt": "Una font de 36 V alimenta 6 Ω en sèrie amb el paral·lel de 12 i 4 Ω. Quin corrent porta la branca de 12 Ω?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "3 A"
+        },
+        {
+          "key": "B",
+          "text": "0,75 A"
+        },
+        {
+          "key": "C",
+          "text": "1 A"
+        },
+        {
+          "key": "D",
+          "text": "4 A"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "El bloc val 3 Ω; amb 4 A totals rep 12 V i la branca pren 1 A.",
+      "explanationsIncorrect": {
+        "A": "És el corrent de la branca de 4 Ω.",
+        "B": "S'ha dividit l'equivalent total pel valor de branca en lloc d'usar la tensió del bloc.",
+        "D": "És el corrent abans de la bifurcació."
+      },
+      "source": "OpenStax, College Physics 2e, §21.1 https://openstax.org/books/college-physics-2e/pages/21-1-resistors-in-series-and-parallel",
+      "normativeReference": null,
+      "verificationStatus": "Font tècnica consultada; exercici propi."
+    },
+    {
+      "id": "t14-l04-serie-parallel-mixtos-q09",
+      "topic": 14,
+      "lessonId": "t14-l04-serie-parallel-mixtos",
+      "conceptId": "t14-l04-serie-parallel-mixtos",
+      "lessonRef": "content/especific/tema-14/llicons/04-serie-parallel-mixtos.md",
+      "difficulty": "advanced",
+      "questionType": "case-study",
+      "prompt": "Una sèrie de 4 i 8 Ω està en paral·lel amb 6 Ω. Quina fracció del corrent total circula pel resistor de 8 Ω?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Un terç"
+        },
+        {
+          "key": "B",
+          "text": "Dos terços"
+        },
+        {
+          "key": "C",
+          "text": "Un quart"
+        },
+        {
+          "key": "D",
+          "text": "La meitat"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "La branca de 12 Ω pren la meitat del corrent de la de 6 Ω, és a dir, un terç del total.",
+      "explanationsIncorrect": {
+        "B": "És la part que pren la branca de 6 Ω.",
+        "C": "Els dos elements de la sèrie comparteixen tot el corrent de la seva branca.",
+        "D": "Les branques no són equivalents."
+      },
+      "source": "OpenStax, College Physics 2e, §21.1 https://openstax.org/books/college-physics-2e/pages/21-1-resistors-in-series-and-parallel",
+      "normativeReference": null,
+      "verificationStatus": "Font tècnica consultada; exercici propi."
+    },
+    {
+      "id": "t14-l04-serie-parallel-mixtos-q10",
+      "topic": 14,
+      "lessonId": "t14-l04-serie-parallel-mixtos",
+      "conceptId": "t14-l04-serie-parallel-mixtos",
+      "lessonRef": "content/especific/tema-14/llicons/04-serie-parallel-mixtos.md",
+      "difficulty": "advanced",
+      "questionType": "conceptual",
+      "prompt": "A tensió total fixa no nul·la, dos resistors iguals passen del model en sèrie al model en paral·lel. Què passa amb la potència total?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Es quadruplica"
+        },
+        {
+          "key": "B",
+          "text": "Es redueix a un quart"
+        },
+        {
+          "key": "C",
+          "text": "No varia"
+        },
+        {
+          "key": "D",
+          "text": "Es duplica"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "L'equivalent passa de dues vegades R a R/2; a tensió fixa P varia inversament.",
+      "explanationsIncorrect": {
+        "B": "Això passaria en el canvi invers.",
+        "C": "Conservar els components no conserva l'equivalent.",
+        "D": "L'equivalent no es redueix només a la meitat."
+      },
+      "source": "OpenStax, College Physics 2e, §21.1 https://openstax.org/books/college-physics-2e/pages/21-1-resistors-in-series-and-parallel; OpenStax, College Physics 2e, §20.4 https://openstax.org/books/college-physics-2e/pages/20-4-electric-power-and-energy",
+      "normativeReference": null,
+      "verificationStatus": "Font tècnica consultada; exercici propi."
+    }
+  ]
+}

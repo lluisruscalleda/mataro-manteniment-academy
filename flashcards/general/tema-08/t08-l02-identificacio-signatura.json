@@ -1,0 +1,56 @@
+{
+  "conceptId": "t08-l02-identificacio-signatura",
+  "topic": 8,
+  "cards": [
+    {
+      "id": "t08-l02-fc01",
+      "topic": 8,
+      "lessonId": "t08-l02",
+      "front": "Identitat i signatura",
+      "back": "Article 11.1: en general n'hi ha prou amb la identitat. Article 11.2: cinc actes amb signatura.",
+      "tags": [
+        "tema-8"
+      ]
+    },
+    {
+      "id": "t08-l02-fc02",
+      "topic": 8,
+      "lessonId": "t08-l02",
+      "front": "Cinc actes",
+      "back": "Sol·licitud, comunicació o declaració, recurs, desistiment i renúncia.",
+      "tags": [
+        "tema-8"
+      ]
+    },
+    {
+      "id": "t08-l02-fc03",
+      "topic": 8,
+      "lessonId": "t08-l02",
+      "front": "Certificat",
+      "back": "Qualificat de signatura o de segell, a la llista de confiança.",
+      "tags": [
+        "tema-8"
+      ]
+    },
+    {
+      "id": "t08-l02-fc04",
+      "topic": 8,
+      "lessonId": "t08-l02",
+      "front": "Funcionari habilitat",
+      "back": "Persona no obligada, sense mitjans, identificada, amb consentiment i constància.",
+      "tags": [
+        "tema-8"
+      ]
+    },
+    {
+      "id": "t08-l02-fc05",
+      "topic": 8,
+      "lessonId": "t08-l02",
+      "front": "Dos mesos",
+      "back": "Article 9.2.c: abans de l'eficàcia d'un altre sistema.",
+      "tags": [
+        "tema-8"
+      ]
+    }
+  ]
+}

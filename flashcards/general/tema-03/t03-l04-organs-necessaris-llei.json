@@ -1,0 +1,13 @@
+{
+  "conceptId": "t03-l04-organs-necessaris-llei",
+  "topic": 3,
+  "cards": [
+    { "id": "t03-l04-fc01", "topic": 3, "lessonId": "t03-l04-organs-necessaris-llei", "front": "Òrgans a tots els ajuntaments", "back": "Alcalde, tinents d'alcalde, Ple i Comissió Especial de Comptes.", "tags": ["òrgans"] },
+    { "id": "t03-l04-fc02", "topic": 3, "lessonId": "t03-l04-organs-necessaris-llei", "front": "Llindar de 5.000 habitants", "back": "Junta o comissió de govern, i comissions d'estudi. Per sota, només si ho diu el ROM o el Ple.", "tags": ["llindar"] },
+    { "id": "t03-l04-fc03", "topic": 3, "lessonId": "t03-l04-organs-necessaris-llei", "front": "Capital de comarca al text refós", "back": "Comissió de govern i comissions d'estudi, sigui quin sigui el nombre d'habitants.", "tags": ["comarca"] },
+    { "id": "t03-l04-fc04", "topic": 3, "lessonId": "t03-l04-organs-necessaris-llei", "front": "Síndic de l'article 59", "back": "Tres cinquenes parts i, si no, majoria absoluta. El nomena l'alcalde. Cinc anys. No és la majoria de quatre cinquenes parts del Defensor del ROM.", "tags": ["síndic"] },
+    { "id": "t03-l04-fc05", "topic": 3, "lessonId": "t03-l04-organs-necessaris-llei", "front": "Grups obligatoris", "back": "Municipis de més de 20.000 habitants. Si el Ple no diu el contrari, un grup per llista.", "tags": ["grups"] },
+    { "id": "t03-l04-fc06", "topic": 3, "lessonId": "t03-l04-organs-necessaris-llei", "front": "Mixt o no adscrit", "back": "Qui no s'integra passa al grup mixt. Qui abandona el grup de la seva candidatura queda no adscrit, llevat del trencament d'una coalició.", "tags": ["grups"] },
+    { "id": "t03-l04-fc07", "topic": 3, "lessonId": "t03-l04-organs-necessaris-llei", "front": "Padró de Mataró", "back": "No s'ha obert. Cap tram d'habitants no s'hi aplica per memòria.", "tags": ["pendent"] }
+  ]
+}

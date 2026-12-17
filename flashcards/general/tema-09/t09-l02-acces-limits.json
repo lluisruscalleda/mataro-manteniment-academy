@@ -1,0 +1,56 @@
+{
+  "conceptId": "t09-l02-acces-limits",
+  "topic": 9,
+  "cards": [
+    {
+      "id": "t09-l02-fc01",
+      "topic": 9,
+      "lessonId": "t09-l02",
+      "front": "Sense motivació",
+      "back": "Article 18. Des dels setze anys.",
+      "tags": [
+        "tema-9"
+      ]
+    },
+    {
+      "id": "t09-l02-fc02",
+      "topic": 9,
+      "lessonId": "t09-l02",
+      "front": "Un mes",
+      "back": "Resoldre i notificar. Pròrroga fins a la meitat.",
+      "tags": [
+        "tema-9"
+      ]
+    },
+    {
+      "id": "t09-l02-fc03",
+      "topic": 9,
+      "lessonId": "t09-l02",
+      "front": "Trenta dies",
+      "back": "Lliurar. El correu electrònic és gratuït.",
+      "tags": [
+        "tema-9"
+      ]
+    },
+    {
+      "id": "t09-l02-fc04",
+      "topic": 9,
+      "lessonId": "t09-l02",
+      "front": "Silenci",
+      "back": "Estimatori, llevat de límit o de llei expressa.",
+      "tags": [
+        "tema-9"
+      ]
+    },
+    {
+      "id": "t09-l02-fc05",
+      "topic": 9,
+      "lessonId": "t09-l02",
+      "front": "Parcial",
+      "back": "Article 25: només es reserva la part limitada.",
+      "tags": [
+        "tema-9"
+      ]
+    }
+  ]
+}

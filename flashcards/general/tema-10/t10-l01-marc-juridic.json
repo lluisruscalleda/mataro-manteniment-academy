@@ -1,0 +1,56 @@
+{
+  "conceptId": "t10-l01-marc-juridic",
+  "topic": 10,
+  "cards": [
+    {
+      "id": "t10-l01-fc01",
+      "topic": 10,
+      "lessonId": "t10-l01",
+      "front": "Vigència",
+      "back": "Text refós: 1 de novembre de 2015. Actualització del 25/11/2026: en vigor des del 26/11/2026, article 49.",
+      "tags": [
+        "tema-10"
+      ]
+    },
+    {
+      "id": "t10-l01-fc02",
+      "topic": 10,
+      "lessonId": "t10-l01",
+      "front": "Ens local",
+      "back": "Articles 2.1.c i 3. Llei catalana no llegida.",
+      "tags": [
+        "tema-10"
+      ]
+    },
+    {
+      "id": "t10-l01-fc03",
+      "topic": 10,
+      "lessonId": "t10-l01",
+      "front": "Empleat",
+      "back": "Persona que fa funcions retribuïdes. Plaça i lloc no tenen article de definició.",
+      "tags": [
+        "tema-10"
+      ]
+    },
+    {
+      "id": "t10-l01-fc04",
+      "topic": 10,
+      "lessonId": "t10-l01",
+      "front": "Laboral",
+      "back": "Article 7: legislació laboral, conveni i preceptes de l'Estatut que ho disposin.",
+      "tags": [
+        "tema-10"
+      ]
+    },
+    {
+      "id": "t10-l01-fc05",
+      "topic": 10,
+      "lessonId": "t10-l01",
+      "front": "RD-llei 6/2023",
+      "back": "Desplegament de l'Administració de l'Estat. No es predica de l'Ajuntament.",
+      "tags": [
+        "tema-10"
+      ]
+    }
+  ]
+}

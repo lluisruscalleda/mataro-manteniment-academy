@@ -1,0 +1,1176 @@
+{
+  "conceptId": "t14-acumulat",
+  "topic": 14,
+  "questions": [
+    {
+      "id": "t14-acumulat-q01",
+      "topic": 14,
+      "lessonId": "t14-l06-fitxa-repas",
+      "conceptId": "t14-acumulat",
+      "lessonRef": "content/especific/tema-14/llicons/06-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "case-study",
+      "prompt": "L'etiqueta d'una bateria virtual indica 500 mAh. Quin tipus de dada expressa?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Potència nominal"
+        },
+        {
+          "key": "B",
+          "text": "Energia exacta disponible"
+        },
+        {
+          "key": "C",
+          "text": "Intensitat instantània"
+        },
+        {
+          "key": "D",
+          "text": "Quantitat de càrrega"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Un corrent multiplicat per una durada dona càrrega.",
+      "explanationsIncorrect": {
+        "A": "Faltaria una relació entre energia i temps.",
+        "B": "Sense tensió no es dedueixen Wh.",
+        "C": "La unitat inclou també temps."
+      },
+      "source": "OpenStax, College Physics 2e, §20.1 https://openstax.org/books/college-physics-2e/pages/20-1-current; NIST, Metric (SI) Prefixes https://www.nist.gov/pml/owm/metric-si-prefixes",
+      "normativeReference": null,
+      "verificationStatus": "Font tècnica consultada; exercici propi."
+    },
+    {
+      "id": "t14-acumulat-q02",
+      "topic": 14,
+      "lessonId": "t14-l06-fitxa-repas",
+      "conceptId": "t14-acumulat",
+      "lessonRef": "content/especific/tema-14/llicons/06-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "conceptual",
+      "prompt": "Al plànol virtual, quin símbol ideal representa un sensor pel qual passa tot el corrent d'una branca sense caiguda afegida?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "A en paral·lel amb el receptor"
+        },
+        {
+          "key": "B",
+          "text": "V en paral·lel"
+        },
+        {
+          "key": "C",
+          "text": "A en sèrie"
+        },
+        {
+          "key": "D",
+          "text": "V en sèrie"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "L'amperímetre ideal comparteix el corrent de la branca.",
+      "explanationsIncorrect": {
+        "A": "La branca ideal de resistència nul·la alteraria el model.",
+        "B": "Observa tensió i no condueix corrent en el model ideal.",
+        "D": "Un voltímetre ideal impediria el pas pel camí en sèrie."
+      },
+      "source": "OpenStax, College Physics 2e, §21.4 https://openstax.org/books/college-physics-2e/pages/21-4-dc-voltmeters-and-ammeters",
+      "normativeReference": null,
+      "verificationStatus": "Font tècnica consultada; exercici propi."
+    },
+    {
+      "id": "t14-acumulat-q03",
+      "topic": 14,
+      "lessonId": "t14-l06-fitxa-repas",
+      "conceptId": "t14-acumulat",
+      "lessonRef": "content/especific/tema-14/llicons/06-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "case-study",
+      "prompt": "En transcriure 1 MΩ com 1 mΩ, què s'ha fet amb la resistència registrada?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "S'ha multiplicat per mil milions"
+        },
+        {
+          "key": "B",
+          "text": "S'ha dividit per mil milions"
+        },
+        {
+          "key": "C",
+          "text": "No s'ha modificat"
+        },
+        {
+          "key": "D",
+          "text": "S'ha dividit per mil"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "Es passa de 10⁶ Ω a 10⁻³ Ω.",
+      "explanationsIncorrect": {
+        "A": "Aquest és el canvi invers.",
+        "C": "La caixa de la lletra diferencia mega de mil·li.",
+        "D": "Seria passar d'Ω a mΩ mantenint el numeral."
+      },
+      "source": "NIST, Metric (SI) Prefixes https://www.nist.gov/pml/owm/metric-si-prefixes; NIST SP 811, cap. 4, unitats SI i prefixos https://www.nist.gov/pml/special-publication-811/nist-guide-si-chapter-4-two-classes-si-units-and-si-prefixes",
+      "normativeReference": null,
+      "verificationStatus": "Font tècnica consultada; exercici propi."
+    },
+    {
+      "id": "t14-acumulat-q04",
+      "topic": 14,
+      "lessonId": "t14-l06-fitxa-repas",
+      "conceptId": "t14-acumulat",
+      "lessonRef": "content/especific/tema-14/llicons/06-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "case-study",
+      "prompt": "Un escenari virtual transfereix 120 J en passar 24 C durant 12 s a tensió constant. Quina parella U, I mitjana és coherent?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "10 V i 2 A"
+        },
+        {
+          "key": "B",
+          "text": "5 V i 2 A"
+        },
+        {
+          "key": "C",
+          "text": "5 V i 0,5 A"
+        },
+        {
+          "key": "D",
+          "text": "2 V i 5 A"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "120/24 dona volts i 24/12 dona amperes.",
+      "explanationsIncorrect": {
+        "A": "10 és la potència mitjana en W, no la tensió.",
+        "C": "El quocient temps/càrrega és l'invers del corrent.",
+        "D": "El producte és correcte però s'han intercanviat les magnituds."
+      },
+      "source": "OpenStax, College Physics 2e, §19.1 https://openstax.org/books/college-physics-2e/pages/19-1-electric-potential-energy-potential-difference; OpenStax, College Physics 2e, §20.1 https://openstax.org/books/college-physics-2e/pages/20-1-current",
+      "normativeReference": null,
+      "verificationStatus": "Font tècnica consultada; exercici propi."
+    },
+    {
+      "id": "t14-acumulat-q05",
+      "topic": 14,
+      "lessonId": "t14-l06-fitxa-repas",
+      "conceptId": "t14-acumulat",
+      "lessonRef": "content/especific/tema-14/llicons/06-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "case-study",
+      "prompt": "Un gràfic de corrent mostra 30 mA per a 10 V en un element lineal que passa per l'origen. Quin corrent prediu a 4 V?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "3 mA"
+        },
+        {
+          "key": "B",
+          "text": "120 mA"
+        },
+        {
+          "key": "C",
+          "text": "75 mA"
+        },
+        {
+          "key": "D",
+          "text": "12 mA"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "La conductància és 3 mS; a 4 V dona 12 mA.",
+      "explanationsIncorrect": {
+        "A": "S'ha confós la pendent en mS amb el corrent.",
+        "B": "S'ha multiplicat el corrent inicial per quatre sense dividir per la tensió inicial.",
+        "C": "S'ha aplicat una proporcionalitat inversa."
+      },
+      "source": "All About Circuits, Conductance https://www.allaboutcircuits.com/textbook/direct-current/chpt-5/conductance/; OpenStax, College Physics 2e, §20.2 https://openstax.org/books/college-physics-2e/pages/20-2-ohms-law-resistance-and-simple-circuits",
+      "normativeReference": null,
+      "verificationStatus": "Font tècnica consultada; exercici propi."
+    },
+    {
+      "id": "t14-acumulat-q06",
+      "topic": 14,
+      "lessonId": "t14-l06-fitxa-repas",
+      "conceptId": "t14-acumulat",
+      "lessonRef": "content/especific/tema-14/llicons/06-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "case-study",
+      "prompt": "Dos receptors de CC en paral·lel absorbeixen 12 i 18 W a 6 V comuns. Quin corrent total demanen?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "5 A"
+        },
+        {
+          "key": "B",
+          "text": "3 A"
+        },
+        {
+          "key": "C",
+          "text": "1 A"
+        },
+        {
+          "key": "D",
+          "text": "2,5 A"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "La suma de potències és 30 W i 30/6 dona 5 A.",
+      "explanationsIncorrect": {
+        "B": "Només es compta el de 18 W.",
+        "C": "S'han restat els dos corrents.",
+        "D": "S'ha fet la mitjana en lloc de la suma."
+      },
+      "source": "OpenStax, College Physics 2e, §20.4 https://openstax.org/books/college-physics-2e/pages/20-4-electric-power-and-energy; OpenStax, College Physics 2e, §21.1 https://openstax.org/books/college-physics-2e/pages/21-1-resistors-in-series-and-parallel",
+      "normativeReference": null,
+      "verificationStatus": "Font tècnica consultada; exercici propi."
+    },
+    {
+      "id": "t14-acumulat-q07",
+      "topic": 14,
+      "lessonId": "t14-l06-fitxa-repas",
+      "conceptId": "t14-acumulat",
+      "lessonRef": "content/especific/tema-14/llicons/06-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "case-study",
+      "prompt": "Una potència activa mitjana d'1 kW es manté durant 100 cicles de 50 Hz. Quina energia es transfereix?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "2 kJ"
+        },
+        {
+          "key": "B",
+          "text": "0,5 kJ"
+        },
+        {
+          "key": "C",
+          "text": "50 kJ"
+        },
+        {
+          "key": "D",
+          "text": "100 kJ"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "100 cicles duren 2 s i 1.000 W per 2 s donen 2.000 J.",
+      "explanationsIncorrect": {
+        "B": "S'ha invertit el quocient entre cicles i freqüència.",
+        "C": "50 és el nombre de cicles per segon, no la durada.",
+        "D": "S'ha pres un segon per cicle."
+      },
+      "source": "OpenStax, College Physics 2e, §16.2 https://openstax.org/books/college-physics-2e/pages/16-2-period-and-frequency-in-oscillations; OpenStax, College Physics 2e, §20.4 https://openstax.org/books/college-physics-2e/pages/20-4-electric-power-and-energy",
+      "normativeReference": null,
+      "verificationStatus": "Font tècnica consultada; exercici propi."
+    },
+    {
+      "id": "t14-acumulat-q08",
+      "topic": 14,
+      "lessonId": "t14-l06-fitxa-repas",
+      "conceptId": "t14-acumulat",
+      "lessonRef": "content/especific/tema-14/llicons/06-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "case-study",
+      "prompt": "En sèrie amb 2 Ω hi ha un paral·lel de 3 Ω i 6 Ω. Amb 16 V totals, quina potència dissipa el resistor exterior de 2 Ω?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "8 W"
+        },
+        {
+          "key": "B",
+          "text": "32 W"
+        },
+        {
+          "key": "C",
+          "text": "128 W"
+        },
+        {
+          "key": "D",
+          "text": "64 W"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "El bloc equival a 2 Ω. Hi ha 4 A totals i 4² · 2 dona 32 W.",
+      "explanationsIncorrect": {
+        "A": "8 és la caiguda en volts del resistor exterior.",
+        "C": "S'ha assignat tota la tensió al resistor exterior.",
+        "D": "És la potència total del circuit."
+      },
+      "source": "OpenStax, College Physics 2e, §20.4 https://openstax.org/books/college-physics-2e/pages/20-4-electric-power-and-energy; OpenStax, College Physics 2e, §21.1 https://openstax.org/books/college-physics-2e/pages/21-1-resistors-in-series-and-parallel",
+      "normativeReference": null,
+      "verificationStatus": "Font tècnica consultada; exercici propi."
+    },
+    {
+      "id": "t14-acumulat-q09",
+      "topic": 14,
+      "lessonId": "t14-l06-fitxa-repas",
+      "conceptId": "t14-acumulat",
+      "lessonRef": "content/especific/tema-14/llicons/06-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "case-study",
+      "prompt": "Un registre de CC mostra 1 A a 10 V durant 2 s i 3 A a 2 V durant 2 s. Quina potència mitjana resulta?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "12 W"
+        },
+        {
+          "key": "B",
+          "text": "8 W"
+        },
+        {
+          "key": "C",
+          "text": "32 W"
+        },
+        {
+          "key": "D",
+          "text": "16 W"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "Les dues potències són 10 W i 6 W durant temps iguals.",
+      "explanationsIncorrect": {
+        "A": "Multiplicar les mitjanes de U i I no equival aquí a fer la mitjana dels productes.",
+        "C": "És el valor de l'energia total en J.",
+        "D": "S'han sumat les potències sense ponderar-les."
+      },
+      "source": "OpenStax, College Physics 2e, §20.1 https://openstax.org/books/college-physics-2e/pages/20-1-current; OpenStax, College Physics 2e, §20.4 https://openstax.org/books/college-physics-2e/pages/20-4-electric-power-and-energy",
+      "normativeReference": null,
+      "verificationStatus": "Font tècnica consultada; exercici propi."
+    },
+    {
+      "id": "t14-acumulat-q10",
+      "topic": 14,
+      "lessonId": "t14-l06-fitxa-repas",
+      "conceptId": "t14-acumulat",
+      "lessonRef": "content/especific/tema-14/llicons/06-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "case-study",
+      "prompt": "Una càrrega trifàsica equilibrada sinusoidal absorbeix 6.000 W a 400 V entre fases i FP 0,8. Quin corrent de línia s'espera?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "10,83 A aproximadament"
+        },
+        {
+          "key": "B",
+          "text": "18,75 A"
+        },
+        {
+          "key": "C",
+          "text": "6,93 A"
+        },
+        {
+          "key": "D",
+          "text": "8,66 A"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "6.000/(√3 · 400 · 0,8) dona uns 10,83 A.",
+      "explanationsIncorrect": {
+        "B": "S'ha usat el model monofàsic.",
+        "C": "S'ha multiplicat pel FP en comptes de dividir-hi.",
+        "D": "S'ha omès el FP i s'ha suposat unitari."
+      },
+      "source": "Schneider Electric, Electrical Installation Guide, Definition of Power Factor https://www.electrical-installation.org/enwiki/Definition_of_Power_Factor; Schneider Electric, Electrical Installation Guide, Definition of reactive power https://www.electrical-installation.org/enwiki/Definition_of_reactive_power; Schneider Electric, Electrical Installation Guide, Installed apparent power https://www.electrical-installation.org/enwiki/Installed_apparent_power_(kVA)",
+      "normativeReference": null,
+      "verificationStatus": "Font tècnica consultada; exercici propi."
+    },
+    {
+      "id": "t14-acumulat-q11",
+      "topic": 14,
+      "lessonId": "t14-l06-fitxa-repas",
+      "conceptId": "t14-acumulat",
+      "lessonRef": "content/especific/tema-14/llicons/06-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "conceptual",
+      "prompt": "Es manté una mateixa diferència de potencial i es duplica la càrrega positiva transferida. Què passa amb l'energia cedida?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Es quadruplica"
+        },
+        {
+          "key": "B",
+          "text": "Es manté"
+        },
+        {
+          "key": "C",
+          "text": "Es duplica"
+        },
+        {
+          "key": "D",
+          "text": "Es redueix a la meitat"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "A tensió constant cada coulomb cedeix la mateixa energia.",
+      "explanationsIncorrect": {
+        "A": "La càrrega no apareix al quadrat en aquest balanç.",
+        "B": "La tensió és energia per càrrega, no energia total.",
+        "D": "La dependència amb la càrrega és directa."
+      },
+      "source": "OpenStax, College Physics 2e, §19.1 https://openstax.org/books/college-physics-2e/pages/19-1-electric-potential-energy-potential-difference",
+      "normativeReference": null,
+      "verificationStatus": "Font tècnica consultada; exercici propi."
+    },
+    {
+      "id": "t14-acumulat-q12",
+      "topic": 14,
+      "lessonId": "t14-l06-fitxa-repas",
+      "conceptId": "t14-acumulat",
+      "lessonRef": "content/especific/tema-14/llicons/06-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "conceptual",
+      "prompt": "Quina indicació correspon a una milionèsima d'ampere?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "1 MA"
+        },
+        {
+          "key": "B",
+          "text": "1 mA"
+        },
+        {
+          "key": "C",
+          "text": "1 µA"
+        },
+        {
+          "key": "D",
+          "text": "1 nA"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Micro representa 10⁻⁶.",
+      "explanationsIncorrect": {
+        "A": "Mega representa un milió, no una milionèsima.",
+        "B": "Mil·li representa 10⁻³.",
+        "D": "Nano representa 10⁻⁹."
+      },
+      "source": "NIST, Metric (SI) Prefixes https://www.nist.gov/pml/owm/metric-si-prefixes; NIST SP 811, cap. 4, unitats SI i prefixos https://www.nist.gov/pml/special-publication-811/nist-guide-si-chapter-4-two-classes-si-units-and-si-prefixes",
+      "normativeReference": null,
+      "verificationStatus": "Font tècnica consultada; exercici propi."
+    },
+    {
+      "id": "t14-acumulat-q13",
+      "topic": 14,
+      "lessonId": "t14-l06-fitxa-repas",
+      "conceptId": "t14-acumulat",
+      "lessonRef": "content/especific/tema-14/llicons/06-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "case-study",
+      "prompt": "Una ona repeteix exactament el patró cada 20 ms i inverteix el sentit cada 10 ms. Què representen els 10 ms?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "El valor eficaç"
+        },
+        {
+          "key": "B",
+          "text": "La freqüència"
+        },
+        {
+          "key": "C",
+          "text": "Un període complet"
+        },
+        {
+          "key": "D",
+          "text": "Mig període"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "El cicle complet requereix dos intervals d'inversió.",
+      "explanationsIncorrect": {
+        "A": "Descriu durada, no amplitud.",
+        "B": "És un temps; la freqüència s'expressa en Hz.",
+        "C": "El patró no s'ha repetit encara."
+      },
+      "source": "OpenStax, College Physics 2e, §20.5 https://openstax.org/books/college-physics-2e/pages/20-5-alternating-current-versus-direct-current; OpenStax, College Physics 2e, §16.2 https://openstax.org/books/college-physics-2e/pages/16-2-period-and-frequency-in-oscillations",
+      "normativeReference": null,
+      "verificationStatus": "Font tècnica consultada; exercici propi."
+    },
+    {
+      "id": "t14-acumulat-q14",
+      "topic": 14,
+      "lessonId": "t14-l06-fitxa-repas",
+      "conceptId": "t14-acumulat",
+      "lessonRef": "content/especific/tema-14/llicons/06-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "case-study",
+      "prompt": "Dues branques en paral·lel tenen conductàncies de 2 i 3 mS. Quina és la resistència total?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "200 Ω"
+        },
+        {
+          "key": "B",
+          "text": "0,2 Ω"
+        },
+        {
+          "key": "C",
+          "text": "5 Ω"
+        },
+        {
+          "key": "D",
+          "text": "833,33 Ω aproximadament"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "La suma és 0,005 S; el seu invers és 200 Ω.",
+      "explanationsIncorrect": {
+        "B": "S'ha oblidat el prefix de les conductàncies.",
+        "C": "La suma dona mS, no Ω.",
+        "D": "S'han sumat les resistències com si fossin en sèrie."
+      },
+      "source": "OpenStax, College Physics 2e, §21.1 https://openstax.org/books/college-physics-2e/pages/21-1-resistors-in-series-and-parallel; All About Circuits, Conductance https://www.allaboutcircuits.com/textbook/direct-current/chpt-5/conductance/",
+      "normativeReference": null,
+      "verificationStatus": "Font tècnica consultada; exercici propi."
+    },
+    {
+      "id": "t14-acumulat-q15",
+      "topic": 14,
+      "lessonId": "t14-l06-fitxa-repas",
+      "conceptId": "t14-acumulat",
+      "lessonRef": "content/especific/tema-14/llicons/06-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "case-study",
+      "prompt": "Un equip de CC de 48 W absorbeix 2 A i es modela com a resistor. Quina resistència té?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "96 Ω"
+        },
+        {
+          "key": "B",
+          "text": "24 Ω"
+        },
+        {
+          "key": "C",
+          "text": "4 Ω"
+        },
+        {
+          "key": "D",
+          "text": "12 Ω"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "48 W dividits pel quadrat de 2 A donen 12 Ω.",
+      "explanationsIncorrect": {
+        "A": "Multiplicar potència per corrent no dona ohms.",
+        "B": "48/2 dona la tensió en volts.",
+        "C": "És el valor del quadrat de la intensitat, no R."
+      },
+      "source": "OpenStax, College Physics 2e, §20.4 https://openstax.org/books/college-physics-2e/pages/20-4-electric-power-and-energy; OpenStax, College Physics 2e, §20.2 https://openstax.org/books/college-physics-2e/pages/20-2-ohms-law-resistance-and-simple-circuits",
+      "normativeReference": null,
+      "verificationStatus": "Font tècnica consultada; exercici propi."
+    },
+    {
+      "id": "t14-acumulat-q16",
+      "topic": 14,
+      "lessonId": "t14-l06-fitxa-repas",
+      "conceptId": "t14-acumulat",
+      "lessonRef": "content/especific/tema-14/llicons/06-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "case-study",
+      "prompt": "Quin valor en Wh correspon a 720.000 J?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "12.000 Wh"
+        },
+        {
+          "key": "B",
+          "text": "200 Wh"
+        },
+        {
+          "key": "C",
+          "text": "720 Wh"
+        },
+        {
+          "key": "D",
+          "text": "0,2 Wh"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "Es divideixen els joules per 3.600.",
+      "explanationsIncorrect": {
+        "A": "Dividir per seixanta dona watts minut.",
+        "C": "Dividir només per mil dona kJ.",
+        "D": "0,2 és el resultat en kWh."
+      },
+      "source": "OpenStax, College Physics 2e, §20.4 https://openstax.org/books/college-physics-2e/pages/20-4-electric-power-and-energy; NIST SP 811, cap. 4, unitats SI i prefixos https://www.nist.gov/pml/special-publication-811/nist-guide-si-chapter-4-two-classes-si-units-and-si-prefixes",
+      "normativeReference": null,
+      "verificationStatus": "Font tècnica consultada; exercici propi."
+    },
+    {
+      "id": "t14-acumulat-q17",
+      "topic": 14,
+      "lessonId": "t14-l06-fitxa-repas",
+      "conceptId": "t14-acumulat",
+      "lessonRef": "content/especific/tema-14/llicons/06-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "case-study",
+      "prompt": "Un indicador sinusoidal assenyala −300 var i 400 W. Quina potència aparent correspon al model?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "700 VA"
+        },
+        {
+          "key": "B",
+          "text": "100 VA"
+        },
+        {
+          "key": "C",
+          "text": "500 VA"
+        },
+        {
+          "key": "D",
+          "text": "−500 VA"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "L'arrel de 400² + (−300)² és 500.",
+      "explanationsIncorrect": {
+        "A": "La suma dels mòduls no és la hipotenusa.",
+        "B": "La reactiva no es resta directament de l'activa.",
+        "D": "El signe reactiu no fa negativa la potència aparent."
+      },
+      "source": "Schneider Electric, Electrical Installation Guide, Definition of reactive power https://www.electrical-installation.org/enwiki/Definition_of_reactive_power",
+      "normativeReference": null,
+      "verificationStatus": "Font tècnica consultada; exercici propi."
+    },
+    {
+      "id": "t14-acumulat-q18",
+      "topic": 14,
+      "lessonId": "t14-l06-fitxa-repas",
+      "conceptId": "t14-acumulat",
+      "lessonRef": "content/especific/tema-14/llicons/06-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "case-study",
+      "prompt": "Un sensor de corrent virtual introdueix 1 Ω en sèrie amb 9 Ω a 9 V constants. Quin error relatiu té el corrent respecte del model sense sensor?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Un 10 % per sota"
+        },
+        {
+          "key": "B",
+          "text": "Un 10 % per sobre"
+        },
+        {
+          "key": "C",
+          "text": "Cap error"
+        },
+        {
+          "key": "D",
+          "text": "Un 11,11 % per sota"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Passa d'1 A a 0,9 A: baixa 0,1 A respecte d'1 A.",
+      "explanationsIncorrect": {
+        "B": "La resistència total augmenta i la intensitat baixa.",
+        "C": "La resistència afegida no és nul·la.",
+        "D": "S'ha dividit per la lectura modificada i no per la referència inicial."
+      },
+      "source": "OpenStax, College Physics 2e, §21.1 https://openstax.org/books/college-physics-2e/pages/21-1-resistors-in-series-and-parallel; OpenStax, College Physics 2e, §21.4 https://openstax.org/books/college-physics-2e/pages/21-4-dc-voltmeters-and-ammeters",
+      "normativeReference": null,
+      "verificationStatus": "Font tècnica consultada; exercici propi."
+    },
+    {
+      "id": "t14-acumulat-q19",
+      "topic": 14,
+      "lessonId": "t14-l06-fitxa-repas",
+      "conceptId": "t14-acumulat",
+      "lessonRef": "content/especific/tema-14/llicons/06-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "case-study",
+      "prompt": "Un resistor rep una ona quadrada que alterna entre +8 V i −8 V a parts iguals. Quin valor eficaç té la tensió?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "8 V"
+        },
+        {
+          "key": "B",
+          "text": "16 V"
+        },
+        {
+          "key": "C",
+          "text": "5,66 V aproximadament"
+        },
+        {
+          "key": "D",
+          "text": "0 V"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Tots els quadrats valen 64 V²; l'arrel és 8 V.",
+      "explanationsIncorrect": {
+        "B": "És el valor pic a pic.",
+        "C": "Dividir per √2 correspon a la sinusoide, no a aquesta ona.",
+        "D": "És la mitjana amb signe, no l'eficaç."
+      },
+      "source": "OpenStax, College Physics 2e, §20.5 https://openstax.org/books/college-physics-2e/pages/20-5-alternating-current-versus-direct-current; OpenStax, College Physics 2e, §21.1 https://openstax.org/books/college-physics-2e/pages/21-1-resistors-in-series-and-parallel",
+      "normativeReference": null,
+      "verificationStatus": "Font tècnica consultada; exercici propi."
+    },
+    {
+      "id": "t14-acumulat-q20",
+      "topic": 14,
+      "lessonId": "t14-l06-fitxa-repas",
+      "conceptId": "t14-acumulat",
+      "lessonRef": "content/especific/tema-14/llicons/06-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "case-study",
+      "prompt": "Un motor monofàsic virtual té entrada activa de 900 W, sortida útil de 720 W i aparent de 1.000 VA. Quin és el factor de potència?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "0,8"
+        },
+        {
+          "key": "B",
+          "text": "0,9"
+        },
+        {
+          "key": "C",
+          "text": "0,72"
+        },
+        {
+          "key": "D",
+          "text": "1,11 aproximadament"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "Compara els 900 W elèctrics amb els 1.000 VA.",
+      "explanationsIncorrect": {
+        "A": "És el rendiment, sortida útil dividida per entrada activa.",
+        "C": "Barreja sortida mecànica amb potència aparent.",
+        "D": "S'ha invertit la relació entre activa i aparent."
+      },
+      "source": "Schneider Electric, Electrical Installation Guide, Definition of reactive power https://www.electrical-installation.org/enwiki/Definition_of_reactive_power; Schneider Electric, Electrical Installation Guide, Definition of Power Factor https://www.electrical-installation.org/enwiki/Definition_of_Power_Factor",
+      "normativeReference": null,
+      "verificationStatus": "Font tècnica consultada; exercici propi."
+    },
+    {
+      "id": "t14-acumulat-q21",
+      "topic": 14,
+      "lessonId": "t14-l06-fitxa-repas",
+      "conceptId": "t14-acumulat",
+      "lessonRef": "content/especific/tema-14/llicons/06-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "conceptual",
+      "prompt": "En un dibuix de font ideal amb circuit obert, quina situació és possible als extrems de l'obertura?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Resistència equivalent nul·la del tall"
+        },
+        {
+          "key": "B",
+          "text": "Tensió necessàriament nul·la perquè no hi ha corrent"
+        },
+        {
+          "key": "C",
+          "text": "Corrent estacionari no nul pel tall"
+        },
+        {
+          "key": "D",
+          "text": "Tensió no nul·la i corrent nul"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "No hi ha camí tancat tot i existir diferència de potencial.",
+      "explanationsIncorrect": {
+        "A": "Això representaria un camí ideal conductor.",
+        "B": "La font pot mantenir la diferència de potencial.",
+        "C": "L'obertura ideal no permet aquest pas."
+      },
+      "source": "OpenStax, College Physics 2e, §20.2 https://openstax.org/books/college-physics-2e/pages/20-2-ohms-law-resistance-and-simple-circuits",
+      "normativeReference": null,
+      "verificationStatus": "Font tècnica consultada; exercici propi."
+    },
+    {
+      "id": "t14-acumulat-q22",
+      "topic": 14,
+      "lessonId": "t14-l06-fitxa-repas",
+      "conceptId": "t14-acumulat",
+      "lessonRef": "content/especific/tema-14/llicons/06-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "conceptual",
+      "prompt": "En un receptor consumidor amb potència aparent positiva, quin valor registrat exigeix revisar les dades?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "1 de FP"
+        },
+        {
+          "key": "B",
+          "text": "1,2 de FP"
+        },
+        {
+          "key": "C",
+          "text": "0 de FP"
+        },
+        {
+          "key": "D",
+          "text": "0,65 de FP"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "L'activa no pot superar l'aparent en aquest model.",
+      "explanationsIncorrect": {
+        "A": "És possible en el model resistiu.",
+        "C": "És possible en una càrrega purament reactiva ideal.",
+        "D": "Està dins l'interval físic del receptor."
+      },
+      "source": "Schneider Electric, Electrical Installation Guide, Definition of Power Factor https://www.electrical-installation.org/enwiki/Definition_of_Power_Factor; Schneider Electric, Electrical Installation Guide, Definition of reactive power https://www.electrical-installation.org/enwiki/Definition_of_reactive_power",
+      "normativeReference": null,
+      "verificationStatus": "Font tècnica consultada; exercici propi."
+    },
+    {
+      "id": "t14-acumulat-q23",
+      "topic": 14,
+      "lessonId": "t14-l06-fitxa-repas",
+      "conceptId": "t14-acumulat",
+      "lessonRef": "content/especific/tema-14/llicons/06-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "conceptual",
+      "prompt": "Quina separació angular hi ha entre tensions successives de fase en un trifàsic simètric?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "180°"
+        },
+        {
+          "key": "B",
+          "text": "60°"
+        },
+        {
+          "key": "C",
+          "text": "120°"
+        },
+        {
+          "key": "D",
+          "text": "90°"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "El cicle de 360° es reparteix entre tres fases.",
+      "explanationsIncorrect": {
+        "A": "Indica oposició de fase.",
+        "B": "És la sisena part d'un cicle.",
+        "D": "Correspon a un quart de cicle."
+      },
+      "source": "All About Circuits, Three-phase Y and Delta Configurations https://www.allaboutcircuits.com/textbook/alternating-current/chpt-10/three-phase-y-delta-configurations/",
+      "normativeReference": null,
+      "verificationStatus": "Font tècnica consultada; exercici propi."
+    },
+    {
+      "id": "t14-acumulat-q24",
+      "topic": 14,
+      "lessonId": "t14-l06-fitxa-repas",
+      "conceptId": "t14-acumulat",
+      "lessonRef": "content/especific/tema-14/llicons/06-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "conceptual",
+      "prompt": "En una sèrie amb corrent no nul, un resistor té el triple de resistència que l'altre. Com es comparen les dissipacions?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "El més resistiu dissipa el triple"
+        },
+        {
+          "key": "B",
+          "text": "El més resistiu dissipa nou vegades més"
+        },
+        {
+          "key": "C",
+          "text": "Dissipen igual"
+        },
+        {
+          "key": "D",
+          "text": "El més resistiu dissipa un terç"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "El corrent és comú i la potència és I² per R.",
+      "explanationsIncorrect": {
+        "B": "El quadrat afecta el corrent, no la resistència.",
+        "C": "Compartir corrent no iguala les resistències.",
+        "D": "Això correspondria a igual tensió, no igual corrent."
+      },
+      "source": "OpenStax, College Physics 2e, §20.4 https://openstax.org/books/college-physics-2e/pages/20-4-electric-power-and-energy; OpenStax, College Physics 2e, §21.1 https://openstax.org/books/college-physics-2e/pages/21-1-resistors-in-series-and-parallel",
+      "normativeReference": null,
+      "verificationStatus": "Font tècnica consultada; exercici propi."
+    },
+    {
+      "id": "t14-acumulat-q25",
+      "topic": 14,
+      "lessonId": "t14-l06-fitxa-repas",
+      "conceptId": "t14-acumulat",
+      "lessonRef": "content/especific/tema-14/llicons/06-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "case-study",
+      "prompt": "Es mantenen 1.600 W i 200 V eficaços en monofàsic. Si el FP passa de 0,8 a 1, quin és el nou corrent?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "10 A"
+        },
+        {
+          "key": "B",
+          "text": "12,5 A"
+        },
+        {
+          "key": "C",
+          "text": "8 A"
+        },
+        {
+          "key": "D",
+          "text": "6,4 A"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "1.600/(200 · 1) = 8 A.",
+      "explanationsIncorrect": {
+        "A": "És el corrent inicial amb FP de 0,8.",
+        "B": "S'ha tornat a dividir el corrent inicial pel factor antic.",
+        "D": "S'ha aplicat el factor antic sobre el corrent final."
+      },
+      "source": "Schneider Electric, Electrical Installation Guide, Definition of Power Factor https://www.electrical-installation.org/enwiki/Definition_of_Power_Factor",
+      "normativeReference": null,
+      "verificationStatus": "Font tècnica consultada; exercici propi."
+    },
+    {
+      "id": "t14-acumulat-q26",
+      "topic": 14,
+      "lessonId": "t14-l06-fitxa-repas",
+      "conceptId": "t14-acumulat",
+      "lessonRef": "content/especific/tema-14/llicons/06-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "case-study",
+      "prompt": "En estrella equilibrada, la tensió entre fases és 415 V. Quin valor aproximat correspon a fase i neutre?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "718,8 V"
+        },
+        {
+          "key": "B",
+          "text": "415 V"
+        },
+        {
+          "key": "C",
+          "text": "138,3 V"
+        },
+        {
+          "key": "D",
+          "text": "239,6 V"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "415/√3 dona uns 239,6 V.",
+      "explanationsIncorrect": {
+        "A": "S'ha multiplicat per √3 en comptes de dividir.",
+        "B": "En estrella no coincideixen tensió de fase i de línia.",
+        "C": "La separació angular no permet dividir simplement per tres."
+      },
+      "source": "All About Circuits, Three-phase Y and Delta Configurations https://www.allaboutcircuits.com/textbook/alternating-current/chpt-10/three-phase-y-delta-configurations/",
+      "normativeReference": null,
+      "verificationStatus": "Font tècnica consultada; exercici propi."
+    },
+    {
+      "id": "t14-acumulat-q27",
+      "topic": 14,
+      "lessonId": "t14-l06-fitxa-repas",
+      "conceptId": "t14-acumulat",
+      "lessonRef": "content/especific/tema-14/llicons/06-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "conceptual",
+      "prompt": "Un corrent sinusoidal centrat en zero circula durant exactament tres períodes. Quina afirmació és correcta?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "La càrrega neta és nul·la encara que hi hagi corrent eficaç"
+        },
+        {
+          "key": "B",
+          "text": "La càrrega neta és I eficaç per temps"
+        },
+        {
+          "key": "C",
+          "text": "La càrrega neta és sempre positiva"
+        },
+        {
+          "key": "D",
+          "text": "El corrent eficaç ha de ser zero"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Les aportacions amb signe es cancel·len en cicles complets.",
+      "explanationsIncorrect": {
+        "B": "Aquesta operació no conserva el signe dels semicicles.",
+        "C": "Això ignoraria el canvi de sentit.",
+        "D": "Els quadrats dels valors no es cancel·len."
+      },
+      "source": "OpenStax, College Physics 2e, §20.5 https://openstax.org/books/college-physics-2e/pages/20-5-alternating-current-versus-direct-current; OpenStax, College Physics 2e, §20.1 https://openstax.org/books/college-physics-2e/pages/20-1-current",
+      "normativeReference": null,
+      "verificationStatus": "Font tècnica consultada; exercici propi."
+    },
+    {
+      "id": "t14-acumulat-q28",
+      "topic": 14,
+      "lessonId": "t14-l06-fitxa-repas",
+      "conceptId": "t14-acumulat",
+      "lessonRef": "content/especific/tema-14/llicons/06-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "case-study",
+      "prompt": "Una xarxa de 4 Ω en sèrie amb el paral·lel de 12 Ω i una resistència desconeguda té 10 Ω totals. Quant val la desconeguda?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "8 Ω"
+        },
+        {
+          "key": "B",
+          "text": "12 Ω"
+        },
+        {
+          "key": "C",
+          "text": "6 Ω"
+        },
+        {
+          "key": "D",
+          "text": "18 Ω"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "El bloc ha de valer 6 Ω; cal una segona branca igual a la de 12 Ω.",
+      "explanationsIncorrect": {
+        "A": "El paral·lel valdria 4,8 Ω i el total 8,8 Ω.",
+        "C": "Aquest és el valor del bloc complet, no de la branca.",
+        "D": "Amb 12 Ω en paral·lel donaria 7,2 Ω, no 6 Ω."
+      },
+      "source": "OpenStax, College Physics 2e, §21.1 https://openstax.org/books/college-physics-2e/pages/21-1-resistors-in-series-and-parallel",
+      "normativeReference": null,
+      "verificationStatus": "Font tècnica consultada; exercici propi."
+    },
+    {
+      "id": "t14-acumulat-q29",
+      "topic": 14,
+      "lessonId": "t14-l06-fitxa-repas",
+      "conceptId": "t14-acumulat",
+      "lessonRef": "content/especific/tema-14/llicons/06-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "case-study",
+      "prompt": "En un model trifàsic desequilibrat es coneixen les potències actives de fase: 300, 500 i 700 W. Quin procediment dona la total?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Multiplicar 1.500 W per √3"
+        },
+        {
+          "key": "B",
+          "text": "Informar de 500 W"
+        },
+        {
+          "key": "C",
+          "text": "Sumar-les i obtenir 1,5 kW"
+        },
+        {
+          "key": "D",
+          "text": "Prendre 700 W i multiplicar per tres"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "La potència activa és additiva i les lectures ja són per fase.",
+      "explanationsIncorrect": {
+        "A": "La suma de potències ja conté totes tres fases.",
+        "B": "És la mitjana per fase, no la suma.",
+        "D": "La fase més carregada no representa les altres."
+      },
+      "source": "Schneider Electric, Electrical Installation Guide, Definition of reactive power https://www.electrical-installation.org/enwiki/Definition_of_reactive_power; Schneider Electric, Electrical Installation Guide, Installed apparent power https://www.electrical-installation.org/enwiki/Installed_apparent_power_(kVA)",
+      "normativeReference": null,
+      "verificationStatus": "Font tècnica consultada; exercici propi."
+    },
+    {
+      "id": "t14-acumulat-q30",
+      "topic": 14,
+      "lessonId": "t14-l06-fitxa-repas",
+      "conceptId": "t14-acumulat",
+      "lessonRef": "content/especific/tema-14/llicons/06-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "case-study",
+      "prompt": "Un receptor monofàsic manté 2 kVA durant una hora amb FP 0,5 i mitja hora més amb FP 1. Quina energia activa total absorbeix?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "3 kWh"
+        },
+        {
+          "key": "B",
+          "text": "1,5 kWh"
+        },
+        {
+          "key": "C",
+          "text": "2,25 kWh"
+        },
+        {
+          "key": "D",
+          "text": "2 kWh"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "El primer tram aporta 1 kWh i el segon també 1 kWh.",
+      "explanationsIncorrect": {
+        "A": "S'ha suposat FP unitari durant tot el registre.",
+        "B": "S'ha usat el factor del primer tram durant tota l'estona.",
+        "C": "La mitjana simple dels factors ignora la durada desigual."
+      },
+      "source": "OpenStax, College Physics 2e, §20.4 https://openstax.org/books/college-physics-2e/pages/20-4-electric-power-and-energy; Schneider Electric, Electrical Installation Guide, Definition of Power Factor https://www.electrical-installation.org/enwiki/Definition_of_Power_Factor",
+      "normativeReference": null,
+      "verificationStatus": "Font tècnica consultada; exercici propi."
+    }
+  ]
+}

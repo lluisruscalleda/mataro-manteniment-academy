@@ -1,0 +1,396 @@
+{
+  "conceptId": "t16-l05-energia-manteniment",
+  "topic": 16,
+  "questions": [
+    {
+      "id": "t16-l05-energia-manteniment-q01",
+      "topic": 16,
+      "conceptId": "t16-l05-energia-manteniment",
+      "lessonId": "t16-l05-energia-manteniment",
+      "lessonRef": "content/especific/tema-16/llicons/05-energia-manteniment.md",
+      "difficulty": "basic",
+      "questionType": "conceptual",
+      "prompt": "Ampliació. Quina unitat correspon al consum elèctric acumulat d’un mes?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "kW"
+        },
+        {
+          "key": "B",
+          "text": "kWh"
+        },
+        {
+          "key": "C",
+          "text": "lm/W"
+        },
+        {
+          "key": "D",
+          "text": "lx"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "Potència en kW integrada durant hores.",
+      "explanationsIncorrect": {
+        "A": "És potència, no energia.",
+        "C": "Mesura eficàcia lluminosa.",
+        "D": "Quantifica il·luminància."
+      },
+      "source": "U.S. Energy Information Administration, Measuring electricity: watt, Wh i kWh — https://www.eia.gov/energyexplained/electricity/measuring-electricity.php",
+      "normativeReference": null,
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t16-l05-energia-manteniment-q02",
+      "topic": 16,
+      "conceptId": "t16-l05-energia-manteniment",
+      "lessonId": "t16-l05-energia-manteniment",
+      "lessonRef": "content/especific/tema-16/llicons/05-energia-manteniment.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Ampliació. Quina instal·lació exclou expressament el DB HE 3?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Enllumenat ordinari d’oficina en edifici administratiu nou no exempt"
+        },
+        {
+          "key": "B",
+          "text": "Tota renovació parcial d’un edifici inclòs"
+        },
+        {
+          "key": "C",
+          "text": "Enllumenat d’emergència"
+        },
+        {
+          "key": "D",
+          "text": "Tot canvi d’ús característic d’un edifici inclòs"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "L’apartat 1.2 el deixa fora d’aquest àmbit.",
+      "explanationsIncorrect": {
+        "A": "És una instal·lació interior subjecta en aquest supòsit.",
+        "B": "L’apartat 1 regula les intervencions parcials.",
+        "D": "És un dels supòsits explícits d’aplicació."
+      },
+      "source": "CTE DB HE 3, §§ 1 i 3.1–3.4, p. 23–26: àmbit, límits i control — https://www.codigotecnico.org/pdf/Documentos/HE/DBHE.pdf#page=23",
+      "normativeReference": "CTE DB HE 3, §§ 1 i 3.1–3.4, p. 23–26: àmbit, límits i control",
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t16-l05-energia-manteniment-q03",
+      "topic": 16,
+      "conceptId": "t16-l05-energia-manteniment",
+      "lessonId": "t16-l05-energia-manteniment",
+      "lessonRef": "content/especific/tema-16/llicons/05-energia-manteniment.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Ampliació. Segons HE 3 § 5.4, on es preveuen les operacions i periodicitat per conservar les prestacions?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Pla de manteniment del Llibre de l’edifici"
+        },
+        {
+          "key": "B",
+          "text": "Només al rebut elèctric"
+        },
+        {
+          "key": "C",
+          "text": "Només a la corba fotomètrica"
+        },
+        {
+          "key": "D",
+          "text": "Al mapa de protecció nocturna"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "És el document de referència del precepte.",
+      "explanationsIncorrect": {
+        "B": "El consum no fixa operacions de conservació.",
+        "C": "Descriu l’emissió angular, no el pla.",
+        "D": "És una referència ambiental exterior."
+      },
+      "source": "CTE DB HE 3, §§ 4 i 5.4, p. 27: justificació i manteniment — https://www.codigotecnico.org/pdf/Documentos/HE/DBHE.pdf#page=27",
+      "normativeReference": "CTE DB HE 3, §§ 4 i 5.4, p. 27: justificació i manteniment",
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t16-l05-energia-manteniment-q04",
+      "topic": 16,
+      "conceptId": "t16-l05-energia-manteniment",
+      "lessonId": "t16-l05-energia-manteniment",
+      "lessonRef": "content/especific/tema-16/llicons/05-energia-manteniment.md",
+      "difficulty": "intermediate",
+      "questionType": "metrics",
+      "prompt": "Ampliació. Deu equips de 24 W funcionen 1.750 h. Quina energia consumeixen a potència constant?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "420 kWh"
+        },
+        {
+          "key": "B",
+          "text": "42 kWh"
+        },
+        {
+          "key": "C",
+          "text": "420.000 kWh"
+        },
+        {
+          "key": "D",
+          "text": "240 kWh"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "240 W durant 1.750 h són 420.000 Wh.",
+      "explanationsIncorrect": {
+        "B": "És el consum d’una sola unitat.",
+        "C": "No s’han convertit els Wh a kWh.",
+        "D": "Coincideix amb el valor en watts total però ignora les hores indicades."
+      },
+      "source": "U.S. Energy Information Administration, Measuring electricity: watt, Wh i kWh — https://www.eia.gov/energyexplained/electricity/measuring-electricity.php",
+      "normativeReference": null,
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t16-l05-energia-manteniment-q05",
+      "topic": 16,
+      "conceptId": "t16-l05-energia-manteniment",
+      "lessonId": "t16-l05-energia-manteniment",
+      "lessonRef": "content/especific/tema-16/llicons/05-energia-manteniment.md",
+      "difficulty": "intermediate",
+      "questionType": "metrics",
+      "prompt": "Ampliació. Una reforma passa de 800 a 600 kWh en períodes iguals. Quin percentatge estalvia respecte de la base?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "25 %"
+        },
+        {
+          "key": "B",
+          "text": "33,33 %"
+        },
+        {
+          "key": "C",
+          "text": "75 %"
+        },
+        {
+          "key": "D",
+          "text": "−25 %"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "La reducció de 200 es divideix per 800.",
+      "explanationsIncorrect": {
+        "B": "S’ha usat el consum final com a denominador.",
+        "C": "És la part que encara es consumeix.",
+        "D": "S’ha invertit l’ordre de la diferència."
+      },
+      "source": "U.S. Energy Information Administration, Measuring electricity: watt, Wh i kWh — https://www.eia.gov/energyexplained/electricity/measuring-electricity.php",
+      "normativeReference": null,
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t16-l05-energia-manteniment-q06",
+      "topic": 16,
+      "conceptId": "t16-l05-energia-manteniment",
+      "lessonId": "t16-l05-energia-manteniment",
+      "lessonRef": "content/especific/tema-16/llicons/05-energia-manteniment.md",
+      "difficulty": "intermediate",
+      "questionType": "metrics",
+      "prompt": "Ampliació. Un sector exterior tenia 30 lx inicials i en conserva 21 en condicions iguals. Quin és el factor de manteniment observat?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "0,30"
+        },
+        {
+          "key": "B",
+          "text": "1,43"
+        },
+        {
+          "key": "C",
+          "text": "9"
+        },
+        {
+          "key": "D",
+          "text": "0,70"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "21 dividit per 30 és la fracció conservada.",
+      "explanationsIncorrect": {
+        "A": "És la pèrdua relativa.",
+        "B": "Inverteix la relació de servei i inicial.",
+        "C": "És la diferència en lx, no un factor."
+      },
+      "source": "RD 1890/2008, ITC-EA-06, §§ 1–3: degradació i registre — https://www.boe.es/buscar/act.php?id=BOE-A-2008-18634#it-6",
+      "normativeReference": "RD 1890/2008, ITC-EA-06, §§ 1–3: degradació i registre",
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t16-l05-energia-manteniment-q07",
+      "topic": 16,
+      "conceptId": "t16-l05-energia-manteniment",
+      "lessonId": "t16-l05-energia-manteniment",
+      "lessonRef": "content/especific/tema-16/llicons/05-energia-manteniment.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Ampliació. En un passadís d’ús esporàdic subjecte a HE 3, quina alternativa es preveu per substituir l’horari centralitzat?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Supressió de tot comandament manual"
+        },
+        {
+          "key": "B",
+          "text": "Una font amb més lúmens"
+        },
+        {
+          "key": "C",
+          "text": "Detecció de presència temporitzada"
+        },
+        {
+          "key": "D",
+          "text": "Un registre anual de lectures"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "És una opció explícita de l’apartat 3.3.",
+      "explanationsIncorrect": {
+        "A": "L’alternativa afecta el sistema de la lletra b, no el de la lletra a.",
+        "B": "Això no controla el temps d’encesa.",
+        "D": "Documentar consum no és controlar l’encesa."
+      },
+      "source": "CTE DB HE 3, §§ 1 i 3.1–3.4, p. 23–26: àmbit, límits i control — https://www.codigotecnico.org/pdf/Documentos/HE/DBHE.pdf#page=23",
+      "normativeReference": "CTE DB HE 3, §§ 1 i 3.1–3.4, p. 23–26: àmbit, límits i control",
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t16-l05-energia-manteniment-q08",
+      "topic": 16,
+      "conceptId": "t16-l05-energia-manteniment",
+      "lessonId": "t16-l05-energia-manteniment",
+      "lessonRef": "content/especific/tema-16/llicons/05-energia-manteniment.md",
+      "difficulty": "advanced",
+      "questionType": "metrics",
+      "prompt": "Ampliació. Una oficina administrativa ordinària té 720 W normals amb auxiliars, 80 W d’emergència, 80 m² i 300 lx mantinguts. Quin VEEI i comparació resulten?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "3,33; supera el límit"
+        },
+        {
+          "key": "B",
+          "text": "9,0; supera el límit"
+        },
+        {
+          "key": "C",
+          "text": "3,0; igual al límit d’ús administratiu general"
+        },
+        {
+          "key": "D",
+          "text": "0,03; inferior al límit"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "100 per 720 dividit per 24.000 és 3,0 i no supera el límit.",
+      "explanationsIncorrect": {
+        "A": "Inclou indegudament l’emergència.",
+        "B": "Només s’ha calculat potència normal per superfície.",
+        "D": "S’ha oblidat normalitzar per 100 lx."
+      },
+      "source": "CTE DB HE, annex A, p. 44: valor d’eficiència energètica de la instal·lació — https://www.codigotecnico.org/pdf/Documentos/HE/DBHE.pdf#page=44 · CTE DB HE 3, §§ 1 i 3.1–3.4, p. 23–26: àmbit, límits i control — https://www.codigotecnico.org/pdf/Documentos/HE/DBHE.pdf#page=23",
+      "normativeReference": "CTE DB HE, annex A, p. 44: valor d’eficiència energètica de la instal·lació; CTE DB HE 3, §§ 1 i 3.1–3.4, p. 23–26: àmbit, límits i control",
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t16-l05-energia-manteniment-q09",
+      "topic": 16,
+      "conceptId": "t16-l05-energia-manteniment",
+      "lessonId": "t16-l05-energia-manteniment",
+      "lessonRef": "content/especific/tema-16/llicons/05-energia-manteniment.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Ampliació. En quin cas de renovació ordinària sense canvi d’ús s’aplica HE 3 a tot l’edifici pel doble llindar de l’apartat 1.3.a?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "1.000 m² i 40 %"
+        },
+        {
+          "key": "B",
+          "text": "1.400 m² i 25 %"
+        },
+        {
+          "key": "C",
+          "text": "900 m² i 90 %"
+        },
+        {
+          "key": "D",
+          "text": "1.200 m² útils finals i 30 % de superfície il·luminada renovada"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Se superen simultàniament 1.000 m² i el 25 %.",
+      "explanationsIncorrect": {
+        "A": "La superfície final no supera 1.000 m².",
+        "B": "La fracció renovada no supera el 25 %.",
+        "C": "La renovació extensa no supleix el requisit de superfície."
+      },
+      "source": "CTE DB HE 3, §§ 1 i 3.1–3.4, p. 23–26: àmbit, límits i control — https://www.codigotecnico.org/pdf/Documentos/HE/DBHE.pdf#page=23",
+      "normativeReference": "CTE DB HE 3, §§ 1 i 3.1–3.4, p. 23–26: àmbit, límits i control",
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t16-l05-energia-manteniment-q10",
+      "topic": 16,
+      "conceptId": "t16-l05-energia-manteniment",
+      "lessonId": "t16-l05-energia-manteniment",
+      "lessonRef": "content/especific/tema-16/llicons/05-energia-manteniment.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Ampliació. Quina interpretació del termini documental de la ITC-EA-06 és correcta?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Renovar totes les lluminàries cada cinc anys"
+        },
+        {
+          "key": "B",
+          "text": "Guardar els documents almenys cinc anys des de l’execució de cada operació"
+        },
+        {
+          "key": "C",
+          "text": "Esperar cinc anys per lliurar còpia al titular"
+        },
+        {
+          "key": "D",
+          "text": "Conservar només cinc anys des de l’alta inicial de la instal·lació"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "L’origen del còmput és la corresponent operació.",
+      "explanationsIncorrect": {
+        "A": "La conservació documental no és una vida útil.",
+        "C": "El termini no regula aquesta espera.",
+        "D": "Les operacions posteriors tenen un còmput propi."
+      },
+      "source": "RD 1890/2008, ITC-EA-06, §§ 1–3: degradació i registre — https://www.boe.es/buscar/act.php?id=BOE-A-2008-18634#it-6",
+      "normativeReference": "RD 1890/2008, ITC-EA-06, §§ 1–3: degradació i registre",
+      "verificationStatus": "verificada"
+    }
+  ]
+}

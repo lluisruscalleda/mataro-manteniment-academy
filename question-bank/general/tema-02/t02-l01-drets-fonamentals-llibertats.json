@@ -1,0 +1,277 @@
+{
+  "conceptId": "t02-l01-drets-fonamentals-llibertats",
+  "topic": 2,
+  "lessonId": "t02-l01-drets-fonamentals-llibertats",
+  "questions": [
+    {
+      "id": "t02-l01-q01",
+      "topic": 2,
+      "lessonId": "t02-l01-drets-fonamentals-llibertats",
+      "block": "general",
+      "questionType": "normative",
+      "difficulty": "basic",
+      "prompt": "Quins motius de discriminació escriu l'article 14?",
+      "options": [
+        { "key": "A", "text": "Només el sexe i la religió. La resta queda fora del precepte." },
+        { "key": "B", "text": "Naixement, raça, sexe, religió, opinió o qualsevol altra condició o circumstància personal o social." },
+        { "key": "C", "text": "Llengua, discapacitat, fortuna i professió, que el precepte enumera en aquest ordre." },
+        { "key": "D", "text": "Els quatre valors superiors de l'article 1.1." }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "L'article 14 prohibeix que prevalgui discriminació per aquests motius. La llengua i la discapacitat no hi són escrites. La discapacitat és a l'article 49, que no és aquesta lliçó.",
+      "explanationsIncorrect": {
+        "A": "El precepte n'escriu cinc i hi afegeix la clàusula de qualsevol altra condició o circumstància personal o social.",
+        "C": "Aquests mots no formen la llista de l'article 14.",
+        "D": "Els valors superiors són la llibertat, la justícia, la igualtat i el pluralisme polític. No són els motius de discriminació."
+      },
+      "source": "BOE-A-1978-31229, article 14, text consolidat consultat el 16/12/2026",
+      "normativeReference": "Article 14 de la Constitució espanyola",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t02-l01-q02",
+      "topic": 2,
+      "lessonId": "t02-l01-drets-fonamentals-llibertats",
+      "block": "general",
+      "questionType": "normative",
+      "difficulty": "basic",
+      "prompt": "Què diu l'article 15 de la pena de mort?",
+      "options": [
+        { "key": "A", "text": "La manté per als delictes més greus, tant en temps de pau com de guerra." },
+        { "key": "B", "text": "L'abolida només per a l'Administració civil i la manté per a qualsevol delicte militar." },
+        { "key": "C", "text": "No en parla. La pena de mort és matèria de llei ordinària sense límit constitucional." },
+        { "key": "D", "text": "La declara abolida, llevat del que puguin disposar les lleis penals militars per a temps de guerra." }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "L'article 15 reconeix el dret a la vida i a la integritat, prohibeix la tortura i els tractes inhumans o degradants, i declara abolida la pena de mort amb aquesta única excepció.",
+      "explanationsIncorrect": {
+        "A": "El text no manté la pena de mort com a regla. L'excepció és de lleis penals militars i només en temps de guerra.",
+        "B": "No n'hi ha prou que el delicte sigui militar. Cal que ho disposin les lleis penals militars per a temps de guerra.",
+        "C": "L'article 15 en parla expressament."
+      },
+      "source": "BOE-A-1978-31229, article 15, text consolidat consultat el 16/12/2026",
+      "normativeReference": "Article 15 de la Constitució espanyola",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t02-l01-q03",
+      "topic": 2,
+      "lessonId": "t02-l01-drets-fonamentals-llibertats",
+      "block": "general",
+      "questionType": "normative",
+      "difficulty": "basic",
+      "prompt": "Quin termini màxim fixa l'article 17.2 per a la detenció preventiva?",
+      "options": [
+        { "key": "A", "text": "Setanta-dues hores. Dins d'aquest sostre, la detenció no pot durar més del temps estrictament necessari, i el detingut ha de ser posat en llibertat o a disposició judicial." },
+        { "key": "B", "text": "Vint-i-quatre hores, prorrogables altres vint-i-quatre per la policia." },
+        { "key": "C", "text": "Cinc dies, i només un jutge pot posar fi a la detenció." },
+        { "key": "D", "text": "No hi ha termini. L'article es remet del tot a la llei processal." }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "L'article 17.2 imposa el temps estrictament necessari i, en tot cas, el màxim de setanta-dues hores per posar el detingut en llibertat o a disposició de l'autoritat judicial.",
+      "explanationsIncorrect": {
+        "B": "Vint-i-quatre hores no és el termini de l'article 17.2, ni la pròrroga policial.",
+        "C": "Cinc dies no és el màxim constitucional de la detenció preventiva.",
+        "D": "El termini màxim és al precepte. La llei regula l'habeas corpus i el màxim de la presó provisional, que és una altra mesura."
+      },
+      "source": "BOE-A-1978-31229, article 17.2, text consolidat consultat el 16/12/2026",
+      "normativeReference": "Article 17.2 de la Constitució espanyola",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t02-l01-q04",
+      "topic": 2,
+      "lessonId": "t02-l01-drets-fonamentals-llibertats",
+      "block": "general",
+      "questionType": "normative",
+      "difficulty": "intermediate",
+      "prompt": "Quan es pot entrar o registrar un domicili sense consentiment del titular, segons l'article 18.2?",
+      "options": [
+        { "key": "A", "text": "Quan ho ordeni l'alcalde per una avaria urgent de manteniment." },
+        { "key": "B", "text": "Quan ho decideixi la policia local, sense jutge i sense delicte flagrant." },
+        { "key": "C", "text": "Amb resolució judicial o en cas de delicte flagrant." },
+        { "key": "D", "text": "Sempre que el tècnic de manteniment porti una ordre de treball." }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "L'article 18.2 exigeix consentiment del titular o resolució judicial, llevat de delicte flagrant. Una ordre de treball no és cap d'aquestes tres vies.",
+      "explanationsIncorrect": {
+        "A": "L'alcalde no substitueix el consentiment, el jutge ni el delicte flagrant.",
+        "B": "Sense resolució judicial i sense delicte flagrant, la policia no entra pel seu compte.",
+        "D": "L'ordre de treball organitza el servei. No és el títol de l'article 18.2."
+      },
+      "source": "BOE-A-1978-31229, article 18.2, text consolidat consultat el 16/12/2026",
+      "normativeReference": "Article 18.2 de la Constitució espanyola",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t02-l01-q05",
+      "topic": 2,
+      "lessonId": "t02-l01-drets-fonamentals-llibertats",
+      "block": "general",
+      "questionType": "normative",
+      "difficulty": "intermediate",
+      "prompt": "Què prohibeix l'article 20 sobre la censura i el segrest de publicacions?",
+      "options": [
+        { "key": "A", "text": "Permet la censura prèvia dels mitjans públics i el segrest per acord del Govern." },
+        { "key": "B", "text": "L'exercici d'aquests drets no es pot restringir per cap mena de censura prèvia. El segrest de publicacions, gravacions i altres mitjans d'informació només es pot acordar per resolució judicial." },
+        { "key": "C", "text": "La censura prèvia la pot fer l'alcalde i el segrest, el cap del servei de manteniment." },
+        { "key": "D", "text": "Només prohibeix la censura posterior. La prèvia és lliure." }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "L'article 20.2 tanca qualsevol censura prèvia. L'article 20.5 reserva el segrest a la resolució judicial.",
+      "explanationsIncorrect": {
+        "A": "Ni la censura prèvia ni el segrest governatiu encaixen en aquests apartats.",
+        "C": "Ni l'alcalde ni el cap de manteniment són l'òrgan de l'article 20.5.",
+        "D": "El que el precepte prohibeix pel nom és la censura prèvia, i diu que no se'n pot fer servir cap mena."
+      },
+      "source": "BOE-A-1978-31229, article 20.2 i 20.5, text consolidat consultat el 16/12/2026",
+      "normativeReference": "Article 20 de la Constitució espanyola",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t02-l01-q06",
+      "topic": 2,
+      "lessonId": "t02-l01-drets-fonamentals-llibertats",
+      "block": "general",
+      "questionType": "normative",
+      "difficulty": "intermediate",
+      "prompt": "Quina diferència estableix l'article 21 entre la reunió i la manifestació en un lloc de trànsit públic?",
+      "options": [
+        { "key": "A", "text": "Totes dues necessiten autorització prèvia de l'Ajuntament." },
+        { "key": "B", "text": "La reunió necessita autorització i la manifestació no necessita cap comunicació." },
+        { "key": "C", "text": "Les dues es poden prohibir lliurement per raons d'oportunitat, sense perill per a persones o béns." },
+        { "key": "D", "text": "La reunió pacífica i sense armes no necessita autorització prèvia. Les reunions en llocs de trànsit públic i les manifestacions necessiten comunicació prèvia, i només es poden prohibir per raons fonamentades d'alteració de l'ordre públic, amb perill per a persones o béns." }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "L'article 21.1 exclou l'autorització prèvia. L'article 21.2 exigeix comunicació prèvia i tanca els motius de la prohibició.",
+      "explanationsIncorrect": {
+        "A": "El precepte no parla d'autorització, ni atribueix la decisió a l'Ajuntament.",
+        "B": "És l'invers: la reunió no necessita autorització, i la manifestació en lloc de trànsit públic sí que necessita comunicació prèvia.",
+        "C": "La prohibició no és lliure. Calen raons fonamentades d'alteració de l'ordre públic, amb perill per a persones o béns."
+      },
+      "source": "BOE-A-1978-31229, article 21, text consolidat consultat el 16/12/2026",
+      "normativeReference": "Article 21 de la Constitució espanyola",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t02-l01-q07",
+      "topic": 2,
+      "lessonId": "t02-l01-drets-fonamentals-llibertats",
+      "block": "general",
+      "questionType": "normative",
+      "difficulty": "intermediate",
+      "prompt": "Què va obrir la reforma de l'article 13.2, de 27 d'agost de 1992, respecte dels estrangers?",
+      "options": [
+        { "key": "A", "text": "El sufragi actiu i passiu a les eleccions municipals, per tractat o llei i atenent criteris de reciprocitat. Els drets de l'article 23 continuen sent, com a regla, dels espanyols." },
+        { "key": "B", "text": "El sufragi a les eleccions a les Corts Generals, sense necessitat de reciprocitat." },
+        { "key": "C", "text": "El dret a ser president del Govern." },
+        { "key": "D", "text": "No va canviar res: els estrangers no poden votar en cap elecció." }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "El text consolidat limita l'excepció al sufragi actiu i passiu municipal, per tractat o llei i amb reciprocitat. No estén l'article 23 a les eleccions generals.",
+      "explanationsIncorrect": {
+        "B": "Les eleccions a les Corts no són l'excepció de l'article 13.2, i la reciprocitat sí que hi és.",
+        "C": "La presidència del Govern no és el sufragi municipal de l'article 13.2.",
+        "D": "El precepte sí que obre una excepció, i és només la municipal en les condicions que escriu."
+      },
+      "source": "BOE-A-1978-31229, article 13.2, reforma de 27 d'agost de 1992, text consolidat consultat el 16/12/2026",
+      "normativeReference": "Article 13.2 de la Constitució espanyola",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t02-l01-q08",
+      "topic": 2,
+      "lessonId": "t02-l01-drets-fonamentals-llibertats",
+      "block": "general",
+      "questionType": "normative",
+      "difficulty": "advanced",
+      "prompt": "Què prohibeix l'article 25 a l'Administració civil i què exigeix abans de sancionar?",
+      "options": [
+        { "key": "A", "text": "Li permet imposar presó subsidiària si la multa no es paga, perquè la legalitat només val per als delictes." },
+        { "key": "B", "text": "Només prohibeix sancionar delictes. Les infraccions administratives es poden castigar encara que la norma sigui posterior." },
+        { "key": "C", "text": "Ningú no pot ser sancionat per una acció que, en el moment de produir-se, no fos delicte, falta o infracció administrativa. L'Administració civil no pot imposar sancions que, directament o subsidiàriament, impliquin privació de llibertat." },
+        { "key": "D", "text": "Li prohibeix qualsevol sanció, també les multes." }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "L'article 25.1 estén la legalitat al delicte, a la falta i a la infracció administrativa, segons la legislació vigent en el moment del fet. L'article 25.3 tanca la privació de llibertat, directa o subsidiària, a l'Administració civil.",
+      "explanationsIncorrect": {
+        "A": "La presó subsidiària de l'Administració civil és precisament el que l'apartat 3 prohibeix.",
+        "B": "La infracció administrativa és dins l'article 25.1, i el moment que compta és el de l'acció o l'omissió.",
+        "D": "El precepte no prohibeix tota sanció administrativa. Prohibeix les que impliquin privació de llibertat i les que castiguin fets que no eren infracció aleshores."
+      },
+      "source": "BOE-A-1978-31229, article 25, text consolidat consultat el 16/12/2026",
+      "normativeReference": "Article 25 de la Constitució espanyola",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t02-l01-q09",
+      "topic": 2,
+      "lessonId": "t02-l01-drets-fonamentals-llibertats",
+      "block": "general",
+      "questionType": "normative",
+      "difficulty": "advanced",
+      "prompt": "Què diu l'article 28 de l'afiliació sindical i de la vaga?",
+      "options": [
+        { "key": "A", "text": "L'afiliació sindical és obligatòria per als treballadors públics i la vaga no admet límits." },
+        { "key": "B", "text": "Ningú no pot ser obligat a afiliar-se a un sindicat. Es reconeix la vaga dels treballadors per defensar els seus interessos, i la llei que en reguli l'exercici ha d'assegurar el manteniment dels serveis essencials de la comunitat." },
+        { "key": "C", "text": "La vaga només la poden exercir els funcionaris, i els sindicats els dissol l'Administració." },
+        { "key": "D", "text": "El dret de vaga inclou un percentatge mínim de serveis que l'article fixa en el trenta per cent." }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "L'article 28.1 tanca l'afiliació forçosa i permet a la llei limitar el dret a les Forces Armades i regular peculiaritats dels funcionaris. L'article 28.2 reconeix la vaga i reserva a la llei les garanties dels serveis essencials, sense fixar-ne un percentatge.",
+      "explanationsIncorrect": {
+        "A": "L'afiliació no és obligatòria. La vaga sí que admet les garanties dels serveis essencials.",
+        "C": "La vaga és dels treballadors. Dissoldre una associació exigeix resolució judicial motivada, article 22.4, i no és el règim de l'article 28.",
+        "D": "L'article no fixa cap percentatge. La llei que ha de garantir els serveis essencials no s'ha obert."
+      },
+      "source": "BOE-A-1978-31229, article 28, text consolidat consultat el 16/12/2026",
+      "normativeReference": "Article 28 de la Constitució espanyola",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t02-l01-q10",
+      "topic": 2,
+      "lessonId": "t02-l01-drets-fonamentals-llibertats",
+      "block": "general",
+      "questionType": "normative",
+      "difficulty": "advanced",
+      "prompt": "Què diu l'article 16.3 sobre les confessions religioses?",
+      "options": [
+        { "key": "A", "text": "Declara l'Església catòlica confessió oficial de l'Estat." },
+        { "key": "B", "text": "Prohibeix tota cooperació dels poders públics amb qualsevol confessió." },
+        { "key": "C", "text": "Obliga tothom a declarar la seva religió en el padró municipal." },
+        { "key": "D", "text": "Cap confessió no té caràcter estatal. Els poders públics tenen en compte les creences de la societat espanyola i mantenen relacions de cooperació amb l'Església catòlica i les altres confessions." }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "L'article 16.3 nega el caràcter estatal de qualsevol confessió i, alhora, preveu la cooperació amb l'Església catòlica i les altres. L'article 16.2 impedeix obligar ningú a declarar la ideologia, la religió o les creences.",
+      "explanationsIncorrect": {
+        "A": "El precepte diu el contrari: cap confessió no té caràcter estatal. La menció de l'Església catòlica és de cooperació, no de religió oficial.",
+        "B": "La cooperació hi és prevista, amb l'Església catòlica i amb les altres confessions.",
+        "C": "L'article 16.2 prohibeix obligar a declarar la religió. El padró no és l'objecte d'aquest apartat."
+      },
+      "source": "BOE-A-1978-31229, article 16, text consolidat consultat el 16/12/2026",
+      "normativeReference": "Article 16.3 de la Constitució espanyola",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "topic": 13,
+  "conceptId": "t13-l01-territori",
+  "cards": [
+    {
+      "id": "t13-l01-fc01",
+      "front": "Com acreditaries la capitalitat de Mataró?",
+      "back": "La presentació institucional de l’Ajuntament identifica Mataró com a capital del Maresme.",
+      "tags": [
+        "Mataró",
+        "territori"
+      ]
+    },
+    {
+      "id": "t13-l01-fc02",
+      "front": "Quins municipis envolten el terme?",
+      "back": "Argentona, Dosrius, Sant Andreu de Llavaneres i Cabrera de Mar; el mar no és un cinquè municipi.",
+      "tags": [
+        "Mataró",
+        "territori"
+      ]
+    },
+    {
+      "id": "t13-l01-fc03",
+      "front": "Com distingiries el cens de la superfície?",
+      "back": "L’Idescat dona 132.549 persones al cens anual de 2026 i 22,53 km² de superfície provisional de 2026.",
+      "tags": [
+        "Mataró",
+        "territori"
+      ]
+    },
+    {
+      "id": "t13-l01-fc04",
+      "front": "Què emmarca la ciutat?",
+      "back": "La serralada Litoral i la Mediterrània expliquen l’eix muntanya-mar.",
+      "tags": [
+        "Mataró",
+        "territori"
+      ]
+    },
+    {
+      "id": "t13-l01-fc05",
+      "front": "Quines rieres orienten el creixement urbà?",
+      "back": "Argentona és la referència de ponent i Sant Simó, la de llevant.",
+      "tags": [
+        "Mataró",
+        "territori"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "conceptId": "t11-l04-execucio",
+  "topic": 11,
+  "cards": [
+    {
+      "id": "t11-l04-fc01",
+      "topic": 11,
+      "lessonId": "t11-l04",
+      "front": "Fases",
+      "back": "Autoritzar, disposar, reconèixer i ordenar el pagament.",
+      "tags": [
+        "tema-11"
+      ]
+    },
+    {
+      "id": "t11-l04-fc02",
+      "topic": 11,
+      "lessonId": "t11-l04",
+      "front": "Sense crèdit",
+      "back": "Nul·litat de ple dret, article 173.5.",
+      "tags": [
+        "tema-11"
+      ]
+    },
+    {
+      "id": "t11-l04-fc03",
+      "topic": 11,
+      "lessonId": "t11-l04",
+      "front": "Article 174.3",
+      "back": "70, 60 i 50 per cent. No són el preu d'una obra.",
+      "tags": [
+        "tema-11"
+      ]
+    },
+    {
+      "id": "t11-l04-fc04",
+      "topic": 11,
+      "lessonId": "t11-l04",
+      "front": "Tancament",
+      "back": "31 de desembre. Liquidació abans de l'1 de març.",
+      "tags": [
+        "tema-11"
+      ]
+    },
+    {
+      "id": "t11-l04-fc05",
+      "topic": 11,
+      "lessonId": "t11-l04",
+      "front": "A justificar",
+      "back": "No se n'expedeix un altre del mateix concepte amb fons pendents. Termini: tres mesos.",
+      "tags": [
+        "tema-11"
+      ]
+    }
+  ]
+}

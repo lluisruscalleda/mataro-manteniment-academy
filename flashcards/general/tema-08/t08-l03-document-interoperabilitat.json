@@ -1,0 +1,56 @@
+{
+  "conceptId": "t08-l03-document-interoperabilitat",
+  "topic": 8,
+  "cards": [
+    {
+      "id": "t08-l03-fc01",
+      "topic": 8,
+      "lessonId": "t08-l03",
+      "front": "Document",
+      "back": "Article 26.2: format, identificació, temps, metadades i signatura quan correspongui.",
+      "tags": [
+        "tema-8"
+      ]
+    },
+    {
+      "id": "t08-l03-fc02",
+      "topic": 8,
+      "lessonId": "t08-l03",
+      "front": "Còpia",
+      "back": "Article 27: mateixa validesa. Document privat: només efectes administratius.",
+      "tags": [
+        "tema-8"
+      ]
+    },
+    {
+      "id": "t08-l03-fc03",
+      "topic": 8,
+      "lessonId": "t08-l03",
+      "front": "Arxiu",
+      "back": "Article 17: procediments finalitzats.",
+      "tags": [
+        "tema-8"
+      ]
+    },
+    {
+      "id": "t08-l03-fc04",
+      "topic": 8,
+      "lessonId": "t08-l03",
+      "front": "Marc",
+      "back": "Article 19: tecnològic, semàntic i organitzatiu. El decret d'aprovació no s'ha obert.",
+      "tags": [
+        "tema-8"
+      ]
+    },
+    {
+      "id": "t08-l03-fc05",
+      "topic": 8,
+      "lessonId": "t08-l03",
+      "front": "Catàleg",
+      "back": "Article 21: no tornar a aportar el que l'Administració ja té.",
+      "tags": [
+        "tema-8"
+      ]
+    }
+  ]
+}

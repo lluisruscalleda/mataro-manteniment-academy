@@ -1,0 +1,62 @@
+{
+  "conceptId": "t02-l01-drets-fonamentals-llibertats",
+  "topic": 2,
+  "cards": [
+    {
+      "id": "t02-l01-fc01",
+      "topic": 2,
+      "lessonId": "t02-l01-drets-fonamentals-llibertats",
+      "front": "Article 10 i article 1.1",
+      "back": "L'article 10.1 és la dignitat, els drets inviolables, el lliure desenvolupament de la personalitat i el respecte a la llei i als drets dels altres. No són els valors superiors. Aquests són llibertat, justícia, igualtat i pluralisme polític.",
+      "tags": ["article 10"]
+    },
+    {
+      "id": "t02-l01-fc02",
+      "topic": 2,
+      "lessonId": "t02-l01-drets-fonamentals-llibertats",
+      "front": "Article 13.2, reforma de 1992",
+      "back": "Només els espanyols són titulars dels drets de l'article 23, llevat del sufragi actiu i passiu a les eleccions municipals, per tractat o llei i amb reciprocitat.",
+      "tags": ["article 13"]
+    },
+    {
+      "id": "t02-l01-fc03",
+      "topic": 2,
+      "lessonId": "t02-l01-drets-fonamentals-llibertats",
+      "front": "Detenció, article 17.2",
+      "back": "No pot durar més del temps estrictament necessari i, en tot cas, en setanta-dues hores el detingut ha de ser posat en llibertat o a disposició judicial.",
+      "tags": ["article 17"]
+    },
+    {
+      "id": "t02-l01-fc04",
+      "topic": 2,
+      "lessonId": "t02-l01-drets-fonamentals-llibertats",
+      "front": "Domicili i comunicacions",
+      "back": "Domicili: consentiment del titular, resolució judicial o delicte flagrant. Comunicacions: només resolució judicial. El flagrant no hi és escrit.",
+      "tags": ["article 18"]
+    },
+    {
+      "id": "t02-l01-fc05",
+      "topic": 2,
+      "lessonId": "t02-l01-drets-fonamentals-llibertats",
+      "front": "Reunió i manifestació",
+      "back": "La reunió pacífica i sense armes no necessita autorització prèvia. En lloc de trànsit públic i en les manifestacions cal comunicació prèvia. La prohibició només per raons fonamentades d'alteració de l'ordre públic, amb perill per a persones o béns.",
+      "tags": ["article 21"]
+    },
+    {
+      "id": "t02-l01-fc06",
+      "topic": 2,
+      "lessonId": "t02-l01-drets-fonamentals-llibertats",
+      "front": "Article 25",
+      "back": "No es sanciona un fet que en aquell moment no fos delicte, falta o infracció administrativa. L'Administració civil no imposa sancions que impliquin privació de llibertat, ni directament ni subsidiàriament.",
+      "tags": ["article 25"]
+    },
+    {
+      "id": "t02-l01-fc07",
+      "topic": 2,
+      "lessonId": "t02-l01-drets-fonamentals-llibertats",
+      "front": "Sindicat, vaga i petició",
+      "back": "Ningú no és obligat a afiliar-se a un sindicat. La llei de vaga ha de garantir els serveis essencials. La petició és per escrit. Els membres de cossos amb disciplina militar només la poden exercir individualment.",
+      "tags": ["article 28", "article 29"]
+    }
+  ]
+}

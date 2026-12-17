@@ -1,0 +1,356 @@
+{
+  "conceptId": "t10-l06-acces",
+  "topic": 10,
+  "questions": [
+    {
+      "id": "t10-l06-acces-q01",
+      "topic": 10,
+      "conceptId": "t10-l06-acces",
+      "lessonRef": "content/general/tema-10/llicons/06-acces.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Tema 10, lliçó 6. L'accés es regeix per:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Lliure designació de tot el personal."
+        },
+        {
+          "key": "B",
+          "text": "Antiguitat exclusiva."
+        },
+        {
+          "key": "C",
+          "text": "Igualtat, mèrit i capacitat."
+        },
+        {
+          "key": "D",
+          "text": "Sorteig."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Article 55.1.",
+      "explanationsIncorrect": {
+        "A": "La lliure designació no és el sistema d'accés de l'article 61.6.",
+        "B": "L'antiguitat no substitueix les proves.",
+        "D": "El sorteig no és un principi."
+      }
+    },
+    {
+      "id": "t10-l06-acces-q02",
+      "topic": 10,
+      "conceptId": "t10-l06-acces",
+      "lessonRef": "content/general/tema-10/llicons/06-acces.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Tema 10, lliçó 6. El subgrup C1 exigeix:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Batxillerat o tècnic."
+        },
+        {
+          "key": "B",
+          "text": "Tècnic superior."
+        },
+        {
+          "key": "C",
+          "text": "Només el grau universitari."
+        },
+        {
+          "key": "D",
+          "text": "L'ESO."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Article 76. El tècnic superior és el grup B. L'ESO és el C2.",
+      "explanationsIncorrect": {
+        "B": "El grup B és un altre.",
+        "C": "El grau és el grup A.",
+        "D": "L'ESO és el C2."
+      }
+    },
+    {
+      "id": "t10-l06-acces-q03",
+      "topic": 10,
+      "conceptId": "t10-l06-acces",
+      "lessonRef": "content/general/tema-10/llicons/06-acces.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Tema 10, lliçó 6. Els sistemes ordinaris del funcionari de carrera són:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Només concurs de mèrits."
+        },
+        {
+          "key": "B",
+          "text": "Només lliure designació."
+        },
+        {
+          "key": "C",
+          "text": "El nomenament d'eventual."
+        },
+        {
+          "key": "D",
+          "text": "Oposició i concurs-oposició."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "El concurs sol cal una llei i és excepcional, article 61.6.",
+      "explanationsIncorrect": {
+        "A": "No és el sistema ordinari.",
+        "B": "No és el sistema d'accés de l'article 61.",
+        "C": "L'eventual no és accés de carrera."
+      }
+    },
+    {
+      "id": "t10-l06-acces-q04",
+      "topic": 10,
+      "conceptId": "t10-l06-acces",
+      "lessonRef": "content/general/tema-10/llicons/06-acces.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 10, lliçó 6. La condició s'adquireix:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "En aprovar l'examen."
+        },
+        {
+          "key": "B",
+          "text": "En superar el procés, pel nomenament publicat, l'acatament i la presa de possessió, successivament."
+        },
+        {
+          "key": "C",
+          "text": "En presentar la instància."
+        },
+        {
+          "key": "D",
+          "text": "En fer de manteniment tres anys."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "Article 62.1.",
+      "explanationsIncorrect": {
+        "A": "Falten tres passos.",
+        "C": "La sol·licitud no és el nomenament.",
+        "D": "El temps d'interí no és l'article 62."
+      }
+    },
+    {
+      "id": "t10-l06-acces-q05",
+      "topic": 10,
+      "conceptId": "t10-l06-acces",
+      "lessonRef": "content/general/tema-10/llicons/06-acces.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 10, lliçó 6. Els mèrits, si hi ha proves:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Decideixen la plaça encara que les proves se suspenguin."
+        },
+        {
+          "key": "B",
+          "text": "No es poden valorar mai."
+        },
+        {
+          "key": "C",
+          "text": "No poden determinar ells sols el resultat."
+        },
+        {
+          "key": "D",
+          "text": "Són la fase única d'aquesta convocatòria."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Article 61.3. Les bases ja extractades tenen oposició i concurs.",
+      "explanationsIncorrect": {
+        "A": "Les proves no desapareixen.",
+        "B": "Es poden valorar de manera proporcionada.",
+        "D": "La fase de concurs no és l'única."
+      }
+    },
+    {
+      "id": "t10-l06-acces-q06",
+      "topic": 10,
+      "conceptId": "t10-l06-acces",
+      "lessonRef": "content/general/tema-10/llicons/06-acces.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 10, lliçó 6. L'òrgan de selecció:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "És col·legiat. N'hi queden fora interins, eventuals i càrrecs polítics."
+        },
+        {
+          "key": "B",
+          "text": "El pot presidir un interí."
+        },
+        {
+          "key": "C",
+          "text": "Actua en representació d'un sindicat."
+        },
+        {
+          "key": "D",
+          "text": "El nomena l'empresa contractista."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Article 60.",
+      "explanationsIncorrect": {
+        "B": "L'apartat 2 ho prohibeix.",
+        "C": "La pertinença és a títol individual.",
+        "D": "L'empresa no el compon."
+      }
+    },
+    {
+      "id": "t10-l06-acces-q07",
+      "topic": 10,
+      "conceptId": "t10-l06-acces",
+      "lessonRef": "content/general/tema-10/llicons/06-acces.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 10, lliçó 6. El CFGS en aquesta convocatòria:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "És la titulació de l'article 76 per al C1."
+        },
+        {
+          "key": "B",
+          "text": "És el C2."
+        },
+        {
+          "key": "C",
+          "text": "Dispensa de les proves."
+        },
+        {
+          "key": "D",
+          "text": "Les bases ja extractades l'admeten, sense convertir la plaça en grup B."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "El C1 de l'article 76 és batxillerat o tècnic. El grup B és tècnic superior.",
+      "explanationsIncorrect": {
+        "A": "No és la frase de l'article 76.",
+        "B": "El C2 és l'ESO.",
+        "C": "Les proves continuen."
+      }
+    },
+    {
+      "id": "t10-l06-acces-q08",
+      "topic": 10,
+      "conceptId": "t10-l06-acces",
+      "lessonRef": "content/general/tema-10/llicons/06-acces.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Tema 10, lliçó 6. Qui no acredita la titulació després de superar el procés:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Pren possessió igualment."
+        },
+        {
+          "key": "B",
+          "text": "No pot ser nomenat i les actuacions queden sense efecte."
+        },
+        {
+          "key": "C",
+          "text": "Esdevé interí automàticament."
+        },
+        {
+          "key": "D",
+          "text": "Perd una condició que ja tenia."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "Article 62.2.",
+      "explanationsIncorrect": {
+        "A": "La possessió no es produeix.",
+        "C": "No hi ha aquesta conversió.",
+        "D": "Encara no havia adquirit la condició."
+      }
+    },
+    {
+      "id": "t10-l06-acces-q09",
+      "topic": 10,
+      "conceptId": "t10-l06-acces",
+      "lessonRef": "content/general/tema-10/llicons/06-acces.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Tema 10, lliçó 6. L'edat mínima d'accés és:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Divuit en tot cas."
+        },
+        {
+          "key": "B",
+          "text": "Vint-i-un."
+        },
+        {
+          "key": "C",
+          "text": "Setze anys, article 56.1.c."
+        },
+        {
+          "key": "D",
+          "text": "Seixanta-cinc."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "L'edat màxima ordinària és la de jubilació forçosa, llevat d'una altra edat fixada per llei.",
+      "explanationsIncorrect": {
+        "A": "No és la majoria d'edat civil com a regla de l'article.",
+        "B": "No és vint-i-un.",
+        "D": "Seixanta-cinc és una edat de jubilació, no la mínima."
+      }
+    },
+    {
+      "id": "t10-l06-acces-q10",
+      "topic": 10,
+      "conceptId": "t10-l06-acces",
+      "lessonRef": "content/general/tema-10/llicons/06-acces.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Tema 10, lliçó 6. La reserva del 7 %:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "És de les vacants de l'oferta, no un càlcul fet sobre l'única plaça d'aquesta convocatòria."
+        },
+        {
+          "key": "B",
+          "text": "Converteix aquesta plaça en set places."
+        },
+        {
+          "key": "C",
+          "text": "És el percentatge de triennis."
+        },
+        {
+          "key": "D",
+          "text": "No s'ha llegit."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Article 59. Almenys el 2 % de les places ofertes, per a discapacitat intel·lectual.",
+      "explanationsIncorrect": {
+        "B": "No es multiplica la plaça.",
+        "C": "No és retributiu.",
+        "D": "L'article s'ha llegit."
+      }
+    }
+  ]
+}

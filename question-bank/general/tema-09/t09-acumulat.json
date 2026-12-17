@@ -1,0 +1,1056 @@
+{
+  "conceptId": "t09-acumulat",
+  "topic": 9,
+  "questions": [
+    {
+      "id": "t09-acumulat-q01",
+      "topic": 9,
+      "conceptId": "t09-acumulat",
+      "lessonRef": "content/general/tema-09/llicons/05-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 9. L'enunciat del tema 9 és:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "El pressupost local."
+        },
+        {
+          "key": "B",
+          "text": "El TREBEP."
+        },
+        {
+          "key": "C",
+          "text": "Transparència, accés a la informació pública i protecció de dades."
+        },
+        {
+          "key": "D",
+          "text": "La Llei 17/2015."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Així consta a la base. Els altres són temes posteriors.",
+      "explanationsIncorrect": {
+        "A": "És el tema 11.",
+        "B": "És el tema 10.",
+        "D": "És el tema 12."
+      }
+    },
+    {
+      "id": "t09-acumulat-q02",
+      "topic": 9,
+      "conceptId": "t09-acumulat",
+      "lessonRef": "content/general/tema-09/llicons/05-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 9. Publicitat activa i accés:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Són vies diferents: d'ofici i a petició."
+        },
+        {
+          "key": "B",
+          "text": "Són el mateix tràmit."
+        },
+        {
+          "key": "C",
+          "text": "Només existeix l'accés."
+        },
+        {
+          "key": "D",
+          "text": "Només existeix el portal estatal."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Articles 2.a i 2.c.",
+      "explanationsIncorrect": {
+        "B": "Les definicions els separen.",
+        "C": "La publicitat activa existeix.",
+        "D": "El portal català també hi és."
+      }
+    },
+    {
+      "id": "t09-acumulat-q03",
+      "topic": 9,
+      "conceptId": "t09-acumulat",
+      "lessonRef": "content/general/tema-09/llicons/05-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 9. Cent mil euros i el quaranta per cent:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Són el pressupost municipal."
+        },
+        {
+          "key": "B",
+          "text": "Són el cost d'una còpia."
+        },
+        {
+          "key": "C",
+          "text": "No surten a la llei."
+        },
+        {
+          "key": "D",
+          "text": "Són llindars d'entitats privades de l'article 3.4, no imports de contractes de Mataró."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "No s'inventa cap import municipal.",
+      "explanationsIncorrect": {
+        "A": "El pressupost és el tema 11.",
+        "B": "La còpia no pot superar el cost, sense aquest percentatge.",
+        "C": "L'article els escriu."
+      }
+    },
+    {
+      "id": "t09-acumulat-q04",
+      "topic": 9,
+      "conceptId": "t09-acumulat",
+      "lessonRef": "content/general/tema-09/llicons/05-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 9. El vint-i-cinc per cent:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "És el llindar del contracte menor."
+        },
+        {
+          "key": "B",
+          "text": "És el volum de negoci que obliga a informar de les retribucions directives."
+        },
+        {
+          "key": "C",
+          "text": "És la pròrroga del mes."
+        },
+        {
+          "key": "D",
+          "text": "És l'edat d'accés."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "Article 3.2.",
+      "explanationsIncorrect": {
+        "A": "El menor no té aquest percentatge aquí.",
+        "C": "La pròrroga és fins a la meitat.",
+        "D": "L'edat és setze anys."
+      }
+    },
+    {
+      "id": "t09-acumulat-q05",
+      "topic": 9,
+      "conceptId": "t09-acumulat",
+      "lessonRef": "content/general/tema-09/llicons/05-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 9. Cinc anys, un mes i trenta dies:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Són el mateix termini."
+        },
+        {
+          "key": "B",
+          "text": "Els trenta dies serveixen per resoldre."
+        },
+        {
+          "key": "C",
+          "text": "Són, respectivament, la publicitat contractual, la resolució i el lliurament."
+        },
+        {
+          "key": "D",
+          "text": "Els cinc anys són el silenci."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Articles 13.1.d, 33 i 36.",
+      "explanationsIncorrect": {
+        "A": "Són terminis diferents.",
+        "B": "La resolució és d'un mes.",
+        "D": "El silenci no dura cinc anys."
+      }
+    },
+    {
+      "id": "t09-acumulat-q06",
+      "topic": 9,
+      "conceptId": "t09-acumulat",
+      "lessonRef": "content/general/tema-09/llicons/05-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 9. Quinze dies naturals i deu dies:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Derivar, i concretar o al·legar."
+        },
+        {
+          "key": "B",
+          "text": "Resoldre i lliurar."
+        },
+        {
+          "key": "C",
+          "text": "La pròrroga i el silenci."
+        },
+        {
+          "key": "D",
+          "text": "L'edat i el consentiment."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Articles 30, 28 i 31.",
+      "explanationsIncorrect": {
+        "B": "Aquests són un mes i trenta dies.",
+        "C": "No són aquests tràmits.",
+        "D": "No són terminis d'edat."
+      }
+    },
+    {
+      "id": "t09-acumulat-q07",
+      "topic": 9,
+      "conceptId": "t09-acumulat",
+      "lessonRef": "content/general/tema-09/llicons/05-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 9. La Comissió de Garantia:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "És l'alcalde."
+        },
+        {
+          "key": "B",
+          "text": "És el tècnic."
+        },
+        {
+          "key": "C",
+          "text": "Publica els contractes menors."
+        },
+        {
+          "key": "D",
+          "text": "Coneix de la reclamació, no resol en primera instància la sol·licitud local."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Article 39. La resolució local és l'article 32.b.",
+      "explanationsIncorrect": {
+        "A": "L'alcalde és l'òrgan per defecte.",
+        "B": "El tècnic no ho és.",
+        "C": "Els contractes són l'article 13."
+      }
+    },
+    {
+      "id": "t09-acumulat-q08",
+      "topic": 9,
+      "conceptId": "t09-acumulat",
+      "lessonRef": "content/general/tema-09/llicons/05-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 9. Un esborrany sense interès públic:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "S'ha de lliurar sempre."
+        },
+        {
+          "key": "B",
+          "text": "Es pot inadmetre."
+        },
+        {
+          "key": "C",
+          "text": "És el Portal de la Transparència."
+        },
+        {
+          "key": "D",
+          "text": "És una dada anònima."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "Article 29.1.a.",
+      "explanationsIncorrect": {
+        "A": "No és la regla de l'informe acabat.",
+        "C": "El portal és l'article 5.",
+        "D": "No és una categoria de dada."
+      }
+    },
+    {
+      "id": "t09-acumulat-q09",
+      "topic": 9,
+      "conceptId": "t09-acumulat",
+      "lessonRef": "content/general/tema-09/llicons/05-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 9. La gratuïtat:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Obliga a pagar un 10 %."
+        },
+        {
+          "key": "B",
+          "text": "No existeix."
+        },
+        {
+          "key": "C",
+          "text": "Hi és si la consulta és al lloc del dipòsit o si s'entrega per correu electrònic."
+        },
+        {
+          "key": "D",
+          "text": "Només val per als contractes."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Article 37.1.",
+      "explanationsIncorrect": {
+        "A": "No hi ha aquest percentatge.",
+        "B": "L'article la preveu.",
+        "D": "És una regla de l'accés, no del contracte."
+      }
+    },
+    {
+      "id": "t09-acumulat-q10",
+      "topic": 9,
+      "conceptId": "t09-acumulat",
+      "lessonRef": "content/general/tema-09/llicons/05-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 9. El considerant 26:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Deixa fora la informació anònima i manté dins la seudonimitzada."
+        },
+        {
+          "key": "B",
+          "text": "Fa anònima qualsevol foto."
+        },
+        {
+          "key": "C",
+          "text": "És un article de la Llei 19/2014."
+        },
+        {
+          "key": "D",
+          "text": "Fixa setze anys."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "És un considerant del Reglament, no un article català.",
+      "explanationsIncorrect": {
+        "B": "La foto identificable no és anònima.",
+        "C": "No és l'article 23.",
+        "D": "L'edat és de la llei catalana."
+      }
+    },
+    {
+      "id": "t09-acumulat-q11",
+      "topic": 9,
+      "conceptId": "t09-acumulat",
+      "lessonRef": "content/general/tema-09/llicons/05-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 9. L'article 4.1 i l'article 2.b:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Són incompatibles sempre."
+        },
+        {
+          "key": "B",
+          "text": "Són la mateixa definició."
+        },
+        {
+          "key": "C",
+          "text": "Només parlen de contractes."
+        },
+        {
+          "key": "D",
+          "text": "Defineixen dada personal i informació pública, i poden concórrer."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Un informe pot contenir una dada personal.",
+      "explanationsIncorrect": {
+        "A": "Poden anar junts.",
+        "B": "Les definicions no coincideixen.",
+        "C": "El contracte és l'article 13."
+      }
+    },
+    {
+      "id": "t09-acumulat-q12",
+      "topic": 9,
+      "conceptId": "t09-acumulat",
+      "lessonRef": "content/general/tema-09/llicons/05-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 9. No s'ha llegit, i per això no es pregunta com a vigent transcrit:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "L'article 3.1.a."
+        },
+        {
+          "key": "B",
+          "text": "La videovigilància de la Llei orgànica 3/2018 i les bases jurídiques senceres del Reglament."
+        },
+        {
+          "key": "C",
+          "text": "L'article 13."
+        },
+        {
+          "key": "D",
+          "text": "L'article 35."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "Només s'han llegit els articles 1 i 2 de l'orgànica i l'article 4 del Reglament, a més del considerant 26.",
+      "explanationsIncorrect": {
+        "A": "Aquest article s'ha llegit.",
+        "C": "L'article contractual s'ha llegit.",
+        "D": "El silenci s'ha llegit."
+      }
+    },
+    {
+      "id": "t09-acumulat-q13",
+      "topic": 9,
+      "conceptId": "t09-acumulat",
+      "lessonRef": "content/general/tema-09/llicons/05-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 9. La norma organitzativa de Mataró sobre qui resol l'accés:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "És el tècnic de manteniment."
+        },
+        {
+          "key": "B",
+          "text": "És l'empresa adjudicatària."
+        },
+        {
+          "key": "C",
+          "text": "No s'ha llegida. No s'inventa el càrrec."
+        },
+        {
+          "key": "D",
+          "text": "És el Portal de la Generalitat."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Article 32.b: les normes pròpies o, si no, l'alcalde.",
+      "explanationsIncorrect": {
+        "A": "No és el per defecte legal.",
+        "B": "L'empresa no resol.",
+        "D": "El portal no resol sol·licituds."
+      }
+    },
+    {
+      "id": "t09-acumulat-q14",
+      "topic": 9,
+      "conceptId": "t09-acumulat",
+      "lessonRef": "content/general/tema-09/llicons/05-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 9. Un límit sense norma amb rang de llei:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "No es pot aplicar, article 7 i article 20."
+        },
+        {
+          "key": "B",
+          "text": "El crea el servei de manteniment."
+        },
+        {
+          "key": "C",
+          "text": "El substitueix la prudència."
+        },
+        {
+          "key": "D",
+          "text": "Val per analogia."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "La interpretació és restrictiva i sense analogia.",
+      "explanationsIncorrect": {
+        "B": "El servei no crea límits.",
+        "C": "La prudència no és el precepte.",
+        "D": "L'analogia està prohibida."
+      }
+    },
+    {
+      "id": "t09-acumulat-q15",
+      "topic": 9,
+      "conceptId": "t09-acumulat",
+      "lessonRef": "content/general/tema-09/llicons/05-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 9. La dada feta manifestament pública:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "És el text català."
+        },
+        {
+          "key": "B",
+          "text": "Permet publicar la salut sense més."
+        },
+        {
+          "key": "C",
+          "text": "No s'ha llegit."
+        },
+        {
+          "key": "D",
+          "text": "És un matís de l'article 15 de la Llei 19/2013, no de l'article 23 català."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "No es respon un cas català amb el matís estatal.",
+      "explanationsIncorrect": {
+        "A": "L'article 23 no l'escriu.",
+        "B": "La salut estatal encara exigeix consentiment o llei.",
+        "C": "L'article 15 s'ha llegit."
+      }
+    },
+    {
+      "id": "t09-acumulat-q16",
+      "topic": 9,
+      "conceptId": "t09-acumulat",
+      "lessonRef": "content/general/tema-09/llicons/05-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 9. Genètiques i biomètriques:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Són exemples escrits a l'article 23."
+        },
+        {
+          "key": "B",
+          "text": "Surten a l'article 15 estatal, no a la llista d'exemples de l'article 23 català."
+        },
+        {
+          "key": "C",
+          "text": "No existeixen en cap text llegit."
+        },
+        {
+          "key": "D",
+          "text": "Són l'edat de setze anys."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "No s'afegeixen al català com si hi fossin.",
+      "explanationsIncorrect": {
+        "A": "L'article 23 no les escriu.",
+        "C": "L'article 15 sí.",
+        "D": "No són una edat."
+      }
+    },
+    {
+      "id": "t09-acumulat-q17",
+      "topic": 9,
+      "conceptId": "t09-acumulat",
+      "lessonRef": "content/general/tema-09/llicons/05-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 9. El recurs i la reclamació:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Només hi ha el silenci."
+        },
+        {
+          "key": "B",
+          "text": "Els resol el tècnic."
+        },
+        {
+          "key": "C",
+          "text": "Reposició potestativa, article 38, i reclamació gratuïta davant la Comissió, article 39."
+        },
+        {
+          "key": "D",
+          "text": "Són de pagament."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "La reclamació és gratuïta i voluntària.",
+      "explanationsIncorrect": {
+        "A": "El silenci no esgota les vies.",
+        "B": "No és competència del tècnic.",
+        "D": "L'article 39 diu gratuïta."
+      }
+    },
+    {
+      "id": "t09-acumulat-q18",
+      "topic": 9,
+      "conceptId": "t09-acumulat",
+      "lessonRef": "content/general/tema-09/llicons/05-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 9. Una instal·lació municipal sense dades personals:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Continua sent informació pública, sense un secret general."
+        },
+        {
+          "key": "B",
+          "text": "És secreta per definició."
+        },
+        {
+          "key": "C",
+          "text": "Només la coneix l'empresa."
+        },
+        {
+          "key": "D",
+          "text": "És una dada de l'article 23."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "L'article 21.1.a exigeix un perjudici concret.",
+      "explanationsIncorrect": {
+        "B": "No hi ha aquest secret.",
+        "C": "L'empresa no en té l'exclusiva.",
+        "D": "No és una dada de salut pel sol fet de ser una instal·lació."
+      }
+    },
+    {
+      "id": "t09-acumulat-q19",
+      "topic": 9,
+      "conceptId": "t09-acumulat",
+      "lessonRef": "content/general/tema-09/llicons/05-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 9. El format reutilitzable:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Obliga a lliurar sempre en paper."
+        },
+        {
+          "key": "B",
+          "text": "És l'anonimat."
+        },
+        {
+          "key": "C",
+          "text": "És el termini d'un mes."
+        },
+        {
+          "key": "D",
+          "text": "El demana l'article 5 per a la informació subjecta a transparència."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "No es confon amb el format de l'accés, que té excepcions a l'article 36.",
+      "explanationsIncorrect": {
+        "A": "El paper no és la regla de l'article 5.",
+        "B": "Reutilitzar no és anonimitzar.",
+        "C": "El mes és la resolució."
+      }
+    },
+    {
+      "id": "t09-acumulat-q20",
+      "topic": 9,
+      "conceptId": "t09-acumulat",
+      "lessonRef": "content/general/tema-09/llicons/05-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 9. L'article 6.2:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Tanca el règim i prohibeix qualsevol altra publicitat."
+        },
+        {
+          "key": "B",
+          "text": "Diu que les obligacions de transparència són mínimes, sense perjudici de lleis més detallades."
+        },
+        {
+          "key": "C",
+          "text": "Fixa els imports de Mataró."
+        },
+        {
+          "key": "D",
+          "text": "És el silenci."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "No es presenta la llista de l'article 8 com si fos un màxim tancat davant d'una altra llei.",
+      "explanationsIncorrect": {
+        "A": "No prohibeix la legislació específica.",
+        "C": "No hi ha imports municipals.",
+        "D": "El silenci és l'article 35."
+      }
+    },
+    {
+      "id": "t09-acumulat-q21",
+      "topic": 9,
+      "conceptId": "t09-acumulat",
+      "lessonRef": "content/general/tema-09/llicons/05-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 9. Tercers afectats:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "S'han d'identificar sempre el sol·licitant."
+        },
+        {
+          "key": "B",
+          "text": "No se'ls trasllada res."
+        },
+        {
+          "key": "C",
+          "text": "Tenen deu dies per al·legar, i el tràmit suspèn el termini. No cal revelar qui demana."
+        },
+        {
+          "key": "D",
+          "text": "Resolen ells."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Article 31.",
+      "explanationsIncorrect": {
+        "A": "L'apartat 3 no obliga a revelar la identitat.",
+        "B": "L'article mana el trasllat si estan identificats.",
+        "D": "No són l'òrgan que resol."
+      }
+    },
+    {
+      "id": "t09-acumulat-q22",
+      "topic": 9,
+      "conceptId": "t09-acumulat",
+      "lessonRef": "content/general/tema-09/llicons/05-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 9. Informació en elaboració que s'ha de publicar en tres mesos:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Es pot inadmetre mentrestant, article 29.1.c."
+        },
+        {
+          "key": "B",
+          "text": "S'ha de lliurar el mateix dia."
+        },
+        {
+          "key": "C",
+          "text": "És el contracte dels cinc anys."
+        },
+        {
+          "key": "D",
+          "text": "És el consentiment de salut."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "És una causa d'inadmissió, motivada.",
+      "explanationsIncorrect": {
+        "B": "No és un lliurament immediat.",
+        "C": "Els cinc anys són de l'article 13.",
+        "D": "No és l'article 23."
+      }
+    },
+    {
+      "id": "t09-acumulat-q23",
+      "topic": 9,
+      "conceptId": "t09-acumulat",
+      "lessonRef": "content/general/tema-09/llicons/05-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 9. La ponderació de l'article 24.2:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Val per a la salut."
+        },
+        {
+          "key": "B",
+          "text": "No existeix."
+        },
+        {
+          "key": "C",
+          "text": "La fa l'empresa."
+        },
+        {
+          "key": "D",
+          "text": "Val per a dades personals que no són les de l'article 23."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Les de l'article 23 es deneguen, llevat del consentiment escrit.",
+      "explanationsIncorrect": {
+        "A": "La salut no entra en aquesta ponderació general.",
+        "B": "L'apartat existeix.",
+        "C": "No la fa l'adjudicatari."
+      }
+    },
+    {
+      "id": "t09-acumulat-q24",
+      "topic": 9,
+      "conceptId": "t09-acumulat",
+      "lessonRef": "content/general/tema-09/llicons/05-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 9. El Portal i la seu:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Són el mateix article de la Llei 29/2010."
+        },
+        {
+          "key": "B",
+          "text": "El portal enllaça seus i publica la informació de transparència. No substitueix el tema 8."
+        },
+        {
+          "key": "C",
+          "text": "El portal el crea el tècnic."
+        },
+        {
+          "key": "D",
+          "text": "La seu resol l'accés."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "L'article 5 els relaciona i no repeteix la identificació electrònica.",
+      "explanationsIncorrect": {
+        "A": "La seu del tema 8 és una altra llei.",
+        "C": "No és una creació personal.",
+        "D": "Qui resol és l'article 32."
+      }
+    },
+    {
+      "id": "t09-acumulat-q25",
+      "topic": 9,
+      "conceptId": "t09-acumulat",
+      "lessonRef": "content/general/tema-09/llicons/05-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 9. Un veí de disset anys:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Ha d'esperar als divuit."
+        },
+        {
+          "key": "B",
+          "text": "No pot, perquè no motiva."
+        },
+        {
+          "key": "C",
+          "text": "Pot exercir l'accés, article 18.3."
+        },
+        {
+          "key": "D",
+          "text": "Només pot demanar la seva salut."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "El llindar és setze anys i no cal motivació.",
+      "explanationsIncorrect": {
+        "A": "Divuit no és el precepte.",
+        "B": "La motivació no és requisit.",
+        "D": "Pot demanar informació pública, no només la salut."
+      }
+    },
+    {
+      "id": "t09-acumulat-q26",
+      "topic": 9,
+      "conceptId": "t09-acumulat",
+      "lessonRef": "content/general/tema-09/llicons/05-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 9. Còpies en paper:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Poden tenir una contraprestació que no superi el cost de l'operació."
+        },
+        {
+          "key": "B",
+          "text": "Són sempre gratuïtes, com el correu electrònic."
+        },
+        {
+          "key": "C",
+          "text": "Costen el 25 %."
+        },
+        {
+          "key": "D",
+          "text": "No es poden fer."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Article 37.2. El correu electrònic és l'apartat 1.",
+      "explanationsIncorrect": {
+        "B": "L'apartat 1 és un altre supòsit.",
+        "C": "No hi ha aquest percentatge.",
+        "D": "L'article les admet amb el límit del cost."
+      }
+    },
+    {
+      "id": "t09-acumulat-q27",
+      "topic": 9,
+      "conceptId": "t09-acumulat",
+      "lessonRef": "content/general/tema-09/llicons/05-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 9. L'adjudicatari d'un contracte de manteniment:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Resol les sol·licituds d'accés."
+        },
+        {
+          "key": "B",
+          "text": "Publica la salut dels treballadors municipals."
+        },
+        {
+          "key": "C",
+          "text": "Queda fora si el contracte és menor."
+        },
+        {
+          "key": "D",
+          "text": "Ha de facilitar la informació que el contracte inclogui, article 3.5."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "El compliment davant la ciutadania el fa efectiu l'Administració, article 3.2.",
+      "explanationsIncorrect": {
+        "A": "No és l'òrgan de l'article 32.",
+        "B": "La salut no és aquesta obligació.",
+        "C": "El menor també és contracte, article 13."
+      }
+    },
+    {
+      "id": "t09-acumulat-q28",
+      "topic": 9,
+      "conceptId": "t09-acumulat",
+      "lessonRef": "content/general/tema-09/llicons/05-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 9. Dues lleis de transparència:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Només existeix l'estatal."
+        },
+        {
+          "key": "B",
+          "text": "S'han llegit totes dues en els articles citats i no es fusionen."
+        },
+        {
+          "key": "C",
+          "text": "Només existeix la catalana i l'estatal no inclou els ens locals."
+        },
+        {
+          "key": "D",
+          "text": "Són el Reglament."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "L'estatal també inclou l'Administració local a l'article 2.1.a.",
+      "explanationsIncorrect": {
+        "A": "La catalana és la que s'aplica als casos municipals desenvolupats.",
+        "C": "L'article 2.1.a estatal els inclou.",
+        "D": "El Reglament és de dades."
+      }
+    },
+    {
+      "id": "t09-acumulat-q29",
+      "topic": 9,
+      "conceptId": "t09-acumulat",
+      "lessonRef": "content/general/tema-09/llicons/05-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 9. El tècnic, davant d'una foto i d'un informe:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Publica la foto sencera."
+        },
+        {
+          "key": "B",
+          "text": "Esborra l'informe."
+        },
+        {
+          "key": "C",
+          "text": "Separa el fet tècnic de la persona identificable i no inventa l'eina d'anonimització."
+        },
+        {
+          "key": "D",
+          "text": "Demana motivació al sol·licitant."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Article 25 i considerant 26. L'article 18 no exigeix motivació.",
+      "explanationsIncorrect": {
+        "A": "No és la regla.",
+        "B": "L'informe és informació pública.",
+        "D": "La motivació no és un requisit."
+      }
+    },
+    {
+      "id": "t09-acumulat-q30",
+      "topic": 9,
+      "conceptId": "t09-acumulat",
+      "lessonRef": "content/general/tema-09/llicons/05-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 9. Tancar el tema exigeix recordar que:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "No s'han llegit la videovigilància, les bases jurídiques senceres ni la norma local de competència."
+        },
+        {
+          "key": "B",
+          "text": "Tot l'orgànica s'ha transcrit."
+        },
+        {
+          "key": "C",
+          "text": "Els imports de Mataró consten a la llei."
+        },
+        {
+          "key": "D",
+          "text": "L'article 23 i l'article 15 diuen el mateix."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "El límit de lectura forma part de la resposta.",
+      "explanationsIncorrect": {
+        "B": "No s'ha transcrit.",
+        "C": "No hi ha imports municipals.",
+        "D": "Els articles no coincideixen."
+      }
+    }
+  ]
+}

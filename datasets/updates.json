@@ -1,0 +1,26 @@
+[
+  {
+    "version": "0.2.1",
+    "date": "2026-12-16",
+    "title": "Primera lliçó del tema 19: escomeses",
+    "topics": [19],
+    "lessons": 1,
+    "questions": 10,
+    "exercises": 1,
+    "labs": "Cap laboratori nou.",
+    "fixes": "Es distingeixen els temes parcials de la cobertura completa. Les preguntes sobre el reglament local en revisió només serveixen per practicar.",
+    "development": "Tema 19 parcial: falten cabal, pressió, pèrdues de càrrega, fitxa de repàs i test acumulatiu."
+  },
+  {
+    "version": "0.2.0",
+    "date": "2026-12-16",
+    "title": "Estudi continu i simulacres parcials",
+    "topics": [13, 14, 15, 16, 17, 18],
+    "lessons": 38,
+    "questions": 500,
+    "exercises": 38,
+    "labs": "Atles de Mataró, deu laboratoris d’electricitat, taller de luminotècnia i casos d’avaries i connectivitat.",
+    "fixes": "Correccions del padró i dels escons del Parlament Europeu sense canviar els identificadors. Els simulacres aparten les preguntes en revisió.",
+    "development": "Fontaneria: conceptes generals i escomeses (tema 19)."
+  }
+]

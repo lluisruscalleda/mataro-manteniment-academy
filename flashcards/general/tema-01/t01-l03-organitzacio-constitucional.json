@@ -1,0 +1,62 @@
+{
+  "conceptId": "t01-l03-organitzacio-constitucional",
+  "topic": 1,
+  "cards": [
+    {
+      "id": "t01-l03-fc01",
+      "topic": 1,
+      "lessonId": "t01-l03-organitzacio-constitucional",
+      "front": "Refrendament dels actes del Rei",
+      "back": "Article 56.3: sense el refrendament de l'article 64, l'acte no té validesa. L'excepció és només l'article 65.2, el nomenament i la separació lliures dels membres de la Casa. Dels actes responen les persones que els refrenden.",
+      "tags": ["Corona", "article 64"]
+    },
+    {
+      "id": "t01-l03-fc02",
+      "topic": 1,
+      "lessonId": "t01-l03-organitzacio-constitucional",
+      "front": "Ordre de successió de l'article 57.1",
+      "back": "Línia anterior abans que les posteriors; en la mateixa línia, el grau més pròxim; en el mateix grau, l'home abans que la dona; en el mateix sexe, la persona de més edat. El text consolidat del 20 de maig de 2026 manté aquesta preferència.",
+      "tags": ["Corona", "article 57"]
+    },
+    {
+      "id": "t01-l03-fc03",
+      "topic": 1,
+      "lessonId": "t01-l03-organitzacio-constitucional",
+      "front": "Investidura, article 99",
+      "back": "Primera votació: majoria absoluta dels membres del Congrés. Si no s'hi arriba, la mateixa proposta a les 48 hores per majoria simple. Si passen dos mesos des de la primera votació sense confiança, el Rei dissol les dues cambres amb el refrendament del president del Congrés.",
+      "tags": ["Govern", "article 99"]
+    },
+    {
+      "id": "t01-l03-fc04",
+      "topic": 1,
+      "lessonId": "t01-l03-organitzacio-constitucional",
+      "front": "Confiança i censura",
+      "back": "Confiança, article 112: la planteja el president i s'atorga per majoria simple dels diputats. Censura, article 113: almenys la desena part dels diputats, candidat inclòs, votació a partir del cinquè dia, majoria absoluta. Si no prospera, els signataris no en poden presentar una altra en el mateix període de sessions.",
+      "tags": ["article 112", "article 113"]
+    },
+    {
+      "id": "t01-l03-fc05",
+      "topic": 1,
+      "lessonId": "t01-l03-organitzacio-constitucional",
+      "front": "Decret legislatiu i decret llei",
+      "back": "El decret legislatiu, article 85, conté legislació delegada. El decret llei, article 86, exigeix necessitat extraordinària i urgent, no pot afectar les institucions bàsiques, el títol I, el règim autonòmic ni el dret electoral general, i el Congrés el convalida o el deroga en trenta dies des de la promulgació.",
+      "tags": ["article 85", "article 86"]
+    },
+    {
+      "id": "t01-l03-fc06",
+      "topic": 1,
+      "lessonId": "t01-l03-organitzacio-constitucional",
+      "front": "Alarma, excepció i setge",
+      "back": "Alarma: Govern, màxim quinze dies, compte al Congrés, pròrroga només amb autorització. Excepció: autorització prèvia del Congrés, màxim trenta dies prorrogables per un altre termini igual. Setge: majoria absoluta del Congrés a proposta exclusiva del Govern. Mentrestant no es dissol el Congrés.",
+      "tags": ["article 116"]
+    },
+    {
+      "id": "t01-l03-fc07",
+      "topic": 1,
+      "lessonId": "t01-l03-organitzacio-constitucional",
+      "front": "Tribunal Constitucional: composició i empara",
+      "back": "Dotze membres, nou anys, renovació per terços cada tres: quatre el Congrés, quatre el Senat, dos el Govern i dos el Consell General del Poder Judicial. L'empara, article 162.1.b, correspon a qui invoqui un interès legítim, al Defensor del Poble i al Ministeri Fiscal. Cinquanta diputats són al recurs d'inconstitucionalitat, no a l'empara.",
+      "tags": ["Tribunal Constitucional", "article 159", "article 162"]
+    }
+  ]
+}

@@ -1,0 +1,356 @@
+{
+  "conceptId": "t11-l03-aplicacions-classificacio",
+  "topic": 11,
+  "questions": [
+    {
+      "id": "t11-l03-aplicacions-classificacio-q01",
+      "topic": 11,
+      "conceptId": "t11-l03-aplicacions-classificacio",
+      "lessonRef": "content/general/tema-11/llicons/03-aplicacions-classificacio.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Tema 11, lliçó 3. La conservació ordinària d'un edifici:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "És sempre capítol 6."
+        },
+        {
+          "key": "B",
+          "text": "És sempre capítol 1."
+        },
+        {
+          "key": "C",
+          "text": "S'imputa a l'article 21, concepte 212, si no hi ha l'increment que passa al capítol 6."
+        },
+        {
+          "key": "D",
+          "text": "És un ingrés."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "L'article 21 és manteniment i conservació.",
+      "explanationsIncorrect": {
+        "A": "El 6 exigeix la reparació important amb increment.",
+        "B": "El personal és el capítol 1.",
+        "D": "No és ingrés."
+      }
+    },
+    {
+      "id": "t11-l03-aplicacions-classificacio-q02",
+      "topic": 11,
+      "conceptId": "t11-l03-aplicacions-classificacio",
+      "lessonRef": "content/general/tema-11/llicons/03-aplicacions-classificacio.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Tema 11, lliçó 3. Una reparació important que allarga la vida útil:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Passa al capítol 6."
+        },
+        {
+          "key": "B",
+          "text": "Es queda sempre al 212."
+        },
+        {
+          "key": "C",
+          "text": "És una transferència corrent."
+        },
+        {
+          "key": "D",
+          "text": "No té article."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Norma general de l'article 21.",
+      "explanationsIncorrect": {
+        "B": "El 212 és la conservació sense aquest increment.",
+        "C": "La transferència és el capítol 4.",
+        "D": "L'article 21 ho escriu."
+      }
+    },
+    {
+      "id": "t11-l03-aplicacions-classificacio-q03",
+      "topic": 11,
+      "conceptId": "t11-l03-aplicacions-classificacio",
+      "lessonRef": "content/general/tema-11/llicons/03-aplicacions-classificacio.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Tema 11, lliçó 3. Uns llums fungibles, reiteratius i sense apujar el rendiment:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Són inversió real per definició."
+        },
+        {
+          "key": "B",
+          "text": "Són capítol 9."
+        },
+        {
+          "key": "C",
+          "text": "Són el programa 163."
+        },
+        {
+          "key": "D",
+          "text": "Encaixen al capítol 2."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Característiques del capítol 2 i exemple d'enllumenat de l'article 21.",
+      "explanationsIncorrect": {
+        "A": "No compleixen el capítol 6.",
+        "B": "El 9 és financer.",
+        "C": "El 163 és neteja viària."
+      }
+    },
+    {
+      "id": "t11-l03-aplicacions-classificacio-q04",
+      "topic": 11,
+      "conceptId": "t11-l03-aplicacions-classificacio",
+      "lessonRef": "content/general/tema-11/llicons/03-aplicacions-classificacio.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 11, lliçó 3. El concepte 213 inclou:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Només obres noves d'ús general."
+        },
+        {
+          "key": "B",
+          "text": "Reparació d'instal·lacions tècniques i recanvis exclusius d'aquestes instal·lacions."
+        },
+        {
+          "key": "C",
+          "text": "Els impostos directes."
+        },
+        {
+          "key": "D",
+          "text": "El sou."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "És dins del capítol 2.",
+      "explanationsIncorrect": {
+        "A": "L'ús general de reposició és l'article 61.",
+        "C": "Són ingressos.",
+        "D": "És el capítol 1."
+      }
+    },
+    {
+      "id": "t11-l03-aplicacions-classificacio-q05",
+      "topic": 11,
+      "conceptId": "t11-l03-aplicacions-classificacio",
+      "lessonRef": "content/general/tema-11/llicons/03-aplicacions-classificacio.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 11, lliçó 3. Contractar una empresa:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Converteix tota conservació en capítol 6."
+        },
+        {
+          "key": "B",
+          "text": "És sempre el 227.06."
+        },
+        {
+          "key": "C",
+          "text": "No tria el capítol per si sol."
+        },
+        {
+          "key": "D",
+          "text": "Elimina l'article 21."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "El 227 classifica el tercer. La naturalesa tria el capítol.",
+      "explanationsIncorrect": {
+        "A": "La conservació contractada pot continuar al 2.",
+        "B": "El 227.06 és estudis, i només va al 6 si alimenten inversió.",
+        "D": "L'article 21 continua."
+      }
+    },
+    {
+      "id": "t11-l03-aplicacions-classificacio-q06",
+      "topic": 11,
+      "conceptId": "t11-l03-aplicacions-classificacio",
+      "lessonRef": "content/general/tema-11/llicons/03-aplicacions-classificacio.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 11, lliçó 3. El subconcepte 227.06:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Va al capítol 6 si l'estudi s'aplica a un projecte d'inversió."
+        },
+        {
+          "key": "B",
+          "text": "És sempre capítol 2."
+        },
+        {
+          "key": "C",
+          "text": "És el sou del tècnic."
+        },
+        {
+          "key": "D",
+          "text": "És un ingrés afectat."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "El propi subconcepte ho diu.",
+      "explanationsIncorrect": {
+        "B": "No, si el treball és d'inversió.",
+        "C": "El sou és el capítol 1.",
+        "D": "No és la classe de l'ingrés."
+      }
+    },
+    {
+      "id": "t11-l03-aplicacions-classificacio-q07",
+      "topic": 11,
+      "conceptId": "t11-l03-aplicacions-classificacio",
+      "lessonRef": "content/general/tema-11/llicons/03-aplicacions-classificacio.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 11, lliçó 3. La reposició d'un bé d'ús general amb increment de capacitat:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "És el concepte 212."
+        },
+        {
+          "key": "B",
+          "text": "És el capítol 4."
+        },
+        {
+          "key": "C",
+          "text": "És automàticament el 632 sense saber el bé."
+        },
+        {
+          "key": "D",
+          "text": "Encaixa a l'article 61."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "L'article 61 és reposició d'infraestructures i béns d'ús general.",
+      "explanationsIncorrect": {
+        "A": "El 212 no cobreix aquest increment.",
+        "B": "El 4 és transferència corrent.",
+        "C": "El 632 és reposició de servei, no d'ús general."
+      }
+    },
+    {
+      "id": "t11-l03-aplicacions-classificacio-q08",
+      "topic": 11,
+      "conceptId": "t11-l03-aplicacions-classificacio",
+      "lessonRef": "content/general/tema-11/llicons/03-aplicacions-classificacio.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Tema 11, lliçó 3. Una renovació integral sense dir si allarga la vida ni si el projecte és únic:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "És sempre 227.99."
+        },
+        {
+          "key": "B",
+          "text": "No es pot tancar en un sol capítol."
+        },
+        {
+          "key": "C",
+          "text": "És sempre capítol 1."
+        },
+        {
+          "key": "D",
+          "text": "És un percentatge de l'article 174."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "Falten els fets de l'article 21 i dels articles 62 o 63.",
+      "explanationsIncorrect": {
+        "A": "El 227 no decideix el capítol.",
+        "C": "No és personal.",
+        "D": "L'article 174 és pluriennalitat, no classificació."
+      }
+    },
+    {
+      "id": "t11-l03-aplicacions-classificacio-q09",
+      "topic": 11,
+      "conceptId": "t11-l03-aplicacions-classificacio",
+      "lessonRef": "content/general/tema-11/llicons/03-aplicacions-classificacio.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Tema 11, lliçó 3. El concepte 632:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "És conservació ordinària."
+        },
+        {
+          "key": "B",
+          "text": "És enllumenat com a programa."
+        },
+        {
+          "key": "C",
+          "text": "És edificis, dins la reposició associada al funcionament del servei."
+        },
+        {
+          "key": "D",
+          "text": "És el fons de contingència."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Article 63. No es fa servir si el bé és només d'ús general.",
+      "explanationsIncorrect": {
+        "A": "Això és el 212.",
+        "B": "El programa d'enllumenat és el 165.",
+        "D": "El fons és el capítol 5."
+      }
+    },
+    {
+      "id": "t11-l03-aplicacions-classificacio-q10",
+      "topic": 11,
+      "conceptId": "t11-l03-aplicacions-classificacio",
+      "lessonRef": "content/general/tema-11/llicons/03-aplicacions-classificacio.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Tema 11, lliçó 3. Comprar un equip inventariable, no fungible i de durada superior a l'exercici:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Té les característiques del capítol 6."
+        },
+        {
+          "key": "B",
+          "text": "És sempre un recanvi del 213."
+        },
+        {
+          "key": "C",
+          "text": "És una taxa."
+        },
+        {
+          "key": "D",
+          "text": "És una fase d'autorització."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "El capítol 6 llista aquestes característiques. Encara cal saber si és alta o reposició.",
+      "explanationsIncorrect": {
+        "B": "El 213 és reparació i recanvi exclusiu, no l'equip nou inventariable descrit.",
+        "C": "La taxa és ingrés.",
+        "D": "L'autorització és execució, no capítol."
+      }
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "conceptId": "t17-l03-avaries-illuminacio",
+  "topic": 17,
+  "cards": [
+    {
+      "id": "t17-l03-fc01",
+      "topic": 17,
+      "lessonId": "t17-l03-avaries-illuminacio",
+      "front": "Quina funció fa el driver d’un LED?",
+      "back": "Adequa l’alimentació elèctrica al mòdul emissor. També pot participar en la regulació.",
+      "tags": [
+        "tema-17",
+        "avaries-illuminacio"
+      ]
+    },
+    {
+      "id": "t17-l03-fc02",
+      "topic": 17,
+      "lessonId": "t17-l03-avaries-illuminacio",
+      "front": "Quina unitat descriu la llum rebuda sobre una superfície?",
+      "back": "El lux mesura il·luminància. El lumen mesura flux lluminós.",
+      "tags": [
+        "tema-17",
+        "avaries-illuminacio"
+      ]
+    },
+    {
+      "id": "t17-l03-fc03",
+      "topic": 17,
+      "lessonId": "t17-l03-avaries-illuminacio",
+      "front": "Un quocient de 40 a l’eix d’evacuació és admissible?",
+      "back": "No. La ITC-BT-28, 3.1.1, exigeix una relació màxim/mínim inferior a 40.",
+      "tags": [
+        "tema-17",
+        "avaries-illuminacio"
+      ]
+    },
+    {
+      "id": "t17-l03-fc04",
+      "topic": 17,
+      "lessonId": "t17-l03-avaries-illuminacio",
+      "front": "Quina anàlisi correspon al titular de l’exterior inclòs al RD 1890/2008?",
+      "back": "La dels consums anuals i l’evolució, com a mínim una vegada l’any.",
+      "tags": [
+        "tema-17",
+        "avaries-illuminacio"
+      ]
+    },
+    {
+      "id": "t17-l03-fc05",
+      "topic": 17,
+      "lessonId": "t17-l03-avaries-illuminacio",
+      "front": "Des de quan compten els cinc anys de la ITC-EA-06?",
+      "back": "Des de l’execució de l’operació de manteniment corresponent.",
+      "tags": [
+        "tema-17",
+        "avaries-illuminacio"
+      ]
+    }
+  ]
+}

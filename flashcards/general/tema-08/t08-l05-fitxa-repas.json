@@ -1,0 +1,56 @@
+{
+  "conceptId": "t08-l05-fitxa-repas",
+  "topic": 8,
+  "cards": [
+    {
+      "id": "t08-l05-fc01",
+      "topic": 8,
+      "lessonId": "t08-l05",
+      "front": "Àmbit",
+      "back": "Ajuntament: Llei 29/2010. Generalitat: Decret 76/2020.",
+      "tags": [
+        "tema-8"
+      ]
+    },
+    {
+      "id": "t08-l05-fc02",
+      "topic": 8,
+      "lessonId": "t08-l05",
+      "front": "Signatura vigent a la lliçó",
+      "back": "Articles 9 a 11 de la Llei 39/2015. La Llei 59/2003 no s'ensenya.",
+      "tags": [
+        "tema-8"
+      ]
+    },
+    {
+      "id": "t08-l05-fc03",
+      "topic": 8,
+      "lessonId": "t08-l05",
+      "front": "Foto",
+      "back": "No és document de l'expedient si no compleix l'article 26.",
+      "tags": [
+        "tema-8"
+      ]
+    },
+    {
+      "id": "t08-l05-fc04",
+      "topic": 8,
+      "lessonId": "t08-l05",
+      "front": "No llegit",
+      "back": "Llei 40/2015 article per article, esquemes, Llei 6/2020, catàleg de l'AOC i seu municipal.",
+      "tags": [
+        "tema-8"
+      ]
+    },
+    {
+      "id": "t08-l05-fc05",
+      "topic": 8,
+      "lessonId": "t08-l05",
+      "front": "Cas de manteniment",
+      "back": "Informe propi signat, foto documentada, empresa pel seu canal, acta a l'arxiu, servei veí amb constància.",
+      "tags": [
+        "tema-8"
+      ]
+    }
+  ]
+}

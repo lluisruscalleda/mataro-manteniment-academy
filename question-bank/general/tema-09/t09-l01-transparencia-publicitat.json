@@ -1,0 +1,356 @@
+{
+  "conceptId": "t09-l01-transparencia-publicitat",
+  "topic": 9,
+  "questions": [
+    {
+      "id": "t09-l01-transparencia-publicitat-q01",
+      "topic": 9,
+      "conceptId": "t09-l01-transparencia-publicitat",
+      "lessonRef": "content/general/tema-09/llicons/01-transparencia-publicitat.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Tema 9, lliçó 1. La transparència de l'article 2.a és:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Només contestar si algú presenta una sol·licitud."
+        },
+        {
+          "key": "B",
+          "text": "El dret d'accés de l'article 18."
+        },
+        {
+          "key": "C",
+          "text": "L'acció proactiva de fer conèixer la informació, de manera permanent i actualitzada."
+        },
+        {
+          "key": "D",
+          "text": "La protecció de dades de l'article 23."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "L'accés és una altra definició, la de l'article 2.c.",
+      "explanationsIncorrect": {
+        "A": "Això és l'accés, no la transparència.",
+        "B": "L'article 18 és el dret subjectiu.",
+        "D": "L'article 23 és un límit."
+      }
+    },
+    {
+      "id": "t09-l01-transparencia-publicitat-q02",
+      "topic": 9,
+      "conceptId": "t09-l01-transparencia-publicitat",
+      "lessonRef": "content/general/tema-09/llicons/01-transparencia-publicitat.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Tema 9, lliçó 1. L'Ajuntament de Mataró entra a la Llei 19/2014 per:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "L'article 3.1.a, com a ens local de Catalunya."
+        },
+        {
+          "key": "B",
+          "text": "L'article 3.4, només si rep una subvenció."
+        },
+        {
+          "key": "C",
+          "text": "El Decret 76/2020."
+        },
+        {
+          "key": "D",
+          "text": "Una exclusió expressa dels municipis."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "La lletra a inclou l'Administració local.",
+      "explanationsIncorrect": {
+        "B": "L'article 3.4 és per a entitats privades subvencionades.",
+        "C": "El decret no és aquesta llei.",
+        "D": "La llei no exclou els municipis."
+      }
+    },
+    {
+      "id": "t09-l01-transparencia-publicitat-q03",
+      "topic": 9,
+      "conceptId": "t09-l01-transparencia-publicitat",
+      "lessonRef": "content/general/tema-09/llicons/01-transparencia-publicitat.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Tema 9, lliçó 1. Un contracte menor de manteniment:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "En queda fora pel fet de ser menor."
+        },
+        {
+          "key": "B",
+          "text": "Només es publica si supera 100.000 euros."
+        },
+        {
+          "key": "C",
+          "text": "El publica el tècnic al seu telèfon."
+        },
+        {
+          "key": "D",
+          "text": "Està inclòs a la transparència contractual de l'article 13.1."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "L'article diu tots els contractes, inclosos els menors.",
+      "explanationsIncorrect": {
+        "A": "El menor hi és inclòs.",
+        "B": "100.000 euros és el llindar de l'article 3.4, no del contracte menor.",
+        "C": "No és una publicació particular."
+      }
+    },
+    {
+      "id": "t09-l01-transparencia-publicitat-q04",
+      "topic": 9,
+      "conceptId": "t09-l01-transparencia-publicitat",
+      "lessonRef": "content/general/tema-09/llicons/01-transparencia-publicitat.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 9, lliçó 1. Les dades dels contractes subscrits s'han de referir, com a mínim:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "A l'últim mes."
+        },
+        {
+          "key": "B",
+          "text": "Als darrers cinc anys."
+        },
+        {
+          "key": "C",
+          "text": "A trenta dies."
+        },
+        {
+          "key": "D",
+          "text": "A un any, que és el termini de resoldre."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "Ho diu l'article 13.1.d.",
+      "explanationsIncorrect": {
+        "A": "No és el període de l'article.",
+        "C": "Trenta dies és el lliurament de l'accés.",
+        "D": "Un mes és el termini de resolució, no aquesta publicitat."
+      }
+    },
+    {
+      "id": "t09-l01-transparencia-publicitat-q05",
+      "topic": 9,
+      "conceptId": "t09-l01-transparencia-publicitat",
+      "lessonRef": "content/general/tema-09/llicons/01-transparencia-publicitat.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 9, lliçó 1. L'article 3.4 estén obligacions del títol II a entitats privades si:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Qualsevol empresa contractista, sense llindar."
+        },
+        {
+          "key": "B",
+          "text": "Només les que superen el 25 % del volum de negoci."
+        },
+        {
+          "key": "C",
+          "text": "Reben més de 100.000 euros anuals, o almenys el 40 % dels ingressos quan passen de 5.000 euros."
+        },
+        {
+          "key": "D",
+          "text": "Cap empresa privada."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Són els dos supòsits de l'apartat.",
+      "explanationsIncorrect": {
+        "A": "El contractista informa per l'article 3.2 i 3.5, amb altres condicions.",
+        "B": "El 25 % és el de les retribucions directives de l'article 3.2.",
+        "D": "L'apartat les inclou si es compleix el llindar."
+      }
+    },
+    {
+      "id": "t09-l01-transparencia-publicitat-q06",
+      "topic": 9,
+      "conceptId": "t09-l01-transparencia-publicitat",
+      "lessonRef": "content/general/tema-09/llicons/01-transparencia-publicitat.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 9, lliçó 1. El Portal de la Transparència:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "L'organitza la Generalitat i pot enllaçar el portal local."
+        },
+        {
+          "key": "B",
+          "text": "El crea cada tècnic de manteniment."
+        },
+        {
+          "key": "C",
+          "text": "Substitueix la seu electrònica del tema 8."
+        },
+        {
+          "key": "D",
+          "text": "Només publica contractes de l'Estat."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Article 5.5.",
+      "explanationsIncorrect": {
+        "B": "No és una eina personal.",
+        "C": "La seu és una altra peça.",
+        "D": "Integra les administracions locals."
+      }
+    },
+    {
+      "id": "t09-l01-transparencia-publicitat-q07",
+      "topic": 9,
+      "conceptId": "t09-l01-transparencia-publicitat",
+      "lessonRef": "content/general/tema-09/llicons/01-transparencia-publicitat.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 9, lliçó 1. La Llei 19/2013, article 2.1.a:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Exclou els ajuntaments."
+        },
+        {
+          "key": "B",
+          "text": "És la norma que deroga la llei catalana, segons un article que s'ha llegit."
+        },
+        {
+          "key": "C",
+          "text": "Fixa el cens de Mataró."
+        },
+        {
+          "key": "D",
+          "text": "També inclou les entitats de l'Administració local."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "S'ha llegit la inclusió. No s'ha llegit una regla de prevalença article per article.",
+      "explanationsIncorrect": {
+        "A": "La lletra a els inclou.",
+        "B": "No s'ha llegit aquesta derogació.",
+        "C": "El cens és de l'INE."
+      }
+    },
+    {
+      "id": "t09-l01-transparencia-publicitat-q08",
+      "topic": 9,
+      "conceptId": "t09-l01-transparencia-publicitat",
+      "lessonRef": "content/general/tema-09/llicons/01-transparencia-publicitat.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Tema 9, lliçó 1. L'article 7 diu que una limitació de la transparència:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "La pot decidir el tècnic per prudència."
+        },
+        {
+          "key": "B",
+          "text": "Ha de tenir un límit o una excepció en una norma amb rang de llei."
+        },
+        {
+          "key": "C",
+          "text": "Només existeix per als contractes majors."
+        },
+        {
+          "key": "D",
+          "text": "No existeix."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "La transparència s'interpreta de manera preferent.",
+      "explanationsIncorrect": {
+        "A": "La prudència no és la norma.",
+        "C": "Els límits no depenen de la quantia del contracte.",
+        "D": "L'article els preveu."
+      }
+    },
+    {
+      "id": "t09-l01-transparencia-publicitat-q09",
+      "topic": 9,
+      "conceptId": "t09-l01-transparencia-publicitat",
+      "lessonRef": "content/general/tema-09/llicons/01-transparencia-publicitat.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Tema 9, lliçó 1. El text llegit de la Llei 19/2014 és:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "L'edició catalana del portal, ja confrontada article per article."
+        },
+        {
+          "key": "B",
+          "text": "El text inicial de 2014 sense consolidar."
+        },
+        {
+          "key": "C",
+          "text": "El consolidat castellà del BOE-A-2015-470, amb actualització publicada el 13 de juliol de 2026."
+        },
+        {
+          "key": "D",
+          "text": "Una ordenança de Mataró."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "No s'ha obert el portal català d'aquesta llei.",
+      "explanationsIncorrect": {
+        "A": "No s'ha confrontat aquesta edició.",
+        "B": "El consolidat incorpora modificacions posteriors.",
+        "D": "No s'ha llegit l'ordenança."
+      }
+    },
+    {
+      "id": "t09-l01-transparencia-publicitat-q10",
+      "topic": 9,
+      "conceptId": "t09-l01-transparencia-publicitat",
+      "lessonRef": "content/general/tema-09/llicons/01-transparencia-publicitat.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Tema 9, lliçó 1. Els informes i estudis:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Són matèria de publicitat activa, article 8.h."
+        },
+        {
+          "key": "B",
+          "text": "Només es coneixen si hi ha motivació."
+        },
+        {
+          "key": "C",
+          "text": "Són sempre dades de salut."
+        },
+        {
+          "key": "D",
+          "text": "Queden fora de la informació pública."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "L'article 8.h els enumera. L'abast concret el completen els articles 9 a 15.",
+      "explanationsIncorrect": {
+        "B": "L'accés no exigeix motivació, i la publicitat és d'ofici.",
+        "C": "Un informe tècnic no és, per si sol, una dada de salut.",
+        "D": "L'article 2.b els pot incloure."
+      }
+    }
+  ]
+}

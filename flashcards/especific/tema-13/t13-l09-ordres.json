@@ -1,0 +1,51 @@
+{
+  "topic": 13,
+  "conceptId": "t13-l09-ordres",
+  "cards": [
+    {
+      "id": "t13-l09-fc01",
+      "front": "Quines responsabilitats contrastaries abans de programar una actuació?",
+      "back": "Titularitat del bé, gestió del servei i manteniment concret de l’actiu.",
+      "tags": [
+        "Mataró",
+        "ordres"
+      ]
+    },
+    {
+      "id": "t13-l09-fc02",
+      "front": "Com tractaries un perill amb titularitat desconeguda?",
+      "back": "Activa l’avís de risc sense demora; confirma l’encàrrec abans d’assignar la reparació.",
+      "tags": [
+        "Mataró",
+        "ordres"
+      ]
+    },
+    {
+      "id": "t13-l09-fc03",
+      "front": "Per què una distància geodèsica no dona el temps de ruta?",
+      "back": "No incorpora la xarxa de circulació, els accessos, les barreres ni les esperes.",
+      "tags": [
+        "Mataró",
+        "ordres"
+      ]
+    },
+    {
+      "id": "t13-l09-fc04",
+      "front": "Com s’agrupen les ordres?",
+      "back": "Primer risc i continuïtat, després franges i agrupació geogràfica.",
+      "tags": [
+        "Mataró",
+        "ordres"
+      ]
+    },
+    {
+      "id": "t13-l09-fc05",
+      "front": "Quan es documenta el tancament?",
+      "back": "Cal deixar constància del resultat verificat i dels pendents; comunicar no equival a reparar.",
+      "tags": [
+        "Mataró",
+        "ordres"
+      ]
+    }
+  ]
+}

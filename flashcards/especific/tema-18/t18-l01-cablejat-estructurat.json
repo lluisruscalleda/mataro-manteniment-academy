@@ -1,0 +1,66 @@
+{
+  "conceptId": "t18-l01-cablejat-estructurat",
+  "topic": 18,
+  "cards": [
+    {
+      "id": "t18-l01-fc01",
+      "topic": 18,
+      "lessonId": "t18-l01",
+      "conceptId": "t18-l01-cablejat-estructurat",
+      "front": "Què hi ha entre presa i panell en el model simple?",
+      "back": "L’enllaç permanent, amb cable fix i terminacions.",
+      "tags": [
+        "tema-18",
+        "cablejat-estructurat"
+      ]
+    },
+    {
+      "id": "t18-l01-fc02",
+      "topic": 18,
+      "lessonId": "t18-l01",
+      "conceptId": "t18-l01-cablejat-estructurat",
+      "front": "Què suma el canal a l’enllaç permanent?",
+      "back": "Els cordons d’usuari i d’equip en aquest model.",
+      "tags": [
+        "tema-18",
+        "cablejat-estructurat"
+      ]
+    },
+    {
+      "id": "t18-l01-fc03",
+      "topic": 18,
+      "lessonId": "t18-l01",
+      "conceptId": "t18-l01-cablejat-estructurat",
+      "front": "Com es reconeix un troncal?",
+      "back": "Uneix distribuïdors, encara que siguin a la mateixa planta.",
+      "tags": [
+        "tema-18",
+        "cablejat-estructurat"
+      ]
+    },
+    {
+      "id": "t18-l01-fc04",
+      "topic": 18,
+      "lessonId": "t18-l01",
+      "conceptId": "t18-l01-cablejat-estructurat",
+      "front": "Què aporta el bastidor?",
+      "back": "Suport físic per a panells, guies i equips.",
+      "tags": [
+        "tema-18",
+        "cablejat-estructurat"
+      ]
+    },
+    {
+      "id": "t18-l01-fc05",
+      "topic": 18,
+      "lessonId": "t18-l01",
+      "conceptId": "t18-l01-cablejat-estructurat",
+      "front": "Quina dada varia sense canviar la presa?",
+      "back": "L’assignació de la posició del panell a un port actiu.",
+      "tags": [
+        "tema-18",
+        "cablejat-estructurat"
+      ]
+    }
+  ]
+}

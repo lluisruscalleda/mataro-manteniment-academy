@@ -1,0 +1,236 @@
+{
+  "conceptId": "t04-l01-estructura-principis",
+  "topic": 4,
+  "questions": [
+    {
+      "id": "t04-l01-q01",
+      "topic": 4,
+      "conceptId": "t04-l01-estructura-principis",
+      "lessonRef": "content/general/tema-04/llicons/01-estructura-principis.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "La Llei orgànica 6/2006, segons el consolidat del BOE:",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "És la Constitució de Catalunya i entra en vigor el dia de l'aprovació de les Corts." },
+        { "key": "B", "text": "No es va publicar al BOE." },
+        { "key": "C", "text": "Es va publicar al BOE el 20 de juliol de 2006 i va entrar en vigor el 9 d'agost de 2006." },
+        { "key": "D", "text": "És un reglament orgànic municipal." }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "La fórmula de sanció diu que les Corts l'han aprovada i que els ciutadans de Catalunya l'han ratificada en referèndum. La data del referèndum no és a la capçalera.",
+      "explanationsIncorrect": {
+        "A": "L'article 1 la situa d'acord amb la Constitució. No és una constitució a part.",
+        "B": "El BOE núm. 172, de 20 de juliol de 2006, la publica.",
+        "D": "El ROM és una norma municipal. Això és l'Estatut."
+      }
+    },
+    {
+      "id": "t04-l01-q02",
+      "topic": 4,
+      "conceptId": "t04-l01-estructura-principis",
+      "lessonRef": "content/general/tema-04/llicons/01-estructura-principis.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Les referències del preàmbul a Catalunya com a nació i a la realitat nacional:",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "No tenen eficàcia jurídica, segons la STC 31/2010." },
+        { "key": "B", "text": "Són un article i obliguen com l'article 1." },
+        { "key": "C", "text": "Modifiquen l'article 2 de la Constitució." },
+        { "key": "D", "text": "Defineixen les competències exclusives." }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "És el punt 1 del fall. L'article 1, que sí que obliga, parla de nacionalitat i de comunitat autònoma.",
+      "explanationsIncorrect": {
+        "B": "El preàmbul no té, en aquestes mencions, la força d'un precepte.",
+        "C": "La sentència no fa aquesta modificació.",
+        "D": "Les competències no surten del preàmbul."
+      }
+    },
+    {
+      "id": "t04-l01-q03",
+      "topic": 4,
+      "conceptId": "t04-l01-estructura-principis",
+      "lessonRef": "content/general/tema-04/llicons/01-estructura-principis.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "L'article 1 diu que Catalunya:",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "És un Estat sobirà." },
+        { "key": "B", "text": "No té norma institucional bàsica." },
+        { "key": "C", "text": "S'organitza només pels articles 148 i 149." },
+        { "key": "D", "text": "Com a nacionalitat, exerceix l'autogovern constituïda en comunitat autònoma d'acord amb la Constitució i l'Estatut, que és la seva norma institucional bàsica." }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Aquesta és la frase de l'article 1.",
+      "explanationsIncorrect": {
+        "A": "No diu que sigui un Estat sobirà.",
+        "B": "L'Estatut és precisament aquesta norma.",
+        "C": "Aquests articles constitucionals no substitueixen l'Estatut."
+      }
+    },
+    {
+      "id": "t04-l01-q04",
+      "topic": 4,
+      "conceptId": "t04-l01-estructura-principis",
+      "lessonRef": "content/general/tema-04/llicons/01-estructura-principis.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "La STC 31/2010 declara nul·la, a l'article 6.1:",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "Tot l'article 6, inclosa l'oficialitat del castellà." },
+        { "key": "B", "text": "L'expressió «y preferente»." },
+        { "key": "C", "text": "L'oficialitat de l'aranès." },
+        { "key": "D", "text": "La condició de llengua pròpia." }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "No es pot ensenyar el català com a llengua d'ús preferent. L'apartat 2, sobre l'oficialitat del castellà, no és aquest incís.",
+      "explanationsIncorrect": {
+        "A": "L'oficialitat del castellà és a l'apartat 2 i no forma part d'aquesta nul·litat.",
+        "C": "L'article 6.5 no és l'incís anul·lat.",
+        "D": "La condició de llengua pròpia roman a l'apartat 1."
+      }
+    },
+    {
+      "id": "t04-l01-q05",
+      "topic": 4,
+      "conceptId": "t04-l01-estructura-principis",
+      "lessonRef": "content/general/tema-04/llicons/01-estructura-principis.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Segons l'article 6.2:",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "Només el català és oficial a Catalunya." },
+        { "key": "B", "text": "El castellà no es pot usar davant l'Administració." },
+        { "key": "C", "text": "El català és llengua oficial de Catalunya i també ho és el castellà. Tothom té dret a usar les dues, i els ciutadans de Catalunya tenen el dret i el deure de conèixer-les." },
+        { "key": "D", "text": "L'aranès substitueix el castellà." }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "L'apartat no està anul·lat. La sentència l'admet amb la interpretació del fonament 14.b, que la lliçó no desplega.",
+      "explanationsIncorrect": {
+        "A": "El precepte declara oficials les dues llengües.",
+        "B": "El dret d'usar-les és de totes les persones.",
+        "D": "L'aranès és oficial a més a més, article 6.5, i no substitueix el castellà."
+      }
+    },
+    {
+      "id": "t04-l01-q06",
+      "topic": 4,
+      "conceptId": "t04-l01-estructura-principis",
+      "lessonRef": "content/general/tema-04/llicons/01-estructura-principis.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "La capital i la festa de Catalunya són:",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "Barcelona i el Dia Onze de Setembre." },
+        { "key": "B", "text": "Tarragona i el 23 d'abril." },
+        { "key": "C", "text": "Girona i el 6 de desembre." },
+        { "key": "D", "text": "Lleida i l'11 de setembre de 1714, com a única data històrica de l'article 8." }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Articles 10 i 8.3. La bandera és la de quatre barres vermelles sobre fons groc i l'himne és «Els segadors».",
+      "explanationsIncorrect": {
+        "B": "Ni la capital ni la festa coincideixen.",
+        "C": "El 6 de desembre no és la festa de l'article 8.",
+        "D": "L'article 8.3 diu el Dia Onze de Setembre, no una explicació històrica ni una altra capital."
+      }
+    },
+    {
+      "id": "t04-l01-q07",
+      "topic": 4,
+      "conceptId": "t04-l01-estructura-principis",
+      "lessonRef": "content/general/tema-04/llicons/01-estructura-principis.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "La reforma dels títols I i II exigeix:",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "Majoria absoluta del Parlament i prou." },
+        { "key": "B", "text": "Només un referèndum, sense les Corts." },
+        { "key": "C", "text": "La majoria de tres cinquenes parts del Senat." },
+        { "key": "D", "text": "Dues terceres parts dels membres del Parlament, la ratificació de les Corts per llei orgànica i el referèndum positiu dels electors." }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Article 222.1.b. Si les Corts es declaren afectades en trenta dies, se segueix l'article 223.",
+      "explanationsIncorrect": {
+        "A": "La majoria estatutària és de dues terceres parts i no s'acaba al Parlament.",
+        "B": "Cal la llei orgànica de les Corts.",
+        "C": "No és la majoria que escriu l'article 222."
+      }
+    },
+    {
+      "id": "t04-l01-q08",
+      "topic": 4,
+      "conceptId": "t04-l01-estructura-principis",
+      "lessonRef": "content/general/tema-04/llicons/01-estructura-principis.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Qui pot proposar la iniciativa de reforma de l'article 222, a més del Parlament i del Govern?",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "Només el president del Govern de l'Estat." },
+        { "key": "B", "text": "Un mínim del 20 % dels plens municipals que representin un mínim del 20 % de la població, o 300.000 signatures acreditades." },
+        { "key": "C", "text": "Qualsevol regidor de Mataró, sense més requisits." },
+        { "key": "D", "text": "El Defensor del Ciutadà." }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "Article 222.1.a. Els ajuntaments proposen al Parlament que exerceixi la iniciativa. Les Corts són titulars de la iniciativa a l'article 223, no en aquest supòsit inicial.",
+      "explanationsIncorrect": {
+        "A": "No és el titular d'aquesta iniciativa.",
+        "C": "No hi ha una iniciativa individual d'un regidor.",
+        "D": "El ROM no atribueix al Defensor la reforma de l'Estatut."
+      }
+    },
+    {
+      "id": "t04-l01-q09",
+      "topic": 4,
+      "conceptId": "t04-l01-estructura-principis",
+      "lessonRef": "content/general/tema-04/llicons/01-estructura-principis.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Els municipis, segons l'article 2.3:",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "Perden l'autonomia perquè integren el sistema institucional de la Generalitat." },
+        { "key": "B", "text": "No formen part de cap sistema institucional." },
+        { "key": "C", "text": "Integren el sistema institucional de la Generalitat com a ens d'organització territorial, sense perjudici de la seva autonomia." },
+        { "key": "D", "text": "Són òrgans del Parlament." }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "El precepte hi inclou també les vegueries, les comarques i els altres ens locals que determinin les lleis.",
+      "explanationsIncorrect": {
+        "A": "La frase final salva l'autonomia.",
+        "B": "L'article 2.3 els hi integra.",
+        "D": "No són òrgans del Parlament."
+      }
+    },
+    {
+      "id": "t04-l01-q10",
+      "topic": 4,
+      "conceptId": "t04-l01-estructura-principis",
+      "lessonRef": "content/general/tema-04/llicons/01-estructura-principis.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "On és el catàleg de matèries competencials de la Generalitat?",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "Als articles 116 a 173 de l'Estatut, no a l'article 148 ni a l'article 149 de la Constitució." },
+        { "key": "B", "text": "Només a l'article 148." },
+        { "key": "C", "text": "Només a l'article 149." },
+        { "key": "D", "text": "Al preàmbul." }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "La tipologia funcional és als articles 110 a 112. Les matèries comencen a l'article 116 i arriben fins al 173.",
+      "explanationsIncorrect": {
+        "B": "L'article 148 no és la llista assumida per Catalunya.",
+        "C": "L'article 149 reserva competències a l'Estat.",
+        "D": "El preàmbul no distribueix competències i, en les mencions de nació, no té eficàcia jurídica."
+      }
+    }
+  ]
+}

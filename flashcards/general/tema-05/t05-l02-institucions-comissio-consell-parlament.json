@@ -1,0 +1,13 @@
+{
+  "conceptId": "t05-l02-institucions-comissio-consell-parlament",
+  "topic": 5,
+  "cards": [
+    { "id": "t05-l02-fc01", "topic": 5, "lessonId": "t05-l02-institucions-comissio-consell-parlament", "front": "Les set institucions", "back": "Parlament Europeu, Consell Europeu, Consell, Comissió, Tribunal de Justícia de la Unió Europea, Banc Central Europeu i Tribunal de Comptes. El Consell d'Europa no hi és.", "tags": ["institucions"] },
+    { "id": "t05-l02-fc02", "topic": 5, "lessonId": "t05-l02-institucions-comissio-consell-parlament", "front": "Consell Europeu i Consell", "back": "El Consell Europeu no legisla. El Consell legisla amb el Parlament i vota, com a regla, per majoria qualificada.", "tags": ["Consell"] },
+    { "id": "t05-l02-fc03", "topic": 5, "lessonId": "t05-l02-institucions-comissio-consell-parlament", "front": "Majoria qualificada ordinària", "back": "Article 16.4: 55 % dels membres, almenys quinze, i 65 % de la població. Bloqueig: almenys quatre.", "tags": ["vot"] },
+    { "id": "t05-l02-fc04", "topic": 5, "lessonId": "t05-l02-institucions-comissio-consell-parlament", "front": "Majoria qualificada del 72 %", "back": "Article 238.2: quan el Consell no actua a proposta de la Comissió ni de l'Alt Representant. També el 65 % de la població.", "tags": ["vot"] },
+    { "id": "t05-l02-fc05", "topic": 5, "lessonId": "t05-l02-institucions-comissio-consell-parlament", "front": "Alt Representant", "back": "Presideix Afers Exteriors i és vicepresident o vicepresidenta de la Comissió. No és el secretari general.", "tags": ["Alt Representant"] },
+    { "id": "t05-l02-fc06", "topic": 5, "lessonId": "t05-l02-institucions-comissio-consell-parlament", "front": "Composició que no es pregunta", "back": "Ni 27 comissaris, ni 720 escons, ni 61 d'Espanya. El tractat obert dona dos terços, llevat de decisió no llegida, i el sostre de 750 més el president o presidenta.", "tags": ["xifres"] },
+    { "id": "t05-l02-fc07", "topic": 5, "lessonId": "t05-l02-institucions-comissio-consell-parlament", "front": "Mandats", "back": "Parlament i Comissió: cinc anys. Presidència del Consell Europeu: dos anys i mig, una sola renovació, sense mandat nacional.", "tags": ["mandats"] }
+  ]
+}

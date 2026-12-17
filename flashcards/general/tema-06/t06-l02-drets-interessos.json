@@ -1,0 +1,13 @@
+{
+  "conceptId": "t06-l02-drets-interessos",
+  "topic": 6,
+  "cards": [
+    {"id": "t06-l02-fc01", "topic": 6, "lessonId": "t06-l02-drets-interessos", "front": "Article 4.1.a", "back": "Qui promou el procediment com a titular d'un dret o d'un interès legítim.", "tags": ["interessat"]},
+    {"id": "t06-l02-fc02", "topic": 6, "lessonId": "t06-l02-drets-interessos", "front": "Article 4.1.b", "back": "Dret que la decisió pot afectar, encara que no s'hagi iniciat el procediment. No escriu la personació.", "tags": ["dret"]},
+    {"id": "t06-l02-fc03", "topic": 6, "lessonId": "t06-l02-drets-interessos", "front": "Article 4.1.c", "back": "Interès legítim afectable i personació abans de la resolució definitiva.", "tags": ["interès"]},
+    {"id": "t06-l02-fc04", "topic": 6, "lessonId": "t06-l02-drets-interessos", "front": "Article 4.2 i 4.3", "back": "Col·lectius en els termes que la llei reconegui. El drethavent succeeix en qualsevol estat.", "tags": ["interessat"]},
+    {"id": "t06-l02-fc05", "topic": 6, "lessonId": "t06-l02-drets-interessos", "front": "Article 8", "back": "Comunicar la tramitació a qui l'expedient identifica amb un dret o un interès legítim directe, si no hi ha hagut publicitat.", "tags": ["comunicació"]},
+    {"id": "t06-l02-fc06", "topic": 6, "lessonId": "t06-l02-drets-interessos", "front": "Article 35.1.a", "back": "Motivar l'acte que limita un dret subjectiu o un interès legítim.", "tags": ["motivació"]},
+    {"id": "t06-l02-fc07", "topic": 6, "lessonId": "t06-l02-drets-interessos", "front": "Doctrina i llei", "back": "La definició de manual no és l'article 4. La llei és la diferència entre les lletres b i c. L'acció popular no s'ha obert.", "tags": ["límits"]}
+  ]
+}

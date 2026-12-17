@@ -1,0 +1,277 @@
+{
+  "conceptId": "t02-l02-drets-deures-ciutadans",
+  "topic": 2,
+  "lessonId": "t02-l02-drets-deures-ciutadans",
+  "questions": [
+    {
+      "id": "t02-l02-q01",
+      "topic": 2,
+      "lessonId": "t02-l02-drets-deures-ciutadans",
+      "block": "general",
+      "questionType": "normative",
+      "difficulty": "basic",
+      "prompt": "Què estableix l'article 30.1?",
+      "options": [
+        { "key": "A", "text": "Només el deure de pagar impostos." },
+        { "key": "B", "text": "Els espanyols tenen el dret i el deure de defensar Espanya." },
+        { "key": "C", "text": "Tothom té el deure de fer el servei militar, i la Constitució en fixa la durada." },
+        { "key": "D", "text": "La defensa d'Espanya correspon només a les Forces Armades, sense cap deure dels ciutadans." }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "L'article 30.1 predica dels espanyols, alhora, el dret i el deure de defensar Espanya. La durada del servei no és al precepte.",
+      "explanationsIncorrect": {
+        "A": "El deure de contribuir és l'article 31, no l'article 30.1.",
+        "C": "L'article 30.2 remet les obligacions militars a la llei. No en fixa la durada ni diu que sigui universal avui.",
+        "D": "El precepte imposa el dret i el deure als espanyols. Les Forces Armades són l'article 8."
+      },
+      "source": "BOE-A-1978-31229, article 30.1, text consolidat consultat el 16/12/2026",
+      "normativeReference": "Article 30.1 de la Constitució espanyola",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t02-l02-q02",
+      "topic": 2,
+      "lessonId": "t02-l02-drets-deures-ciutadans",
+      "block": "general",
+      "questionType": "normative",
+      "difficulty": "basic",
+      "prompt": "Quins principis inspiren el sistema tributari segons l'article 31.1?",
+      "options": [
+        { "key": "A", "text": "L'anualitat i la pròrroga automàtica dels pressupostos." },
+        { "key": "B", "text": "El benefici industrial i els costos indirectes de l'obra." },
+        { "key": "C", "text": "La llibertat d'empresa i la planificació, sense cap límit a la confiscació." },
+        { "key": "D", "text": "La igualtat i la progressivitat, segons la capacitat econòmica, i en cap cas amb abast confiscatori." }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "L'article 31.1 imposa un sistema just, segons la capacitat econòmica, inspirat en la igualtat i la progressivitat, sense abast confiscatori. No és el pressupost municipal ni el d'obra.",
+      "explanationsIncorrect": {
+        "A": "L'anualitat i la pròrroga són de l'article 134, els pressupostos generals de l'Estat.",
+        "B": "Això és el pressupost d'obra del tema 34, no l'article 31.",
+        "C": "La llibertat d'empresa és l'article 38. L'article 31.1 prohibeix l'abast confiscatori."
+      },
+      "source": "BOE-A-1978-31229, article 31.1, text consolidat consultat el 16/12/2026",
+      "normativeReference": "Article 31.1 de la Constitució espanyola",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t02-l02-q03",
+      "topic": 2,
+      "lessonId": "t02-l02-drets-deures-ciutadans",
+      "block": "general",
+      "questionType": "normative",
+      "difficulty": "basic",
+      "prompt": "A qui atribueix l'article 35.1 el deure de treballar i el dret a una remuneració suficient?",
+      "options": [
+        { "key": "A", "text": "A tots els espanyols, amb prohibició de discriminar la remuneració per raó de sexe." },
+        { "key": "B", "text": "Només als funcionaris de l'Administració local." },
+        { "key": "C", "text": "Només als empresaris, que tenen el deure de contractar." },
+        { "key": "D", "text": "A tothom que resideixi a Espanya, i la Constitució en fixa el salari mínim." }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "L'article 35.1 parla de tots els espanyols: deure de treballar, dret al treball, lliure elecció, promoció i remuneració suficient sense discriminació per raó de sexe. No fixa l'import.",
+      "explanationsIncorrect": {
+        "B": "El subjecte no són només els funcionaris locals.",
+        "C": "El deure i el dret són dels espanyols, no un deure empresarial de contractar.",
+        "D": "El subjecte són els espanyols. El salari mínim no és a l'article. L'estatut dels treballadors el remet a la llei, no oberta."
+      },
+      "source": "BOE-A-1978-31229, article 35.1, text consolidat consultat el 16/12/2026",
+      "normativeReference": "Article 35.1 de la Constitució espanyola",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t02-l02-q04",
+      "topic": 2,
+      "lessonId": "t02-l02-drets-deures-ciutadans",
+      "block": "general",
+      "questionType": "normative",
+      "difficulty": "intermediate",
+      "prompt": "Quines condicions exigeix l'article 33.3 per privar algú dels seus béns i drets?",
+      "options": [
+        { "key": "A", "text": "N'hi ha prou amb l'interès del servei de manteniment, sense indemnització." },
+        { "key": "B", "text": "Només una resolució del cap de servei, si l'obra és urgent." },
+        { "key": "C", "text": "Causa justificada d'utilitat pública o interès social, indemnització corresponent i conformitat amb les lleis." },
+        { "key": "D", "text": "L'acord del propietari. La causa i la indemnització són potestatives." }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "L'article 33.3 exigeix les tres condicions. La funció social de l'apartat 2 delimita el contingut, però no substitueix la indemnització.",
+      "explanationsIncorrect": {
+        "A": "La indemnització és necessària. L'interès del servei no és la causa que el precepte escriu.",
+        "B": "El cap de servei no és l'òrgan de l'article 33.3, i la urgència no n'elimina les condicions.",
+        "D": "La privació no depèn només de l'acord. Si no hi ha acord, calen la causa, la indemnització i la llei. El procediment d'expropiació no s'ha obert."
+      },
+      "source": "BOE-A-1978-31229, article 33.3, text consolidat consultat el 16/12/2026",
+      "normativeReference": "Article 33.3 de la Constitució espanyola",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t02-l02-q05",
+      "topic": 2,
+      "lessonId": "t02-l02-drets-deures-ciutadans",
+      "block": "general",
+      "questionType": "normative",
+      "difficulty": "intermediate",
+      "prompt": "A quins apartats de l'article 22 remet l'article 34 per a les fundacions?",
+      "options": [
+        { "key": "A", "text": "A tots els apartats, de l'1 al 5." },
+        { "key": "B", "text": "Als apartats 2 i 4: il·licitud dels fins o mitjans delictius, i dissolució o suspensió només per resolució judicial motivada." },
+        { "key": "C", "text": "Només a l'apartat 3, la inscripció als sols efectes de publicitat." },
+        { "key": "D", "text": "Només a l'apartat 5, la prohibició d'associacions secretes i paramilitars." }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "L'article 34.2 remet expressament als apartats 2 i 4. No estén la remissió a la inscripció ni a la prohibició d'associacions secretes.",
+      "explanationsIncorrect": {
+        "A": "La remissió no és a tot l'article 22.",
+        "C": "L'apartat 3 no és un dels dos que l'article 34 esmenta.",
+        "D": "L'apartat 5 tampoc no hi és remès. El que sí que s'hi aplica és la dissolució o suspensió judicial de l'apartat 4."
+      },
+      "source": "BOE-A-1978-31229, article 34.2, text consolidat consultat el 16/12/2026",
+      "normativeReference": "Article 34.2 de la Constitució espanyola",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t02-l02-q06",
+      "topic": 2,
+      "lessonId": "t02-l02-drets-deures-ciutadans",
+      "block": "general",
+      "questionType": "normative",
+      "difficulty": "intermediate",
+      "prompt": "Què garanteix l'article 37 sobre els convenis i el conflicte col·lectiu?",
+      "options": [
+        { "key": "A", "text": "Els convenis no vinculen fins que els publiqui l'Ajuntament, i el conflicte col·lectiu és només dels treballadors." },
+        { "key": "B", "text": "La vaga de l'article 28.2 i el conflicte col·lectiu són el mateix dret i el mateix article." },
+        { "key": "C", "text": "El conflicte col·lectiu no admet garanties dels serveis essencials." },
+        { "key": "D", "text": "La llei garantirà la força vinculant dels convenis. El dret a mesures de conflicte col·lectiu és dels treballadors i dels empresaris, i la llei ha d'assegurar els serveis essencials." }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "L'article 37.1 garanteix la força vinculant. L'article 37.2 reconeix el conflicte col·lectiu a treballadors i empresaris i exigeix garanties dels serveis essencials, sense fixar-ne un percentatge.",
+      "explanationsIncorrect": {
+        "A": "La força vinculant no depèn d'una publicació municipal. El conflicte no és només dels treballadors.",
+        "B": "La vaga és l'article 28.2, a la secció primera. El conflicte col·lectiu és l'article 37.2, a la secció segona, i inclou els empresaris.",
+        "C": "L'article 37.2 diu el contrari: la llei inclourà les garanties dels serveis essencials."
+      },
+      "source": "BOE-A-1978-31229, article 37, text consolidat consultat el 16/12/2026",
+      "normativeReference": "Article 37 de la Constitució espanyola",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t02-l02-q07",
+      "topic": 2,
+      "lessonId": "t02-l02-drets-deures-ciutadans",
+      "block": "general",
+      "questionType": "normative",
+      "difficulty": "intermediate",
+      "prompt": "Què diu l'article 32 i què no es pot afirmar sense obrir la llei?",
+      "options": [
+        { "key": "A", "text": "L'home i la dona tenen dret a contreure matrimoni amb plena igualtat jurídica. Les formes, l'edat, la capacitat, la separació i la dissolució les regula la llei, que aquesta lliçó no ha obert." },
+        { "key": "B", "text": "La Constitució enumera les formes de matrimoni i l'edat mínima." },
+        { "key": "C", "text": "El matrimoni només el regula l'article 16, com a manifestació religiosa." },
+        { "key": "D", "text": "L'article 32 prohibeix la separació i la dissolució." }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "L'apartat 1 reconeix el dret amb plena igualtat jurídica. L'apartat 2 remet la resta a la llei. Aquesta llei no s'ha obert i no se'n pot donar el contingut per constitucional.",
+      "explanationsIncorrect": {
+        "B": "Les formes i l'edat no són al precepte. Les remet a la llei.",
+        "C": "L'article 16 és la llibertat ideològica i religiosa. El matrimoni és l'article 32.",
+        "D": "L'apartat 2 diu que la llei regularà les causes de separació i dissolució. No les prohibeix."
+      },
+      "source": "BOE-A-1978-31229, article 32, text consolidat consultat el 16/12/2026",
+      "normativeReference": "Article 32 de la Constitució espanyola",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t02-l02-q08",
+      "topic": 2,
+      "lessonId": "t02-l02-drets-deures-ciutadans",
+      "block": "general",
+      "questionType": "normative",
+      "difficulty": "advanced",
+      "prompt": "Què es pot afirmar de l'objecció de consciència i del servei militar obligatori només amb el text consolidat?",
+      "options": [
+        { "key": "A", "text": "La Constitució ha suprimit el servei militar obligatori i també l'objecció de consciència." },
+        { "key": "B", "text": "El servei militar obligatori continua sent universal, perquè l'article 30.2 no admet exempcions." },
+        { "key": "C", "text": "L'article 30.2 remet a la llei les obligacions militars, l'objecció de consciència i les exempcions. Aquesta llei no s'ha obert. L'empara de l'article 53.2 arriba a l'objecció de consciència, no a tot l'article 30." },
+        { "key": "D", "text": "Tota la secció segona, articles 30 a 38, té recurs d'empara." }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "El precepte reconeix l'objecció i les exempcions i en deixa el règim a la llei. No diu si el servei obligatori està en vigor. L'article 53.2 limita l'empara, dins la secció, a aquesta objecció.",
+      "explanationsIncorrect": {
+        "A": "L'article no suprimeix ni el servei ni l'objecció. En remet la regulació a la llei.",
+        "B": "L'article 30.2 preveu precisament causes d'exempció i l'objecció de consciència.",
+        "D": "L'article 53.2 no estén l'empara a tota la secció segona."
+      },
+      "source": "BOE-A-1978-31229, articles 30.2 i 53.2, text consolidat consultat el 16/12/2026",
+      "normativeReference": "Articles 30.2 i 53.2 de la Constitució espanyola",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t02-l02-q09",
+      "topic": 2,
+      "lessonId": "t02-l02-drets-deures-ciutadans",
+      "block": "general",
+      "questionType": "normative",
+      "difficulty": "advanced",
+      "prompt": "Com encaixa l'article 38 amb la iniciativa pública i la planificació?",
+      "options": [
+        { "key": "A", "text": "La llibertat d'empresa prohibeix reservar serveis essencials al sector públic." },
+        { "key": "B", "text": "Es reconeix en el marc de l'economia de mercat, i els poders públics la protegeixen d'acord amb l'economia general i, si escau, la planificació. No deroga l'article 128 ni l'article 131." },
+        { "key": "C", "text": "Substitueix l'article 128: la riquesa privada ja no està subordinada a l'interès general." },
+        { "key": "D", "text": "Només existeix si no hi ha mercat." }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "L'article 38 reconeix la llibertat d'empresa i l'encaixa amb l'economia general i, si escau, la planificació. L'article 128 manté la subordinació a l'interès general i la iniciativa pública. L'article 131 permet planificar per llei.",
+      "explanationsIncorrect": {
+        "A": "L'article 128.2 permet, mitjançant llei, reservar recursos o serveis essencials. L'article 38 no el deroga.",
+        "C": "L'article 128.1 continua vigent. La subordinació a l'interès general no desapareix.",
+        "D": "El marc que el precepte escriu és precisament el de l'economia de mercat."
+      },
+      "source": "BOE-A-1978-31229, articles 38, 128 i 131, text consolidat consultat el 16/12/2026",
+      "normativeReference": "Article 38 de la Constitució espanyola",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t02-l02-q10",
+      "topic": 2,
+      "lessonId": "t02-l02-drets-deures-ciutadans",
+      "block": "general",
+      "questionType": "normative",
+      "difficulty": "advanced",
+      "prompt": "Quina diferència hi ha entre l'article 36 i l'article 6?",
+      "options": [
+        { "key": "A", "text": "Són el mateix: els col·legis professionals expressen el pluralisme polític." },
+        { "key": "B", "text": "L'article 36 prohibeix que els col·legis tinguin estructura democràtica." },
+        { "key": "C", "text": "L'article 6 regula les professions titulades i l'article 36 els partits." },
+        { "key": "D", "text": "L'article 36 és el règim dels col·legis professionals i de les professions titulades, amb estructura i funcionament democràtics. L'article 6 és el dels partits polítics." }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Comparteixen l'exigència d'organització democràtica, però no la funció ni el precepte. La llei dels col·legis no s'ha obert i no es diu quines professions exigeixen col·legiació.",
+      "explanationsIncorrect": {
+        "A": "Els partits expressen el pluralisme polític, article 6. Els col·legis no són aquest instrument.",
+        "B": "L'article 36 imposa que l'estructura i el funcionament siguin democràtics. No ho prohibeix.",
+        "C": "És l'atribució inversa."
+      },
+      "source": "BOE-A-1978-31229, articles 36 i 6, text consolidat consultat el 16/12/2026",
+      "normativeReference": "Article 36 de la Constitució espanyola",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    }
+  ]
+}

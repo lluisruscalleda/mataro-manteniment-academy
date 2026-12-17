@@ -1,0 +1,61 @@
+{
+  "conceptId": "t16-l04-emergencia-exterior",
+  "topic": 16,
+  "cards": [
+    {
+      "id": "t16-l04-fc01",
+      "topic": 16,
+      "lessonId": "t16-l04",
+      "front": "Ampliació: què permet l’enllumenat de reemplaçament?",
+      "back": "Continuïtat de l’activitat; si el nivell és inferior al normal, només finalitzar amb seguretat.",
+      "tags": [
+        "tema-16",
+        "emergencia-exterior"
+      ]
+    },
+    {
+      "id": "t16-l04-fc02",
+      "topic": 16,
+      "lessonId": "t16-l04",
+      "front": "Ampliació: resposta temporal de la via segons SUA 4?",
+      "back": "Almenys 50 % als 5 s i 100 % als 60 s; condicions de servei durant almenys una hora.",
+      "tags": [
+        "tema-16",
+        "emergencia-exterior"
+      ]
+    },
+    {
+      "id": "t16-l04-fc03",
+      "topic": 16,
+      "lessonId": "t16-l04",
+      "front": "Ampliació: on s’exigeixen 5 lx segons SUA 4?",
+      "back": "Als punts dels equips de seguretat, protecció manual contra incendis i quadres de distribució de l’enllumenat.",
+      "tags": [
+        "tema-16",
+        "emergencia-exterior"
+      ]
+    },
+    {
+      "id": "t16-l04-fc04",
+      "topic": 16,
+      "lessonId": "t16-l04",
+      "front": "Ampliació: què passa amb 1 kW exacte?",
+      "back": "No supera el llindar de l’article 2 del RD 1890/2008. Altres requisits poden aplicar-se.",
+      "tags": [
+        "tema-16",
+        "emergencia-exterior"
+      ]
+    },
+    {
+      "id": "t16-l04-fc05",
+      "topic": 16,
+      "lessonId": "t16-l04",
+      "front": "Ampliació: tres dades de context per al medi nocturn?",
+      "back": "Zona de protecció, ús i horari.",
+      "tags": [
+        "tema-16",
+        "emergencia-exterior"
+      ]
+    }
+  ]
+}

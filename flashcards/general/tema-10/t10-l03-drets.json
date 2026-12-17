@@ -1,0 +1,56 @@
+{
+  "conceptId": "t10-l03-drets",
+  "topic": 10,
+  "cards": [
+    {
+      "id": "t10-l03-fc01",
+      "topic": 10,
+      "lessonId": "t10-l03",
+      "front": "Article 14 i 15",
+      "back": "Drets individuals i drets exercits col·lectivament.",
+      "tags": [
+        "tema-10"
+      ]
+    },
+    {
+      "id": "t10-l03-fc02",
+      "topic": 10,
+      "lessonId": "t10-l03",
+      "front": "Promoció",
+      "back": "Dos anys de servei actiu, requisits i proves.",
+      "tags": [
+        "tema-10"
+      ]
+    },
+    {
+      "id": "t10-l03-fc03",
+      "topic": 10,
+      "lessonId": "t10-l03",
+      "front": "Horitzontal",
+      "back": "Progressa sense canviar de lloc.",
+      "tags": [
+        "tema-10"
+      ]
+    },
+    {
+      "id": "t10-l03-fc04",
+      "topic": 10,
+      "lessonId": "t10-l03",
+      "front": "Vaga",
+      "back": "Article 15.c, amb serveis essencials no concretats per a Mataró.",
+      "tags": [
+        "tema-10"
+      ]
+    },
+    {
+      "id": "t10-l03-fc05",
+      "topic": 10,
+      "lessonId": "t10-l03",
+      "front": "Salut",
+      "back": "Article 14.l. La Llei 31/1995 no s'ha oberta.",
+      "tags": [
+        "tema-10"
+      ]
+    }
+  ]
+}

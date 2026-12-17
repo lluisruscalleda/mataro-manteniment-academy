@@ -1,0 +1,11 @@
+{
+  "conceptId": "t01-l06-fitxa-repas",
+  "topic": 1,
+  "cards": [
+    {"id": "t01-l06-fc01", "topic": 1, "lessonId": "t01-l06-fitxa-repas", "front": "169 i quatre reformes", "back": "El consolidat té 169 articles. Reformes: 13.2 (1992), 135 (2011), 49 (2024) i 69.3 (2026). Cap no toca els articles 1 a 9.", "tags": ["repàs"]},
+    {"id": "t01-l06-fc02", "topic": 1, "lessonId": "t01-l06-fitxa-repas", "front": "Article 9.1 i 9.3", "back": "El 9.1 subjecta ciutadans i poders públics. El 9.3 és la llista: legalitat, jerarquia, publicitat, irretroactivitat de sancions no favorables, seguretat, responsabilitat i interdicció de l'arbitrarietat.", "tags": ["repàs"]},
+    {"id": "t01-l06-fc03", "topic": 1, "lessonId": "t01-l06-fitxa-repas", "front": "Missió i comandament", "back": "La missió de les Forces Armades és l'article 8.1. El comandament suprem és l'article 62.h.", "tags": ["repàs"]},
+    {"id": "t01-l06-fc04", "topic": 1, "lessonId": "t01-l06-fitxa-repas", "front": "Títols VII i VIII", "back": "El VII és l'economia, articles 128 a 136, i no és el tema 11 ni el 34. El VIII és el territori, articles 137 a 158, i no és el tema 4.", "tags": ["límit"]},
+    {"id": "t01-l06-fc05", "topic": 1, "lessonId": "t01-l06-fitxa-repas", "front": "Vacatio i entrada en vigor", "back": "La Constitució entra en vigor el 29 de desembre de 1978. La vacatio de vint dies és l'article 2.1 del Codi civil, no reobert.", "tags": ["xifres"]}
+  ]
+}

@@ -1,0 +1,427 @@
+{
+  "conceptId": "t15-l01-cablejat",
+  "topic": 15,
+  "lessonId": "t15-l01-cablejat",
+  "questions": [
+    {
+      "id": "t15-l01-cablejat-q01",
+      "topic": 15,
+      "conceptId": "t15-l01-cablejat",
+      "lessonId": "t15-l01-cablejat",
+      "lessonRef": "content/especific/tema-15/llicons/01-cablejat.md",
+      "block": "specific",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "En un dibuix ampliat, quina part té la funció específica de conduir el corrent?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "L'aïllament principal"
+        },
+        {
+          "key": "B",
+          "text": "L'ànima conductora"
+        },
+        {
+          "key": "C",
+          "text": "La canal protectora"
+        },
+        {
+          "key": "D",
+          "text": "La coberta estanca"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "El conductor és la part destinada al pas del corrent.",
+      "explanationsIncorrect": {
+        "A": "Aïlla les parts actives davant el risc de xoc.",
+        "C": "Allotja els conductors, no fa de conductor del circuit.",
+        "D": "La seva funció distintiva és impedir l'entrada d'aigua."
+      },
+      "source": "Reial decret 842/2002, de 2 d’agost. REBT, BOE-A-2002-18099. Text consolidat, darrera actualització publicada el 03/09/2025. https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099 · ITC-BT-01, conductor i aïllament d'un cable",
+      "normativeReference": "ITC-BT-01, conductor i aïllament d'un cable",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t15-l01-cablejat-q02",
+      "topic": 15,
+      "conceptId": "t15-l01-cablejat",
+      "lessonId": "t15-l01-cablejat",
+      "lessonRef": "content/especific/tema-15/llicons/01-cablejat.md",
+      "block": "specific",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Quina identificació cromàtica correspon al PE d'una instal·lació interior?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Negre"
+        },
+        {
+          "key": "B",
+          "text": "Blau clar"
+        },
+        {
+          "key": "C",
+          "text": "Verd-groc"
+        },
+        {
+          "key": "D",
+          "text": "Gris"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "El bicolor verd-groc identifica el conductor de protecció.",
+      "explanationsIncorrect": {
+        "A": "És un color de fase.",
+        "B": "Identifica el neutre o la fase prevista per passar a neutre.",
+        "D": "Serveix per distingir tres fases quan cal."
+      },
+      "source": "Reial decret 842/2002, de 2 d’agost. REBT, BOE-A-2002-18099. Text consolidat, darrera actualització publicada el 03/09/2025. https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099 · ITC-BT-19, 2.2.4",
+      "normativeReference": "ITC-BT-19, 2.2.4",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t15-l01-cablejat-q03",
+      "topic": 15,
+      "conceptId": "t15-l01-cablejat",
+      "lessonId": "t15-l01-cablejat",
+      "lessonRef": "content/especific/tema-15/llicons/01-cablejat.md",
+      "block": "specific",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "En una fitxa, què descriu «secció nominal: 6 mm²»?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Una àrea del conductor"
+        },
+        {
+          "key": "B",
+          "text": "La longitud del conductor"
+        },
+        {
+          "key": "C",
+          "text": "La intensitat admissible"
+        },
+        {
+          "key": "D",
+          "text": "El diàmetre de la coberta"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "La secció es dona en mil·límetres quadrats.",
+      "explanationsIncorrect": {
+        "B": "La longitud no es mesura en unitats quadrades.",
+        "C": "El corrent s'expressa en amperes i depèn també de l'entorn.",
+        "D": "El diàmetre és una longitud en mm."
+      },
+      "source": "Reial decret 842/2002, de 2 d’agost. REBT, BOE-A-2002-18099. Text consolidat, darrera actualització publicada el 03/09/2025. https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099 · ITC-BT-19, 2.2.2 i 2.3, taula 2",
+      "normativeReference": "ITC-BT-19, 2.2.2 i 2.3, taula 2",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t15-l01-cablejat-q04",
+      "topic": 15,
+      "conceptId": "t15-l01-cablejat",
+      "lessonId": "t15-l01-cablejat",
+      "lessonRef": "content/especific/tema-15/llicons/01-cablejat.md",
+      "block": "specific",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Un únic conductor aïllat està constituït per nombrosos fils fins agrupats. Com es classifica el cable pel nombre de conductors?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Multiconductor"
+        },
+        {
+          "key": "B",
+          "text": "Multipolar segons el nombre de fils"
+        },
+        {
+          "key": "C",
+          "text": "Bipolar per tenir metall i aïllament"
+        },
+        {
+          "key": "D",
+          "text": "Unipolar"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Els fils formen un sol conductor, que és el que es compta.",
+      "explanationsIncorrect": {
+        "A": "Caldria més d'un conductor diferenciat.",
+        "B": "El recompte de fils descriu la constitució de l'ànima.",
+        "C": "L'aïllament no forma un segon pol."
+      },
+      "source": "Reial decret 842/2002, de 2 d’agost. REBT, BOE-A-2002-18099. Text consolidat, darrera actualització publicada el 03/09/2025. https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099 · ITC-BT-01, cable unipolar, cable multiconductor i conductor flexible",
+      "normativeReference": "ITC-BT-01, cable unipolar, cable multiconductor i conductor flexible",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t15-l01-cablejat-q05",
+      "topic": 15,
+      "conceptId": "t15-l01-cablejat",
+      "lessonId": "t15-l01-cablejat",
+      "lessonRef": "content/especific/tema-15/llicons/01-cablejat.md",
+      "block": "specific",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Què aporta l'aïllament suplementari respecte del principal?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "La conducció del corrent residual"
+        },
+        {
+          "key": "B",
+          "text": "Una coberta necessàriament estanca a l'aigua"
+        },
+        {
+          "key": "C",
+          "text": "La identificació cromàtica de la fase"
+        },
+        {
+          "key": "D",
+          "text": "Una protecció independent si es deteriora el principal"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "La independència és essencial en la definició de suplementari.",
+      "explanationsIncorrect": {
+        "A": "L'aïllament no és un conductor de protecció.",
+        "B": "L'estanquitat és una altra característica.",
+        "C": "El color no defineix una segona protecció."
+      },
+      "source": "Reial decret 842/2002, de 2 d’agost. REBT, BOE-A-2002-18099. Text consolidat, darrera actualització publicada el 03/09/2025. https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099 · ITC-BT-01, aïllament suplementari, doble i reforçat",
+      "normativeReference": "ITC-BT-01, aïllament suplementari, doble i reforçat",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t15-l01-cablejat-q06",
+      "topic": 15,
+      "conceptId": "t15-l01-cablejat",
+      "lessonId": "t15-l01-cablejat",
+      "lessonRef": "content/especific/tema-15/llicons/01-cablejat.md",
+      "block": "specific",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Quina frase reprodueix la regla general i l'excepció sobre els conductors interiors?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Només coure aïllat en tots els muntatges"
+        },
+        {
+          "key": "B",
+          "text": "Coure o alumini, aïllats excepte en el muntatge previst sobre aïlladors"
+        },
+        {
+          "key": "C",
+          "text": "Només alumini quan el conductor sigui de protecció"
+        },
+        {
+          "key": "D",
+          "text": "Coure o alumini nus si hi ha tub metàl·lic"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "L'apartat remet a la ITC-BT-20 per a aquest muntatge.",
+      "explanationsIncorrect": {
+        "A": "S'hi admet també alumini.",
+        "C": "La regla no imposa aquest metall al PE.",
+        "D": "El tub no és l'excepció sobre aïlladors."
+      },
+      "source": "Reial decret 842/2002, de 2 d’agost. REBT, BOE-A-2002-18099. Text consolidat, darrera actualització publicada el 03/09/2025. https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099 · ITC-BT-19, 2.2.1",
+      "normativeReference": "ITC-BT-19, 2.2.1",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t15-l01-cablejat-q07",
+      "topic": 15,
+      "conceptId": "t15-l01-cablejat",
+      "lessonId": "t15-l01-cablejat",
+      "lessonRef": "content/especific/tema-15/llicons/01-cablejat.md",
+      "block": "specific",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "En el model monofàsic amb L, N i PE separats, quins són actius en servei normal?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "L i N"
+        },
+        {
+          "key": "B",
+          "text": "L i PE"
+        },
+        {
+          "key": "C",
+          "text": "Només L"
+        },
+        {
+          "key": "D",
+          "text": "N i PE"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Fase i neutre estan destinats a transmetre energia.",
+      "explanationsIncorrect": {
+        "B": "El PE és protecció, no retorn ordinari.",
+        "C": "S'omet el neutre, que també és actiu.",
+        "D": "S'exclou erròniament la fase i s'hi afegeix la protecció."
+      },
+      "source": "Reial decret 842/2002, de 2 d’agost. REBT, BOE-A-2002-18099. Text consolidat, darrera actualització publicada el 03/09/2025. https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099 · ITC-BT-01, conductors actius i conductor neutre",
+      "normativeReference": "ITC-BT-01, conductors actius i conductor neutre",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t15-l01-cablejat-q08",
+      "topic": 15,
+      "conceptId": "t15-l01-cablejat",
+      "lessonId": "t15-l01-cablejat",
+      "lessonRef": "content/especific/tema-15/llicons/01-cablejat.md",
+      "block": "specific",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Una llegenda preveu que una fase passi posteriorment a neutre. Quin matís s'ha de recordar?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Ha de ser verd-groga fins al canvi"
+        },
+        {
+          "key": "B",
+          "text": "Ha de ser grisa perquè és una reserva"
+        },
+        {
+          "key": "C",
+          "text": "S'identifica amb blau clar per la previsió de canvi"
+        },
+        {
+          "key": "D",
+          "text": "Només s'admet marró mentre encara sigui fase"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "La regla inclou expressament aquest supòsit, sense demostrar absència de tensió.",
+      "explanationsIncorrect": {
+        "A": "El verd-groc correspon al PE.",
+        "B": "El gris serveix per diferenciar tres fases.",
+        "D": "La previsió de pas a neutre modifica la regla de colors de fase."
+      },
+      "source": "Reial decret 842/2002, de 2 d’agost. REBT, BOE-A-2002-18099. Text consolidat, darrera actualització publicada el 03/09/2025. https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099 · ITC-BT-19, 2.2.4",
+      "normativeReference": "ITC-BT-19, 2.2.4",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t15-l01-cablejat-q09",
+      "topic": 15,
+      "conceptId": "t15-l01-cablejat",
+      "lessonId": "t15-l01-cablejat",
+      "lessonRef": "content/especific/tema-15/llicons/01-cablejat.md",
+      "block": "specific",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Dues línies tenen la mateixa secció i metall. Una està agrupada i l'altra aïllada del grup. Què es pot afirmar del corrent admissible?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Només depèn de la tensió assignada del cable"
+        },
+        {
+          "key": "B",
+          "text": "Cal considerar l'agrupament i les condicions tèrmiques"
+        },
+        {
+          "key": "C",
+          "text": "Ha de coincidir per igualtat de metall i secció"
+        },
+        {
+          "key": "D",
+          "text": "La taula a l'aire s'aplica igualment a qualsevol línia enterrada"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "La taula distingeix muntatges i agrupaments, no només seccions.",
+      "explanationsIncorrect": {
+        "A": "La tensió assignada no descriu la dissipació de calor.",
+        "C": "La dissipació depèn també de la disposició.",
+        "D": "L'apartat distingeix expressament els conductors enterrats."
+      },
+      "source": "Reial decret 842/2002, de 2 d’agost. REBT, BOE-A-2002-18099. Text consolidat, darrera actualització publicada el 03/09/2025. https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099 · ITC-BT-19, 2.2.3, taula 1",
+      "normativeReference": "ITC-BT-19, 2.2.3, taula 1",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t15-l01-cablejat-q10",
+      "topic": 15,
+      "conceptId": "t15-l01-cablejat",
+      "lessonId": "t15-l01-cablejat",
+      "lessonRef": "content/especific/tema-15/llicons/01-cablejat.md",
+      "block": "specific",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "En una instal·lació interior amb càrregues no lineals, què diu la regla de secció del neutre sense justificació per càlcul?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Com a mínim, igual a la de les fases"
+        },
+        {
+          "key": "B",
+          "text": "La mateixa que el PE encara que sigui inferior a la fase"
+        },
+        {
+          "key": "C",
+          "text": "Sempre superior a la de la fase"
+        },
+        {
+          "key": "D",
+          "text": "Exactament la meitat de la fase"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Es tenen en compte harmònics i possibles desequilibris.",
+      "explanationsIncorrect": {
+        "B": "El PE segueix criteris propis i no fixa el mínim del neutre.",
+        "C": "La regla admet la igualtat i no prescriu augment sistemàtic.",
+        "D": "No hi ha aquesta reducció automàtica."
+      },
+      "source": "Reial decret 842/2002, de 2 d’agost. REBT, BOE-A-2002-18099. Text consolidat, darrera actualització publicada el 03/09/2025. https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099 · ITC-BT-19, 2.2.2",
+      "normativeReference": "ITC-BT-19, 2.2.2",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    }
+  ]
+}

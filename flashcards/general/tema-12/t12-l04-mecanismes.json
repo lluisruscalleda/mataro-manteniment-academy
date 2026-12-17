@@ -1,0 +1,56 @@
+{
+  "conceptId": "t12-l04-mecanismes",
+  "topic": 12,
+  "cards": [
+    {
+      "id": "t12-l04-fc01",
+      "topic": 12,
+      "lessonId": "t12-l04",
+      "front": "Article 10",
+      "back": "Contractació. La llei de contractes no s'ha oberta.",
+      "tags": [
+        "tema-12"
+      ]
+    },
+    {
+      "id": "t12-l04-fc02",
+      "topic": 12,
+      "lessonId": "t12-l04",
+      "front": "Article 11",
+      "back": "Denegació si hi ha sanció o sentència fermes.",
+      "tags": [
+        "tema-12"
+      ]
+    },
+    {
+      "id": "t12-l04-fc03",
+      "topic": 12,
+      "lessonId": "t12-l04",
+      "front": "Primera renovació",
+      "back": "Representació equilibrada. La següent, paritària.",
+      "tags": [
+        "tema-12"
+      ]
+    },
+    {
+      "id": "t12-l04-fc04",
+      "topic": 12,
+      "lessonId": "t12-l04",
+      "front": "Article 15.2",
+      "back": "Pla del personal local. Conveni no llegit.",
+      "tags": [
+        "tema-12"
+      ]
+    },
+    {
+      "id": "t12-l04-fc05",
+      "topic": 12,
+      "lessonId": "t12-l04",
+      "front": "Article 17",
+      "back": "Pressupost de la Generalitat. No canvia els capítols locals.",
+      "tags": [
+        "tema-12"
+      ]
+    }
+  ]
+}

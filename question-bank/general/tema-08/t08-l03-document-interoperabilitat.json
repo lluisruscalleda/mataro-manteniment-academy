@@ -1,0 +1,356 @@
+{
+  "conceptId": "t08-l03-document-interoperabilitat",
+  "topic": 8,
+  "questions": [
+    {
+      "id": "t08-l03-document-interoperabilitat-q01",
+      "topic": 8,
+      "conceptId": "t08-l03-document-interoperabilitat",
+      "lessonRef": "content/general/tema-08/llicons/03-document-interoperabilitat.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Tema 8, lliçó 3. Un document electrònic administratiu és vàlid si té:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Només la fotografia al mòbil del tècnic."
+        },
+        {
+          "key": "B",
+          "text": "Només el nom de l'empresa."
+        },
+        {
+          "key": "C",
+          "text": "Format identificable, identificació, referència temporal, metadades i la signatura que correspongui."
+        },
+        {
+          "key": "D",
+          "text": "La signatura, encara que sigui merament informatiu."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "És l'article 26.2.",
+      "explanationsIncorrect": {
+        "A": "Sense data ni identificació no compleix l'article.",
+        "B": "El nom no substitueix la resta de requisits.",
+        "D": "L'article 26.3 eximeix de signatura el document merament informatiu."
+      }
+    },
+    {
+      "id": "t08-l03-document-interoperabilitat-q02",
+      "topic": 8,
+      "conceptId": "t08-l03-document-interoperabilitat",
+      "lessonRef": "content/general/tema-08/llicons/03-document-interoperabilitat.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Tema 8, lliçó 3. L'arxiu electrònic únic de l'article 17 guarda:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Els documents electrònics dels procediments finalitzats."
+        },
+        {
+          "key": "B",
+          "text": "Els esborranys i les notes internes."
+        },
+        {
+          "key": "C",
+          "text": "Només les notificacions rebutjades."
+        },
+        {
+          "key": "D",
+          "text": "Els missatges sense constància."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "L'apartat 1 ho limita als procediments finalitzats.",
+      "explanationsIncorrect": {
+        "B": "L'article 70.4 deixa fora esborranys i notes.",
+        "C": "El rebuig és del tema 7, no el contingut de l'arxiu.",
+        "D": "L'article 24 exigeix constància, no un missatge solt."
+      }
+    },
+    {
+      "id": "t08-l03-document-interoperabilitat-q03",
+      "topic": 8,
+      "conceptId": "t08-l03-document-interoperabilitat",
+      "lessonRef": "content/general/tema-08/llicons/03-document-interoperabilitat.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Tema 8, lliçó 3. La còpia autèntica de l'article 27:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "És una foto reenviada sense òrgan competent."
+        },
+        {
+          "key": "B",
+          "text": "Només val entre empreses."
+        },
+        {
+          "key": "C",
+          "text": "Substitueix l'Esquema Nacional, que s'ha llegit sencer."
+        },
+        {
+          "key": "D",
+          "text": "Garanteix l'òrgan que l'ha feta i el contingut, i té la validesa de l'original."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Així ho diu l'article. Els esquemes es citen i no s'han obert.",
+      "explanationsIncorrect": {
+        "A": "Cal l'òrgan competent.",
+        "B": "L'efecte és administratiu, també per a documents privats.",
+        "C": "Els esquemes no s'han obert."
+      }
+    },
+    {
+      "id": "t08-l03-document-interoperabilitat-q04",
+      "topic": 8,
+      "conceptId": "t08-l03-document-interoperabilitat",
+      "lessonRef": "content/general/tema-08/llicons/03-document-interoperabilitat.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 8, lliçó 3. L'article 26.3:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Dispensa de qualsevol identificació."
+        },
+        {
+          "key": "B",
+          "text": "No exigeix signatura al document merament informatiu ni al que no forma part de l'expedient, però cal identificar-ne l'origen."
+        },
+        {
+          "key": "C",
+          "text": "Obliga a signar les notes internes."
+        },
+        {
+          "key": "D",
+          "text": "És la regla de l'arxiu únic."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "L'origen continua sent exigible.",
+      "explanationsIncorrect": {
+        "A": "El precepte manté l'origen.",
+        "C": "Les notes no són el cas de l'exempció de signatura de l'expedient.",
+        "D": "L'arxiu és l'article 17."
+      }
+    },
+    {
+      "id": "t08-l03-document-interoperabilitat-q05",
+      "topic": 8,
+      "conceptId": "t08-l03-document-interoperabilitat",
+      "lessonRef": "content/general/tema-08/llicons/03-document-interoperabilitat.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 8, lliçó 3. Els esquemes nacionals d'interoperabilitat i de seguretat:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "S'han llegit i se'n poden citar els nivells."
+        },
+        {
+          "key": "B",
+          "text": "Són el Decret 76/2020."
+        },
+        {
+          "key": "C",
+          "text": "Es citen als articles 17 i 27 i a l'article 19 de la Llei 29/2010, i no se n'han obert els articles."
+        },
+        {
+          "key": "D",
+          "text": "No existeixen al dret llegit."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "No se'n donen nivells ni articles.",
+      "explanationsIncorrect": {
+        "A": "No s'han obert.",
+        "B": "El decret és una altra norma.",
+        "D": "Les lleis els anomenen."
+      }
+    },
+    {
+      "id": "t08-l03-document-interoperabilitat-q06",
+      "topic": 8,
+      "conceptId": "t08-l03-document-interoperabilitat",
+      "lessonRef": "content/general/tema-08/llicons/03-document-interoperabilitat.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 8, lliçó 3. El marc català d'interoperabilitat, article 19:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Garanteix la interacció tecnològica, semàntica i organitzativa."
+        },
+        {
+          "key": "B",
+          "text": "És només un cercador de la seu."
+        },
+        {
+          "key": "C",
+          "text": "El redacta l'empresa de manteniment."
+        },
+        {
+          "key": "D",
+          "text": "Substitueix l'arxiu de l'article 17."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "L'article 20 l'atribueix al Consorci i l'aprova un decret del Govern que no s'ha obert.",
+      "explanationsIncorrect": {
+        "B": "El cercador és una altra mesura de difusió.",
+        "C": "El Consorci l'elabora, no l'empresa.",
+        "D": "L'arxiu és un altre article."
+      }
+    },
+    {
+      "id": "t08-l03-document-interoperabilitat-q07",
+      "topic": 8,
+      "conceptId": "t08-l03-document-interoperabilitat",
+      "lessonRef": "content/general/tema-08/llicons/03-document-interoperabilitat.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 8, lliçó 3. El catàleg de l'article 21 serveix per:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Publicar el padró."
+        },
+        {
+          "key": "B",
+          "text": "Esborrar l'arxiu sense autorització."
+        },
+        {
+          "key": "C",
+          "text": "Signar en nom de l'empresa."
+        },
+        {
+          "key": "D",
+          "text": "No tornar a aportar dades i documents que les administracions ja tenen."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "L'apartat 1 ho diu. El gestiona el Consorci.",
+      "explanationsIncorrect": {
+        "A": "No és el padró.",
+        "B": "L'eliminació exigeix la normativa d'autorització.",
+        "C": "La signatura de l'empresa és de qui la presenta."
+      }
+    },
+    {
+      "id": "t08-l03-document-interoperabilitat-q08",
+      "topic": 8,
+      "conceptId": "t08-l03-document-interoperabilitat",
+      "lessonRef": "content/general/tema-08/llicons/03-document-interoperabilitat.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Tema 8, lliçó 3. El termini per expedir còpia autèntica d'un document públic ja emès:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "És de deu dies hàbils, com l'esmena."
+        },
+        {
+          "key": "B",
+          "text": "És de quinze dies, amb les excepcions de la Llei 19/2013, que encara no s'ha llegida."
+        },
+        {
+          "key": "C",
+          "text": "És de tres mesos."
+        },
+        {
+          "key": "D",
+          "text": "No té termini."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "L'article 27.4 fixa els quinze dies i remet les excepcions a la llei de transparència.",
+      "explanationsIncorrect": {
+        "A": "L'esmena és l'article 68, tema 7.",
+        "C": "Tres mesos és un altre termini.",
+        "D": "El termini hi és."
+      }
+    },
+    {
+      "id": "t08-l03-document-interoperabilitat-q09",
+      "topic": 8,
+      "conceptId": "t08-l03-document-interoperabilitat",
+      "lessonRef": "content/general/tema-08/llicons/03-document-interoperabilitat.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Tema 8, lliçó 3. La comunicació electrònica entre entitats, article 24 de la Llei 29/2010:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Pot ser un missatge sense registre."
+        },
+        {
+          "key": "B",
+          "text": "La fa el veí sense identificació."
+        },
+        {
+          "key": "C",
+          "text": "Ha d'autenticar l'entitat i la persona responsable, deixar constància i protegir la integritat."
+        },
+        {
+          "key": "D",
+          "text": "És la notificació de l'article 40, que es repeteix aquí."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Un missatge sense aquestes garanties no compleix l'article. La notificació continua al tema 7.",
+      "explanationsIncorrect": {
+        "A": "L'article exigeix constància.",
+        "B": "El veí no és l'entitat emissora.",
+        "D": "No es repeteix el règim de la notificació."
+      }
+    },
+    {
+      "id": "t08-l03-document-interoperabilitat-q10",
+      "topic": 8,
+      "conceptId": "t08-l03-document-interoperabilitat",
+      "lessonRef": "content/general/tema-08/llicons/03-document-interoperabilitat.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Tema 8, lliçó 3. L'esborrany d'un comentari intern:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "No entra a l'expedient, article 70.4, llevat que s'hagi demanat com a informe."
+        },
+        {
+          "key": "B",
+          "text": "És sempre còpia autèntica."
+        },
+        {
+          "key": "C",
+          "text": "S'arxiva tot sol a l'article 17."
+        },
+        {
+          "key": "D",
+          "text": "Substitueix la fotografia datada."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "El tema 7 ja ho havia dit i aquesta lliçó ho manté.",
+      "explanationsIncorrect": {
+        "B": "La còpia autèntica és un altre acte.",
+        "C": "L'arxiu és de procediments finalitzats, no d'esborranys.",
+        "D": "La fotografia, si és document, ha de complir l'article 26."
+      }
+    }
+  ]
+}

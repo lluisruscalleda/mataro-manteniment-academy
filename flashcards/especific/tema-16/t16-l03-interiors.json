@@ -1,0 +1,61 @@
+{
+  "conceptId": "t16-l03-interiors",
+  "topic": 16,
+  "cards": [
+    {
+      "id": "t16-l03-fc01",
+      "topic": 16,
+      "lessonId": "t16-l03",
+      "front": "Quina diferència hi ha entre localitzada i directa?",
+      "back": "Localitzada descriu la zona reforçada; directa, el camí predominant de la llum.",
+      "tags": [
+        "tema-16",
+        "interiors"
+      ]
+    },
+    {
+      "id": "t16-l03-fc02",
+      "topic": 16,
+      "lessonId": "t16-l03",
+      "front": "On es valora l’àrea general segons l’annex IV?",
+      "back": "A 85 cm del terra, no necessàriament a l’altura de la tasca.",
+      "tags": [
+        "tema-16",
+        "interiors"
+      ]
+    },
+    {
+      "id": "t16-l03-fc03",
+      "topic": 16,
+      "lessonId": "t16-l03",
+      "front": "Quins mínims corresponen a les quatre exigències de tasca?",
+      "back": "100, 200, 500 i 1.000 lx abans de les possibles duplicacions.",
+      "tags": [
+        "tema-16",
+        "interiors"
+      ]
+    },
+    {
+      "id": "t16-l03-fc04",
+      "topic": 16,
+      "lessonId": "t16-l03",
+      "front": "Què expressa la uniformitat mitjana?",
+      "back": "El mínim dividit per la mitjana positiva del mateix pla.",
+      "tags": [
+        "tema-16",
+        "interiors"
+      ]
+    },
+    {
+      "id": "t16-l03-fc05",
+      "topic": 16,
+      "lessonId": "t16-l03",
+      "front": "Què pot amagar una Em correcta?",
+      "back": "Punts insuficients, reflexos, ombres o fonts enlluernadores.",
+      "tags": [
+        "tema-16",
+        "interiors"
+      ]
+    }
+  ]
+}

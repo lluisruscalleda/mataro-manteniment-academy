@@ -1,0 +1,410 @@
+{
+  "conceptId": "t13-l03-vials",
+  "topic": 13,
+  "questions": [
+    {
+      "id": "t13-l03-vials-q01",
+      "topic": 13,
+      "lessonId": "t13-l03-vials",
+      "conceptId": "t13-l03-vials",
+      "lessonRef": "content/especific/tema-13/llicons/03-vials.md",
+      "difficulty": "basic",
+      "questionType": "conceptual",
+      "prompt": "Quina és la forma llarga del vial 1845 al CSV municipal?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Avinguda Europa"
+        },
+        {
+          "key": "B",
+          "text": "Avinguda del Maresme"
+        },
+        {
+          "key": "C",
+          "text": "Via d’Europa"
+        },
+        {
+          "key": "D",
+          "text": "Ronda de Barceló"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "El nom llarg publicat és Via d’Europa.",
+      "explanationsIncorrect": {
+        "A": "És una referència descriptiva del pla, no la forma d’aquest camp.",
+        "B": "Pertany a la lectura litoral.",
+        "D": "És un altre tram del conjunt orientatiu."
+      },
+      "source": "Carrers · DS_CARRER01 (VIA) · Catàleg de Nomenclàtor Oficial (NOM) · Pla de mobilitat urbana sostenible. Estudi ambiental estratègic (PMU) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "t13-l03-vials-q02",
+      "topic": 13,
+      "lessonId": "t13-l03-vials",
+      "conceptId": "t13-l03-vials",
+      "lessonRef": "content/especific/tema-13/llicons/03-vials.md",
+      "difficulty": "basic",
+      "questionType": "conceptual",
+      "prompt": "Quin camp cal consultar per recuperar la forma llarga d’un vial?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "NOM_LLARG"
+        },
+        {
+          "key": "B",
+          "text": "WKT"
+        },
+        {
+          "key": "C",
+          "text": "TIPUSVIA_LLARG"
+        },
+        {
+          "key": "D",
+          "text": "NOM_CURT"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Conserva la denominació completa publicada.",
+      "explanationsIncorrect": {
+        "B": "Expressa la geometria.",
+        "C": "Dona el tipus, no tot el nom.",
+        "D": "És la variant abreujada."
+      },
+      "source": "Carrers · DS_CARRER01 (VIA) · Catàleg de Nomenclàtor Oficial (NOM) · Pla de mobilitat urbana sostenible. Estudi ambiental estratègic (PMU) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "t13-l03-vials-q03",
+      "topic": 13,
+      "lessonId": "t13-l03-vials",
+      "conceptId": "t13-l03-vials",
+      "lessonRef": "content/especific/tema-13/llicons/03-vials.md",
+      "difficulty": "basic",
+      "questionType": "conceptual",
+      "prompt": "Quin passeig s’ha de distingir de l’avinguda del Maresme en estudiar el litoral?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Passeig Marítim"
+        },
+        {
+          "key": "B",
+          "text": "Via d’Europa"
+        },
+        {
+          "key": "C",
+          "text": "Ronda de Barceló"
+        },
+        {
+          "key": "D",
+          "text": "Camí del Mig"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "És una fitxa pròpia de passeig.",
+      "explanationsIncorrect": {
+        "B": "És una via de l’eix interior.",
+        "C": "És una ronda de l’eix muntanya-port.",
+        "D": "És un camí de l’eix transversal."
+      },
+      "source": "Carrers · DS_CARRER01 (VIA) · Catàleg de Nomenclàtor Oficial (NOM) · Pla de mobilitat urbana sostenible. Estudi ambiental estratègic (PMU) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "t13-l03-vials-q04",
+      "topic": 13,
+      "lessonId": "t13-l03-vials",
+      "conceptId": "t13-l03-vials",
+      "lessonRef": "content/especific/tema-13/llicons/03-vials.md",
+      "difficulty": "intermediate",
+      "questionType": "conceptual",
+      "prompt": "Quin parell orienta en paral·lel a la costa segons el pla?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Ronda de Miguel de Cervantes i Sant Simó"
+        },
+        {
+          "key": "B",
+          "text": "Via d’Europa i Camí Ral"
+        },
+        {
+          "key": "C",
+          "text": "Avinguda del Maresme i Camí Ral"
+        },
+        {
+          "key": "D",
+          "text": "Via d’Europa i ronda de Barceló"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Tots dos es descriuen com a eixos paral·lels.",
+      "explanationsIncorrect": {
+        "A": "El paral·lelisme és entre ronda i riera, no amb el litoral.",
+        "B": "La primera correspon a la direcció interior.",
+        "D": "Són la referència port-muntanya."
+      },
+      "source": "Carrers · DS_CARRER01 (VIA) · Catàleg de Nomenclàtor Oficial (NOM) · Pla de mobilitat urbana sostenible. Estudi ambiental estratègic (PMU) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "t13-l03-vials-q05",
+      "topic": 13,
+      "lessonId": "t13-l03-vials",
+      "conceptId": "t13-l03-vials",
+      "lessonRef": "content/especific/tema-13/llicons/03-vials.md",
+      "difficulty": "intermediate",
+      "questionType": "conceptual",
+      "prompt": "Quin tram inclou el pla en la connexió Camí del Mig–carretera de Mata?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Passeig Marítim"
+        },
+        {
+          "key": "B",
+          "text": "Carrer El Carreró"
+        },
+        {
+          "key": "C",
+          "text": "Camí de la Geganta"
+        },
+        {
+          "key": "D",
+          "text": "Ronda de Barceló"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Forma part de l’eix amb la ronda d’Alfons X.",
+      "explanationsIncorrect": {
+        "A": "És una altra referència litoral.",
+        "B": "És una referència del Centre, no el tram indicat.",
+        "D": "El pla la relaciona amb Europa."
+      },
+      "source": "Carrers · DS_CARRER01 (VIA) · Catàleg de Nomenclàtor Oficial (NOM) · Pla de mobilitat urbana sostenible. Estudi ambiental estratègic (PMU) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "t13-l03-vials-q06",
+      "topic": 13,
+      "lessonId": "t13-l03-vials",
+      "conceptId": "t13-l03-vials",
+      "lessonRef": "content/especific/tema-13/llicons/03-vials.md",
+      "difficulty": "intermediate",
+      "questionType": "conceptual",
+      "prompt": "Quin és el resultat complet del filtre espacial per a «Camí del Mig»?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Centre"
+        },
+        {
+          "key": "B",
+          "text": "Cirera"
+        },
+        {
+          "key": "C",
+          "text": "Eixample, Centre"
+        },
+        {
+          "key": "D",
+          "text": "Pla d'en Boet, Eixample, Peramàs"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Camí del Mig: la traça coincideix amb Pla d'en Boet, Eixample, Peramàs. És un resultat espacial, no una adscripció de servei.",
+      "explanationsIncorrect": {
+        "A": "Carrer El Carreró: la traça coincideix amb Centre. És un resultat espacial, no una adscripció de servei.",
+        "B": "Carrer de Cadis: la traça coincideix amb Cirera. És un resultat espacial, no una adscripció de servei.",
+        "C": "Carrer de Barcelona: la traça coincideix amb Eixample, Centre. És un resultat espacial, no una adscripció de servei."
+      },
+      "source": "Carrers · DS_CARRER01 (VIA) · Límit dels barris de Mataró (BAR) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified",
+      "territoryIds": [
+        "v730",
+        "v900",
+        "v510",
+        "v670"
+      ],
+      "relation": "zone"
+    },
+    {
+      "id": "t13-l03-vials-q07",
+      "topic": 13,
+      "lessonId": "t13-l03-vials",
+      "conceptId": "t13-l03-vials",
+      "lessonRef": "content/especific/tema-13/llicons/03-vials.md",
+      "difficulty": "intermediate",
+      "questionType": "case-study",
+      "prompt": "Amb la categoria «Vies» i el filtre de barri «Cirera», quin dels quatre registres trobaràs a l’atles?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Carrer El Carreró"
+        },
+        {
+          "key": "B",
+          "text": "Carrer de Cadis"
+        },
+        {
+          "key": "C",
+          "text": "Carrer de Pablo Iglesias"
+        },
+        {
+          "key": "D",
+          "text": "Carrer de Cuba"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "Carrer de Cadis: la traça coincideix amb Cirera. És un resultat espacial, no una adscripció de servei.",
+      "explanationsIncorrect": {
+        "A": "Carrer El Carreró: la traça coincideix amb Centre. És un resultat espacial, no una adscripció de servei.",
+        "C": "Carrer de Pablo Iglesias: la traça coincideix amb Pla d'en Boet. És un resultat espacial, no una adscripció de servei.",
+        "D": "Carrer de Cuba: la traça coincideix amb Eixample. És un resultat espacial, no una adscripció de servei."
+      },
+      "source": "Carrers · DS_CARRER01 (VIA) · Límit dels barris de Mataró (BAR) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified",
+      "territoryIds": [
+        "v670",
+        "v900",
+        "v1190",
+        "v3745"
+      ],
+      "relation": "inside"
+    },
+    {
+      "id": "t13-l03-vials-q08",
+      "topic": 13,
+      "lessonId": "t13-l03-vials",
+      "conceptId": "t13-l03-vials",
+      "lessonRef": "content/especific/tema-13/llicons/03-vials.md",
+      "difficulty": "advanced",
+      "questionType": "case-study",
+      "prompt": "L’adreça La Riera, 48 apareix amb una forma viària diferent. Què convé conservar?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Riera de Sant Simó com a nom normalitzat"
+        },
+        {
+          "key": "B",
+          "text": "L’adreça del directori i Carrer La Riera al camp de via"
+        },
+        {
+          "key": "C",
+          "text": "Només Carrer La Riera"
+        },
+        {
+          "key": "D",
+          "text": "Només el número 48 com a codi viari"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "Permet tornar a les dues fonts sense confondre objectes.",
+      "explanationsIncorrect": {
+        "A": "És una referència diferent.",
+        "C": "Es perd el portal.",
+        "D": "És un portal, no el codi del carrer."
+      },
+      "source": "Carrers · DS_CARRER01 (VIA) · Equipaments · DS_EQUIP01 (EQU) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "t13-l03-vials-q09",
+      "topic": 13,
+      "lessonId": "t13-l03-vials",
+      "conceptId": "t13-l03-vials",
+      "lessonRef": "content/especific/tema-13/llicons/03-vials.md",
+      "difficulty": "advanced",
+      "questionType": "case-study",
+      "prompt": "Què ha de mostrar l’atles si falla la geometria del carrer de la Muntanya?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "El nom sense traça validada"
+        },
+        {
+          "key": "B",
+          "text": "L’eix d’una via amb paraules semblants"
+        },
+        {
+          "key": "C",
+          "text": "Una línia entre els barris extrems"
+        },
+        {
+          "key": "D",
+          "text": "El punt mitjà del municipi"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "El WKT no vàlid no invalida el nom registrat.",
+      "explanationsIncorrect": {
+        "B": "La coincidència parcial no valida la geometria.",
+        "C": "Suposaria crear una geometria sense font.",
+        "D": "No acredita la ubicació del carrer."
+      },
+      "source": "Carrers · DS_CARRER01 (VIA) · Equipaments · DS_EQUIP01 (EQU) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "t13-l03-vials-q10",
+      "topic": 13,
+      "lessonId": "t13-l03-vials",
+      "conceptId": "t13-l03-vials",
+      "lessonRef": "content/especific/tema-13/llicons/03-vials.md",
+      "difficulty": "advanced",
+      "questionType": "case-study",
+      "prompt": "Què pots deduir d’un MULTILINESTRING en una fitxa de Carrers?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Hi ha més d’un titular de la via"
+        },
+        {
+          "key": "B",
+          "text": "La geometria pot tenir diversos fragments"
+        },
+        {
+          "key": "C",
+          "text": "Tots els trams tenen numeració consecutiva"
+        },
+        {
+          "key": "D",
+          "text": "El vial és necessàriament de doble sentit"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "És una representació de línies composta.",
+      "explanationsIncorrect": {
+        "A": "El nombre de fragments no acredita propietat.",
+        "C": "No hi ha aquesta dada de portals.",
+        "D": "La geometria no regula el trànsit."
+      },
+      "source": "Carrers · DS_CARRER01 (VIA) · Equipaments · DS_EQUIP01 (EQU) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified"
+    }
+  ]
+}

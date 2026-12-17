@@ -1,0 +1,62 @@
+{
+  "conceptId": "t01-l05-economia-hisenda",
+  "topic": 1,
+  "cards": [
+    {
+      "id": "t01-l05-fc01",
+      "topic": 1,
+      "lessonId": "t01-l05-economia-hisenda",
+      "front": "Article 128",
+      "back": "Tota la riquesa, sigui quina sigui la titularitat, està subordinada a l'interès general. La iniciativa pública es reconeix. Reservar serveis essencials o intervenir empreses exigeix llei.",
+      "tags": ["article 128"]
+    },
+    {
+      "id": "t01-l05-fc02",
+      "topic": 1,
+      "lessonId": "t01-l05-economia-hisenda",
+      "front": "Domini públic de l'article 132",
+      "back": "Principis: inalienabilitat, imprescriptibilitat i inembargabilitat. En tot cas: zona maritimoterrestre, platges, mar territorial i recursos naturals de la zona econòmica i la plataforma continental.",
+      "tags": ["article 132"]
+    },
+    {
+      "id": "t01-l05-fc03",
+      "topic": 1,
+      "lessonId": "t01-l05-economia-hisenda",
+      "front": "Article 134: elaboració, termini i pròrroga",
+      "back": "El Govern elabora i presenta els pressupostos al Congrés almenys tres mesos abans. Les Corts els examinen, esmenen i aproven. Si no hi ha llei el primer dia de l'exercici, es prorroguen automàticament els anteriors.",
+      "tags": ["article 134"]
+    },
+    {
+      "id": "t01-l05-fc04",
+      "topic": 1,
+      "lessonId": "t01-l05-economia-hisenda",
+      "front": "Què no pot crear la llei de pressupostos",
+      "back": "No pot crear tributs. Els pot modificar quan una llei tributària substantiva ho prevegi. Les esmenes que augmentin crèdits o rebaixin ingressos necessiten la conformitat del Govern.",
+      "tags": ["article 134"]
+    },
+    {
+      "id": "t01-l05-fc05",
+      "topic": 1,
+      "lessonId": "t01-l05-economia-hisenda",
+      "front": "Article 135.2",
+      "back": "Estat i comunitats: dèficit estructural dins els marges que fixi una llei orgànica en relació amb el producte interior brut. Entitats locals: equilibri pressupostari. El percentatge no és a l'article.",
+      "tags": ["article 135"]
+    },
+    {
+      "id": "t01-l05-fc06",
+      "topic": 1,
+      "lessonId": "t01-l05-economia-hisenda",
+      "front": "Superar els límits de l'article 135.4",
+      "back": "Només per catàstrofe natural, recessió econòmica o emergència extraordinària fora del control de l'Estat que perjudiqui considerablement la situació financera o la sostenibilitat, apreciades per la majoria absoluta dels membres del Congrés.",
+      "tags": ["article 135"]
+    },
+    {
+      "id": "t01-l05-fc07",
+      "topic": 1,
+      "lessonId": "t01-l05-economia-hisenda",
+      "front": "Tribunal de Comptes",
+      "back": "Òrgan fiscalitzador suprem dels comptes i de la gestió econòmica. Depèn directament de les Corts. Informe anual. Els membres tenen la mateixa independència, inamovibilitat i incompatibilitats que els jutges.",
+      "tags": ["article 136"]
+    }
+  ]
+}

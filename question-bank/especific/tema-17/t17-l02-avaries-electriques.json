@@ -1,0 +1,396 @@
+{
+  "conceptId": "t17-l02-avaries-electriques",
+  "topic": 17,
+  "questions": [
+    {
+      "id": "t17-l02-avaries-electriques-q01",
+      "topic": 17,
+      "conceptId": "t17-l02-avaries-electriques",
+      "lessonId": "t17-l02-avaries-electriques",
+      "lessonRef": "content/especific/tema-17/llicons/02-avaries-electriques.md",
+      "difficulty": "basic",
+      "questionType": "conceptual",
+      "prompt": "Quin fenomen explica una demanda excessiva per ús simultani de receptors sense camí de curtcircuit?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Interrupció del circuit"
+        },
+        {
+          "key": "B",
+          "text": "Curtcircuit confirmat"
+        },
+        {
+          "key": "C",
+          "text": "Sobrecàrrega"
+        },
+        {
+          "key": "D",
+          "text": "Corrent diferencial necessàriament elevat"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "La suma de demandes pot excedir el corrent admissible.",
+      "explanationsIncorrect": {
+        "A": "La situació descriu excés de demanda, no una discontinuïtat.",
+        "B": "L’enunciat exclou aquest camí de defecte.",
+        "D": "Més consum no implica un desequilibri entre corrents."
+      },
+      "source": "Aplicació didàctica: Proteccions disparades, aïllament i connexions deteriorades, apartats C–G. Marc de referència: RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-22, apartat 1.1: https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-22",
+      "normativeReference": "RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-22, apartat 1.1",
+      "verificationStatus": "Aplicació pedagògica amb marc oficial consultat"
+    },
+    {
+      "id": "t17-l02-avaries-electriques-q02",
+      "topic": 17,
+      "conceptId": "t17-l02-avaries-electriques",
+      "lessonId": "t17-l02-avaries-electriques",
+      "lessonRef": "content/especific/tema-17/llicons/02-avaries-electriques.md",
+      "difficulty": "basic",
+      "questionType": "conceptual",
+      "prompt": "Quina magnitud és determinant per a un diferencial pur?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "El desequilibri dels corrents dels conductors actius supervisats"
+        },
+        {
+          "key": "B",
+          "text": "La tensió màxima de la xarxa"
+        },
+        {
+          "key": "C",
+          "text": "La potència activa total de l’edifici"
+        },
+        {
+          "key": "D",
+          "text": "La temperatura de totes les connexions"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "La suma residual permet detectar corrent que retorna per un camí diferent.",
+      "explanationsIncorrect": {
+        "B": "La funció diferencial no equival a protegir de sobretensions.",
+        "C": "No és un limitador de potència contractada.",
+        "D": "No disposa de detecció tèrmica a cada unió."
+      },
+      "source": "Aplicació didàctica: Proteccions disparades, aïllament i connexions deteriorades, apartats C–G. Marc de referència: RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-24, apartats 3.5 i 4.1: https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-24",
+      "normativeReference": "RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-24, apartats 3.5 i 4.1",
+      "verificationStatus": "Aplicació pedagògica amb marc oficial consultat"
+    },
+    {
+      "id": "t17-l02-avaries-electriques-q03",
+      "topic": 17,
+      "conceptId": "t17-l02-avaries-electriques",
+      "lessonId": "t17-l02-avaries-electriques",
+      "lessonRef": "content/especific/tema-17/llicons/02-avaries-electriques.md",
+      "difficulty": "basic",
+      "questionType": "conceptual",
+      "prompt": "Què significa una deficiència d’aïllament elèctric?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Interrupció prevista per horari"
+        },
+        {
+          "key": "B",
+          "text": "Baixada del flux d’una làmpada"
+        },
+        {
+          "key": "C",
+          "text": "Augment de la demanda contractada"
+        },
+        {
+          "key": "D",
+          "text": "Pèrdua de la separació elèctrica exigible entre parts"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Pot afavorir un corrent per un camí no desitjat.",
+      "explanationsIncorrect": {
+        "A": "El comandament horari no acredita cap degradació.",
+        "B": "Descriu rendiment lluminós, no separació elèctrica.",
+        "C": "La contractació no descriu els materials aïllants."
+      },
+      "source": "Aplicació didàctica: Proteccions disparades, aïllament i connexions deteriorades, apartats C–G. Marc de referència: RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-19, apartats 2.9 i 2.11: https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-19",
+      "normativeReference": "RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-19, apartats 2.9 i 2.11",
+      "verificationStatus": "Aplicació pedagògica amb marc oficial consultat"
+    },
+    {
+      "id": "t17-l02-avaries-electriques-q04",
+      "topic": 17,
+      "conceptId": "t17-l02-avaries-electriques",
+      "lessonId": "t17-l02-avaries-electriques",
+      "lessonRef": "content/especific/tema-17/llicons/02-avaries-electriques.md",
+      "difficulty": "intermediate",
+      "questionType": "case-study",
+      "prompt": "L’informe identifica una resposta tèrmica retardada quan coincideixen diversos equips de gran consum. Quina línia d’estudi és coherent?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Concloure que hi ha una fuita a terra"
+        },
+        {
+          "key": "B",
+          "text": "Contrastar demanda simultània i capacitat del circuit"
+        },
+        {
+          "key": "C",
+          "text": "Atribuir-ho a un defecte del temporitzador"
+        },
+        {
+          "key": "D",
+          "text": "Donar per provat un curtcircuit permanent"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "El patró és compatible amb una sobrecàrrega sostinguda.",
+      "explanationsIncorrect": {
+        "A": "No es documenta una actuació diferencial.",
+        "C": "El retard tèrmic no equival al d’un sistema horari.",
+        "D": "La resposta tèrmica descrita no identifica aquest defecte."
+      },
+      "source": "Aplicació didàctica: Proteccions disparades, aïllament i connexions deteriorades, apartats C–G. Marc de referència: RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-22, apartat 1.1: https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-22",
+      "normativeReference": "RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-22, apartat 1.1",
+      "verificationStatus": "Aplicació pedagògica amb marc oficial consultat"
+    },
+    {
+      "id": "t17-l02-avaries-electriques-q05",
+      "topic": 17,
+      "conceptId": "t17-l02-avaries-electriques",
+      "lessonId": "t17-l02-avaries-electriques",
+      "lessonRef": "content/especific/tema-17/llicons/02-avaries-electriques.md",
+      "difficulty": "intermediate",
+      "questionType": "case-study",
+      "prompt": "En tres avisos de dispar diferencial consta pluja. Què es pot defensar sense més dades?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Entrada d’aigua confirmada al mateix equip"
+        },
+        {
+          "key": "B",
+          "text": "Protecció defectuosa perquè actua quan plou"
+        },
+        {
+          "key": "C",
+          "text": "Sobrecàrrega demostrada pels tres dispars"
+        },
+        {
+          "key": "D",
+          "text": "Humitat com a factor possible, pendent de contrast"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "La coincidència orienta però no identifica el camí de fuita.",
+      "explanationsIncorrect": {
+        "A": "Les notificacions no localitzen l’origen.",
+        "B": "Podria haver respost correctament a una fuita real.",
+        "C": "La repetició no canvia la funció del diferencial."
+      },
+      "source": "Aplicació didàctica: Proteccions disparades, aïllament i connexions deteriorades, apartats C–G. Marc de referència: RD 614/2001, risc elèctric, art. 3: https://www.boe.es/buscar/act.php?id=BOE-A-2001-11881#a3 · RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-24, apartats 3.5 i 4.1: https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-24 · RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-19, apartats 2.9 i 2.11: https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-19",
+      "normativeReference": "RD 614/2001, risc elèctric, art. 3; RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-24, apartats 3.5 i 4.1; RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-19, apartats 2.9 i 2.11",
+      "verificationStatus": "Aplicació pedagògica amb marc oficial consultat"
+    },
+    {
+      "id": "t17-l02-avaries-electriques-q06",
+      "topic": 17,
+      "conceptId": "t17-l02-avaries-electriques",
+      "lessonId": "t17-l02-avaries-electriques",
+      "lessonRef": "content/especific/tema-17/llicons/02-avaries-electriques.md",
+      "difficulty": "intermediate",
+      "questionType": "metrics",
+      "prompt": "En el model I²R, una unió passa de 0,02 a 0,08 Ω i el corrent es manté. Com varia la potència local?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Es multiplica per quatre"
+        },
+        {
+          "key": "B",
+          "text": "Es duplica"
+        },
+        {
+          "key": "C",
+          "text": "No varia"
+        },
+        {
+          "key": "D",
+          "text": "Es multiplica per setze"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "A corrent fix la potència varia proporcionalment a R: 0,08 / 0,02 = 4.",
+      "explanationsIncorrect": {
+        "B": "El quocient de resistències no és dos.",
+        "C": "Fixar el corrent no fixa la resistència de contacte.",
+        "D": "En el model és I, no R, la magnitud elevada al quadrat."
+      },
+      "source": "Aplicació didàctica: Proteccions disparades, aïllament i connexions deteriorades, apartats C–G. Marc de referència: RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-19, apartats 2.9 i 2.11: https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-19 · RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-22, apartat 1.1: https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-22",
+      "normativeReference": "RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-19, apartats 2.9 i 2.11; RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-22, apartat 1.1",
+      "verificationStatus": "Aplicació pedagògica amb marc oficial consultat"
+    },
+    {
+      "id": "t17-l02-avaries-electriques-q07",
+      "topic": 17,
+      "conceptId": "t17-l02-avaries-electriques",
+      "lessonId": "t17-l02-avaries-electriques",
+      "lessonRef": "content/especific/tema-17/llicons/02-avaries-electriques.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Com tracta la ITC-BT-24, 3.5, el diferencial de funcionament assignat igual o inferior a 30 mA respecte al contacte directe?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Com a protecció específica contra sobrecàrrega"
+        },
+        {
+          "key": "B",
+          "text": "Com a única mesura suficient en qualsevol local"
+        },
+        {
+          "key": "C",
+          "text": "Com a protecció complementària"
+        },
+        {
+          "key": "D",
+          "text": "Com a prova del bon estat de l’aïllament"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Complementa altres mesures davant un possible error o fallada.",
+      "explanationsIncorrect": {
+        "A": "La intensitat diferencial assignada no és el límit tèrmic de línia.",
+        "B": "La protecció complementària no anul·la les mesures principals.",
+        "D": "La presència del dispositiu no és un resultat d’assaig."
+      },
+      "source": "RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-24, apartats 3.5 i 4.1: https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-24",
+      "normativeReference": "RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-24, apartats 3.5 i 4.1",
+      "verificationStatus": "Text oficial consultat"
+    },
+    {
+      "id": "t17-l02-avaries-electriques-q08",
+      "topic": 17,
+      "conceptId": "t17-l02-avaries-electriques",
+      "lessonId": "t17-l02-avaries-electriques",
+      "lessonRef": "content/especific/tema-17/llicons/02-avaries-electriques.md",
+      "difficulty": "advanced",
+      "questionType": "case-study",
+      "prompt": "Un avís identifica un dispositiu combinat magnetotèrmic i diferencial, però no indica quina funció ha actuat. Què falta per orientar la causa?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "La data de garantia com a prova d’avaria interna"
+        },
+        {
+          "key": "B",
+          "text": "El nombre de persones presents com a prova de sobrecàrrega"
+        },
+        {
+          "key": "C",
+          "text": "La funció actuada segons les dades professionals disponibles"
+        },
+        {
+          "key": "D",
+          "text": "La marca comercial com a prova de fuita"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "El mateix dispositiu pot respondre a fenòmens diferents.",
+      "explanationsIncorrect": {
+        "A": "La garantia no acredita el mecanisme de dispar.",
+        "B": "L’ocupació no quantifica el corrent ni el tipus de defecte.",
+        "D": "El fabricant no determina quin mecanisme ha actuat."
+      },
+      "source": "Aplicació didàctica: Proteccions disparades, aïllament i connexions deteriorades, apartats C–G. Marc de referència: RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-22, apartat 1.1: https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-22 · RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-24, apartats 3.5 i 4.1: https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-24",
+      "normativeReference": "RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-22, apartat 1.1; RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-24, apartats 3.5 i 4.1",
+      "verificationStatus": "Aplicació pedagògica amb marc oficial consultat"
+    },
+    {
+      "id": "t17-l02-avaries-electriques-q09",
+      "topic": 17,
+      "conceptId": "t17-l02-avaries-electriques",
+      "lessonId": "t17-l02-avaries-electriques",
+      "lessonRef": "content/especific/tema-17/llicons/02-avaries-electriques.md",
+      "difficulty": "advanced",
+      "questionType": "case-study",
+      "prompt": "Un informe confirma degradació tèrmica de la connexió i dany al material aïllant adjacent. Quin objectiu de reparació és complet?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Corregir només l’aspecte de l’envolupant"
+        },
+        {
+          "key": "B",
+          "text": "Restituir una unió compatible i l’aïllament afectat, amb resultats acreditats"
+        },
+        {
+          "key": "C",
+          "text": "Restituir només la continuïtat de servei"
+        },
+        {
+          "key": "D",
+          "text": "Acceptar només la substitució de la protecció general"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "Atén el punt d’origen, els danys associats i la verificació del resultat.",
+      "explanationsIncorrect": {
+        "A": "No resol els elements interns identificats a l’informe.",
+        "C": "El retorn de servei no acredita l’estat de l’aïllament.",
+        "D": "L’informe no situa l’origen en aquesta protecció."
+      },
+      "source": "Aplicació didàctica: Proteccions disparades, aïllament i connexions deteriorades, apartats C–G. Marc de referència: RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-19, apartats 2.9 i 2.11: https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-19 · RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-03, apartats 3, 5 i 7: https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-3",
+      "normativeReference": "RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-19, apartats 2.9 i 2.11; RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-03, apartats 3, 5 i 7",
+      "verificationStatus": "Aplicació pedagògica amb marc oficial consultat"
+    },
+    {
+      "id": "t17-l02-avaries-electriques-q10",
+      "topic": 17,
+      "conceptId": "t17-l02-avaries-electriques",
+      "lessonId": "t17-l02-avaries-electriques",
+      "lessonRef": "content/especific/tema-17/llicons/02-avaries-electriques.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Quin parell de criteris associa correctament la ITC-BT-22, 1.1, a dos riscos diferents?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Sobrecàrrega: límit admissible del conductor. Curtcircuit: capacitat de tall adequada al punt."
+        },
+        {
+          "key": "B",
+          "text": "Sobrecàrrega: sensibilitat diferencial. Curtcircuit: nivell d’aïllament únicament."
+        },
+        {
+          "key": "C",
+          "text": "Sobrecàrrega: potència contractada. Curtcircuit: consum anual."
+        },
+        {
+          "key": "D",
+          "text": "Sobrecàrrega: flux lluminós. Curtcircuit: durada d’encesa."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "La protecció limita els efectes de l’excés de corrent i ha de poder interrompre el curtcircuit previst.",
+      "explanationsIncorrect": {
+        "B": "Ni la sensibilitat protegeix de tota sobrecàrrega ni l’aïllament defineix el poder de tall.",
+        "C": "Les dades comercials no acrediten els límits locals del circuit.",
+        "D": "Són variables de l’enllumenat, no criteris de protecció de línia."
+      },
+      "source": "RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-22, apartat 1.1: https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-22",
+      "normativeReference": "RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-22, apartat 1.1",
+      "verificationStatus": "Text oficial consultat"
+    }
+  ]
+}

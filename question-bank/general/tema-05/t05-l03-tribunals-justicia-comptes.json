@@ -1,0 +1,236 @@
+{
+  "conceptId": "t05-l03-tribunals-justicia-comptes",
+  "topic": 5,
+  "questions": [
+    {
+      "id": "t05-l03-q01",
+      "topic": 5,
+      "conceptId": "t05-l03-tribunals-justicia-comptes",
+      "lessonRef": "content/general/tema-05/llicons/03-tribunals-justicia-comptes.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "El Tribunal de Justícia de la Unió Europea comprèn:",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "El Tribunal de Justícia, el Tribunal General i els tribunals especialitzats." },
+        { "key": "B", "text": "Només el Tribunal de Primera Instància." },
+        { "key": "C", "text": "El Tribunal de Comptes i el Banc Central Europeu." },
+        { "key": "D", "text": "El Consell d'Europa." }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Article 19.1. El nom Tribunal de Primera Instància no és el d'aquest precepte.",
+      "explanationsIncorrect": {
+        "B": "El Tribunal General és un dels òrgans, no l'únic, i no porta el nom antic.",
+        "C": "Són altres institucions de l'article 13.",
+        "D": "No és una institució de la Unió."
+      }
+    },
+    {
+      "id": "t05-l03-q02",
+      "topic": 5,
+      "conceptId": "t05-l03-tribunals-justicia-comptes",
+      "lessonRef": "content/general/tema-05/llicons/03-tribunals-justicia-comptes.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "L'article 252 fixa els advocats generals en:",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "Un per Estat membre, sense cap altra xifra." },
+        { "key": "B", "text": "La xifra que diguin els apunts, encara que la frase sigui il·legible." },
+        { "key": "C", "text": "Vuit. El Consell, per unanimitat i a petició del Tribunal, pot augmentar-ne el nombre." },
+        { "key": "D", "text": "Zero, perquè ja no existeixen." }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "La decisió d'augment no s'ha obert. No es respon una altra xifra com si fos la de l'article.",
+      "explanationsIncorrect": {
+        "A": "Un jutge per Estat és la composició del Tribunal de Justícia, no la dels advocats generals.",
+        "B": "La frase defectuosa dels apunts no es converteix en un nombre.",
+        "D": "L'article en regula la funció: conclusions motivades, públiques, imparcials i independents."
+      }
+    },
+    {
+      "id": "t05-l03-q03",
+      "topic": 5,
+      "conceptId": "t05-l03-tribunals-justicia-comptes",
+      "lessonRef": "content/general/tema-05/llicons/03-tribunals-justicia-comptes.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "El Tribunal de Comptes de la Unió:",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "És el Tribunal General." },
+        { "key": "B", "text": "Fiscalitza els comptes de la Unió. El forma un nacional de cada Estat membre." },
+        { "key": "C", "text": "Legisla amb el Parlament." },
+        { "key": "D", "text": "No és una institució." }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "Articles 13 i 285. El mandat dels membres és de sis anys i renovable.",
+      "explanationsIncorrect": {
+        "A": "El Tribunal General jutja. No fiscalitza els comptes.",
+        "C": "La funció legislativa conjunta és del Parlament i del Consell.",
+        "D": "És una de les set institucions."
+      }
+    },
+    {
+      "id": "t05-l03-q04",
+      "topic": 5,
+      "conceptId": "t05-l03-tribunals-justicia-comptes",
+      "lessonRef": "content/general/tema-05/llicons/03-tribunals-justicia-comptes.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "La qüestió prejudicial de l'article 267 és obligatòria:",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "Per a qualsevol ajuntament que tingui un dubte." },
+        { "key": "B", "text": "Per a qualsevol jutjat, sempre." },
+        { "key": "C", "text": "Només si la Comissió ho demana." },
+        { "key": "D", "text": "Per a l'òrgan jurisdiccional contra les decisions del qual no hi ha recurs judicial de dret intern." }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Els altres òrgans jurisdiccionals poden plantejar-la si la consideren necessària per sentenciar.",
+      "explanationsIncorrect": {
+        "A": "La via és entre òrgans jurisdiccionals, no una consulta de l'Ajuntament.",
+        "B": "Per als òrgans que no tanquen la via judicial interna és una facultat.",
+        "C": "La iniciativa és de l'òrgan jurisdiccional nacional."
+      }
+    },
+    {
+      "id": "t05-l03-q05",
+      "topic": 5,
+      "conceptId": "t05-l03-tribunals-justicia-comptes",
+      "lessonRef": "content/general/tema-05/llicons/03-tribunals-justicia-comptes.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "El mandat dels membres del Tribunal de Comptes i el del seu president o presidenta són:",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "Sis anys renovables per als membres, i tres anys renovables per a la presidència." },
+        { "key": "B", "text": "Quatre anys no renovables." },
+        { "key": "C", "text": "Cinc anys, com la Comissió." },
+        { "key": "D", "text": "Dos anys i mig, com el president del Consell Europeu." }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Article 286. El nomenament és del Consell, prèvia consulta al Parlament.",
+      "explanationsIncorrect": {
+        "B": "Ni el termini ni la prohibició de renovar són a l'article.",
+        "C": "Cinc anys és el mandat de la Comissió i del Parlament.",
+        "D": "Aquest mandat és de l'article 15, no del Tribunal de Comptes."
+      }
+    },
+    {
+      "id": "t05-l03-q06",
+      "topic": 5,
+      "conceptId": "t05-l03-tribunals-justicia-comptes",
+      "lessonRef": "content/general/tema-05/llicons/03-tribunals-justicia-comptes.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "L'informe anual del Tribunal de Comptes:",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "Substitueix el pressupost municipal." },
+        { "key": "B", "text": "No es publica." },
+        { "key": "C", "text": "Es transmet a les institucions i es publica al Diari Oficial, amb les respostes a les observacions." },
+        { "key": "D", "text": "L'aprova el tècnic de manteniment." }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Article 287.4. Els informes i dictàmens s'aproven per majoria dels membres que el componen.",
+      "explanationsIncorrect": {
+        "A": "Fiscalitza el pressupost de la Unió. No és el pressupost de l'Ajuntament.",
+        "B": "L'article imposa la publicació.",
+        "D": "L'aprovació és del propi Tribunal, per majoria dels seus membres."
+      }
+    },
+    {
+      "id": "t05-l03-q07",
+      "topic": 5,
+      "conceptId": "t05-l03-tribunals-justicia-comptes",
+      "lessonRef": "content/general/tema-05/llicons/03-tribunals-justicia-comptes.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "El Tribunal General:",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "Coneix en primera instància dels recursos que indica l'article 256, i les seves resolucions es poden recórrer en cassació davant el Tribunal de Justícia per qüestions de dret." },
+        { "key": "B", "text": "Es continua anomenant Tribunal de Primera Instància a l'article 19." },
+        { "key": "C", "text": "Fiscalitza el pressupost." },
+        { "key": "D", "text": "Té, segons l'article 19, exactament dos jutges per Estat." }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "El nombre exacte el fixa l'Estatut, que no s'ha obert. L'article 19 diu almenys un jutge per Estat.",
+      "explanationsIncorrect": {
+        "B": "L'article 19 diu Tribunal General.",
+        "C": "Això és el Tribunal de Comptes.",
+        "D": "El tractat obert no escriu aquesta xifra."
+      }
+    },
+    {
+      "id": "t05-l03-q08",
+      "topic": 5,
+      "conceptId": "t05-l03-tribunals-justicia-comptes",
+      "lessonRef": "content/general/tema-05/llicons/03-tribunals-justicia-comptes.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Els jutges i els advocats generals del Tribunal de Justícia són nomenats:",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "Pel Parlament Europeu per a cinc anys." },
+        { "key": "B", "text": "Per l'alcalde de Mataró." },
+        { "key": "C", "text": "Per la Comissió, per majoria dels seus membres." },
+        { "key": "D", "text": "De comú acord pels governs dels Estats membres, per a sis anys, i poden ser renovats." }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Articles 19.2 i 253. Abans hi ha el dictamen del comitè de l'article 255.",
+      "explanationsIncorrect": {
+        "A": "Ni l'òrgan ni el termini són aquests.",
+        "B": "No és un nomenament municipal.",
+        "C": "La majoria dels membres de la Comissió és la regla dels seus propis acords, no aquest nomenament."
+      }
+    },
+    {
+      "id": "t05-l03-q09",
+      "topic": 5,
+      "conceptId": "t05-l03-tribunals-justicia-comptes",
+      "lessonRef": "content/general/tema-05/llicons/03-tribunals-justicia-comptes.md",
+      "difficulty": "advanced",
+      "questionType": "case-study",
+      "prompt": "Una obra municipal rep fons del pressupost de la Unió. Què permet l'article 287?",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "Que el control arribi a qui percep fons del pressupost, sobre la documentació i, si cal, a les dependències, en col·laboració amb el control nacional." },
+        { "key": "B", "text": "Que el tècnic anul·li el reglament aplicable." },
+        { "key": "C", "text": "Que el Tribunal de Comptes substitueixi el cap del Servei." },
+        { "key": "D", "text": "Que la factura quedi fora de qualsevol control per ser municipal." }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "El tècnic conserva els justificants. No decideix el litigi ni la fiscalització.",
+      "explanationsIncorrect": {
+        "B": "La validesa dels actes de la Unió es planteja per la via judicial, no per una ordre de treball.",
+        "C": "El Tribunal assisteix el Parlament i el Consell en el control de l'execució. No dirigeix el Servei.",
+        "D": "L'article inclou les persones que reben fons del pressupost de la Unió."
+      }
+    },
+    {
+      "id": "t05-l03-q10",
+      "topic": 5,
+      "conceptId": "t05-l03-tribunals-justicia-comptes",
+      "lessonRef": "content/general/tema-05/llicons/03-tribunals-justicia-comptes.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Si la qüestió prejudicial afecta una persona privada de llibertat:",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "El Tribunal no pot respondre." },
+        { "key": "B", "text": "El termini el fixa l'Ajuntament." },
+        { "key": "C", "text": "El Tribunal de Justícia de la Unió Europea es pronuncia amb la màxima brevetat." },
+        { "key": "D", "text": "La qüestió passa al Tribunal de Comptes." }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "És l'últim paràgraf de l'article 267 llegit. No se n'inventa un nombre de dies.",
+      "explanationsIncorrect": {
+        "A": "L'article preveu precisament aquest supòsit.",
+        "B": "No és una competència municipal.",
+        "D": "El Tribunal de Comptes no resol qüestions prejudicials."
+      }
+    }
+  ]
+}

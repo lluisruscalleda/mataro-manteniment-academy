@@ -1,0 +1,62 @@
+{
+  "conceptId": "t01-l04-organitzacio-territorial",
+  "topic": 1,
+  "cards": [
+    {
+      "id": "t01-l04-fc01",
+      "topic": 1,
+      "lessonId": "t01-l04-organitzacio-territorial",
+      "front": "Article 137 i article 140",
+      "back": "L'Estat s'organitza en municipis, províncies i comunitats autònomes, totes amb autonomia per als interessos respectius. El municipi té personalitat jurídica plena. El govern és l'Ajuntament: regidors elegits pels veïns; alcalde elegit pels regidors o pels veïns.",
+      "tags": ["article 137", "article 140"]
+    },
+    {
+      "id": "t01-l04-fc02",
+      "topic": 1,
+      "lessonId": "t01-l04-organitzacio-territorial",
+      "front": "Article 142, què no és",
+      "back": "Les hisendes locals han de tenir mitjans suficients i es nodreixen fonamentalment de tributs propis i de participació en els de l'Estat i de les comunitats. No és el pressupost municipal del tema 11 ni el pressupost d'obra del tema 34. No fixa cap percentatge.",
+      "tags": ["article 142"]
+    },
+    {
+      "id": "t01-l04-fc03",
+      "topic": 1,
+      "lessonId": "t01-l04-organitzacio-territorial",
+      "front": "Iniciativa dels articles 143 i 151",
+      "back": "Article 143: totes les diputacions o l'òrgan interinsular i dues terceres parts dels municipis amb la majoria del cens, en sis mesos. Reiteració als cinc anys. Article 151, per no esperar els cinc anys de l'article 148.2: tres quartes parts i vot afirmatiu de la majoria absoluta dels electors de cada província.",
+      "tags": ["article 143", "article 151"]
+    },
+    {
+      "id": "t01-l04-fc04",
+      "topic": 1,
+      "lessonId": "t01-l04-organitzacio-territorial",
+      "front": "Article 149.3",
+      "back": "El no atribuït expressament a l'Estat pot correspondre a les comunitats pels estatuts. El no assumit correspon a l'Estat. El dret estatal és, en tot cas, supletori del dret autonòmic.",
+      "tags": ["article 149"]
+    },
+    {
+      "id": "t01-l04-fc05",
+      "topic": 1,
+      "lessonId": "t01-l04-organitzacio-territorial",
+      "front": "Article 150",
+      "back": "Apartat 1: llei marc, normes legislatives autonòmiques en matèria estatal. Apartat 2: transferència o delegació per llei orgànica, amb mitjans financers i control. Apartat 3: harmonització quan ho exigeixi l'interès general, apreciat per majoria absoluta de cada cambra.",
+      "tags": ["article 150"]
+    },
+    {
+      "id": "t01-l04-fc06",
+      "topic": 1,
+      "lessonId": "t01-l04-organitzacio-territorial",
+      "front": "Article 155",
+      "back": "Si la comunitat incompleix obligacions constitucionals o legals, o atempta greument contra l'interès general, el Govern requereix el president. Si no és atès, amb la majoria absoluta del Senat pot adoptar les mesures necessàries i donar instruccions a totes les autoritats autonòmiques.",
+      "tags": ["article 155"]
+    },
+    {
+      "id": "t01-l04-fc07",
+      "topic": 1,
+      "lessonId": "t01-l04-organitzacio-territorial",
+      "front": "Medi ambient i ports: 148 o 149",
+      "back": "Gestió ambiental: 148.1.9. Legislació bàsica ambiental i normes addicionals autonòmiques: 149.1.23. Ports sense activitat comercial: 148.1.6. Ports d'interès general: 149.1.20.",
+      "tags": ["article 148", "article 149"]
+    }
+  ]
+}

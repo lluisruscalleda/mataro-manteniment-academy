@@ -1,0 +1,277 @@
+{
+  "conceptId": "t01-l04-organitzacio-territorial",
+  "topic": 1,
+  "lessonId": "t01-l04-organitzacio-territorial",
+  "questions": [
+    {
+      "id": "t01-l04-q01",
+      "topic": 1,
+      "lessonId": "t01-l04-organitzacio-territorial",
+      "block": "general",
+      "questionType": "normative",
+      "difficulty": "basic",
+      "prompt": "En quines entitats organitza territorialment l'Estat l'article 137?",
+      "options": [
+        { "key": "A", "text": "En municipis, comarques, províncies i comunitats autònomes." },
+        { "key": "B", "text": "En municipis, en províncies i en les comunitats autònomes que es constitueixin. Totes gaudeixen d'autonomia per gestionar els interessos respectius." },
+        { "key": "C", "text": "Només en comunitats autònomes. Els municipis no tenen autonomia constitucional." },
+        { "key": "D", "text": "En parròquies, vegueries i cabildos, a tot el territori." }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "L'article 137 enumera tres entitats i atribueix a totes l'autonomia per a la gestió dels interessos respectius.",
+      "explanationsIncorrect": {
+        "A": "La comarca no figura a l'article 137. Una agrupació de municipis pot tenir seu als articles 141.3 o 152.3, que no amplien la llista de l'article 137.",
+        "C": "Els municipis són la primera entitat de l'article 137 i l'article 140 els garanteix l'autonomia.",
+        "D": "Parròquies i vegueries no són el mapa de l'article 137. Els cabildos són l'administració pròpia de les illes, article 141.4."
+      },
+      "source": "BOE-A-1978-31229, article 137, text consolidat consultat el 16/12/2026",
+      "normativeReference": "Article 137 de la Constitució espanyola",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t01-l04-q02",
+      "topic": 1,
+      "lessonId": "t01-l04-organitzacio-territorial",
+      "block": "general",
+      "questionType": "normative",
+      "difficulty": "basic",
+      "prompt": "Com s'elegeixen els regidors i els alcaldes segons l'article 140?",
+      "options": [
+        { "key": "A", "text": "Els regidors els nomena el delegat del Govern i l'alcalde l'elegeix el Senat." },
+        { "key": "B", "text": "Els regidors i l'alcalde els elegeix directament el president de la comunitat autònoma." },
+        { "key": "C", "text": "L'alcalde l'elegeixen només els veïns. Els regidors no intervenen en cap cas." },
+        { "key": "D", "text": "Els regidors els elegeixen els veïns per sufragi universal, igual, lliure, directe i secret. Els alcaldes els elegeixen els regidors o els veïns." }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "L'article 140 tanca l'elecció dels regidors en el sufragi dels veïns i admet dues vies per a l'alcalde: els regidors o els veïns. La forma concreta la remet a la llei.",
+      "explanationsIncorrect": {
+        "A": "Ni el delegat del Govern ni el Senat elegeixen el govern municipal. El delegat de l'article 154 dirigeix l'Administració de l'Estat al territori autonòmic.",
+        "B": "El president autonòmic no és l'elector dels regidors ni de l'alcalde.",
+        "C": "El precepte no tanca l'elecció de l'alcalde en els veïns. Diu «pels regidors o pels veïns»."
+      },
+      "source": "BOE-A-1978-31229, article 140, text consolidat consultat el 16/12/2026",
+      "normativeReference": "Article 140 de la Constitució espanyola",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t01-l04-q03",
+      "topic": 1,
+      "lessonId": "t01-l04-organitzacio-territorial",
+      "block": "general",
+      "questionType": "normative",
+      "difficulty": "basic",
+      "prompt": "Què diu l'article 142 de les hisendes locals?",
+      "options": [
+        { "key": "A", "text": "Han de disposar dels mitjans suficients per a les funcions que la llei atribueix a les corporacions i es nodreixen fonamentalment de tributs propis i de participació en els de l'Estat i de les comunitats autònomes." },
+        { "key": "B", "text": "Són el pressupost d'obra, amb preus unitaris, costos directes i benefici industrial." },
+        { "key": "C", "text": "Fixen un percentatge únic de participació en els tributs de l'Estat, igual per a tots els municipis." },
+        { "key": "D", "text": "Prohibeixen que els municipis tinguin tributs propis." }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "L'article 142 és una garantia de suficiència i indica les fonts fonamentals. No fixa percentatges ni regula el pressupost d'obra.",
+      "explanationsIncorrect": {
+        "B": "El pressupost d'obra és el tema 34 del temari. No té seu a l'article 142.",
+        "C": "L'article no fixa cap percentatge. La llei de finançament local no s'ha obert en aquesta lliçó.",
+        "D": "El precepte diu el contrari: les hisendes es nodreixen fonamentalment de tributs propis i de participació."
+      },
+      "source": "BOE-A-1978-31229, article 142, text consolidat consultat el 16/12/2026",
+      "normativeReference": "Article 142 de la Constitució espanyola",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t01-l04-q04",
+      "topic": 1,
+      "lessonId": "t01-l04-organitzacio-territorial",
+      "block": "general",
+      "questionType": "normative",
+      "difficulty": "intermediate",
+      "prompt": "Quins requisits de municipis i quin termini de reiteració fixa l'article 143?",
+      "options": [
+        { "key": "A", "text": "La meitat dels municipis, sense condició de cens, i la iniciativa es pot reiterar al cap de sis mesos." },
+        { "key": "B", "text": "Les tres quartes parts dels municipis i un referèndum de la majoria absoluta dels electors." },
+        { "key": "C", "text": "Les dues terceres parts dels municipis la població dels quals representi almenys la majoria del cens electoral de cada província o illa, en sis mesos. Si no prospera, només es pot reiterar passats cinc anys." },
+        { "key": "D", "text": "N'hi ha prou amb l'acord d'una sola diputació, sense municipis." }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "L'article 143.2 exigeix totes les diputacions o l'òrgan interinsular i les dues terceres parts dels municipis amb la majoria del cens, en sis mesos des del primer acord. L'article 143.3 ajorna la reiteració a cinc anys.",
+      "explanationsIncorrect": {
+        "A": "No és la meitat dels municipis, ni una reiteració als sis mesos. Els sis mesos són el termini per complir la iniciativa.",
+        "B": "Les tres quartes parts i la majoria absoluta dels electors són l'article 151.1, no l'article 143.",
+        "D": "Calen totes les diputacions interessades o l'òrgan interinsular, i a més els municipis. Una sola diputació no basta."
+      },
+      "source": "BOE-A-1978-31229, article 143, text consolidat consultat el 16/12/2026",
+      "normativeReference": "Article 143 de la Constitució espanyola",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t01-l04-q05",
+      "topic": 1,
+      "lessonId": "t01-l04-organitzacio-territorial",
+      "block": "general",
+      "questionType": "normative",
+      "difficulty": "intermediate",
+      "prompt": "Què disposa l'article 145 sobre la federació i els acords entre comunitats?",
+      "options": [
+        { "key": "A", "text": "La federació és possible si la ratifiquen els electors de cada comunitat." },
+        { "key": "B", "text": "En cap cas no s'admet la federació de comunitats autònomes. Els acords de cooperació que no siguin els convenis previstos als estatuts necessiten l'autorització de les Corts Generals." },
+        { "key": "C", "text": "Qualsevol conveni entre comunitats és lliure i no s'ha de comunicar a les Corts." },
+        { "key": "D", "text": "La federació l'autoritza el Senat per majoria simple." }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "L'article 145.1 tanca la federació. L'article 145.2 distingeix els convenis que els estatuts poden preveure, amb la comunicació a les Corts, dels altres acords de cooperació, que necessiten autorització de les Corts.",
+      "explanationsIncorrect": {
+        "A": "No hi ha una via de referèndum que obri la federació. El precepte diu «en cap cas».",
+        "C": "Fins i tot els convenis previstos als estatuts tenen una comunicació a les Corts, el caràcter i els efectes de la qual fixa l'estatut. La resta d'acords necessiten autorització.",
+        "D": "El Senat no autoritza una federació. L'article 145.1 no l'admet."
+      },
+      "source": "BOE-A-1978-31229, article 145, text consolidat consultat el 16/12/2026",
+      "normativeReference": "Article 145 de la Constitució espanyola",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t01-l04-q06",
+      "topic": 1,
+      "lessonId": "t01-l04-organitzacio-territorial",
+      "block": "general",
+      "questionType": "normative",
+      "difficulty": "intermediate",
+      "prompt": "Quina de les tres regles de l'article 149.3 és correcta?",
+      "options": [
+        { "key": "A", "text": "Tot el que no és a l'article 148 correspon sempre als municipis." },
+        { "key": "B", "text": "El dret de les comunitats és, en tot cas, supletori del dret estatal." },
+        { "key": "C", "text": "Les matèries de l'article 149.1 passen a la comunitat al cap de cinc anys sense necessitat de reformar l'estatut." },
+        { "key": "D", "text": "El que els estatuts no hagin assumit correspon a l'Estat, i el dret estatal és, en tot cas, supletori del dret de les comunitats autònomes." }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "L'article 149.3 atribueix a l'Estat el no assumit pels estatuts, fa prevaler les normes estatals en el conflicte sobre el que no sigui competència exclusiva autonòmica, i declara el dret estatal supletori.",
+      "explanationsIncorrect": {
+        "A": "L'article 149.3 no atribueix el residual als municipis.",
+        "B": "La supletorietat és a l'inrevés: el dret estatal és supletori del dret de les comunitats.",
+        "C": "L'ampliació de l'article 148.2 exigeix la reforma dels estatuts i es fa dins el marc de l'article 149. No transfereix sola la llista de l'article 149.1."
+      },
+      "source": "BOE-A-1978-31229, article 149.3, text consolidat consultat el 16/12/2026",
+      "normativeReference": "Article 149.3 de la Constitució espanyola",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t01-l04-q07",
+      "topic": 1,
+      "lessonId": "t01-l04-organitzacio-territorial",
+      "block": "general",
+      "questionType": "normative",
+      "difficulty": "intermediate",
+      "prompt": "Quin instrument i quina majoria corresponen a cada apartat de l'article 150?",
+      "options": [
+        { "key": "A", "text": "L'apartat 1 és la llei marc, en matèries de competència estatal. L'apartat 2 és la transferència o delegació per llei orgànica. L'apartat 3 exigeix que les Corts apreciïn la necessitat d'harmonitzar per majoria absoluta de cada cambra." },
+        { "key": "B", "text": "Els tres apartats exigeixen llei orgànica i majoria de tres cinquenes parts del Congrés." },
+        { "key": "C", "text": "L'harmonització la pot dictar el Govern per decret llei, sense les Corts." },
+        { "key": "D", "text": "La llei marc serveix per transferir mitjans financers i no pot atribuir facultats normatives." }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "L'article 150 separa la llei marc, la llei orgànica de transferència o delegació i la llei d'harmonització. Només l'apartat 3 fixa la majoria absoluta de cada cambra per apreciar la necessitat.",
+      "explanationsIncorrect": {
+        "B": "Ni la llei marc ni l'harmonització es defineixen com a llei orgànica. La majoria de tres cinquenes parts no és la de l'article 150.",
+        "C": "L'harmonització és una llei de les Corts, i la necessitat l'aprecien les Corts per majoria absoluta de cada cambra.",
+        "D": "La facultat de dictar normes legislatives en el marc dels principis estatals és precisament l'apartat 1. Els mitjans financers els preveu l'apartat 2."
+      },
+      "source": "BOE-A-1978-31229, article 150, text consolidat consultat el 16/12/2026",
+      "normativeReference": "Article 150 de la Constitució espanyola",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t01-l04-q08",
+      "topic": 1,
+      "lessonId": "t01-l04-organitzacio-territorial",
+      "block": "general",
+      "questionType": "normative",
+      "difficulty": "advanced",
+      "prompt": "Quin tràmit i quina majoria exigeix l'article 155?",
+      "options": [
+        { "key": "A", "text": "El Rei, amb el refrendament del president del Congrés, adopta les mesures sense votació." },
+        { "key": "B", "text": "N'hi ha prou amb un acord del Consell de Ministres. El Senat només en rep compte." },
+        { "key": "C", "text": "El Govern fa un requeriment previ al president de la comunitat i, si no és atès, necessita l'aprovació per majoria absoluta del Senat per adoptar les mesures necessàries." },
+        { "key": "D", "text": "La majoria absoluta l'ha de donar el Congrés, i el Senat no hi intervé." }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "L'article 155.1 ordena el requeriment al president de la comunitat i, si no és atès, la majoria absoluta del Senat. Les mesures les adopta el Govern, que pot donar instruccions a totes les autoritats autonòmiques.",
+      "explanationsIncorrect": {
+        "A": "El Rei no és l'òrgan de l'article 155.",
+        "B": "El requeriment i la majoria absoluta del Senat són condicions del precepte, no un simple compte posterior.",
+        "D": "La cambra que ha d'aprovar és el Senat, per majoria absoluta, no el Congrés."
+      },
+      "source": "BOE-A-1978-31229, article 155, text consolidat consultat el 16/12/2026",
+      "normativeReference": "Article 155 de la Constitució espanyola",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t01-l04-q09",
+      "topic": 1,
+      "lessonId": "t01-l04-organitzacio-territorial",
+      "block": "general",
+      "questionType": "normative",
+      "difficulty": "advanced",
+      "prompt": "On situa la Constitució la gestió ambiental, la legislació bàsica ambiental i les policies locals?",
+      "options": [
+        { "key": "A", "text": "Les tres coses són competència exclusiva dels municipis, sense intervenció de l'Estat ni de la comunitat." },
+        { "key": "B", "text": "La gestió de protecció del medi ambient és a l'article 148.1.9. La legislació bàsica ambiental és a l'article 149.1.23, que permet normes addicionals de les comunitats. La coordinació de les policies locals, en els termes d'una llei orgànica, és a l'article 148.1.22, i la seguretat pública és a l'article 149.1.29." },
+        { "key": "C", "text": "La legislació bàsica ambiental és de la comunitat i la gestió és només de l'Estat." },
+        { "key": "D", "text": "Les policies locals les crea directament l'article 140, sense cap llei orgànica." }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "El text separa la gestió ambiental assumible per la comunitat de la legislació bàsica estatal, i separa les facultats sobre policies locals de la seguretat pública estatal. Les lleis orgàniques d'aquests números no s'han obert.",
+      "explanationsIncorrect": {
+        "A": "Cap d'aquestes matèries no és atribuïda als municipis pels articles 148 i 149.",
+        "C": "És l'atribució inversa de la que escriuen els articles 148.1.9 i 149.1.23.",
+        "D": "L'article 140 no crea les policies locals. L'article 148.1.22 remet les facultats sobre elles a una llei orgànica, i l'article 149.1.29 remet la creació de policies autonòmiques a l'estatut i a una llei orgànica."
+      },
+      "source": "BOE-A-1978-31229, articles 148.1.9, 148.1.22, 149.1.23 i 149.1.29, text consolidat consultat el 16/12/2026",
+      "normativeReference": "Articles 148 i 149 de la Constitució espanyola",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t01-l04-q10",
+      "topic": 1,
+      "lessonId": "t01-l04-organitzacio-territorial",
+      "block": "general",
+      "questionType": "normative",
+      "difficulty": "advanced",
+      "prompt": "Quina diferència de majoria hi ha entre la ratificació de la iniciativa de l'article 151.1 i l'aprovació del projecte d'estatut de l'article 151.2?",
+      "options": [
+        { "key": "A", "text": "Totes dues exigeixen la majoria de tres cinquenes parts del Congrés." },
+        { "key": "B", "text": "La iniciativa es ratifica per majoria dels vots vàlids i el projecte per majoria absoluta dels electors." },
+        { "key": "C", "text": "No hi ha referèndum en cap dels dos moments. Només voten les diputacions." },
+        { "key": "D", "text": "La iniciativa s'ha de ratificar pel vot afirmatiu de la majoria absoluta dels electors de cada província. El projecte, si se sotmet a referèndum, s'aprova per la majoria dels vots vàlidament emesos a cada província." }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "L'article 151.1 exigeix la majoria absoluta dels electors de cada província. Els apartats 4 i 5 de l'article 151.2 exigeixen la majoria dels vots vàlidament emesos a cada província.",
+      "explanationsIncorrect": {
+        "A": "Tres cinquenes parts del Congrés no és la majoria d'aquests referèndums.",
+        "B": "És l'ordre invers. La majoria absoluta dels electors és la de la iniciativa. La dels vots vàlids emesos és la del projecte.",
+        "C": "L'article 151 preveu referèndum tant per ratificar la iniciativa com per aprovar el projecte. Les majories no són la mateixa."
+      },
+      "source": "BOE-A-1978-31229, article 151, apartats 1 i 2, text consolidat consultat el 16/12/2026",
+      "normativeReference": "Article 151 de la Constitució espanyola",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    }
+  ]
+}

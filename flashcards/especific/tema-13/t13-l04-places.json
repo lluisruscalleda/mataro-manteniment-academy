@@ -1,0 +1,51 @@
+{
+  "topic": 13,
+  "conceptId": "t13-l04-places",
+  "cards": [
+    {
+      "id": "t13-l04-fc01",
+      "front": "Com distingiries plaça Gran i plaça de l’Ajuntament?",
+      "back": "Totes dues contacten amb el carrer d’En Palau. El Carreró identifica la de l’Ajuntament entre les dues.",
+      "tags": [
+        "Mataró",
+        "places"
+      ]
+    },
+    {
+      "id": "t13-l04-fc02",
+      "front": "Què situa la plaça de Sant Simó?",
+      "back": "El Camí Ral, la riera de Sant Simó i l’avinguda del Maresme contacten amb la seva traça.",
+      "tags": [
+        "Mataró",
+        "places"
+      ]
+    },
+    {
+      "id": "t13-l04-fc03",
+      "front": "Quin problema presenta el carrer del Deu de Gener?",
+      "back": "Contacta amb les places de Cuba i de les Tereses i no les distingeix per si sol.",
+      "tags": [
+        "Mataró",
+        "places"
+      ]
+    },
+    {
+      "id": "t13-l04-fc04",
+      "front": "Què representa la línia de la plaça?",
+      "back": "La traça municipal no és el perímetre del paviment ni l’inventari de mobiliari.",
+      "tags": [
+        "Mataró",
+        "places"
+      ]
+    },
+    {
+      "id": "t13-l04-fc05",
+      "front": "Quina referència convé afegir?",
+      "back": "Anota plaça, costat, via de referència i element afectat.",
+      "tags": [
+        "Mataró",
+        "places"
+      ]
+    }
+  ]
+}

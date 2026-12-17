@@ -1,0 +1,17 @@
+{
+  "exam": [
+    {"prompt":"Quin carrer segueix la traça ressaltada?", "description":"La línia toca la plaça de Santa Anna i talla el Centre i l’Eixample.", "field":"name", "target":"v510", "choices":["v670","v510","v3745","v3640"]},
+    {"prompt":"Identifica la plaça del mapa mut.", "description":"Situada a El Palau-Escorxador, la traça toca el Camí Ral i l’avinguda del Maresme.", "field":"name", "target":"v4885", "choices":["v1260","v1180","v1410","v4885"]},
+    {"prompt":"Quin parc correspon a la línia marcada? No n’indica el perímetre.", "description":"La traça cau al Pla d’en Boet i contacta amb el pas d’Ernest Lluch.", "field":"name", "target":"v3832", "choices":["v3832","v141","v3473","v4172"]},
+    {"prompt":"Quin equipament esportiu hi ha al punt assenyalat?", "description":"El punt se situa al polígon d’Els Molins, a l’avinguda del Velòdrom, 25.", "field":"name", "target":"ec8e5e78faebf", "choices":["e4b936d4c0fc4","e1f876beb4641","ec8e5e78faebf","e70bb954fae9c"]},
+    {"prompt":"Quina adreça correspon a la Biblioteca Pública Antoni Comas?", "field":"address", "target":"e62602a375ce6", "choices":["e59b18e69cd2a","e62602a375ce6","ed0f04c76530c","e0d400d02b084"]},
+    {"prompt":"En quin polígon cau el punt del Centre Cívic Cirera?", "field":"districts", "target":"ed0f04c76530c", "choices":["ed0f04c76530c","e0336f26577c5","e0d400d02b084","e59b18e69cd2a"]},
+    {"prompt":"Quin barri delimita el polígon ressaltat?", "description":"El polígon del sector occidental conté el punt de la Biblioteca Pública Pompeu Fabra.", "field":"name", "target":"b6", "choices":["b7","b0","b4","b6"]},
+    {"prompt":"A quina categoria del directori pertany Can Serra. Museu de Mataró?", "field":"category", "target":"eec27b2cb5224", "choices":["e0336f26577c5","ec8e5e78faebf","eec27b2cb5224","e0d400d02b084"]}
+  ],
+  "jobs": [
+    {"target":"e59b18e69cd2a","description":"Revisió programada d’un rètol sense danys al passatge de Can Bonminyó, 6. Accés concertat a les 11 h.","reason":"Té hora concertada i no hi ha perill comunicat. Mantén la cita després d’activar l’atenció urgent."},
+    {"target":"e4aca6819697e","description":"Un element amenaça de caure sobre el pas de públic al passeig de Carles Padrós, 12.","reason":"Primer, comunica el perill, activa el protocol d’emergència i demana al responsable que restringeixi el pas. No t’exposis ni esperis la ruta."},
+    {"target":"e9b5216f9767e","description":"Inventari documental sense urgència al passeig de Carles Padrós, 14. Disponible a partir de les 12 h.","reason":"És al mateix passeig que el primer avís, però l’accés és més tard. Confirma el gestor i la cobertura de l’encàrrec."}
+  ]
+}

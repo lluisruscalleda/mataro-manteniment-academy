@@ -1,0 +1,1056 @@
+{
+  "conceptId": "t08-acumulat",
+  "topic": 8,
+  "questions": [
+    {
+      "id": "t08-acumulat-q01",
+      "topic": 8,
+      "conceptId": "t08-acumulat",
+      "lessonRef": "content/general/tema-08/llicons/05-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 8. L'enunciat oficial del tema demana:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "El pressupost municipal."
+        },
+        {
+          "key": "B",
+          "text": "La Llei 17/2015."
+        },
+        {
+          "key": "C",
+          "text": "La societat de la informació, els pilars i principis, i el model català."
+        },
+        {
+          "key": "D",
+          "text": "El cadastre."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Així està escrit a la base.",
+      "explanationsIncorrect": {
+        "A": "És el tema 11.",
+        "B": "És el tema 12.",
+        "D": "Aquesta acadèmia no és la de cadastre."
+      }
+    },
+    {
+      "id": "t08-acumulat-q02",
+      "topic": 8,
+      "conceptId": "t08-acumulat",
+      "lessonRef": "content/general/tema-08/llicons/05-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 8. El registre i la notificació:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Són al tema 7 i aquí només s'hi remet."
+        },
+        {
+          "key": "B",
+          "text": "Es tornen a explicar amb terminis nous."
+        },
+        {
+          "key": "C",
+          "text": "No existeixen a la Llei 39/2015."
+        },
+        {
+          "key": "D",
+          "text": "Els fixa el Decret 76/2020 per a l'Ajuntament."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "El tema 8 no repeteix els deu dies ni el rebuig.",
+      "explanationsIncorrect": {
+        "B": "No hi ha terminis nous.",
+        "C": "Els articles 16 i 40 existeixen.",
+        "D": "El decret no és la norma municipal."
+      }
+    },
+    {
+      "id": "t08-acumulat-q03",
+      "topic": 8,
+      "conceptId": "t08-acumulat",
+      "lessonRef": "content/general/tema-08/llicons/05-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 8. La seguretat de l'article 4 de la Llei 29/2010 vol dir:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Un nivell de l'Esquema Nacional de Seguretat, ja llegit."
+        },
+        {
+          "key": "B",
+          "text": "La contrasenya del taller."
+        },
+        {
+          "key": "C",
+          "text": "La publicitat de totes les fotos."
+        },
+        {
+          "key": "D",
+          "text": "Identitat, integritat, conservació i, si escau, confidencialitat."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "És el principi llegit. Els nivells de l'esquema no s'han obert.",
+      "explanationsIncorrect": {
+        "A": "L'esquema no s'ha obert.",
+        "B": "No és el principi legal.",
+        "C": "La confidencialitat hi és quan escau, no una publicitat total."
+      }
+    },
+    {
+      "id": "t08-acumulat-q04",
+      "topic": 8,
+      "conceptId": "t08-acumulat",
+      "lessonRef": "content/general/tema-08/llicons/05-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 8. La neutralitat tecnològica:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Obliga a un sol fabricant."
+        },
+        {
+          "key": "B",
+          "text": "Vol dir que el mitjà no depèn de l'opció tecnològica de la persona destinatària."
+        },
+        {
+          "key": "C",
+          "text": "És el principi de legalitat."
+        },
+        {
+          "key": "D",
+          "text": "La inventa l'empresa."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "Així es llegeix l'article 4.",
+      "explanationsIncorrect": {
+        "A": "Un sol fabricant és el contrari.",
+        "C": "La legalitat és un altre principi.",
+        "D": "No la defineix l'empresa."
+      }
+    },
+    {
+      "id": "t08-acumulat-q05",
+      "topic": 8,
+      "conceptId": "t08-acumulat",
+      "lessonRef": "content/general/tema-08/llicons/05-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 8. L'article 7.5 atribueix la ciberseguretat dels serveis d'identificació:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Al tècnic de manteniment."
+        },
+        {
+          "key": "B",
+          "text": "Al Decret 76/2020."
+        },
+        {
+          "key": "C",
+          "text": "A l'Agència de Ciberseguretat de Catalunya."
+        },
+        {
+          "key": "D",
+          "text": "A l'empresa contractista."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "No es confon amb el Consorci ni amb l'Agència Catalana de Certificació.",
+      "explanationsIncorrect": {
+        "A": "El tècnic no planifica aquesta ciberseguretat.",
+        "B": "El decret no és aquesta agència.",
+        "D": "L'empresa no és l'agència."
+      }
+    },
+    {
+      "id": "t08-acumulat-q06",
+      "topic": 8,
+      "conceptId": "t08-acumulat",
+      "lessonRef": "content/general/tema-08/llicons/05-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 8. Una foto d'una incidència a la via pública entra a l'expedient si:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Compleix l'article 26: format, identificació, temps, metadades i signatura quan correspongui."
+        },
+        {
+          "key": "B",
+          "text": "Resta al telèfon del tècnic."
+        },
+        {
+          "key": "C",
+          "text": "No necessita data."
+        },
+        {
+          "key": "D",
+          "text": "És un esborrany de l'article 70.4."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Sense aquests requisits no és el document de l'article.",
+      "explanationsIncorrect": {
+        "B": "El telèfon no és l'expedient.",
+        "C": "La referència temporal és un requisit.",
+        "D": "L'esborrany queda fora."
+      }
+    },
+    {
+      "id": "t08-acumulat-q07",
+      "topic": 8,
+      "conceptId": "t08-acumulat",
+      "lessonRef": "content/general/tema-08/llicons/05-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 8. L'acta d'inspecció d'un procediment acabat:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "S'esborra quan el tècnic acaba el torn."
+        },
+        {
+          "key": "B",
+          "text": "Es publica sencera sense límit de dades."
+        },
+        {
+          "key": "C",
+          "text": "La guarda només l'empresa."
+        },
+        {
+          "key": "D",
+          "text": "Va a l'arxiu electrònic únic, article 17 de la Llei 39/2015."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "L'eliminació exigeix autorització. La publicitat és el tema 9, no llegit.",
+      "explanationsIncorrect": {
+        "A": "No hi ha aquesta facultat.",
+        "B": "El tema 9 no s'ha obert.",
+        "C": "L'arxiu és de l'Administració."
+      }
+    },
+    {
+      "id": "t08-acumulat-q08",
+      "topic": 8,
+      "conceptId": "t08-acumulat",
+      "lessonRef": "content/general/tema-08/llicons/05-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 8. Consultar un plànol que l'Ajuntament ja té:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Obliga el veí a tornar-lo a portar sempre."
+        },
+        {
+          "key": "B",
+          "text": "Encaixa amb el catàleg de l'article 21 i amb el dret a no aportar-lo de nou."
+        },
+        {
+          "key": "C",
+          "text": "És una consulta lliure de qualsevol fitxer aliè."
+        },
+        {
+          "key": "D",
+          "text": "La fa el Decret 76/2020."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "Cada entitat decideix l'accés del seu personal i continua essent responsable.",
+      "explanationsIncorrect": {
+        "A": "L'article 21 existeix per no tornar-lo a aportar.",
+        "C": "No és un accés sense el mecanisme de qui va incloure la dada.",
+        "D": "El decret no s'aplica a l'Ajuntament."
+      }
+    },
+    {
+      "id": "t08-acumulat-q09",
+      "topic": 8,
+      "conceptId": "t08-acumulat",
+      "lessonRef": "content/general/tema-08/llicons/05-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 8. El funcionari habilitat no signa:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "La sol·licitud d'un veí sense mitjans, no obligat, que s'identifica i consent."
+        },
+        {
+          "key": "B",
+          "text": "El seu propi informe, amb el sistema que li han dotat."
+        },
+        {
+          "key": "C",
+          "text": "La comunicació d'una empresa obligada per l'article 14.2."
+        },
+        {
+          "key": "D",
+          "text": "Res: la disposició addicional prohibeix tota signatura del personal."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "L'empresa signa ella. L'assistència és per a qui no hi està obligat.",
+      "explanationsIncorrect": {
+        "A": "Aquest és el cas de l'article 12.2.",
+        "B": "L'informe propi sí que se signa.",
+        "D": "La disposició addicional en promou l'ús."
+      }
+    },
+    {
+      "id": "t08-acumulat-q10",
+      "topic": 8,
+      "conceptId": "t08-acumulat",
+      "lessonRef": "content/general/tema-08/llicons/05-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 8. Els serveis electrònics per a les empreses:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Han de ser accessibles a la seu electrònica."
+        },
+        {
+          "key": "B",
+          "text": "Poden quedar només en un correu privat."
+        },
+        {
+          "key": "C",
+          "text": "No els preveu la Llei 29/2010."
+        },
+        {
+          "key": "D",
+          "text": "Els crea el tema 7 com a notificació."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Ho diu l'article 16.1.",
+      "explanationsIncorrect": {
+        "B": "La seu és el punt d'accés d'aquests serveis.",
+        "C": "L'article els preveu.",
+        "D": "La notificació és un altre tràmit."
+      }
+    },
+    {
+      "id": "t08-acumulat-q11",
+      "topic": 8,
+      "conceptId": "t08-acumulat",
+      "lessonRef": "content/general/tema-08/llicons/05-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 8. L'article 16.3 impulsa els mitjans electrònics:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Només en les multes de trànsit."
+        },
+        {
+          "key": "B",
+          "text": "Només dins de la Generalitat."
+        },
+        {
+          "key": "C",
+          "text": "En cap contracte."
+        },
+        {
+          "key": "D",
+          "text": "En general i, específicament, en les relacions contractuals i de facturació."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "El precepte ho escriu així.",
+      "explanationsIncorrect": {
+        "A": "No és una matèria de trànsit.",
+        "B": "L'article és del sector públic de Catalunya, que inclou l'ens local.",
+        "C": "Els contractes hi són esmentats."
+      }
+    },
+    {
+      "id": "t08-acumulat-q12",
+      "topic": 8,
+      "conceptId": "t08-acumulat",
+      "lessonRef": "content/general/tema-08/llicons/05-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 8. Una comunicació entre dos serveis municipals:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Pot ser una aplicació de missatges sense registre."
+        },
+        {
+          "key": "B",
+          "text": "Ha de poder autenticar l'emissor i deixar constància, article 24."
+        },
+        {
+          "key": "C",
+          "text": "La signa el veí."
+        },
+        {
+          "key": "D",
+          "text": "És el silenci administratiu."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "No s'inventa el nom de l'eina interna.",
+      "explanationsIncorrect": {
+        "A": "Sense constància no compleix l'article.",
+        "C": "El veí no és el servei emissor.",
+        "D": "El silenci és del tema 7."
+      }
+    },
+    {
+      "id": "t08-acumulat-q13",
+      "topic": 8,
+      "conceptId": "t08-acumulat",
+      "lessonRef": "content/general/tema-08/llicons/05-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 8. El portal jurídic de la Llei 29/2010:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Ha permès copiar l'articulat català consolidat."
+        },
+        {
+          "key": "B",
+          "text": "És la font única del Decret 76/2020."
+        },
+        {
+          "key": "C",
+          "text": "No ha retornat el cos català consolidat."
+        },
+        {
+          "key": "D",
+          "text": "Publica el padró."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Per això les frases d'estudi segueixen el consolidat del BOE.",
+      "explanationsIncorrect": {
+        "A": "No s'ha pogut copiar.",
+        "B": "El decret s'ha llegit en una còpia del DOGC.",
+        "D": "El padró és de l'INE."
+      }
+    },
+    {
+      "id": "t08-acumulat-q14",
+      "topic": 8,
+      "conceptId": "t08-acumulat",
+      "lessonRef": "content/general/tema-08/llicons/05-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 8. L'article 18 de la Llei 29/2010:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Impulsa reduccions de taxes i terminis d'acord amb la legislació vigent, sense fixar un percentatge."
+        },
+        {
+          "key": "B",
+          "text": "Fixa un 10 % de reducció."
+        },
+        {
+          "key": "C",
+          "text": "Deroga l'article 33 de la Llei 39/2015."
+        },
+        {
+          "key": "D",
+          "text": "S'aplica com a ordenança de Mataró ja llegida."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "No s'inventa el percentatge ni es dona per llegida una ordenança.",
+      "explanationsIncorrect": {
+        "B": "El percentatge no és al precepte.",
+        "C": "No deroga el règim d'urgència.",
+        "D": "L'ordenança no s'ha obert."
+      }
+    },
+    {
+      "id": "t08-acumulat-q15",
+      "topic": 8,
+      "conceptId": "t08-acumulat",
+      "lessonRef": "content/general/tema-08/llicons/05-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 8. El decret que aprova el marc d'interoperabilitat:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "S'ha llegit i se'n poden citar els estàndards."
+        },
+        {
+          "key": "B",
+          "text": "És el Decret 76/2020."
+        },
+        {
+          "key": "C",
+          "text": "És el ROM."
+        },
+        {
+          "key": "D",
+          "text": "No s'ha obert. No se'n descriu el contingut actual."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "L'article 20 en preveu l'aprovació, però el text no s'ha consultat.",
+      "explanationsIncorrect": {
+        "A": "No s'ha llegit.",
+        "B": "El Decret 76/2020 és l'administració digital de la Generalitat.",
+        "C": "El ROM no aprova aquest marc."
+      }
+    },
+    {
+      "id": "t08-acumulat-q16",
+      "topic": 8,
+      "conceptId": "t08-acumulat",
+      "lessonRef": "content/general/tema-08/llicons/05-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 8. La Llei 6/2020 i el reglament eIDAS:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Són la font de les cinc signatures obligatòries."
+        },
+        {
+          "key": "B",
+          "text": "No s'han llegit i no se'n transcriuen articles."
+        },
+        {
+          "key": "C",
+          "text": "Substitueixen l'article 10."
+        },
+        {
+          "key": "D",
+          "text": "S'apliquen a l'Ajuntament pel Decret 76/2020."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "La signatura explicada és la dels articles 9 a 11.",
+      "explanationsIncorrect": {
+        "A": "Els cinc actes són de l'article 11.2.",
+        "C": "L'article 10 és el que s'explica.",
+        "D": "El decret no incorpora aquestes normes no llegides."
+      }
+    },
+    {
+      "id": "t08-acumulat-q17",
+      "topic": 8,
+      "conceptId": "t08-acumulat",
+      "lessonRef": "content/general/tema-08/llicons/05-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 8. El catàleg comercial de l'AOC:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Es pot enumerar perquè la llei en llista les marques."
+        },
+        {
+          "key": "B",
+          "text": "És el model de l'article 5."
+        },
+        {
+          "key": "C",
+          "text": "No s'ha llegit. Només s'ensenyen les funcions de l'article 7."
+        },
+        {
+          "key": "D",
+          "text": "Obliga el tècnic a un producte concret."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "No s'inventen noms de producte.",
+      "explanationsIncorrect": {
+        "A": "L'article 7 no llista marques.",
+        "B": "El model no és un catàleg comercial.",
+        "D": "No hi ha aquesta obligació de producte."
+      }
+    },
+    {
+      "id": "t08-acumulat-q18",
+      "topic": 8,
+      "conceptId": "t08-acumulat",
+      "lessonRef": "content/general/tema-08/llicons/05-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 8. Una còpia autèntica de document privat:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Només té efectes administratius."
+        },
+        {
+          "key": "B",
+          "text": "Val com a escriptura pública davant de tothom."
+        },
+        {
+          "key": "C",
+          "text": "No la pot fer l'Administració."
+        },
+        {
+          "key": "D",
+          "text": "És l'esborrany de l'expedient."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Ho diu l'article 27.",
+      "explanationsIncorrect": {
+        "B": "L'efecte es limita a l'administratiu.",
+        "C": "L'article preveu aquestes còpies.",
+        "D": "L'esborrany no és una còpia autèntica."
+      }
+    },
+    {
+      "id": "t08-acumulat-q19",
+      "topic": 8,
+      "conceptId": "t08-acumulat",
+      "lessonRef": "content/general/tema-08/llicons/05-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 8. El Consorci, quan tracta dades per compte de les entitats, article 22:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "És el responsable de totes les dades de manteniment."
+        },
+        {
+          "key": "B",
+          "text": "Pot reutilitzar les dades per a qualsevol fi."
+        },
+        {
+          "key": "C",
+          "text": "No pot accedir a cap dada, ni per prestar els serveis de la llei."
+        },
+        {
+          "key": "D",
+          "text": "N'és l'encarregat, segueix les instruccions del responsable i no pot destinar la informació a altres finalitats."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "L'article 22.2 ho diu. L'accés de l'apartat 1 només és el necessari per prestar els serveis de la llei.",
+      "explanationsIncorrect": {
+        "A": "El responsable continua sent l'entitat.",
+        "B": "El precepte prohibeix altres finalitats.",
+        "C": "L'apartat 1 permet l'accés necessari."
+      }
+    },
+    {
+      "id": "t08-acumulat-q20",
+      "topic": 8,
+      "conceptId": "t08-acumulat",
+      "lessonRef": "content/general/tema-08/llicons/05-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 8. El tècnic de manteniment, en un expedient electrònic:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Resol, notifica i declara el silenci."
+        },
+        {
+          "key": "B",
+          "text": "Signa el seu informe, incorpora la foto com a document i no tria el sentit del silenci."
+        },
+        {
+          "key": "C",
+          "text": "Aplica el Decret 76/2020 com si fos una ordenança."
+        },
+        {
+          "key": "D",
+          "text": "Deixa la foto només al mòbil."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "El silenci i la notificació són del tema 7. El document és l'article 26.",
+      "explanationsIncorrect": {
+        "A": "No són funcions d'aquesta lliçó.",
+        "C": "El decret no s'aplica a l'Ajuntament.",
+        "D": "La foto ha d'entrar al document de l'expedient."
+      }
+    },
+    {
+      "id": "t08-acumulat-q21",
+      "topic": 8,
+      "conceptId": "t08-acumulat",
+      "lessonRef": "content/general/tema-08/llicons/05-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 8. L'article 15 de la Llei 29/2010, sobre la incorporació dels mitjans:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Permet incorporar una eina sense deixar constància."
+        },
+        {
+          "key": "B",
+          "text": "És la seu electrònica."
+        },
+        {
+          "key": "C",
+          "text": "Exigeix un procés documentat de redisseny, simplificació i avaluació. No s'ha convertit en un manual d'obra."
+        },
+        {
+          "key": "D",
+          "text": "És la signatura del funcionari habilitat."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "El precepte demana documentar l'impacte, la simplificació i la seguretat.",
+      "explanationsIncorrect": {
+        "A": "El procés ha de quedar documentat.",
+        "B": "La seu és l'article 11.",
+        "D": "La signatura assistida és de la Llei 39/2015."
+      }
+    },
+    {
+      "id": "t08-acumulat-q22",
+      "topic": 8,
+      "conceptId": "t08-acumulat",
+      "lessonRef": "content/general/tema-08/llicons/05-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 8. Dues administracions que es passen una acta:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "No poden substituir l'article 24 per un missatge sense autenticació."
+        },
+        {
+          "key": "B",
+          "text": "Poden fer-ho si el tècnic coneix el destinatari."
+        },
+        {
+          "key": "C",
+          "text": "Ho fa el veí amb el seu certificat."
+        },
+        {
+          "key": "D",
+          "text": "Ho resol el catàleg comercial no llegit."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "L'article exigeix autenticació, constància i integritat.",
+      "explanationsIncorrect": {
+        "B": "El coneixement personal no substitueix l'article.",
+        "C": "El veí no és l'entitat emissora.",
+        "D": "No s'inventa l'eina."
+      }
+    },
+    {
+      "id": "t08-acumulat-q23",
+      "topic": 8,
+      "conceptId": "t08-acumulat",
+      "lessonRef": "content/general/tema-08/llicons/05-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 8. La qualitat de la informació, article 9 de la Llei 29/2010:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Prohibeix qualsevol correcció."
+        },
+        {
+          "key": "B",
+          "text": "És el pressupost."
+        },
+        {
+          "key": "C",
+          "text": "La decideix l'empresa contractista."
+        },
+        {
+          "key": "D",
+          "text": "S'ha de poder corregir si no compleix les condicions, amb els límits de la protecció de dades."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "L'article 9.3 preveu la correcció. El règim de dades és el tema 9, no llegit encara en detall.",
+      "explanationsIncorrect": {
+        "A": "El precepte preveu instruments de correcció.",
+        "B": "No és matèria pressupostària.",
+        "C": "No la decideix l'empresa."
+      }
+    },
+    {
+      "id": "t08-acumulat-q24",
+      "topic": 8,
+      "conceptId": "t08-acumulat",
+      "lessonRef": "content/general/tema-08/llicons/05-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 8. Les actes del Ple, article 10.2 de la Llei 29/2010:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Es publiquen totes les dades personals sense límit."
+        },
+        {
+          "key": "B",
+          "text": "S'han de publicar a la seu, amb els límits de protecció de dades que l'article escriu."
+        },
+        {
+          "key": "C",
+          "text": "No s'han de publicar."
+        },
+        {
+          "key": "D",
+          "text": "Les publica el tècnic de manteniment al seu telèfon."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "L'article distingeix el debat del Ple i el butlletí de la resta de dades, que exigeixen consentiment o impossibilitat de vinculació.",
+      "explanationsIncorrect": {
+        "A": "El límit hi és.",
+        "C": "La publicació és obligatòria per als ens locals.",
+        "D": "No és una publicació particular."
+      }
+    },
+    {
+      "id": "t08-acumulat-q25",
+      "topic": 8,
+      "conceptId": "t08-acumulat",
+      "lessonRef": "content/general/tema-08/llicons/05-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 8. El Reial decret 203/2021, article 3.3:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Ordena la seu de Mataró."
+        },
+        {
+          "key": "B",
+          "text": "És el model català."
+        },
+        {
+          "key": "C",
+          "text": "No s'ha llegit més enllà de saber que hi ha preceptes estatals. No s'aplica a l'Ajuntament un precepte reservat a l'Estat."
+        },
+        {
+          "key": "D",
+          "text": "Fixa el cens de la ciutat."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Només s'han llegit amb detall els articles 1 i 2.",
+      "explanationsIncorrect": {
+        "A": "No ordena la seu municipal.",
+        "B": "El model és la Llei 29/2010.",
+        "D": "El cens és de l'INE."
+      }
+    },
+    {
+      "id": "t08-acumulat-q26",
+      "topic": 8,
+      "conceptId": "t08-acumulat",
+      "lessonRef": "content/general/tema-08/llicons/05-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 8. Un document merament informatiu:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "No exigeix signatura electrònica, però sí identificar-ne l'origen."
+        },
+        {
+          "key": "B",
+          "text": "Exigeix sempre certificat qualificat."
+        },
+        {
+          "key": "C",
+          "text": "No pot tenir origen."
+        },
+        {
+          "key": "D",
+          "text": "És una còpia autèntica."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Article 26.3.",
+      "explanationsIncorrect": {
+        "B": "L'exempció és precisament la signatura.",
+        "C": "L'origen és obligatori.",
+        "D": "La còpia autèntica és l'article 27."
+      }
+    },
+    {
+      "id": "t08-acumulat-q27",
+      "topic": 8,
+      "conceptId": "t08-acumulat",
+      "lessonRef": "content/general/tema-08/llicons/05-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 8. L'Agència Catalana de Certificació i l'Agència de Ciberseguretat:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Són el mateix organisme."
+        },
+        {
+          "key": "B",
+          "text": "Són el Servei de Manteniment."
+        },
+        {
+          "key": "C",
+          "text": "Són el Decret 76/2020."
+        },
+        {
+          "key": "D",
+          "text": "Són ens diferents: signatura, article 7.4, i ciberseguretat, article 7.5."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "No es fusionen.",
+      "explanationsIncorrect": {
+        "A": "Els articles les separen.",
+        "B": "El servei municipal no és cap de les dues.",
+        "C": "El decret no les crea en aquesta lliçó."
+      }
+    },
+    {
+      "id": "t08-acumulat-q28",
+      "topic": 8,
+      "conceptId": "t08-acumulat",
+      "lessonRef": "content/general/tema-08/llicons/05-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 8. El tècnic davant d'una incidència fictícia d'enllumenat:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Publica l'adreça real d'un veí."
+        },
+        {
+          "key": "B",
+          "text": "Fa servir dades inventades i el canal legal, sense inventar l'eina ni l'adreça de la seu."
+        },
+        {
+          "key": "C",
+          "text": "Intervé una instal·lació en tensió per completar l'expedient."
+        },
+        {
+          "key": "D",
+          "text": "Inventa un codi de verificació."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "Les dades són fictícies i el codi segur de verificació no s'inventa.",
+      "explanationsIncorrect": {
+        "A": "No hi ha dades reals.",
+        "C": "L'exercici no és una intervenció en tensió.",
+        "D": "El codi no es fabrica."
+      }
+    },
+    {
+      "id": "t08-acumulat-q29",
+      "topic": 8,
+      "conceptId": "t08-acumulat",
+      "lessonRef": "content/general/tema-08/llicons/05-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 8. La cooperació de l'article 7 és:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Obligatòria i substitutiva de l'òrgan municipal."
+        },
+        {
+          "key": "B",
+          "text": "Un contracte d'obres."
+        },
+        {
+          "key": "C",
+          "text": "Ordinària i voluntària."
+        },
+        {
+          "key": "D",
+          "text": "El silenci positiu."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "L'article 7.2 ho diu.",
+      "explanationsIncorrect": {
+        "A": "No substitueix qui resol.",
+        "B": "No és un contracte.",
+        "D": "El silenci és del tema 7."
+      }
+    },
+    {
+      "id": "t08-acumulat-q30",
+      "topic": 8,
+      "conceptId": "t08-acumulat",
+      "lessonRef": "content/general/tema-08/llicons/05-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 8. Tancar el tema 8 exigeix recordar que:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "La Llei 40/2015, els esquemes nacionals, la Llei 6/2020, el catàleg de l'AOC i la seu municipal no s'han llegit article per article."
+        },
+        {
+          "key": "B",
+          "text": "Tot això s'ha transcrit."
+        },
+        {
+          "key": "C",
+          "text": "El Decret 76/2020 és l'ordenança de Mataró."
+        },
+        {
+          "key": "D",
+          "text": "La Llei 59/2003 continua vigent a les lliçons."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "El límit de lectura forma part de la resposta correcta.",
+      "explanationsIncorrect": {
+        "B": "No s'ha transcrit.",
+        "C": "El decret no és municipal.",
+        "D": "La llei de 2003 no s'ensenya com a vigent."
+      }
+    }
+  ]
+}

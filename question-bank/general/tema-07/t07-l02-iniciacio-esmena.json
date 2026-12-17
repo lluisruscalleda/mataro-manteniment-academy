@@ -1,0 +1,356 @@
+{
+  "conceptId": "t07-l02",
+  "topic": 7,
+  "questions": [
+    {
+      "id": "t07-l02-q01",
+      "topic": 7,
+      "conceptId": "t07-l02",
+      "lessonRef": "content/general/tema-07/llicons/02-iniciacio-esmena.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Tema 7, lliçó 2. L'article 54 diu que el procediment s'inicia:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Només per denúncia anònima."
+        },
+        {
+          "key": "B",
+          "text": "Només d'ofici."
+        },
+        {
+          "key": "C",
+          "text": "D'ofici o a sol·licitud de l'interessat."
+        },
+        {
+          "key": "D",
+          "text": "Només si ho signa el tècnic."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Són les dues classes.",
+      "explanationsIncorrect": {
+        "A": "La denúncia no és l'única via i exigeix identitat.",
+        "B": "També hi ha la sol·licitud.",
+        "D": "El tècnic no és l'òrgan d'iniciació per aquest sol fet."
+      }
+    },
+    {
+      "id": "t07-l02-q02",
+      "topic": 7,
+      "conceptId": "t07-l02",
+      "lessonRef": "content/general/tema-07/llicons/02-iniciacio-esmena.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Tema 7, lliçó 2. La petició raonada de l'article 61:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "No vincula l'òrgan competent per iniciar."
+        },
+        {
+          "key": "B",
+          "text": "És una sol·licitud de l'article 66."
+        },
+        {
+          "key": "C",
+          "text": "Fa interessat el denunciant."
+        },
+        {
+          "key": "D",
+          "text": "És l'esmena."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Si no s'inicia, cal comunicar els motius.",
+      "explanationsIncorrect": {
+        "B": "La sol·licitud és una altra via.",
+        "C": "Això ho nega l'article 62.5 per a la denúncia.",
+        "D": "L'esmena és l'article 68."
+      }
+    },
+    {
+      "id": "t07-l02-q03",
+      "topic": 7,
+      "conceptId": "t07-l02",
+      "lessonRef": "content/general/tema-07/llicons/02-iniciacio-esmena.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Tema 7, lliçó 2. L'article 62.5 diu que la denúncia:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "És sempre una sol·licitud completa."
+        },
+        {
+          "key": "B",
+          "text": "Obliga a sancionar."
+        },
+        {
+          "key": "C",
+          "text": "Substitueix l'audiència."
+        },
+        {
+          "key": "D",
+          "text": "No confereix per si sola la condició d'interessat."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Cal identitat i relat, article 62.2.",
+      "explanationsIncorrect": {
+        "A": "No és l'article 66.",
+        "B": "No ho diu.",
+        "C": "L'audiència és l'article 82."
+      }
+    },
+    {
+      "id": "t07-l02-q04",
+      "topic": 7,
+      "conceptId": "t07-l02",
+      "lessonRef": "content/general/tema-07/llicons/02-iniciacio-esmena.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 7, lliçó 2. L'esmena de l'article 68.1 és de:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Tres mesos."
+        },
+        {
+          "key": "B",
+          "text": "Deu dies."
+        },
+        {
+          "key": "C",
+          "text": "Deu dies naturals de rebuig electrònic."
+        },
+        {
+          "key": "D",
+          "text": "Vint dies."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "Si no s'esmena, desistiment previ resolució.",
+      "explanationsIncorrect": {
+        "A": "És la caducitat de l'article 95 o el termini supletori.",
+        "C": "És l'article 43.2.",
+        "D": "És el mínim de la informació pública."
+      }
+    },
+    {
+      "id": "t07-l02-q05",
+      "topic": 7,
+      "conceptId": "t07-l02",
+      "lessonRef": "content/general/tema-07/llicons/02-iniciacio-esmena.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 7, lliçó 2. L'ampliació de l'article 68.2:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "És de deu dies més en un procés selectiu."
+        },
+        {
+          "key": "B",
+          "text": "És obligatòria sempre."
+        },
+        {
+          "key": "C",
+          "text": "Pot arribar fins a cinc dies, fora dels selectius, si hi ha dificultat especial."
+        },
+        {
+          "key": "D",
+          "text": "Substitueix l'article 5.6."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "No és el termini de la representació.",
+      "explanationsIncorrect": {
+        "A": "Els selectius queden fora i el màxim escrit és de cinc dies.",
+        "B": "És potestativa i condicionada.",
+        "D": "L'article 5.6 acredita la representació."
+      }
+    },
+    {
+      "id": "t07-l02-q06",
+      "topic": 7,
+      "conceptId": "t07-l02",
+      "lessonRef": "content/general/tema-07/llicons/02-iniciacio-esmena.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 7, lliçó 2. Si no s'esmena la sol·licitud:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Se'l té per desistit prèvia resolució, article 21."
+        },
+        {
+          "key": "B",
+          "text": "El silenci estima la petició."
+        },
+        {
+          "key": "C",
+          "text": "Caduca als tres dies."
+        },
+        {
+          "key": "D",
+          "text": "El tècnic arxiva sense resolució."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "L'article 68.1 remet a l'article 21.",
+      "explanationsIncorrect": {
+        "B": "No és l'efecte de no esmenar.",
+        "C": "No és el termini.",
+        "D": "Cal resolució."
+      }
+    },
+    {
+      "id": "t07-l02-q07",
+      "topic": 7,
+      "conceptId": "t07-l02",
+      "lessonRef": "content/general/tema-07/llicons/02-iniciacio-esmena.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 7, lliçó 2. L'article 66.1 exigeix, entre d'altres:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Només el telèfon del tècnic."
+        },
+        {
+          "key": "B",
+          "text": "L'informe de prova."
+        },
+        {
+          "key": "C",
+          "text": "La resolució anticipada."
+        },
+        {
+          "key": "D",
+          "text": "Identificació, petició, signatura o autenticitat de la voluntat, i òrgan amb codi."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Les oficines faciliten el codi si no es coneix.",
+      "explanationsIncorrect": {
+        "A": "No és el contingut.",
+        "B": "La prova és posterior.",
+        "C": "La resolució no és una peça de la sol·licitud."
+      }
+    },
+    {
+      "id": "t07-l02-q08",
+      "topic": 7,
+      "conceptId": "t07-l02",
+      "lessonRef": "content/general/tema-07/llicons/02-iniciacio-esmena.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Tema 7, lliçó 2. Una persona obligada pels articles 14.2 o 14.3 que presenta en paper:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Convalida la data del paper per sempre."
+        },
+        {
+          "key": "B",
+          "text": "Ha d'esmenar per via electrònica, i la data és la de l'esmena."
+        },
+        {
+          "key": "C",
+          "text": "Queda exempta de l'article 68."
+        },
+        {
+          "key": "D",
+          "text": "Esdevé denunciant anònim."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "Article 68.4.",
+      "explanationsIncorrect": {
+        "A": "La data de presentació és la de l'esmena.",
+        "C": "Precisament se li aplica l'esmena.",
+        "D": "No hi ha aquesta conversió."
+      }
+    },
+    {
+      "id": "t07-l02-q09",
+      "topic": 7,
+      "conceptId": "t07-l02",
+      "lessonRef": "content/general/tema-07/llicons/02-iniciacio-esmena.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Tema 7, lliçó 2. Les mesures provisionals anteriors a l'inici, article 56.2:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Duren un any sense acord."
+        },
+        {
+          "key": "B",
+          "text": "Les adopta el veí."
+        },
+        {
+          "key": "C",
+          "text": "S'han de confirmar, modificar o aixecar a l'acord d'iniciació dins de quinze dies."
+        },
+        {
+          "key": "D",
+          "text": "Substitueixen la resolució."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Si no s'inicia, queden sense efecte.",
+      "explanationsIncorrect": {
+        "A": "El termini escrit és de quinze dies.",
+        "B": "No és el subjecte.",
+        "D": "No la substitueixen."
+      }
+    },
+    {
+      "id": "t07-l02-q10",
+      "topic": 7,
+      "conceptId": "t07-l02",
+      "lessonRef": "content/general/tema-07/llicons/02-iniciacio-esmena.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Tema 7, lliçó 2. L'ordre superior de l'article 60 és:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "La d'un òrgan jeràrquicament superior del competent per iniciar."
+        },
+        {
+          "key": "B",
+          "text": "La nota de qualsevol tècnic."
+        },
+        {
+          "key": "C",
+          "text": "Una denúncia."
+        },
+        {
+          "key": "D",
+          "text": "L'esmena."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "No es confon amb la petició raonada.",
+      "explanationsIncorrect": {
+        "B": "El tècnic no és aquest superior pel sol càrrec.",
+        "C": "La denúncia és l'article 62.",
+        "D": "És l'article 68."
+      }
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "conceptId": "t11-l05-fitxa-repas",
+  "topic": 11,
+  "cards": [
+    {
+      "id": "t11-l05-fc01",
+      "topic": 11,
+      "lessonId": "t11-l05",
+      "front": "Enunciat",
+      "back": "Planificar, administrar, gestionar i coordinar. No és el tema 34.",
+      "tags": [
+        "tema-11"
+      ]
+    },
+    {
+      "id": "t11-l05-fc02",
+      "topic": 11,
+      "lessonId": "t11-l05",
+      "front": "Frontera",
+      "back": "Article 21. El títol de l'ordre no tanca el capítol.",
+      "tags": [
+        "tema-11"
+      ]
+    },
+    {
+      "id": "t11-l05-fc03",
+      "topic": 11,
+      "lessonId": "t11-l05",
+      "front": "Execució",
+      "back": "Dins del crèdit i de la finalitat. Quatre fases.",
+      "tags": [
+        "tema-11"
+      ]
+    },
+    {
+      "id": "t11-l05-fc04",
+      "topic": 11,
+      "lessonId": "t11-l05",
+      "front": "No llegit",
+      "back": "Pressupost i bases de Mataró, llei orgànica sencera i Llei 9/2017.",
+      "tags": [
+        "tema-11"
+      ]
+    },
+    {
+      "id": "t11-l05-fc05",
+      "topic": 11,
+      "lessonId": "t11-l05",
+      "front": "Percentatges llegits",
+      "back": "Article 174.3 i article 193 bis. No són imports municipals.",
+      "tags": [
+        "tema-11"
+      ]
+    }
+  ]
+}

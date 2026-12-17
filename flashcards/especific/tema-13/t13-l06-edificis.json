@@ -1,0 +1,51 @@
+{
+  "topic": 13,
+  "conceptId": "t13-l06-edificis",
+  "cards": [
+    {
+      "id": "t13-l06-fc01",
+      "front": "Què comparteixen l’Ajuntament i el Servei d’Atenció Ciutadana?",
+      "back": "El directori els situa a La Riera, 48; no prova que ocupin el mateix espai intern.",
+      "tags": [
+        "Mataró",
+        "edificis"
+      ]
+    },
+    {
+      "id": "t13-l06-fc02",
+      "front": "Què cal contrastar a Pablo Iglesias, 63?",
+      "back": "Hi coincideixen Urbanisme i Patrimoni i Llicències d’Obres i Activitats. Cal aclarir unitat i element.",
+      "tags": [
+        "Mataró",
+        "edificis"
+      ]
+    },
+    {
+      "id": "t13-l06-fc03",
+      "front": "Què significa OFIAC i com distingiries dues seus?",
+      "back": "Oficina d’Atenció Ciutadana: Molins a Nicolau Guañabens, 23 i Rocafonda a Josep Punsola, 47.",
+      "tags": [
+        "Mataró",
+        "edificis"
+      ]
+    },
+    {
+      "id": "t13-l06-fc04",
+      "front": "Quines unitats comparteixen Comadaran, 1?",
+      "back": "Espais Públics i Mobilitat comparteixen aquest portal al directori.",
+      "tags": [
+        "Mataró",
+        "edificis"
+      ]
+    },
+    {
+      "id": "t13-l06-fc05",
+      "front": "Què cal verificar abans d’assignar una reparació?",
+      "back": "Seu, gestió i responsabilitat de manteniment són dades independents.",
+      "tags": [
+        "Mataró",
+        "edificis"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,356 @@
+{
+  "conceptId": "t10-l05-retribucions",
+  "topic": 10,
+  "questions": [
+    {
+      "id": "t10-l05-retribucions-q01",
+      "topic": 10,
+      "conceptId": "t10-l05-retribucions",
+      "lessonRef": "content/general/tema-10/llicons/05-retribucions.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Tema 10, lliçó 5. Les retribucions bàsiques són:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Només les hores extra."
+        },
+        {
+          "key": "B",
+          "text": "Les indemnitzacions."
+        },
+        {
+          "key": "C",
+          "text": "El sou i els triennis."
+        },
+        {
+          "key": "D",
+          "text": "El factor de rendiment."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Article 23. Únicament aquests dos components.",
+      "explanationsIncorrect": {
+        "A": "Les hores són l'article 24.d.",
+        "B": "La indemnització és l'article 28.",
+        "D": "El rendiment és l'article 24.c."
+      }
+    },
+    {
+      "id": "t10-l05-retribucions-q02",
+      "topic": 10,
+      "conceptId": "t10-l05-retribucions",
+      "lessonRef": "content/general/tema-10/llicons/05-retribucions.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Tema 10, lliçó 5. El trienni:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "És una quantitat igual del subgrup per cada tres anys de servei."
+        },
+        {
+          "key": "B",
+          "text": "Neix cada any."
+        },
+        {
+          "key": "C",
+          "text": "No té article."
+        },
+        {
+          "key": "D",
+          "text": "És una paga extra."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "La quantia la fixa la llei de pressupostos, no llegida.",
+      "explanationsIncorrect": {
+        "B": "No és anual.",
+        "C": "És l'article 23.b.",
+        "D": "Les pagues són dues i una altra peça."
+      }
+    },
+    {
+      "id": "t10-l05-retribucions-q03",
+      "topic": 10,
+      "conceptId": "t10-l05-retribucions",
+      "lessonRef": "content/general/tema-10/llicons/05-retribucions.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Tema 10, lliçó 5. Les pagues extraordinàries:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Són una."
+        },
+        {
+          "key": "B",
+          "text": "Inclouen el rendiment i les hores extra."
+        },
+        {
+          "key": "C",
+          "text": "Són indemnitzacions."
+        },
+        {
+          "key": "D",
+          "text": "Són dues i no inclouen els factors c i d de l'article 24."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Article 22.4.",
+      "explanationsIncorrect": {
+        "A": "L'article diu dues.",
+        "B": "Aquests factors en queden exclosos.",
+        "C": "L'article 28 és una altra cosa."
+      }
+    },
+    {
+      "id": "t10-l05-retribucions-q04",
+      "topic": 10,
+      "conceptId": "t10-l05-retribucions",
+      "lessonRef": "content/general/tema-10/llicons/05-retribucions.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 10, lliçó 5. L'interí, article 25.1:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "No percep res."
+        },
+        {
+          "key": "B",
+          "text": "Percep bàsiques, pagues i factors b, c i d, no el factor a de carrera."
+        },
+        {
+          "key": "C",
+          "text": "Percep només el factor de carrera."
+        },
+        {
+          "key": "D",
+          "text": "Percep una quantia fixada en aquesta lliçó."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "No hi ha euros.",
+      "explanationsIncorrect": {
+        "A": "L'article li reconeix retribucions.",
+        "C": "El factor a no s'esmenta.",
+        "D": "No s'ha inventat cap import."
+      }
+    },
+    {
+      "id": "t10-l05-retribucions-q05",
+      "topic": 10,
+      "conceptId": "t10-l05-retribucions",
+      "lessonRef": "content/general/tema-10/llicons/05-retribucions.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 10, lliçó 5. El personal laboral:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Cobra sempre el mateix sou bàsic del funcionari."
+        },
+        {
+          "key": "B",
+          "text": "No té límit d'increment."
+        },
+        {
+          "key": "C",
+          "text": "Es retribueix pel conveni, el contracte i la legislació laboral, respectant l'article 21."
+        },
+        {
+          "key": "D",
+          "text": "Cobra per l'article 12."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "El conveni no s'ha obert.",
+      "explanationsIncorrect": {
+        "A": "No és la regla de l'article 27.",
+        "B": "L'article 21.2 posa el límit de massa salarial.",
+        "D": "L'article 12 és l'eventual."
+      }
+    },
+    {
+      "id": "t10-l05-retribucions-q06",
+      "topic": 10,
+      "conceptId": "t10-l05-retribucions",
+      "lessonRef": "content/general/tema-10/llicons/05-retribucions.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 10, lliçó 5. La jornada no feta:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Es dedueix proporcionalment i la deducció no és sanció."
+        },
+        {
+          "key": "B",
+          "text": "És sempre una separació del servei."
+        },
+        {
+          "key": "C",
+          "text": "No té efecte."
+        },
+        {
+          "key": "D",
+          "text": "Genera un trienni."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Article 30.1. La vaga, a l'apartat 2, tampoc no és sanció.",
+      "explanationsIncorrect": {
+        "B": "La separació és l'article 63.",
+        "C": "La deducció existeix.",
+        "D": "El trienni és antiguitat."
+      }
+    },
+    {
+      "id": "t10-l05-retribucions-q07",
+      "topic": 10,
+      "conceptId": "t10-l05-retribucions",
+      "lessonRef": "content/general/tema-10/llicons/05-retribucions.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 10, lliçó 5. Les indemnitzacions per raó del servei:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Són el sou."
+        },
+        {
+          "key": "B",
+          "text": "Entren a la paga extra com a factor c."
+        },
+        {
+          "key": "C",
+          "text": "Són un regal de l'empresa."
+        },
+        {
+          "key": "D",
+          "text": "Les perceben els funcionaris, article 28. No se n'ha llegit la quantia."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "No es confonen amb les retribucions de l'article 22.",
+      "explanationsIncorrect": {
+        "A": "El sou és bàsic.",
+        "B": "El factor c és rendiment.",
+        "C": "El regal es rebutja, article 54.6."
+      }
+    },
+    {
+      "id": "t10-l05-retribucions-q08",
+      "topic": 10,
+      "conceptId": "t10-l05-retribucions",
+      "lessonRef": "content/general/tema-10/llicons/05-retribucions.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Tema 10, lliçó 5. Set anys de servei, amb una unitat hipotètica:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Fan set triennis."
+        },
+        {
+          "key": "B",
+          "text": "Fan dos triennis. Els anys que no arriben a tres no en creen un altre."
+        },
+        {
+          "key": "C",
+          "text": "Fan tres triennis per arrodoniment."
+        },
+        {
+          "key": "D",
+          "text": "No generen res fins als vint anys."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "La unitat de l'exercici no és una quantia legal.",
+      "explanationsIncorrect": {
+        "A": "El trienni és cada tres anys.",
+        "C": "No s'arrodoneix.",
+        "D": "Nou anys farien el tercer, no vint."
+      }
+    },
+    {
+      "id": "t10-l05-retribucions-q09",
+      "topic": 10,
+      "conceptId": "t10-l05-retribucions",
+      "lessonRef": "content/general/tema-10/llicons/05-retribucions.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Tema 10, lliçó 5. L'article 21:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Publica el sou de Mataró."
+        },
+        {
+          "key": "B",
+          "text": "Deroga l'article 23."
+        },
+        {
+          "key": "C",
+          "text": "Remet les quanties i els increments a les lleis de pressupostos."
+        },
+        {
+          "key": "D",
+          "text": "Fixa el 7 % de discapacitat."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Els límits anuals no s'han oberts.",
+      "explanationsIncorrect": {
+        "A": "No hi ha el sou municipal.",
+        "B": "L'article 23 continua.",
+        "D": "El 7 % és l'article 59."
+      }
+    },
+    {
+      "id": "t10-l05-retribucions-q10",
+      "topic": 10,
+      "conceptId": "t10-l05-retribucions",
+      "lessonRef": "content/general/tema-10/llicons/05-retribucions.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Tema 10, lliçó 5. La disposició final quarta i les retribucions:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "En difereix l'eficàcia, excepte l'article 25.2."
+        },
+        {
+          "key": "B",
+          "text": "Les deroga totes."
+        },
+        {
+          "key": "C",
+          "text": "Posa en vigor només els euros de Mataró."
+        },
+        {
+          "key": "D",
+          "text": "No existeix."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "No s'ha llegit la llei catalana de desplegament.",
+      "explanationsIncorrect": {
+        "B": "El text dels articles es llegeix, amb la clàusula.",
+        "C": "No hi ha euros municipals.",
+        "D": "La disposició existeix."
+      }
+    }
+  ]
+}

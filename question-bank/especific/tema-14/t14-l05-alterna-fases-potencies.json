@@ -1,0 +1,396 @@
+{
+  "conceptId": "t14-l05-alterna-fases-potencies",
+  "topic": 14,
+  "questions": [
+    {
+      "id": "t14-l05-alterna-fases-potencies-q01",
+      "topic": 14,
+      "lessonId": "t14-l05-alterna-fases-potencies",
+      "conceptId": "t14-l05-alterna-fases-potencies",
+      "lessonRef": "content/especific/tema-14/llicons/05-alterna-fases-potencies.md",
+      "difficulty": "basic",
+      "questionType": "conceptual",
+      "prompt": "Què diferencia el corrent altern del continu al model del tema?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "La inversió periòdica del sentit"
+        },
+        {
+          "key": "B",
+          "text": "La presència obligatòria de tres fases"
+        },
+        {
+          "key": "C",
+          "text": "L'existència de dissipació tèrmica"
+        },
+        {
+          "key": "D",
+          "text": "La unitat de la intensitat"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "El corrent altern canvia de signe de manera periòdica.",
+      "explanationsIncorrect": {
+        "B": "També hi ha alterna monofàsica.",
+        "C": "Tots dos poden dissipar energia en una resistència.",
+        "D": "Els dos es mesuren en amperes."
+      },
+      "source": "OpenStax, College Physics 2e, §20.5 https://openstax.org/books/college-physics-2e/pages/20-5-alternating-current-versus-direct-current",
+      "normativeReference": null,
+      "verificationStatus": "Font tècnica consultada; exercici propi."
+    },
+    {
+      "id": "t14-l05-alterna-fases-potencies-q02",
+      "topic": 14,
+      "lessonId": "t14-l05-alterna-fases-potencies",
+      "conceptId": "t14-l05-alterna-fases-potencies",
+      "lessonRef": "content/especific/tema-14/llicons/05-alterna-fases-potencies.md",
+      "difficulty": "basic",
+      "questionType": "case-study",
+      "prompt": "Quina lectura en hertzs correspon a 60 cicles complets per segon?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "0,0167 Hz aproximadament"
+        },
+        {
+          "key": "B",
+          "text": "30 Hz"
+        },
+        {
+          "key": "C",
+          "text": "60 Hz"
+        },
+        {
+          "key": "D",
+          "text": "120 Hz"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "L'hertz indica un cicle per segon.",
+      "explanationsIncorrect": {
+        "A": "És el valor del període en segons.",
+        "B": "Els cicles ja són complets.",
+        "D": "Comptar cada semicicle duplica el resultat."
+      },
+      "source": "OpenStax, College Physics 2e, §16.2 https://openstax.org/books/college-physics-2e/pages/16-2-period-and-frequency-in-oscillations",
+      "normativeReference": null,
+      "verificationStatus": "Font tècnica consultada; exercici propi."
+    },
+    {
+      "id": "t14-l05-alterna-fases-potencies-q03",
+      "topic": 14,
+      "lessonId": "t14-l05-alterna-fases-potencies",
+      "conceptId": "t14-l05-alterna-fases-potencies",
+      "lessonRef": "content/especific/tema-14/llicons/05-alterna-fases-potencies.md",
+      "difficulty": "basic",
+      "questionType": "conceptual",
+      "prompt": "Quina unitat identifica la potència reactiva?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "var"
+        },
+        {
+          "key": "B",
+          "text": "W"
+        },
+        {
+          "key": "C",
+          "text": "Wh"
+        },
+        {
+          "key": "D",
+          "text": "VA"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "És el voltampere reactiu.",
+      "explanationsIncorrect": {
+        "B": "S'usa per a potència activa.",
+        "C": "És energia activa.",
+        "D": "S'usa per a potència aparent."
+      },
+      "source": "Schneider Electric, Electrical Installation Guide, Definition of reactive power https://www.electrical-installation.org/enwiki/Definition_of_reactive_power",
+      "normativeReference": null,
+      "verificationStatus": "Font tècnica consultada; exercici propi."
+    },
+    {
+      "id": "t14-l05-alterna-fases-potencies-q04",
+      "topic": 14,
+      "lessonId": "t14-l05-alterna-fases-potencies",
+      "conceptId": "t14-l05-alterna-fases-potencies",
+      "lessonRef": "content/especific/tema-14/llicons/05-alterna-fases-potencies.md",
+      "difficulty": "intermediate",
+      "questionType": "case-study",
+      "prompt": "Una ona periòdica completa 5 cicles en 0,2 s. Quant dura cada cicle?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "4 ms"
+        },
+        {
+          "key": "B",
+          "text": "25 ms"
+        },
+        {
+          "key": "C",
+          "text": "40 ms"
+        },
+        {
+          "key": "D",
+          "text": "200 ms"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "0,2/5 = 0,04 s.",
+      "explanationsIncorrect": {
+        "A": "0,04 s equivalen a quaranta mil·lisegons.",
+        "B": "25 és la freqüència en Hz.",
+        "D": "És la durada de tots cinc cicles."
+      },
+      "source": "OpenStax, College Physics 2e, §16.2 https://openstax.org/books/college-physics-2e/pages/16-2-period-and-frequency-in-oscillations",
+      "normativeReference": null,
+      "verificationStatus": "Font tècnica consultada; exercici propi."
+    },
+    {
+      "id": "t14-l05-alterna-fases-potencies-q05",
+      "topic": 14,
+      "lessonId": "t14-l05-alterna-fases-potencies",
+      "conceptId": "t14-l05-alterna-fases-potencies",
+      "lessonRef": "content/especific/tema-14/llicons/05-alterna-fases-potencies.md",
+      "difficulty": "intermediate",
+      "questionType": "case-study",
+      "prompt": "Un corrent sinusoidal centrat en zero oscil·la entre −6 i +6 A. Quin és el valor eficaç aproximat?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "8,49 A"
+        },
+        {
+          "key": "B",
+          "text": "4,24 A"
+        },
+        {
+          "key": "C",
+          "text": "3 A"
+        },
+        {
+          "key": "D",
+          "text": "0 A"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "Es divideix el pic de 6 A per √2.",
+      "explanationsIncorrect": {
+        "A": "S'ha pres el valor pic a pic com a pic.",
+        "C": "El divisor no és 2 sinó √2.",
+        "D": "És la mitjana amb signe en un cicle."
+      },
+      "source": "OpenStax, College Physics 2e, §20.5 https://openstax.org/books/college-physics-2e/pages/20-5-alternating-current-versus-direct-current",
+      "normativeReference": null,
+      "verificationStatus": "Font tècnica consultada; exercici propi."
+    },
+    {
+      "id": "t14-l05-alterna-fases-potencies-q06",
+      "topic": 14,
+      "lessonId": "t14-l05-alterna-fases-potencies",
+      "conceptId": "t14-l05-alterna-fases-potencies",
+      "lessonRef": "content/especific/tema-14/llicons/05-alterna-fases-potencies.md",
+      "difficulty": "intermediate",
+      "questionType": "case-study",
+      "prompt": "Una càrrega monofàsica absorbeix 1,2 kW amb 1.500 VA. Quin FP té?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "1,25"
+        },
+        {
+          "key": "B",
+          "text": "0,3"
+        },
+        {
+          "key": "C",
+          "text": "0,0008"
+        },
+        {
+          "key": "D",
+          "text": "0,8"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Cal dividir 1.200 W per 1.500 VA.",
+      "explanationsIncorrect": {
+        "A": "S'ha invertit la relació activa/aparent.",
+        "B": "La diferència en quilos no és un factor.",
+        "C": "S'han barrejat kW i VA sense convertir."
+      },
+      "source": "Schneider Electric, Electrical Installation Guide, Definition of Power Factor https://www.electrical-installation.org/enwiki/Definition_of_Power_Factor",
+      "normativeReference": null,
+      "verificationStatus": "Font tècnica consultada; exercici propi."
+    },
+    {
+      "id": "t14-l05-alterna-fases-potencies-q07",
+      "topic": 14,
+      "lessonId": "t14-l05-alterna-fases-potencies",
+      "conceptId": "t14-l05-alterna-fases-potencies",
+      "lessonRef": "content/especific/tema-14/llicons/05-alterna-fases-potencies.md",
+      "difficulty": "intermediate",
+      "questionType": "case-study",
+      "prompt": "Un sistema monofàsic sinusoidal té 100 V i 8 A eficaços amb desfasament de 60°. Quants watts absorbeix?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "200 W"
+        },
+        {
+          "key": "B",
+          "text": "692,82 W aproximadament"
+        },
+        {
+          "key": "C",
+          "text": "800 W"
+        },
+        {
+          "key": "D",
+          "text": "400 W"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "800 VA per cos 60°, que és 0,5.",
+      "explanationsIncorrect": {
+        "A": "S'ha aplicat dues vegades el factor 0,5.",
+        "B": "S'ha aplicat el sinus en lloc del cosinus.",
+        "C": "S'ha pres la potència aparent per activa."
+      },
+      "source": "Schneider Electric, Electrical Installation Guide, Definition of reactive power https://www.electrical-installation.org/enwiki/Definition_of_reactive_power",
+      "normativeReference": null,
+      "verificationStatus": "Font tècnica consultada; exercici propi."
+    },
+    {
+      "id": "t14-l05-alterna-fases-potencies-q08",
+      "topic": 14,
+      "lessonId": "t14-l05-alterna-fases-potencies",
+      "conceptId": "t14-l05-alterna-fases-potencies",
+      "lessonRef": "content/especific/tema-14/llicons/05-alterna-fases-potencies.md",
+      "difficulty": "advanced",
+      "questionType": "case-study",
+      "prompt": "Un receptor inductiu sinusoidal absorbeix 3 kW amb 5 kVA. Quina és la potència reactiva, amb signe inductiu positiu?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "−4 kvar"
+        },
+        {
+          "key": "B",
+          "text": "+4 kvar"
+        },
+        {
+          "key": "C",
+          "text": "+5,83 kvar aproximadament"
+        },
+        {
+          "key": "D",
+          "text": "+2 kvar"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "L'arrel de 25 menys 9 dona 4 i el signe és positiu.",
+      "explanationsIncorrect": {
+        "A": "El mòdul és correcte, però no el signe indicat.",
+        "C": "S'han sumat els quadrats en lloc de restar-los.",
+        "D": "La resta aritmètica de S i P no dona Q."
+      },
+      "source": "Schneider Electric, Electrical Installation Guide, Definition of reactive power https://www.electrical-installation.org/enwiki/Definition_of_reactive_power",
+      "normativeReference": null,
+      "verificationStatus": "Font tècnica consultada; exercici propi."
+    },
+    {
+      "id": "t14-l05-alterna-fases-potencies-q09",
+      "topic": 14,
+      "lessonId": "t14-l05-alterna-fases-potencies",
+      "conceptId": "t14-l05-alterna-fases-potencies",
+      "lessonRef": "content/especific/tema-14/llicons/05-alterna-fases-potencies.md",
+      "difficulty": "advanced",
+      "questionType": "case-study",
+      "prompt": "Un receptor trifàsic equilibrat sinusoidal té 400 V entre fases, 8 A de línia i FP 0,9. Quina potència activa total absorbeix?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "5,54 kW"
+        },
+        {
+          "key": "B",
+          "text": "2,88 kW"
+        },
+        {
+          "key": "C",
+          "text": "4,99 kW aproximadament"
+        },
+        {
+          "key": "D",
+          "text": "8,64 kW"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "√3 · 400 · 8 · 0,9 dona uns 4.988 W.",
+      "explanationsIncorrect": {
+        "A": "Aquest valor correspon a l'aparent en kVA.",
+        "B": "Falta el factor √3 de les magnituds de línia.",
+        "D": "S'ha usat 3 en comptes de √3 amb tensió entre fases."
+      },
+      "source": "Schneider Electric, Electrical Installation Guide, Definition of reactive power https://www.electrical-installation.org/enwiki/Definition_of_reactive_power; Schneider Electric, Electrical Installation Guide, Installed apparent power https://www.electrical-installation.org/enwiki/Installed_apparent_power_(kVA)",
+      "normativeReference": null,
+      "verificationStatus": "Font tècnica consultada; exercici propi."
+    },
+    {
+      "id": "t14-l05-alterna-fases-potencies-q10",
+      "topic": 14,
+      "lessonId": "t14-l05-alterna-fases-potencies",
+      "conceptId": "t14-l05-alterna-fases-potencies",
+      "lessonRef": "content/especific/tema-14/llicons/05-alterna-fases-potencies.md",
+      "difficulty": "advanced",
+      "questionType": "case-study",
+      "prompt": "Un analitzador virtual dona 900 W i 1.200 VA amb corrent distorsionat. El cosinus del desfasament fonamental és 0,95. Quin FP total cal informar?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "No es pot saber amb aquestes dades"
+        },
+        {
+          "key": "B",
+          "text": "0,95"
+        },
+        {
+          "key": "C",
+          "text": "0,7125"
+        },
+        {
+          "key": "D",
+          "text": "0,75"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "El quocient entre activa i aparent es manté com a definició.",
+      "explanationsIncorrect": {
+        "A": "Les lectures activa i aparent són suficients.",
+        "B": "Amb distorsió, el desfasament fonamental no descriu tot el factor.",
+        "C": "El quocient P/S ja incorpora l'efecte total; no cal multiplicar-lo de nou."
+      },
+      "source": "Schneider Electric, Electrical Installation Guide, Definition of Power Factor https://www.electrical-installation.org/enwiki/Definition_of_Power_Factor; Schneider Electric, Electrical Installation Guide, Definition of reactive power https://www.electrical-installation.org/enwiki/Definition_of_reactive_power",
+      "normativeReference": null,
+      "verificationStatus": "Font tècnica consultada; exercici propi."
+    }
+  ]
+}

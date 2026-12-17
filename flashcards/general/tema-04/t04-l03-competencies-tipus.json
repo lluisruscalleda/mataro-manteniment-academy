@@ -1,0 +1,13 @@
+{
+  "conceptId": "t04-l03-competencies-tipus",
+  "topic": 4,
+  "cards": [
+    { "id": "t04-l03-fc01", "topic": 4, "lessonId": "t04-l03-competencies-tipus", "front": "Competència exclusiva", "back": "Article 110: llei, reglament i execució, de forma íntegra. No anul·lat. Interpretació del fonament 59.", "tags": ["exclusiva"] },
+    { "id": "t04-l03-fc02", "topic": 4, "lessonId": "t04-l03-competencies-tipus", "front": "Competència compartida", "back": "Article 111: llei, reglament i execució en el marc de les bases estatals. Nul l'incís que les reduïa a principis o a un mínim comú en una llei.", "tags": ["compartida"] },
+    { "id": "t04-l03-fc03", "topic": 4, "lessonId": "t04-l03-competencies-tipus", "front": "Competència executiva", "back": "Article 112: reglament d'execució i funció executiva, inclosa l'organització de la pròpia administració. No és la llei. Fonament 61.", "tags": ["executiva"] },
+    { "id": "t04-l03-fc04", "topic": 4, "lessonId": "t04-l03-competencies-tipus", "front": "Dret europeu", "back": "Article 113: desenvolupament, aplicació i execució quan afecta les competències de la Generalitat.", "tags": ["Unió Europea"] },
+    { "id": "t04-l03-fc05", "topic": 4, "lessonId": "t04-l03-competencies-tipus", "front": "Territori de la competència", "back": "Article 115: Catalunya, llevat de l'eficàcia extraterritorial que l'Estatut o una llei estableixin.", "tags": ["territori"] },
+    { "id": "t04-l03-fc06", "topic": 4, "lessonId": "t04-l03-competencies-tipus", "front": "On és cada matèria", "back": "Articles 116 a 173. Cada article qualifica el tipus. No es copia l'article 148 ni el 149.", "tags": ["matèries"] },
+    { "id": "t04-l03-fc07", "topic": 4, "lessonId": "t04-l03-competencies-tipus", "front": "Subvenció en competència executiva", "back": "Article 114.4: la Generalitat en fa la gestió, inclosa la tramitació i la concessió.", "tags": ["foment"] }
+  ]
+}

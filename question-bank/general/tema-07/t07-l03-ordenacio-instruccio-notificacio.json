@@ -1,0 +1,356 @@
+{
+  "conceptId": "t07-l03",
+  "topic": 7,
+  "questions": [
+    {
+      "id": "t07-l03-q01",
+      "topic": 7,
+      "conceptId": "t07-l03",
+      "lessonRef": "content/general/tema-07/llicons/03-ordenacio-instruccio-notificacio.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Tema 7, lliçó 3. L'expedient de l'article 70:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Inclou sempre els esborranys i les notes internes."
+        },
+        {
+          "key": "B",
+          "text": "És en paper per regla general."
+        },
+        {
+          "key": "C",
+          "text": "És electrònic i no inclou la informació auxiliar, llevat dels informes demanats abans de resoldre."
+        },
+        {
+          "key": "D",
+          "text": "El forma el veí."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Article 70.2 i 70.4.",
+      "explanationsIncorrect": {
+        "A": "L'apartat 4 els exclou.",
+        "B": "El format és electrònic.",
+        "D": "El forma l'Administració."
+      }
+    },
+    {
+      "id": "t07-l03-q02",
+      "topic": 7,
+      "conceptId": "t07-l03",
+      "lessonRef": "content/general/tema-07/llicons/03-ordenacio-instruccio-notificacio.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Tema 7, lliçó 3. L'audiència de l'article 82.2 dura:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "No menys de deu dies ni més de quinze."
+        },
+        {
+          "key": "B",
+          "text": "Vint dies com a mínim, que és la informació pública."
+        },
+        {
+          "key": "C",
+          "text": "Tres mesos."
+        },
+        {
+          "key": "D",
+          "text": "Deu dies naturals de rebuig."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Es pot prescindir només en el cas de l'apartat 4.",
+      "explanationsIncorrect": {
+        "B": "Vint dies és l'article 83.",
+        "C": "No és aquest tràmit.",
+        "D": "És l'article 43.2."
+      }
+    },
+    {
+      "id": "t07-l03-q03",
+      "topic": 7,
+      "conceptId": "t07-l03",
+      "lessonRef": "content/general/tema-07/llicons/03-ordenacio-instruccio-notificacio.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Tema 7, lliçó 3. La informació pública:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Dona sempre la condició d'interessat."
+        },
+        {
+          "key": "B",
+          "text": "Pot durar cinc dies."
+        },
+        {
+          "key": "C",
+          "text": "Substitueix la notificació."
+        },
+        {
+          "key": "D",
+          "text": "No pot ser inferior a vint dies i comparèixer-hi no dona sol la condició d'interessat."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Article 83.",
+      "explanationsIncorrect": {
+        "A": "L'apartat 3 diu el contrari.",
+        "B": "El mínim és de vint.",
+        "C": "No la substitueix."
+      }
+    },
+    {
+      "id": "t07-l03-q04",
+      "topic": 7,
+      "conceptId": "t07-l03",
+      "lessonRef": "content/general/tema-07/llicons/03-ordenacio-instruccio-notificacio.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 7, lliçó 3. La notificació de l'article 40.2:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Pot ometre el text íntegre."
+        },
+        {
+          "key": "B",
+          "text": "Es cursa en deu dies i conté el text íntegre, la via administrativa i els recursos."
+        },
+        {
+          "key": "C",
+          "text": "És un avís al mòbil."
+        },
+        {
+          "key": "D",
+          "text": "Sempre es publica només al tauler."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "L'avís no és la notificació.",
+      "explanationsIncorrect": {
+        "A": "El text íntegre és exigit.",
+        "C": "L'article 41.6 ho separa.",
+        "D": "La publicació és l'article 45."
+      }
+    },
+    {
+      "id": "t07-l03-q05",
+      "topic": 7,
+      "conceptId": "t07-l03",
+      "lessonRef": "content/general/tema-07/llicons/03-ordenacio-instruccio-notificacio.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 7, lliçó 3. La notificació electrònica obligatòria o escollida:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Es té per feta quan s'envia l'avís."
+        },
+        {
+          "key": "B",
+          "text": "No es pot rebutjar mai."
+        },
+        {
+          "key": "C",
+          "text": "Es té per rebutjada si passen deu dies naturals sense accés al contingut."
+        },
+        {
+          "key": "D",
+          "text": "Caduca als tres mesos."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Article 43.2. Es practica quan s'hi accedeix.",
+      "explanationsIncorrect": {
+        "A": "L'avís no practica la notificació.",
+        "B": "El precepte preveu el rebuig per transcurs.",
+        "D": "No és l'article 95."
+      }
+    },
+    {
+      "id": "t07-l03-q06",
+      "topic": 7,
+      "conceptId": "t07-l03",
+      "lessonRef": "content/general/tema-07/llicons/03-ordenacio-instruccio-notificacio.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 7, lliçó 3. El segon intent en paper al domicili:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "És un de sol, en hora diferent, dins dels tres dies, amb el tall de les quinze hores i tres hores de marge."
+        },
+        {
+          "key": "B",
+          "text": "Es pot repetir sense límit."
+        },
+        {
+          "key": "C",
+          "text": "El pot rebre un menor de catorze anys."
+        },
+        {
+          "key": "D",
+          "text": "Evita l'article 44 encara que ningú el rebi."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Article 42.2.",
+      "explanationsIncorrect": {
+        "B": "És una sola repetició.",
+        "C": "Cal ser major de catorze anys.",
+        "D": "Si el segon falla, article 44."
+      }
+    },
+    {
+      "id": "t07-l03-q07",
+      "topic": 7,
+      "conceptId": "t07-l03",
+      "lessonRef": "content/general/tema-07/llicons/03-ordenacio-instruccio-notificacio.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 7, lliçó 3. Un informe no preceptiu que no arriba:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Suspèn el termini sense límit."
+        },
+        {
+          "key": "B",
+          "text": "Impedeix sempre continuar."
+        },
+        {
+          "key": "C",
+          "text": "És la caducitat de l'article 95."
+        },
+        {
+          "key": "D",
+          "text": "Permet continuar, article 80.3. Si fos preceptiu, la suspensió de l'article 22.1.d no passa de tres mesos."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Els informes són facultatius i no vinculants llevat de norma contrària.",
+      "explanationsIncorrect": {
+        "A": "No hi ha suspensió indefinida.",
+        "B": "Només el preceptiu obre aquesta suspensió.",
+        "C": "No és la caducitat de l'interessat."
+      }
+    },
+    {
+      "id": "t07-l03-q08",
+      "topic": 7,
+      "conceptId": "t07-l03",
+      "lessonRef": "content/general/tema-07/llicons/03-ordenacio-instruccio-notificacio.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Tema 7, lliçó 3. Rebutjar una prova:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Es pot fer perquè no agrada, sense motivar."
+        },
+        {
+          "key": "B",
+          "text": "Només si és manifestament improcedent o innecessària, per resolució motivada."
+        },
+        {
+          "key": "C",
+          "text": "És l'article 62.5."
+        },
+        {
+          "key": "D",
+          "text": "És el silenci."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "Article 77.3.",
+      "explanationsIncorrect": {
+        "A": "Cal motivació i un motiu legal.",
+        "C": "És la denúncia.",
+        "D": "No és el silenci."
+      }
+    },
+    {
+      "id": "t07-l03-q09",
+      "topic": 7,
+      "conceptId": "t07-l03",
+      "lessonRef": "content/general/tema-07/llicons/03-ordenacio-instruccio-notificacio.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Tema 7, lliçó 3. La prova ordinària de l'article 77.2:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Dura un any."
+        },
+        {
+          "key": "B",
+          "text": "És de cinc dies fixos."
+        },
+        {
+          "key": "C",
+          "text": "No és superior a trenta dies ni inferior a deu."
+        },
+        {
+          "key": "D",
+          "text": "Substitueix l'audiència."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "L'extraordinària no passa de deu dies.",
+      "explanationsIncorrect": {
+        "A": "No és la xifra.",
+        "B": "No és un termini fix de cinc.",
+        "D": "Són tràmits diferents."
+      }
+    },
+    {
+      "id": "t07-l03-q10",
+      "topic": 7,
+      "conceptId": "t07-l03",
+      "lessonRef": "content/general/tema-07/llicons/03-ordenacio-instruccio-notificacio.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Tema 7, lliçó 3. L'avís de l'article 41.6:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "No impedeix la validesa de la notificació si no s'envia, i no és la notificació."
+        },
+        {
+          "key": "B",
+          "text": "És l'únic acte que notifica."
+        },
+        {
+          "key": "C",
+          "text": "Obre la caducitat de tres mesos."
+        },
+        {
+          "key": "D",
+          "text": "Dona la condició d'interessat."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "La notificació és la posada a disposició i l'accés.",
+      "explanationsIncorrect": {
+        "B": "El precepte diu el contrari.",
+        "C": "No és l'article 95.",
+        "D": "No és l'article 4."
+      }
+    }
+  ]
+}

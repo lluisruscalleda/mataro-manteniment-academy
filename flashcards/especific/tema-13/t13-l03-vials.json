@@ -1,0 +1,51 @@
+{
+  "topic": 13,
+  "conceptId": "t13-l03-vials",
+  "cards": [
+    {
+      "id": "t13-l03-fc01",
+      "front": "Quina diferència hi ha entre codi de via i portal?",
+      "back": "El codi 730 identifica el Camí del Mig; no és un número de finca.",
+      "tags": [
+        "Mataró",
+        "vials"
+      ]
+    },
+    {
+      "id": "t13-l03-fc02",
+      "front": "Com reconstruiries l’eix entre muntanya i port?",
+      "back": "L’esquema Europa–Barceló relaciona la Via d’Europa i la ronda de Barceló; no garanteix un trajecte directe.",
+      "tags": [
+        "Mataró",
+        "vials"
+      ]
+    },
+    {
+      "id": "t13-l03-fc03",
+      "front": "Quines vies serveixen per orientar-se en paral·lel a la costa?",
+      "back": "L’avinguda del Maresme i el Camí Ral són dos eixos diferents en aquesta direcció.",
+      "tags": [
+        "Mataró",
+        "vials"
+      ]
+    },
+    {
+      "id": "t13-l03-fc04",
+      "front": "Què codifica WKT?",
+      "back": "El WKT representa la geometria; pot contenir diversos fragments de línia.",
+      "tags": [
+        "Mataró",
+        "vials"
+      ]
+    },
+    {
+      "id": "t13-l03-fc05",
+      "front": "Què fer amb les variants ortogràfiques?",
+      "back": "Normalitza per cercar i conserva el nom llarg municipal per documentar.",
+      "tags": [
+        "Mataró",
+        "vials"
+      ]
+    }
+  ]
+}

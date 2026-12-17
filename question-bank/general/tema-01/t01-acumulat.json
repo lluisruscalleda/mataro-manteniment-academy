@@ -1,0 +1,1056 @@
+{
+  "conceptId": "t01-acumulat",
+  "topic": 1,
+  "questions": [
+    {
+      "id": "t01-ac-q01",
+      "topic": 1,
+      "conceptId": "t01-acumulat",
+      "lessonRef": "content/general/tema-01/llicons/06-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 1. Quants articles té la Constitució al consolidat llegit?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "150"
+        },
+        {
+          "key": "B",
+          "text": "178"
+        },
+        {
+          "key": "C",
+          "text": "169"
+        },
+        {
+          "key": "D",
+          "text": "135"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Les quatre reformes no n'han canviat el nombre.",
+      "explanationsIncorrect": {
+        "A": "No és la xifra del consolidat.",
+        "B": "No s'hi ha afegit cap article nou.",
+        "D": "135 no és el nombre d'articles."
+      }
+    },
+    {
+      "id": "t01-ac-q02",
+      "topic": 1,
+      "conceptId": "t01-acumulat",
+      "lessonRef": "content/general/tema-01/llicons/06-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 1. Quina reforma és la de l'article 49?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "La de 2024."
+        },
+        {
+          "key": "B",
+          "text": "La de 1992."
+        },
+        {
+          "key": "C",
+          "text": "La de 2011."
+        },
+        {
+          "key": "D",
+          "text": "La de 2026."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "L'article 13.2 és el 1992, el 135 el 2011 i el 69.3 el 2026.",
+      "explanationsIncorrect": {
+        "B": "El 1992 reforma l'article 13.2.",
+        "C": "El 2011 reforma l'article 135.",
+        "D": "El 2026 reforma l'article 69.3."
+      }
+    },
+    {
+      "id": "t01-ac-q03",
+      "topic": 1,
+      "conceptId": "t01-acumulat",
+      "lessonRef": "content/general/tema-01/llicons/06-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 1. Quina reforma és la de l'article 69.3?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "La de 1992."
+        },
+        {
+          "key": "B",
+          "text": "La de 2011."
+        },
+        {
+          "key": "C",
+          "text": "La de 2024."
+        },
+        {
+          "key": "D",
+          "text": "La de 2026, publicada al BOE del 20 de maig."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "És la quarta reforma. No toca el títol preliminar.",
+      "explanationsIncorrect": {
+        "A": "El 1992 és l'article 13.2.",
+        "B": "El 2011 és l'article 135.",
+        "C": "El 2024 és l'article 49."
+      }
+    },
+    {
+      "id": "t01-ac-q04",
+      "topic": 1,
+      "conceptId": "t01-acumulat",
+      "lessonRef": "content/general/tema-01/llicons/06-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 1. L'article 1 constitueix:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Un Estat autonòmic, amb aquesta paraula."
+        },
+        {
+          "key": "B",
+          "text": "Un Estat social i democràtic de dret."
+        },
+        {
+          "key": "C",
+          "text": "Només una monarquia, sense cap altre principi."
+        },
+        {
+          "key": "D",
+          "text": "El pressupost municipal."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "«Estat autonòmic» no és una frase de l'article 1.",
+      "explanationsIncorrect": {
+        "A": "Aquesta etiqueta no és al precepte.",
+        "C": "L'article diu més que la forma de la Corona.",
+        "D": "El pressupost municipal és el tema 11."
+      }
+    },
+    {
+      "id": "t01-ac-q05",
+      "topic": 1,
+      "conceptId": "t01-acumulat",
+      "lessonRef": "content/general/tema-01/llicons/06-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 1. L'article 2 proclama:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "La jerarquia normativa."
+        },
+        {
+          "key": "B",
+          "text": "El comandament suprem del Rei."
+        },
+        {
+          "key": "C",
+          "text": "La unitat, el dret a l'autonomia i la solidaritat."
+        },
+        {
+          "key": "D",
+          "text": "La vacatio de vint dies."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "No s'ha de situar l'autonomia com si fos una frase de l'article 1.",
+      "explanationsIncorrect": {
+        "A": "La jerarquia és a l'article 9.3.",
+        "B": "El comandament suprem és l'article 62.h.",
+        "D": "La vacatio no és constitucional."
+      }
+    },
+    {
+      "id": "t01-ac-q06",
+      "topic": 1,
+      "conceptId": "t01-acumulat",
+      "lessonRef": "content/general/tema-01/llicons/06-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 1. L'article 9.1 subjecta:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Els ciutadans i els poders públics a la Constitució i a la resta de l'ordenament."
+        },
+        {
+          "key": "B",
+          "text": "Només el Rei."
+        },
+        {
+          "key": "C",
+          "text": "Només els ajuntaments."
+        },
+        {
+          "key": "D",
+          "text": "Només les sancions."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "La llista de principis és l'article 9.3, no aquest apartat.",
+      "explanationsIncorrect": {
+        "B": "No és un precepte només reial.",
+        "C": "La subjecció és general.",
+        "D": "La irretroactivitat sancionadora és a l'article 9.3."
+      }
+    },
+    {
+      "id": "t01-ac-q07",
+      "topic": 1,
+      "conceptId": "t01-acumulat",
+      "lessonRef": "content/general/tema-01/llicons/06-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 1. La publicitat de les normes és a:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "L'article 1."
+        },
+        {
+          "key": "B",
+          "text": "L'article 2."
+        },
+        {
+          "key": "C",
+          "text": "L'article 8.1."
+        },
+        {
+          "key": "D",
+          "text": "L'article 9.3."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "L'article 9.3 enumera, entre d'altres, publicitat, jerarquia i legalitat.",
+      "explanationsIncorrect": {
+        "A": "L'article 1 no és aquesta llista.",
+        "B": "L'article 2 no és la publicitat de les normes.",
+        "C": "L'article 8.1 és la missió de les Forces Armades."
+      }
+    },
+    {
+      "id": "t01-ac-q08",
+      "topic": 1,
+      "conceptId": "t01-acumulat",
+      "lessonRef": "content/general/tema-01/llicons/06-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 1. La vacatio de vint dies:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "La fixa l'article 9.1."
+        },
+        {
+          "key": "B",
+          "text": "És l'article 2.1 del Codi civil, que no s'ha reobert."
+        },
+        {
+          "key": "C",
+          "text": "La fixa l'article 167."
+        },
+        {
+          "key": "D",
+          "text": "És una reforma de 2026."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "No es presenta com si tota norma entrés en vigor als vint dies de la publicació al BOE.",
+      "explanationsIncorrect": {
+        "A": "L'article 9.1 no fixa aquest termini.",
+        "C": "L'article 167 és la reforma constitucional.",
+        "D": "La reforma de 2026 és l'article 69.3."
+      }
+    },
+    {
+      "id": "t01-ac-q09",
+      "topic": 1,
+      "conceptId": "t01-acumulat",
+      "lessonRef": "content/general/tema-01/llicons/06-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 1. El comandament suprem de les Forces Armades és:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "L'article 8.1."
+        },
+        {
+          "key": "B",
+          "text": "L'article 9.3."
+        },
+        {
+          "key": "C",
+          "text": "L'article 62.h."
+        },
+        {
+          "key": "D",
+          "text": "L'article 137."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "L'article 8.1 diu la missió, no el comandament suprem.",
+      "explanationsIncorrect": {
+        "A": "S'hi confon sovint la missió amb el comandament.",
+        "B": "No és un principi de l'article 9.",
+        "D": "L'article 137 obre l'organització territorial."
+      }
+    },
+    {
+      "id": "t01-ac-q10",
+      "topic": 1,
+      "conceptId": "t01-acumulat",
+      "lessonRef": "content/general/tema-01/llicons/06-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 1. El títol preliminar és:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Els articles 1 a 9."
+        },
+        {
+          "key": "B",
+          "text": "Els articles 10 a 55."
+        },
+        {
+          "key": "C",
+          "text": "Els articles 137 a 158."
+        },
+        {
+          "key": "D",
+          "text": "Els articles 167 i 168."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Els articles 10 a 55 són el tema 2.",
+      "explanationsIncorrect": {
+        "B": "Això és el títol I.",
+        "C": "Això és el títol VIII.",
+        "D": "Això és la reforma."
+      }
+    },
+    {
+      "id": "t01-ac-q11",
+      "topic": 1,
+      "conceptId": "t01-acumulat",
+      "lessonRef": "content/general/tema-01/llicons/06-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 1. El títol VIII:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "És l'Estatut d'autonomia."
+        },
+        {
+          "key": "B",
+          "text": "És el pressupost d'obra."
+        },
+        {
+          "key": "C",
+          "text": "És el títol preliminar."
+        },
+        {
+          "key": "D",
+          "text": "Desenvolupa l'estructura territorial, articles 137 a 158, i no és el tema 4."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "El tema 4 és l'Estatut, ja obert a part.",
+      "explanationsIncorrect": {
+        "A": "L'Estatut no substitueix aquest títol.",
+        "B": "El pressupost d'obra és el tema 34.",
+        "C": "El títol preliminar són els articles 1 a 9."
+      }
+    },
+    {
+      "id": "t01-ac-q12",
+      "topic": 1,
+      "conceptId": "t01-acumulat",
+      "lessonRef": "content/general/tema-01/llicons/06-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 1. El títol VII:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Regula només el ROM."
+        },
+        {
+          "key": "B",
+          "text": "Desenvolupa l'economia i la hisenda, articles 128 a 136, i no és el tema 11."
+        },
+        {
+          "key": "C",
+          "text": "És la suspensió dels drets."
+        },
+        {
+          "key": "D",
+          "text": "És la Corona."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "El pressupost municipal i el d'obra són temes posteriors.",
+      "explanationsIncorrect": {
+        "A": "El ROM és el tema 3.",
+        "C": "La suspensió és l'article 55.",
+        "D": "La Corona és el títol II."
+      }
+    },
+    {
+      "id": "t01-ac-q13",
+      "topic": 1,
+      "conceptId": "t01-acumulat",
+      "lessonRef": "content/general/tema-01/llicons/06-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 1. Les quatre reformes han modificat el títol preliminar?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Sí, totes quatre."
+        },
+        {
+          "key": "B",
+          "text": "Només la de 2026."
+        },
+        {
+          "key": "C",
+          "text": "No. Cap no toca els articles 1 a 9."
+        },
+        {
+          "key": "D",
+          "text": "Només la de l'article 49."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "13.2, 135, 49 i 69.3 queden fora del títol preliminar.",
+      "explanationsIncorrect": {
+        "A": "No han entrat en aquest títol.",
+        "B": "L'article 69.3 tampoc no és del títol preliminar.",
+        "D": "L'article 49 és al títol I."
+      }
+    },
+    {
+      "id": "t01-ac-q14",
+      "topic": 1,
+      "conceptId": "t01-acumulat",
+      "lessonRef": "content/general/tema-01/llicons/06-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 1. L'edició oficial en català de la Constitució:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "No s'ha oberta. L'explicació segueix el castellà consolidat."
+        },
+        {
+          "key": "B",
+          "text": "És la font única de les lliçons."
+        },
+        {
+          "key": "C",
+          "text": "Substitueix el BOE."
+        },
+        {
+          "key": "D",
+          "text": "Conté la vacatio de vint dies."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Les frases catalanes són una explicació d'estudi.",
+      "explanationsIncorrect": {
+        "B": "No s'ha fet servir com a font.",
+        "C": "El consolidat llegit és el castellà del BOE.",
+        "D": "Aquesta vacatio no és constitucional."
+      }
+    },
+    {
+      "id": "t01-ac-q15",
+      "topic": 1,
+      "conceptId": "t01-acumulat",
+      "lessonRef": "content/general/tema-01/llicons/06-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 1. L'article 167 i l'article 168:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Són el títol preliminar."
+        },
+        {
+          "key": "B",
+          "text": "Són els drets fonamentals."
+        },
+        {
+          "key": "C",
+          "text": "Són els serveis mínims."
+        },
+        {
+          "key": "D",
+          "text": "Són les vies de reforma constitucional ja situades a l'estructura."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "No es tornen a desplegar com si fossin el tema 4.",
+      "explanationsIncorrect": {
+        "A": "El títol preliminar acaba a l'article 9.",
+        "B": "Els drets són el títol I.",
+        "C": "Els serveis mínims són el tema 3."
+      }
+    },
+    {
+      "id": "t01-ac-q16",
+      "topic": 1,
+      "conceptId": "t01-acumulat",
+      "lessonRef": "content/general/tema-01/llicons/06-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 1. Quina reforma és la de l'article 135?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "La de 1992."
+        },
+        {
+          "key": "B",
+          "text": "La de 2011."
+        },
+        {
+          "key": "C",
+          "text": "La de 2024."
+        },
+        {
+          "key": "D",
+          "text": "La de 2026."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "És l'estabilitat pressupostària. La llei orgànica de desplegament no s'ha oberta.",
+      "explanationsIncorrect": {
+        "A": "El 1992 és l'article 13.2.",
+        "C": "El 2024 és l'article 49.",
+        "D": "El 2026 és l'article 69.3."
+      }
+    },
+    {
+      "id": "t01-ac-q17",
+      "topic": 1,
+      "conceptId": "t01-acumulat",
+      "lessonRef": "content/general/tema-01/llicons/06-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 1. Quina reforma és la de l'article 13.2?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "La de 2011."
+        },
+        {
+          "key": "B",
+          "text": "La de 2024."
+        },
+        {
+          "key": "C",
+          "text": "La de 1992."
+        },
+        {
+          "key": "D",
+          "text": "La de 2026."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "No és una reforma del títol preliminar.",
+      "explanationsIncorrect": {
+        "A": "El 2011 és l'article 135.",
+        "B": "El 2024 és l'article 49.",
+        "D": "El 2026 és l'article 69.3."
+      }
+    },
+    {
+      "id": "t01-ac-q18",
+      "topic": 1,
+      "conceptId": "t01-acumulat",
+      "lessonRef": "content/general/tema-01/llicons/06-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 1. L'entrada en vigor de la Constitució és:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "El 29 de desembre de 1978."
+        },
+        {
+          "key": "B",
+          "text": "El 6 de desembre de 1978, com a única data d'entrada en vigor."
+        },
+        {
+          "key": "C",
+          "text": "El 20 de maig de 2026."
+        },
+        {
+          "key": "D",
+          "text": "El 9 d'agost de 2006."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "El 6 de desembre és el referèndum i la sanció, no l'entrada en vigor. El 20 de maig de 2026 és la publicació de la darrera reforma.",
+      "explanationsIncorrect": {
+        "B": "No és la data d'entrada en vigor.",
+        "C": "És la data de publicació de la reforma de l'article 69.3.",
+        "D": "És l'entrada en vigor de l'Estatut."
+      }
+    },
+    {
+      "id": "t01-ac-q19",
+      "topic": 1,
+      "conceptId": "t01-acumulat",
+      "lessonRef": "content/general/tema-01/llicons/06-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 1. Els òrgans de la Corona, les Corts, el Govern, el poder judicial i el Tribunal Constitucional:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Són un enunciat oficial a part del tema 1."
+        },
+        {
+          "key": "B",
+          "text": "Són el tema 2."
+        },
+        {
+          "key": "C",
+          "text": "Són el tema 11."
+        },
+        {
+          "key": "D",
+          "text": "Desenvolupen el contingut institucional de l'estructura, no un enunciat nou."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "El títol I sencer és el tema 2.",
+      "explanationsIncorrect": {
+        "A": "No hi ha un enunciat oficial separat.",
+        "B": "El tema 2 és el títol I.",
+        "C": "El tema 11 és el pressupost municipal."
+      }
+    },
+    {
+      "id": "t01-ac-q20",
+      "topic": 1,
+      "conceptId": "t01-acumulat",
+      "lessonRef": "content/general/tema-01/llicons/06-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 1. L'article 8.1:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Atribueix al Rei el comandament suprem."
+        },
+        {
+          "key": "B",
+          "text": "Diu la missió de les Forces Armades."
+        },
+        {
+          "key": "C",
+          "text": "Fixen la majoria d'edat."
+        },
+        {
+          "key": "D",
+          "text": "És la reforma de 2024."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "El comandament suprem no s'hi ha de barrejar.",
+      "explanationsIncorrect": {
+        "A": "Això és l'article 62.h.",
+        "C": "La majoria d'edat és al Codi civil.",
+        "D": "La reforma de 2024 és l'article 49."
+      }
+    },
+    {
+      "id": "t01-ac-q21",
+      "topic": 1,
+      "conceptId": "t01-acumulat",
+      "lessonRef": "content/general/tema-01/llicons/06-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 1. El principi de legalitat de l'article 9.3:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "És la mateixa frase que la subjecció de l'article 9.1."
+        },
+        {
+          "key": "B",
+          "text": "És la vacatio."
+        },
+        {
+          "key": "C",
+          "text": "Forma part de la llista de l'article 9.3 i no es copia dins de l'article 9.1."
+        },
+        {
+          "key": "D",
+          "text": "És un servei mínim municipal."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Els apunts barrejaven les dues frases.",
+      "explanationsIncorrect": {
+        "A": "Són apartats diferents.",
+        "B": "La vacatio no és constitucional.",
+        "D": "No és matèria del tema 3."
+      }
+    },
+    {
+      "id": "t01-ac-q22",
+      "topic": 1,
+      "conceptId": "t01-acumulat",
+      "lessonRef": "content/general/tema-01/llicons/06-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 1. Una lliçó del tema 1 pot donar percentatges de dèficit?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "No. La llei orgànica de l'article 135 no s'ha oberta i cap percentatge no es dona per tancat."
+        },
+        {
+          "key": "B",
+          "text": "Sí, el 3 % com a xifra constitucional."
+        },
+        {
+          "key": "C",
+          "text": "Sí, el 10 % de l'alcalde."
+        },
+        {
+          "key": "D",
+          "text": "Sí, el 65 % de la població de la Unió."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "El 10 % és de la llei municipal. El 65 % és de la majoria qualificada europea.",
+      "explanationsIncorrect": {
+        "B": "No és una xifra escrita a l'article 135 com a percentatge tancat a la lliçó.",
+        "C": "És una atribució de l'alcalde, tema 3.",
+        "D": "És l'article 16.4 del Tractat de la Unió."
+      }
+    },
+    {
+      "id": "t01-ac-q23",
+      "topic": 1,
+      "conceptId": "t01-acumulat",
+      "lessonRef": "content/general/tema-01/llicons/06-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 1. El tema 1 i el tema 4:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Són el mateix títol constitucional."
+        },
+        {
+          "key": "B",
+          "text": "El tema 4 substitueix els articles 1 a 9."
+        },
+        {
+          "key": "C",
+          "text": "El tema 4 és el títol VII."
+        },
+        {
+          "key": "D",
+          "text": "El tema 4 és l'Estatut. El títol VIII constitucional no el substitueix."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Les matèries de la Generalitat no es copien dels articles 148 i 149.",
+      "explanationsIncorrect": {
+        "A": "Són normes i temes diferents.",
+        "B": "L'Estatut no deroga el títol preliminar.",
+        "C": "El títol VII és l'economia."
+      }
+    },
+    {
+      "id": "t01-ac-q24",
+      "topic": 1,
+      "conceptId": "t01-acumulat",
+      "lessonRef": "content/general/tema-01/llicons/06-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 1. La irretroactivitat de l'article 9.3:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Abasta totes les normes, favorables o no."
+        },
+        {
+          "key": "B",
+          "text": "És la de les disposicions sancionadores no favorables o restrictives de drets individuals."
+        },
+        {
+          "key": "C",
+          "text": "És una recomanació."
+        },
+        {
+          "key": "D",
+          "text": "És l'article 2.1 del Codi civil."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "No s'estén a qualsevol norma.",
+      "explanationsIncorrect": {
+        "A": "El precepte limita l'abast.",
+        "C": "És un principi constitucional.",
+        "D": "El Codi civil no és aquesta frase."
+      }
+    },
+    {
+      "id": "t01-ac-q25",
+      "topic": 1,
+      "conceptId": "t01-acumulat",
+      "lessonRef": "content/general/tema-01/llicons/06-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 1. Què no s'ha de respondre com a frase de l'article 1?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Estat social i democràtic de dret."
+        },
+        {
+          "key": "B",
+          "text": "La forma que l'article escriu."
+        },
+        {
+          "key": "C",
+          "text": "Que l'Estat no és ni federal ni regional."
+        },
+        {
+          "key": "D",
+          "text": "Que hi ha una Constitució."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Aquesta negació no és un enunciat del títol preliminar.",
+      "explanationsIncorrect": {
+        "A": "Això sí que és l'article 1.",
+        "B": "La resposta ha de seguir el text.",
+        "D": "L'existència de la Constitució no és l'error."
+      }
+    },
+    {
+      "id": "t01-ac-q26",
+      "topic": 1,
+      "conceptId": "t01-acumulat",
+      "lessonRef": "content/general/tema-01/llicons/06-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 1. El consolidat consultat per a aquest tema porta l'actualització:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Publicada el 20 de maig de 2026."
+        },
+        {
+          "key": "B",
+          "text": "Publicada el 6 de novembre de 2024, que és la de la Llei 39/2015."
+        },
+        {
+          "key": "C",
+          "text": "Del DOUE C 202 de 2016."
+        },
+        {
+          "key": "D",
+          "text": "Del ROM de 2017."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "La data identifica el text constitucional, no les altres normes.",
+      "explanationsIncorrect": {
+        "B": "Aquesta data és de la Llei 39/2015.",
+        "C": "Aquesta és la dels tractats.",
+        "D": "Aquesta és del ROM."
+      }
+    },
+    {
+      "id": "t01-ac-q27",
+      "topic": 1,
+      "conceptId": "t01-acumulat",
+      "lessonRef": "content/general/tema-01/llicons/06-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 1. L'article 9.3 inclou, entre d'altres:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Només la solidaritat de l'article 2."
+        },
+        {
+          "key": "B",
+          "text": "El comandament suprem."
+        },
+        {
+          "key": "C",
+          "text": "La llista de serveis mínims."
+        },
+        {
+          "key": "D",
+          "text": "La jerarquia normativa, la publicitat i la interdicció de l'arbitrarietat."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "No és una llista tancada en aquesta fitxa més enllà del que ja s'ha citat.",
+      "explanationsIncorrect": {
+        "A": "La solidaritat és l'article 2.",
+        "B": "És l'article 62.h.",
+        "C": "És el tema 3."
+      }
+    },
+    {
+      "id": "t01-ac-q28",
+      "topic": 1,
+      "conceptId": "t01-acumulat",
+      "lessonRef": "content/general/tema-01/llicons/06-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 1. El tècnic de manteniment, amb el tema 1:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Reforma la Constitució per ordre de treball."
+        },
+        {
+          "key": "B",
+          "text": "No aplica l'article 135 com si fos el pressupost de l'Ajuntament."
+        },
+        {
+          "key": "C",
+          "text": "Assigna Mataró a un tram de població."
+        },
+        {
+          "key": "D",
+          "text": "Fixa 720 escons."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "El pressupost municipal és el tema 11.",
+      "explanationsIncorrect": {
+        "A": "No té aquesta atribució.",
+        "C": "El padró no és d'aquest tema.",
+        "D": "Els escons són del tema 5 i no es fixen."
+      }
+    },
+    {
+      "id": "t01-ac-q29",
+      "topic": 1,
+      "conceptId": "t01-acumulat",
+      "lessonRef": "content/general/tema-01/llicons/06-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 1. Les lliçons d'òrgans, territori i economia:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Completen enunciats oficials numerats a part."
+        },
+        {
+          "key": "B",
+          "text": "Substitueixen el títol preliminar."
+        },
+        {
+          "key": "C",
+          "text": "Desenvolupen «estructura i contingut» i ja estan redactades."
+        },
+        {
+          "key": "D",
+          "text": "Són el tema 6."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "L'enunciat oficial continua sent un de sol.",
+      "explanationsIncorrect": {
+        "A": "No hi ha tres enunciats oficials més.",
+        "B": "El títol preliminar continua sent la peça central de l'enunciat.",
+        "D": "El tema 6 és el ciutadà davant l'Administració."
+      }
+    },
+    {
+      "id": "t01-ac-q30",
+      "topic": 1,
+      "conceptId": "t01-acumulat",
+      "lessonRef": "content/general/tema-01/llicons/06-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 1. Un test d'aquest tema no pot donar per constitucional:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "La vacatio de vint dies ni el comandament suprem dins de l'article 8."
+        },
+        {
+          "key": "B",
+          "text": "L'existència de quatre reformes."
+        },
+        {
+          "key": "C",
+          "text": "Els articles 1 a 9."
+        },
+        {
+          "key": "D",
+          "text": "El nombre de 169 articles."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Aquests dos errors ja són a l'ERRATA.",
+      "explanationsIncorrect": {
+        "B": "Les quatre reformes sí que consten.",
+        "C": "Són el títol preliminar.",
+        "D": "És el nombre del consolidat."
+      }
+    }
+  ]
+}

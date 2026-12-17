@@ -1,0 +1,356 @@
+{
+  "conceptId": "t11-l04-execucio",
+  "topic": 11,
+  "questions": [
+    {
+      "id": "t11-l04-execucio-q01",
+      "topic": 11,
+      "conceptId": "t11-l04-execucio",
+      "lessonRef": "content/general/tema-11/llicons/04-execucio.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Tema 11, lliçó 4. Les quatre fases són:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Només el pagament."
+        },
+        {
+          "key": "B",
+          "text": "Capítol 2 i capítol 6."
+        },
+        {
+          "key": "C",
+          "text": "Autorització, disposició, reconeixement i ordenació del pagament."
+        },
+        {
+          "key": "D",
+          "text": "Aprovació del Ple i pròrroga."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Article 184 i article 52 del Reial decret 500/1990.",
+      "explanationsIncorrect": {
+        "A": "El pagament és la darrera, no l'única.",
+        "B": "Això és classificació.",
+        "D": "Això és aprovació, no execució de la despesa."
+      }
+    },
+    {
+      "id": "t11-l04-execucio-q02",
+      "topic": 11,
+      "conceptId": "t11-l04-execucio",
+      "lessonRef": "content/general/tema-11/llicons/04-execucio.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Tema 11, lliçó 4. L'autorització:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Reserva crèdit i no implica relació amb tercers."
+        },
+        {
+          "key": "B",
+          "text": "Vincula l'empresa per un import cert."
+        },
+        {
+          "key": "C",
+          "text": "És el reconeixement."
+        },
+        {
+          "key": "D",
+          "text": "És la liquidació del pressupost."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Article 54 del reglament.",
+      "explanationsIncorrect": {
+        "B": "Això és la disposició.",
+        "C": "El reconeixement declara el crèdit exigible.",
+        "D": "La liquidació és l'article 191."
+      }
+    },
+    {
+      "id": "t11-l04-execucio-q03",
+      "topic": 11,
+      "conceptId": "t11-l04-execucio",
+      "lessonRef": "content/general/tema-11/llicons/04-execucio.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Tema 11, lliçó 4. Un compromís per damunt del crèdit:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "És una pròrroga."
+        },
+        {
+          "key": "B",
+          "text": "El convalida el taller."
+        },
+        {
+          "key": "C",
+          "text": "És un crèdit ampliable automàtic."
+        },
+        {
+          "key": "D",
+          "text": "És nul de ple dret."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Article 173.5.",
+      "explanationsIncorrect": {
+        "A": "La pròrroga no crea crèdit per damunt de l'autoritzat.",
+        "B": "El taller no és l'òrgan.",
+        "C": "L'ampliable ha d'estar taxat a les bases, article 178."
+      }
+    },
+    {
+      "id": "t11-l04-execucio-q04",
+      "topic": 11,
+      "conceptId": "t11-l04-execucio",
+      "lessonRef": "content/general/tema-11/llicons/04-execucio.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 11, lliçó 4. La disposició:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Només reserva una quantia aproximada."
+        },
+        {
+          "key": "B",
+          "text": "Fixa un import exacte i vincula l'entitat davant de tercers."
+        },
+        {
+          "key": "C",
+          "text": "Ordena el pagament."
+        },
+        {
+          "key": "D",
+          "text": "Liquida el pressupost l'1 de març."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "Article 56.",
+      "explanationsIncorrect": {
+        "A": "Això és l'autorització.",
+        "C": "L'ordenació és posterior.",
+        "D": "La data és de la liquidació."
+      }
+    },
+    {
+      "id": "t11-l04-execucio-q05",
+      "topic": 11,
+      "conceptId": "t11-l04-execucio",
+      "lessonRef": "content/general/tema-11/llicons/04-execucio.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 11, lliçó 4. El crèdit extraordinari:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Procedeix quan el crèdit existeix però no basta."
+        },
+        {
+          "key": "B",
+          "text": "No l'aprova el Ple."
+        },
+        {
+          "key": "C",
+          "text": "Procedeix quan no hi ha crèdit i la despesa no es pot ajornar."
+        },
+        {
+          "key": "D",
+          "text": "El crea el cap del taller."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Article 177. El suplement és el cas d'insuficiència.",
+      "explanationsIncorrect": {
+        "A": "El suplement no és la inexistència de crèdit.",
+        "B": "L'aprova el Ple.",
+        "D": "El taller no és l'òrgan."
+      }
+    },
+    {
+      "id": "t11-l04-execucio-q06",
+      "topic": 11,
+      "conceptId": "t11-l04-execucio",
+      "lessonRef": "content/general/tema-11/llicons/04-execucio.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 11, lliçó 4. El 70, el 60 i el 50 per cent:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Són els límits de l'article 174.3 per a exercicis futurs dels paràgrafs a i e."
+        },
+        {
+          "key": "B",
+          "text": "Són el preu d'una coberta."
+        },
+        {
+          "key": "C",
+          "text": "Són el dèficit de la Llei orgànica 2/2012."
+        },
+        {
+          "key": "D",
+          "text": "Són el quòrum de l'article 47.3."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "El Ple els pot elevar en casos excepcionals. No són un pressupost municipal.",
+      "explanationsIncorrect": {
+        "B": "No són una factura.",
+        "C": "La llei orgànica no s'ha oberta.",
+        "D": "El quòrum no s'ha rellegit i no és aquest percentatge."
+      }
+    },
+    {
+      "id": "t11-l04-execucio-q07",
+      "topic": 11,
+      "conceptId": "t11-l04-execucio",
+      "lessonRef": "content/general/tema-11/llicons/04-execucio.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 11, lliçó 4. El 31 de desembre:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "És només el dia límit per aprovar el pressupost de l'any següent."
+        },
+        {
+          "key": "B",
+          "text": "Incorpora tots els crèdits sense excepció."
+        },
+        {
+          "key": "C",
+          "text": "És la data del capítol 5."
+        },
+        {
+          "key": "D",
+          "text": "Tanca la liquidació de drets i obligacions de l'exercici."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Article 191.1. L'article 169.2 també fa servir el 31 de desembre per a l'aprovació, però el tancament és l'article 191.",
+      "explanationsIncorrect": {
+        "A": "L'aprovació no és el tancament de la liquidació.",
+        "B": "L'article 175 anul·la amb les excepcions de l'article 182.",
+        "C": "El capítol 5 no és una data."
+      }
+    },
+    {
+      "id": "t11-l04-execucio-q08",
+      "topic": 11,
+      "conceptId": "t11-l04-execucio",
+      "lessonRef": "content/general/tema-11/llicons/04-execucio.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Tema 11, lliçó 4. La liquidació:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "L'aprova el cap del taller."
+        },
+        {
+          "key": "B",
+          "text": "S'ha de confeccionar abans de l'1 de març i l'aprova el president."
+        },
+        {
+          "key": "C",
+          "text": "És la fase d'autorització."
+        },
+        {
+          "key": "D",
+          "text": "S'envia al maig, segons l'article 193.5."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "Article 191.3. La remissió de l'article 193.5 és abans de final de març.",
+      "explanationsIncorrect": {
+        "A": "No és competència del taller.",
+        "C": "L'autorització és execució de la despesa.",
+        "D": "El termini no és el maig."
+      }
+    },
+    {
+      "id": "t11-l04-execucio-q09",
+      "topic": 11,
+      "conceptId": "t11-l04-execucio",
+      "lessonRef": "content/general/tema-11/llicons/04-execucio.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Tema 11, lliçó 4. Un pagament a justificar pendent:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "És un capítol 6."
+        },
+        {
+          "key": "B",
+          "text": "Caduca als tres anys."
+        },
+        {
+          "key": "C",
+          "text": "Impedeix expedir-ne un altre del mateix concepte al mateix perceptor."
+        },
+        {
+          "key": "D",
+          "text": "El justifica l'empresa contractista sense termini."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Article 190.2. El termini de justificació és de tres mesos.",
+      "explanationsIncorrect": {
+        "A": "No és classificació econòmica.",
+        "B": "No és el termini de l'interí.",
+        "D": "El perceptor justifica en tres mesos."
+      }
+    },
+    {
+      "id": "t11-l04-execucio-q10",
+      "topic": 11,
+      "conceptId": "t11-l04-execucio",
+      "lessonRef": "content/general/tema-11/llicons/04-execucio.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Tema 11, lliçó 4. L'article 193 bis:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Minora els drets pendents, com a mínim, en funció de l'antiguitat: 25, 50, 75 i 100 per cent."
+        },
+        {
+          "key": "B",
+          "text": "És el pressupost de Mataró."
+        },
+        {
+          "key": "C",
+          "text": "És el capítol de la reparació."
+        },
+        {
+          "key": "D",
+          "text": "És el 70 per cent de l'article 174."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Són percentatges legals de cobrament difícil, no imports d'obra.",
+      "explanationsIncorrect": {
+        "B": "No s'ha obert el pressupost municipal.",
+        "C": "No classifica la despesa.",
+        "D": "L'article 174 és una altra escala."
+      }
+    }
+  ]
+}

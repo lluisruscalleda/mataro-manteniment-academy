@@ -1,0 +1,396 @@
+{
+  "conceptId": "t14-l02-ohm-conductancia-mesura",
+  "topic": 14,
+  "questions": [
+    {
+      "id": "t14-l02-ohm-conductancia-mesura-q01",
+      "topic": 14,
+      "lessonId": "t14-l02-ohm-conductancia-mesura",
+      "conceptId": "t14-l02-ohm-conductancia-mesura",
+      "lessonRef": "content/especific/tema-14/llicons/02-ohm-conductancia-mesura.md",
+      "difficulty": "basic",
+      "questionType": "conceptual",
+      "prompt": "Quina propietat augmenta quan disminueix la resistència positiva d'un element òhmic?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "La conductància"
+        },
+        {
+          "key": "B",
+          "text": "La resistència equivalent del mateix element"
+        },
+        {
+          "key": "C",
+          "text": "La tensió necessària per conservar I"
+        },
+        {
+          "key": "D",
+          "text": "El quocient U/I per a I no nul·la"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "És el recíproc de la resistència.",
+      "explanationsIncorrect": {
+        "B": "És la magnitud que disminueix.",
+        "C": "Amb menys R cal menys tensió per al mateix corrent.",
+        "D": "Aquest quocient és R i també baixa."
+      },
+      "source": "All About Circuits, Conductance https://www.allaboutcircuits.com/textbook/direct-current/chpt-5/conductance/",
+      "normativeReference": null,
+      "verificationStatus": "Font tècnica consultada; exercici propi."
+    },
+    {
+      "id": "t14-l02-ohm-conductancia-mesura-q02",
+      "topic": 14,
+      "lessonId": "t14-l02-ohm-conductancia-mesura",
+      "conceptId": "t14-l02-ohm-conductancia-mesura",
+      "lessonRef": "content/especific/tema-14/llicons/02-ohm-conductancia-mesura.md",
+      "difficulty": "basic",
+      "questionType": "conceptual",
+      "prompt": "Al dibuix d'un circuit ideal, quin indicador representa la comparació de potencials entre dos nodes?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Wattímetre"
+        },
+        {
+          "key": "B",
+          "text": "Amperímetre"
+        },
+        {
+          "key": "C",
+          "text": "Voltímetre"
+        },
+        {
+          "key": "D",
+          "text": "Ohmímetre"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "La variable observada és la tensió.",
+      "explanationsIncorrect": {
+        "A": "Expressa una potència activa.",
+        "B": "Indica el corrent d'una branca.",
+        "D": "La seva lectura és una resistència."
+      },
+      "source": "OpenStax, College Physics 2e, §21.4 https://openstax.org/books/college-physics-2e/pages/21-4-dc-voltmeters-and-ammeters",
+      "normativeReference": null,
+      "verificationStatus": "Font tècnica consultada; exercici propi."
+    },
+    {
+      "id": "t14-l02-ohm-conductancia-mesura-q03",
+      "topic": 14,
+      "lessonId": "t14-l02-ohm-conductancia-mesura",
+      "conceptId": "t14-l02-ohm-conductancia-mesura",
+      "lessonRef": "content/especific/tema-14/llicons/02-ohm-conductancia-mesura.md",
+      "difficulty": "basic",
+      "questionType": "conceptual",
+      "prompt": "Quina unitat equival a un siemens?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "A·s"
+        },
+        {
+          "key": "B",
+          "text": "A/V"
+        },
+        {
+          "key": "C",
+          "text": "A·V"
+        },
+        {
+          "key": "D",
+          "text": "V/A"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "És corrent per tensió, la inversa de l'ohm.",
+      "explanationsIncorrect": {
+        "A": "És un coulomb.",
+        "C": "El producte dona watts en CC.",
+        "D": "És un ohm."
+      },
+      "source": "All About Circuits, Conductance https://www.allaboutcircuits.com/textbook/direct-current/chpt-5/conductance/; NIST SP 811, cap. 4, unitats SI i prefixos https://www.nist.gov/pml/special-publication-811/nist-guide-si-chapter-4-two-classes-si-units-and-si-prefixes",
+      "normativeReference": null,
+      "verificationStatus": "Font tècnica consultada; exercici propi."
+    },
+    {
+      "id": "t14-l02-ohm-conductancia-mesura-q04",
+      "topic": 14,
+      "lessonId": "t14-l02-ohm-conductancia-mesura",
+      "conceptId": "t14-l02-ohm-conductancia-mesura",
+      "lessonRef": "content/especific/tema-14/llicons/02-ohm-conductancia-mesura.md",
+      "difficulty": "intermediate",
+      "questionType": "case-study",
+      "prompt": "Un resistor de 2,2 kΩ té una caiguda d'11 V. Quant hi circula en CC?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "5 mA"
+        },
+        {
+          "key": "B",
+          "text": "0,2 A"
+        },
+        {
+          "key": "C",
+          "text": "5 A"
+        },
+        {
+          "key": "D",
+          "text": "50 mA"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "11/2.200 = 0,005 A.",
+      "explanationsIncorrect": {
+        "B": "Dividir 2,2 per 11 inverteix la relació i ignora el prefix.",
+        "C": "S'han llegit els quiloohms com a ohms.",
+        "D": "Aquest corrent correspondria a 220 Ω."
+      },
+      "source": "OpenStax, College Physics 2e, §20.2 https://openstax.org/books/college-physics-2e/pages/20-2-ohms-law-resistance-and-simple-circuits; NIST, Metric (SI) Prefixes https://www.nist.gov/pml/owm/metric-si-prefixes",
+      "normativeReference": null,
+      "verificationStatus": "Font tècnica consultada; exercici propi."
+    },
+    {
+      "id": "t14-l02-ohm-conductancia-mesura-q05",
+      "topic": 14,
+      "lessonId": "t14-l02-ohm-conductancia-mesura",
+      "conceptId": "t14-l02-ohm-conductancia-mesura",
+      "lessonRef": "content/especific/tema-14/llicons/02-ohm-conductancia-mesura.md",
+      "difficulty": "intermediate",
+      "questionType": "case-study",
+      "prompt": "El catàleg fictici dona G = 4 mS. Quina resistència hi correspon?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "0,25 Ω"
+        },
+        {
+          "key": "B",
+          "text": "4.000 Ω"
+        },
+        {
+          "key": "C",
+          "text": "4 Ω"
+        },
+        {
+          "key": "D",
+          "text": "250 Ω"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "1/0,004 = 250 Ω.",
+      "explanationsIncorrect": {
+        "A": "El recíproc de 4 mS és 0,25 kΩ, no Ω.",
+        "B": "Multiplicar per mil no substitueix el recíproc.",
+        "C": "El valor numèric de la conductància no és el de la resistència."
+      },
+      "source": "All About Circuits, Conductance https://www.allaboutcircuits.com/textbook/direct-current/chpt-5/conductance/",
+      "normativeReference": null,
+      "verificationStatus": "Font tècnica consultada; exercici propi."
+    },
+    {
+      "id": "t14-l02-ohm-conductancia-mesura-q06",
+      "topic": 14,
+      "lessonId": "t14-l02-ohm-conductancia-mesura",
+      "conceptId": "t14-l02-ohm-conductancia-mesura",
+      "lessonRef": "content/especific/tema-14/llicons/02-ohm-conductancia-mesura.md",
+      "difficulty": "intermediate",
+      "questionType": "case-study",
+      "prompt": "Una resistència constant passa de 8 a 12 V. Si abans hi circulaven 0,4 A, quina intensitat hi haurà?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "0,8 A"
+        },
+        {
+          "key": "B",
+          "text": "0,267 A aproximadament"
+        },
+        {
+          "key": "C",
+          "text": "0,4 A"
+        },
+        {
+          "key": "D",
+          "text": "0,6 A"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "La tensió creix un factor 1,5 i I també.",
+      "explanationsIncorrect": {
+        "A": "La tensió no s'ha duplicat.",
+        "B": "S'ha aplicat inversament la raó de tensions.",
+        "C": "R fixa no implica I fixa quan canvia U."
+      },
+      "source": "OpenStax, College Physics 2e, §20.2 https://openstax.org/books/college-physics-2e/pages/20-2-ohms-law-resistance-and-simple-circuits",
+      "normativeReference": null,
+      "verificationStatus": "Font tècnica consultada; exercici propi."
+    },
+    {
+      "id": "t14-l02-ohm-conductancia-mesura-q07",
+      "topic": 14,
+      "lessonId": "t14-l02-ohm-conductancia-mesura",
+      "conceptId": "t14-l02-ohm-conductancia-mesura",
+      "lessonRef": "content/especific/tema-14/llicons/02-ohm-conductancia-mesura.md",
+      "difficulty": "intermediate",
+      "questionType": "conceptual",
+      "prompt": "Per què l'amperímetre ideal del simulador té resistència nul·la?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Per absorbir tota la tensió de la font"
+        },
+        {
+          "key": "B",
+          "text": "Per no afegir caiguda a la branca"
+        },
+        {
+          "key": "C",
+          "text": "Per impedir qualsevol corrent pel mateix indicador"
+        },
+        {
+          "key": "D",
+          "text": "Per anul·lar el corrent de la branca"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "A corrent finit, la seva tensió ideal és nul·la.",
+      "explanationsIncorrect": {
+        "A": "Això modificaria el circuit que s'observa.",
+        "C": "Aquesta és la idealització del voltímetre.",
+        "D": "Una resistència nul·la no interromp el camí."
+      },
+      "source": "OpenStax, College Physics 2e, §21.4 https://openstax.org/books/college-physics-2e/pages/21-4-dc-voltmeters-and-ammeters",
+      "normativeReference": null,
+      "verificationStatus": "Font tècnica consultada; exercici propi."
+    },
+    {
+      "id": "t14-l02-ohm-conductancia-mesura-q08",
+      "topic": 14,
+      "lessonId": "t14-l02-ohm-conductancia-mesura",
+      "conceptId": "t14-l02-ohm-conductancia-mesura",
+      "lessonRef": "content/especific/tema-14/llicons/02-ohm-conductancia-mesura.md",
+      "difficulty": "advanced",
+      "questionType": "conceptual",
+      "prompt": "Quina sèrie de dades a temperatura estable descarta una única R òhmica constant?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "1 V amb 0,5 A i 8 V amb 4 A"
+        },
+        {
+          "key": "B",
+          "text": "2 V amb 1 A i 6 V amb 3 A"
+        },
+        {
+          "key": "C",
+          "text": "2 V amb 1 A i 6 V amb 2 A"
+        },
+        {
+          "key": "D",
+          "text": "3 V amb 1 A i 12 V amb 4 A"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Els quocients són 2 Ω i 3 Ω.",
+      "explanationsIncorrect": {
+        "A": "La relació sempre és 2 Ω.",
+        "B": "Tots dos punts donen 2 Ω.",
+        "D": "Tots dos punts admeten 3 Ω."
+      },
+      "source": "OpenStax, College Physics 2e, §20.2 https://openstax.org/books/college-physics-2e/pages/20-2-ohms-law-resistance-and-simple-circuits",
+      "normativeReference": null,
+      "verificationStatus": "Font tècnica consultada; exercici propi."
+    },
+    {
+      "id": "t14-l02-ohm-conductancia-mesura-q09",
+      "topic": 14,
+      "lessonId": "t14-l02-ohm-conductancia-mesura",
+      "conceptId": "t14-l02-ohm-conductancia-mesura",
+      "lessonRef": "content/especific/tema-14/llicons/02-ohm-conductancia-mesura.md",
+      "difficulty": "advanced",
+      "questionType": "conceptual",
+      "prompt": "Una font ideal fixa la tensió d'un resistor. El voltímetre virtual deixa de ser ideal i presenta resistència finita positiva en paral·lel. Què passa?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Disminueix la tensió imposada per la font"
+        },
+        {
+          "key": "B",
+          "text": "Augmenta la resistència equivalent"
+        },
+        {
+          "key": "C",
+          "text": "Es redueix el corrent del resistor original"
+        },
+        {
+          "key": "D",
+          "text": "Augmenta el corrent total de la font"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "La nova branca consumeix corrent a la mateixa tensió.",
+      "explanationsIncorrect": {
+        "A": "L'enunciat fixa una font ideal de tensió.",
+        "B": "Afegir una branca en paral·lel redueix l'equivalent.",
+        "C": "No canvien ni la seva tensió ni la seva resistència."
+      },
+      "source": "OpenStax, College Physics 2e, §21.4 https://openstax.org/books/college-physics-2e/pages/21-4-dc-voltmeters-and-ammeters; OpenStax, College Physics 2e, §21.1 https://openstax.org/books/college-physics-2e/pages/21-1-resistors-in-series-and-parallel",
+      "normativeReference": null,
+      "verificationStatus": "Font tècnica consultada; exercici propi."
+    },
+    {
+      "id": "t14-l02-ohm-conductancia-mesura-q10",
+      "topic": 14,
+      "lessonId": "t14-l02-ohm-conductancia-mesura",
+      "conceptId": "t14-l02-ohm-conductancia-mesura",
+      "lessonRef": "content/especific/tema-14/llicons/02-ohm-conductancia-mesura.md",
+      "difficulty": "advanced",
+      "questionType": "case-study",
+      "prompt": "Una recta I(U) passa per l'origen i puja 12 mA quan U augmenta 3 V. Quina lectura de la pendent és correcta?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "36 mS i R d'uns 27,8 Ω"
+        },
+        {
+          "key": "B",
+          "text": "4 mS i R de 250 Ω"
+        },
+        {
+          "key": "C",
+          "text": "4 Ω i G de 250 mS"
+        },
+        {
+          "key": "D",
+          "text": "0,25 S i R de 4 Ω"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "12 mA/3 V són 4 mS; el recíproc dona 250 Ω.",
+      "explanationsIncorrect": {
+        "A": "La pendent és un quocient, no un producte.",
+        "C": "La pendent d'I respecte d'U no és una resistència.",
+        "D": "S'ha confós el quocient invers amb la pendent i l'escala."
+      },
+      "source": "All About Circuits, Conductance https://www.allaboutcircuits.com/textbook/direct-current/chpt-5/conductance/; OpenStax, College Physics 2e, §20.2 https://openstax.org/books/college-physics-2e/pages/20-2-ohms-law-resistance-and-simple-circuits",
+      "normativeReference": null,
+      "verificationStatus": "Font tècnica consultada; exercici propi."
+    }
+  ]
+}

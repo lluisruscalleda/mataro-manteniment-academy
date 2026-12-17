@@ -1,0 +1,62 @@
+{
+  "conceptId": "t01-l02-titol-preliminar",
+  "topic": 1,
+  "cards": [
+    {
+      "id": "t01-l02-fc01",
+      "topic": 1,
+      "lessonId": "t01-l02-titol-preliminar",
+      "front": "Valors superiors de l'article 1.1",
+      "back": "Llibertat, justícia, igualtat i pluralisme polític. L'autonomia i la solidaritat són a l'article 2.",
+      "tags": ["article 1", "valors"]
+    },
+    {
+      "id": "t01-l02-fc02",
+      "topic": 1,
+      "lessonId": "t01-l02-titol-preliminar",
+      "front": "Article 1, tres apartats",
+      "back": "1.1 Estat social i democràtic de Dret i valors superiors. 1.2 Sobirania nacional en el poble espanyol. 1.3 Monarquia parlamentària.",
+      "tags": ["article 1"]
+    },
+    {
+      "id": "t01-l02-fc03",
+      "topic": 1,
+      "lessonId": "t01-l02-titol-preliminar",
+      "front": "Article 3, què no diu",
+      "back": "El castellà és la llengua oficial de l'Estat, amb deure de conèixer-la i dret d'usar-la. Les altres llengües són oficials segons els estatuts. L'article no anomena el català.",
+      "tags": ["article 3", "llengua"]
+    },
+    {
+      "id": "t01-l02-fc04",
+      "topic": 1,
+      "lessonId": "t01-l02-titol-preliminar",
+      "front": "Article 6 i article 7",
+      "back": "Els partits expressen el pluralisme i formen la voluntat popular. Els sindicats i les associacions empresarials defensen interessos econòmics i socials. En tots dos, creació lliure dins la Constitució i la llei, i funcionament intern democràtic.",
+      "tags": ["article 6", "article 7"]
+    },
+    {
+      "id": "t01-l02-fc05",
+      "topic": 1,
+      "lessonId": "t01-l02-titol-preliminar",
+      "front": "Missió de les Forces Armades i comandament suprem",
+      "back": "Missió a l'article 8.1: sobirania i independència, integritat territorial, ordenament constitucional. Comandament suprem: article 62.h, no l'article 8.",
+      "tags": ["article 8", "article 62"]
+    },
+    {
+      "id": "t01-l02-fc06",
+      "topic": 1,
+      "lessonId": "t01-l02-titol-preliminar",
+      "front": "Article 9, tres apartats",
+      "back": "9.1 Subjecció de ciutadans i poders públics. 9.2 Igualtat i llibertat reals, remoure obstacles, participació. 9.3 Legalitat, jerarquia, publicitat, irretroactivitat qualificada, seguretat jurídica, responsabilitat i no arbitrarietat.",
+      "tags": ["article 9"]
+    },
+    {
+      "id": "t01-l02-fc07",
+      "topic": 1,
+      "lessonId": "t01-l02-titol-preliminar",
+      "front": "Bandera, article 4.1",
+      "back": "Tres franges horitzontals: vermella, groga i vermella. La groga té doble amplada que cadascuna de les vermelles.",
+      "tags": ["article 4"]
+    }
+  ]
+}

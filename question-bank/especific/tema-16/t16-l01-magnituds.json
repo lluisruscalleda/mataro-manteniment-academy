@@ -1,0 +1,396 @@
+{
+  "conceptId": "t16-l01-magnituds",
+  "topic": 16,
+  "questions": [
+    {
+      "id": "t16-l01-magnituds-q01",
+      "topic": 16,
+      "conceptId": "t16-l01-magnituds",
+      "lessonId": "t16-l01-magnituds",
+      "lessonRef": "content/especific/tema-16/llicons/01-magnituds.md",
+      "difficulty": "basic",
+      "questionType": "conceptual",
+      "prompt": "Una fitxa indica el flux total d’una font. Quina unitat ha d’acompanyar el valor?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "cd"
+        },
+        {
+          "key": "B",
+          "text": "lx"
+        },
+        {
+          "key": "C",
+          "text": "lm"
+        },
+        {
+          "key": "D",
+          "text": "cd/m²"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "El lumen quantifica el flux lluminós.",
+      "explanationsIncorrect": {
+        "A": "La candela descriu intensitat direccional.",
+        "B": "El lux descriu llum rebuda per superfície.",
+        "D": "És la unitat de luminància."
+      },
+      "source": "INSHT (INSST), Iluminación en el puesto de trabajo (2015), §§ 2.1–2.5, p. 5–12: magnituds i contrast — https://www.insst.es/documents/94886/789635/Iluminacion+en+el+puesto+de+trabajo.pdf/9f9299b8-ec3c-449e-81af-2f178848fd0a?t=1605802874413#page=5",
+      "normativeReference": null,
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t16-l01-magnituds-q02",
+      "topic": 16,
+      "conceptId": "t16-l01-magnituds",
+      "lessonId": "t16-l01-magnituds",
+      "lessonRef": "content/especific/tema-16/llicons/01-magnituds.md",
+      "difficulty": "basic",
+      "questionType": "conceptual",
+      "prompt": "Quina dada d’un projector descriu específicament l’emissió cap a una butaca?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Flux de tota la font"
+        },
+        {
+          "key": "B",
+          "text": "Intensitat en aquella direcció"
+        },
+        {
+          "key": "C",
+          "text": "Potència d’entrada"
+        },
+        {
+          "key": "D",
+          "text": "Superfície de la sala"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "La intensitat relaciona flux i angle sòlid.",
+      "explanationsIncorrect": {
+        "A": "Integra totes les direccions.",
+        "C": "Indica demanda elèctrica, no repartiment espacial.",
+        "D": "No caracteritza l’òptica del projector."
+      },
+      "source": "INSHT (INSST), Iluminación en el puesto de trabajo (2015), §§ 2.1–2.5, p. 5–12: magnituds i contrast — https://www.insst.es/documents/94886/789635/Iluminacion+en+el+puesto+de+trabajo.pdf/9f9299b8-ec3c-449e-81af-2f178848fd0a?t=1605802874413#page=5",
+      "normativeReference": null,
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t16-l01-magnituds-q03",
+      "topic": 16,
+      "conceptId": "t16-l01-magnituds",
+      "lessonId": "t16-l01-magnituds",
+      "lessonRef": "content/especific/tema-16/llicons/01-magnituds.md",
+      "difficulty": "basic",
+      "questionType": "conceptual",
+      "prompt": "Quina dada aportaria un luxímetre al pla d’un taulell?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Il·luminància"
+        },
+        {
+          "key": "B",
+          "text": "Luminància del taulell"
+        },
+        {
+          "key": "C",
+          "text": "Intensitat de la font"
+        },
+        {
+          "key": "D",
+          "text": "Flux emès total"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "És la magnitud incident que avalua l’instrument.",
+      "explanationsIncorrect": {
+        "B": "Caldria un luminancímetre orientat cap al taulell.",
+        "C": "La lectura al pla també depèn de la geometria.",
+        "D": "No s’hi recull necessàriament tot el flux emès."
+      },
+      "source": "INSHT (INSST), Iluminación en el puesto de trabajo (2015), p. 32–38: mesures i enlluernament — https://www.insst.es/documents/94886/789635/Iluminacion+en+el+puesto+de+trabajo.pdf/9f9299b8-ec3c-449e-81af-2f178848fd0a?t=1605802874413#page=32",
+      "normativeReference": null,
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t16-l01-magnituds-q04",
+      "topic": 16,
+      "conceptId": "t16-l01-magnituds",
+      "lessonId": "t16-l01-magnituds",
+      "lessonRef": "content/especific/tema-16/llicons/01-magnituds.md",
+      "difficulty": "intermediate",
+      "questionType": "metrics",
+      "prompt": "Dels 2.400 lm emesos, una quarta part arriba a 2 m². Quina és la mitjana?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "1.200 lx"
+        },
+        {
+          "key": "B",
+          "text": "600 lx"
+        },
+        {
+          "key": "C",
+          "text": "900 lx"
+        },
+        {
+          "key": "D",
+          "text": "300 lx"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Arriben 600 lm; 600 dividit per 2 dona 300 lx.",
+      "explanationsIncorrect": {
+        "A": "S’ha comptat tot el flux.",
+        "B": "És el valor numèric dels lúmens incidents abans de dividir.",
+        "C": "S’ha comptat la fracció perduda, no la rebuda."
+      },
+      "source": "INSHT (INSST), Iluminación en el puesto de trabajo (2015), §§ 2.1–2.5, p. 5–12: magnituds i contrast — https://www.insst.es/documents/94886/789635/Iluminacion+en+el+puesto+de+trabajo.pdf/9f9299b8-ec3c-449e-81af-2f178848fd0a?t=1605802874413#page=5",
+      "normativeReference": null,
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t16-l01-magnituds-q05",
+      "topic": 16,
+      "conceptId": "t16-l01-magnituds",
+      "lessonId": "t16-l01-magnituds",
+      "lessonRef": "content/especific/tema-16/llicons/01-magnituds.md",
+      "difficulty": "intermediate",
+      "questionType": "case-study",
+      "prompt": "Una peça blanca i una de fosca coplanàries reben igual il·luminància. Què pot diferir per la reflectància?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "La potència nominal de la font"
+        },
+        {
+          "key": "B",
+          "text": "La unitat de la il·luminància"
+        },
+        {
+          "key": "C",
+          "text": "La luminància en la direcció de lectura"
+        },
+        {
+          "key": "D",
+          "text": "La distància geomètrica al pla pel sol fet del color"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "La reflectància modifica la llum retornada.",
+      "explanationsIncorrect": {
+        "A": "La superfície no modifica la dada nominal de la font.",
+        "B": "Continua sent el lux en les dues peces.",
+        "D": "El color no desplaça el pla."
+      },
+      "source": "INSHT (INSST), Iluminación en el puesto de trabajo (2015), §§ 2.1–2.5, p. 5–12: magnituds i contrast — https://www.insst.es/documents/94886/789635/Iluminacion+en+el+puesto+de+trabajo.pdf/9f9299b8-ec3c-449e-81af-2f178848fd0a?t=1605802874413#page=5",
+      "normativeReference": null,
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t16-l01-magnituds-q06",
+      "topic": 16,
+      "conceptId": "t16-l01-magnituds",
+      "lessonId": "t16-l01-magnituds",
+      "lessonRef": "content/especific/tema-16/llicons/01-magnituds.md",
+      "difficulty": "intermediate",
+      "questionType": "metrics",
+      "prompt": "Un con comprèn 90 lm dins de 0,3 sr. Quina intensitat mitjana li correspon?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "27 cd"
+        },
+        {
+          "key": "B",
+          "text": "300 cd"
+        },
+        {
+          "key": "C",
+          "text": "90 cd"
+        },
+        {
+          "key": "D",
+          "text": "30 cd"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "90 lm dividits per 0,3 sr donen 300 cd.",
+      "explanationsIncorrect": {
+        "A": "Multiplica en lloc de dividir per l’angle sòlid.",
+        "C": "Només coincidiria numèricament amb un estereoradiant.",
+        "D": "S’ha dividit per 3 sr, deu vegades l’obertura indicada."
+      },
+      "source": "INSHT (INSST), Iluminación en el puesto de trabajo (2015), §§ 2.1–2.5, p. 5–12: magnituds i contrast — https://www.insst.es/documents/94886/789635/Iluminacion+en+el+puesto+de+trabajo.pdf/9f9299b8-ec3c-449e-81af-2f178848fd0a?t=1605802874413#page=5",
+      "normativeReference": null,
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t16-l01-magnituds-q07",
+      "topic": 16,
+      "conceptId": "t16-l01-magnituds",
+      "lessonId": "t16-l01-magnituds",
+      "lessonRef": "content/especific/tema-16/llicons/01-magnituds.md",
+      "difficulty": "intermediate",
+      "questionType": "metrics",
+      "prompt": "Ampliació. Una font puntual aporta 180 lx a 3 m. A 6 m, sense variar angle ni intensitat, què aporta?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "90 lx"
+        },
+        {
+          "key": "B",
+          "text": "360 lx"
+        },
+        {
+          "key": "C",
+          "text": "45 lx"
+        },
+        {
+          "key": "D",
+          "text": "20 lx"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "La distància es duplica i l’aportació es divideix per quatre.",
+      "explanationsIncorrect": {
+        "A": "Suposa una llei inversa lineal.",
+        "B": "Augmenta el nivell quan la font s’allunya.",
+        "D": "Correspondria a triplicar la distància."
+      },
+      "source": "INSHT (INSST), Iluminación en el puesto de trabajo (2015), § 3, p. 12–13: distància i cosinus — https://www.insst.es/documents/94886/789635/Iluminacion+en+el+puesto+de+trabajo.pdf/9f9299b8-ec3c-449e-81af-2f178848fd0a?t=1605802874413#page=12",
+      "normativeReference": null,
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t16-l01-magnituds-q08",
+      "topic": 16,
+      "conceptId": "t16-l01-magnituds",
+      "lessonId": "t16-l01-magnituds",
+      "lessonRef": "content/especific/tema-16/llicons/01-magnituds.md",
+      "difficulty": "advanced",
+      "questionType": "metrics",
+      "prompt": "Un plafó d’1 m² té àrea aparent de 0,4 m² i emet 80 cd cap a l’observador. Quina luminància mitjana veu?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "80 cd/m²"
+        },
+        {
+          "key": "B",
+          "text": "32 cd/m²"
+        },
+        {
+          "key": "C",
+          "text": "133,3 cd/m²"
+        },
+        {
+          "key": "D",
+          "text": "200 cd/m²"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Les 80 cd es reparteixen sobre 0,4 m² aparents.",
+      "explanationsIncorrect": {
+        "A": "Dividir per l’àrea real ignora la projecció.",
+        "B": "Multiplica per l’àrea aparent en lloc de dividir.",
+        "C": "Usa la part descomptada de l’àrea, no la projectada."
+      },
+      "source": "INSHT (INSST), Iluminación en el puesto de trabajo (2015), §§ 2.1–2.5, p. 5–12: magnituds i contrast — https://www.insst.es/documents/94886/789635/Iluminacion+en+el+puesto+de+trabajo.pdf/9f9299b8-ec3c-449e-81af-2f178848fd0a?t=1605802874413#page=5",
+      "normativeReference": null,
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t16-l01-magnituds-q09",
+      "topic": 16,
+      "conceptId": "t16-l01-magnituds",
+      "lessonId": "t16-l01-magnituds",
+      "lessonRef": "content/especific/tema-16/llicons/01-magnituds.md",
+      "difficulty": "advanced",
+      "questionType": "metrics",
+      "prompt": "Ampliació. Un punt rep llum directa de 900 cd a 3 m, a 60° de la normal. Sense reflexió, quants luxs aporta la font puntual?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "50 lx"
+        },
+        {
+          "key": "B",
+          "text": "100 lx"
+        },
+        {
+          "key": "C",
+          "text": "150 lx"
+        },
+        {
+          "key": "D",
+          "text": "86,6 lx"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "900 per 0,5 dividit per 9 dona 50 lx.",
+      "explanationsIncorrect": {
+        "B": "S’ha omès el cosinus.",
+        "C": "S’ha dividit per la distància sense elevar-la al quadrat.",
+        "D": "S’ha usat el cosinus de l’angle complementari."
+      },
+      "source": "INSHT (INSST), Iluminación en el puesto de trabajo (2015), § 3, p. 12–13: distància i cosinus — https://www.insst.es/documents/94886/789635/Iluminacion+en+el+puesto+de+trabajo.pdf/9f9299b8-ec3c-449e-81af-2f178848fd0a?t=1605802874413#page=12",
+      "normativeReference": null,
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t16-l01-magnituds-q10",
+      "topic": 16,
+      "conceptId": "t16-l01-magnituds",
+      "lessonId": "t16-l01-magnituds",
+      "lessonRef": "content/especific/tema-16/llicons/01-magnituds.md",
+      "difficulty": "advanced",
+      "questionType": "case-study",
+      "prompt": "Ampliació. Quina objecció és decisiva si s’estima el nivell al costat d’un panell extens com si tota la llum sortís del centre?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "La distància i els angles varien entre les parts emissores"
+        },
+        {
+          "key": "B",
+          "text": "El flux d’un panell no s’expressa en lm"
+        },
+        {
+          "key": "C",
+          "text": "El cosinus sempre és zero en un panell"
+        },
+        {
+          "key": "D",
+          "text": "La llei només serveix amb llum reflectida"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "L’aproximació puntual perd validesa a curta distància respecte de les dimensions.",
+      "explanationsIncorrect": {
+        "B": "El lumen és igualment vàlid per a una font extensa.",
+        "C": "Depèn de la incidència en cada punt receptor.",
+        "D": "Descriu precisament l’aportació directa en les hipòtesis indicades."
+      },
+      "source": "INSHT (INSST), Iluminación en el puesto de trabajo (2015), §§ 2.1–2.5, p. 5–12: magnituds i contrast — https://www.insst.es/documents/94886/789635/Iluminacion+en+el+puesto+de+trabajo.pdf/9f9299b8-ec3c-449e-81af-2f178848fd0a?t=1605802874413#page=5 · INSHT (INSST), Iluminación en el puesto de trabajo (2015), § 3, p. 12–13: distància i cosinus — https://www.insst.es/documents/94886/789635/Iluminacion+en+el+puesto+de+trabajo.pdf/9f9299b8-ec3c-449e-81af-2f178848fd0a?t=1605802874413#page=12",
+      "normativeReference": null,
+      "verificationStatus": "verificada"
+    }
+  ]
+}

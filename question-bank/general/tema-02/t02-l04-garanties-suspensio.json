@@ -1,0 +1,277 @@
+{
+  "conceptId": "t02-l04-garanties-suspensio",
+  "topic": 2,
+  "lessonId": "t02-l04-garanties-suspensio",
+  "questions": [
+    {
+      "id": "t02-l04-q01",
+      "topic": 2,
+      "lessonId": "t02-l04-garanties-suspensio",
+      "block": "general",
+      "questionType": "normative",
+      "difficulty": "basic",
+      "prompt": "Què disposa l'article 53.1 sobre els drets del capítol segon?",
+      "options": [
+        { "key": "A", "text": "No vinculen l'Administració, només els jutges." },
+        { "key": "B", "text": "Vincilen tots els poders públics. Només per llei, que ha de respectar-ne el contingut essencial, se'n pot regular l'exercici." },
+        { "key": "C", "text": "Es poden regular per una instrucció de servei si el contingut essencial es respecta." },
+        { "key": "D", "text": "Només vinculen les Corts Generals." }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "L'article 53.1 abraça el capítol segon, articles 14 a 38, imposa la reserva de llei i el respecte al contingut essencial, i remet la tutela a l'article 161.1.a.",
+      "explanationsIncorrect": {
+        "A": "Vincilen tots els poders públics, també l'Administració.",
+        "C": "La reserva és de llei, no d'una instrucció de servei.",
+        "D": "No es limita a les Corts. El precepte diu tots els poders públics."
+      },
+      "source": "BOE-A-1978-31229, article 53.1, text consolidat consultat el 16/12/2026",
+      "normativeReference": "Article 53.1 de la Constitució espanyola",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t02-l04-q02",
+      "topic": 2,
+      "lessonId": "t02-l04-garanties-suspensio",
+      "block": "general",
+      "questionType": "normative",
+      "difficulty": "basic",
+      "prompt": "Quins drets poden arribar al recurs d'empara segons l'article 53.2?",
+      "options": [
+        { "key": "A", "text": "Tots els del títol I, inclosos els principis rectors." },
+        { "key": "B", "text": "Només els deures de l'article 31 i l'article 35." },
+        { "key": "C", "text": "Només l'article 15, el dret a la vida." },
+        { "key": "D", "text": "Els de l'article 14 i de la secció primera del capítol segon, i també l'objecció de consciència reconeguda a l'article 30." }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "La secció primera són els articles 15 a 29. L'objecció de consciència és l'única peça de la secció segona que el precepte afegeix. El capítol tercer no hi entra.",
+      "explanationsIncorrect": {
+        "A": "Els principis rectors es regeixen per l'article 53.3, no per l'empara.",
+        "B": "Contribuir i treballar no són a la llista de l'article 53.2.",
+        "C": "L'article 15 hi entra perquè és de la secció primera, però no és l'únic."
+      },
+      "source": "BOE-A-1978-31229, article 53.2, text consolidat consultat el 16/12/2026",
+      "normativeReference": "Article 53.2 de la Constitució espanyola",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t02-l04-q03",
+      "topic": 2,
+      "lessonId": "t02-l04-garanties-suspensio",
+      "block": "general",
+      "questionType": "normative",
+      "difficulty": "basic",
+      "prompt": "Què diu l'article 54 del Defensor del Poble?",
+      "options": [
+        { "key": "A", "text": "És alt comissionat de les Corts Generals, designat per elles, per defensar els drets del títol I, i pot supervisar l'Administració donant-ne compte a les Corts. La institució la regula una llei orgànica." },
+        { "key": "B", "text": "És un ministre del Govern, nomenat pel Rei sense les Corts." },
+        { "key": "C", "text": "L'article fixa l'elecció per tres cinquenes parts i un interval de vint dies." },
+        { "key": "D", "text": "Només defensa els drets del capítol tercer i no pot supervisar l'Administració." }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Això és tot el que l'article 54 escriu. La majoria i l'interval són als apunts, no al precepte. La llei orgànica no s'ha obert.",
+      "explanationsIncorrect": {
+        "B": "No és un ministre. És alt comissionat de les Corts i el designen elles.",
+        "C": "L'article 54 no escriu ni la majoria ni l'interval.",
+        "D": "Defensa els drets de tot el títol i sí que pot supervisar l'Administració."
+      },
+      "source": "BOE-A-1978-31229, article 54, text consolidat consultat el 16/12/2026",
+      "normativeReference": "Article 54 de la Constitució espanyola",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t02-l04-q04",
+      "topic": 2,
+      "lessonId": "t02-l04-garanties-suspensio",
+      "block": "general",
+      "questionType": "normative",
+      "difficulty": "intermediate",
+      "prompt": "Com es fan valer davant un jutge els principis del capítol tercer?",
+      "options": [
+        { "key": "A", "text": "Per empara, sempre, sense necessitat de llei." },
+        { "key": "B", "text": "No informen l'actuació dels poders públics." },
+        { "key": "C", "text": "Només davant la jurisdicció ordinària d'acord amb el que disposin les lleis que els desenvolupin." },
+        { "key": "D", "text": "Per recurs d'inconstitucionalitat que pot interposar qualsevol ciutadà." }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "L'article 53.3 els fa informar la legislació, la pràctica judicial i l'actuació pública, i en limita l'al·legació judicial a la llei de desenvolupament.",
+      "explanationsIncorrect": {
+        "A": "L'empara no cobreix el capítol tercer.",
+        "B": "Sí que informen l'actuació dels poders públics. El límit és la via davant el jutge.",
+        "D": "El recurs d'inconstitucionalitat no el pot interposar qualsevol ciutadà. La legitimació és l'article 162.1.a."
+      },
+      "source": "BOE-A-1978-31229, article 53.3, text consolidat consultat el 16/12/2026",
+      "normativeReference": "Article 53.3 de la Constitució espanyola",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t02-l04-q05",
+      "topic": 2,
+      "lessonId": "t02-l04-garanties-suspensio",
+      "block": "general",
+      "questionType": "normative",
+      "difficulty": "intermediate",
+      "prompt": "En quins estats es poden suspendre els drets de la llista de l'article 55.1?",
+      "options": [
+        { "key": "A", "text": "En l'alarma, l'excepció i el setge, amb la mateixa llista." },
+        { "key": "B", "text": "En l'estat d'excepció i en l'estat de setge. L'alarma no és a l'article 55.1." },
+        { "key": "C", "text": "Només en l'alarma." },
+        { "key": "D", "text": "En cap. L'article 55 només preveu la suspensió individual." }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "L'article 55.1 lliga la suspensió a la declaració de l'excepció o del setge. L'alarma es declara per l'article 116, però no suspèn aquesta llista.",
+      "explanationsIncorrect": {
+        "A": "L'alarma no és al supòsit de l'article 55.1.",
+        "C": "És l'estat que precisament no hi figura.",
+        "D": "L'apartat 1 és la suspensió general en excepció i setge. L'apartat 2 és una altra suspensió, la individual."
+      },
+      "source": "BOE-A-1978-31229, article 55.1, text consolidat consultat el 16/12/2026",
+      "normativeReference": "Article 55.1 de la Constitució espanyola",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t02-l04-q06",
+      "topic": 2,
+      "lessonId": "t02-l04-garanties-suspensio",
+      "block": "general",
+      "questionType": "normative",
+      "difficulty": "intermediate",
+      "prompt": "Què passa amb l'article 17.3 en l'estat d'excepció?",
+      "options": [
+        { "key": "A", "text": "Se suspèn igual que la resta de l'article 17." },
+        { "key": "B", "text": "Se suspèn només si ho decideix el tècnic de manteniment." },
+        { "key": "C", "text": "L'article 55 no en parla." },
+        { "key": "D", "text": "No se suspèn. L'excepció de l'article 55.1 està escrita per a l'estat d'excepció i no es predica, amb les mateixes paraules, del setge." }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "L'article 17.3 és la informació de la detenció, la no obligació de declarar i l'assistència d'advocat. El text l'exceptua de la suspensió quan l'estat declarat és el d'excepció.",
+      "explanationsIncorrect": {
+        "A": "El precepte l'exceptua precisament en l'estat d'excepció.",
+        "B": "Cap tècnic no suspèn drets. La suspensió va lligada a la declaració de l'estat.",
+        "C": "Sí que en parla: n'exceptua la suspensió en l'estat d'excepció."
+      },
+      "source": "BOE-A-1978-31229, article 55.1, text consolidat consultat el 16/12/2026",
+      "normativeReference": "Article 55.1 de la Constitució espanyola",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t02-l04-q07",
+      "topic": 2,
+      "lessonId": "t02-l04-garanties-suspensio",
+      "block": "general",
+      "questionType": "normative",
+      "difficulty": "intermediate",
+      "prompt": "Quins drets pot suspendre de manera individual l'article 55.2?",
+      "options": [
+        { "key": "A", "text": "Els de l'article 17.2 i els apartats 2 i 3 de l'article 18, per a persones determinades, amb intervenció judicial i control parlamentari, en investigacions de bandes armades o elements terroristes." },
+        { "key": "B", "text": "Tots els de la secció primera, sense jutge." },
+        { "key": "C", "text": "Només la llibertat de càtedra." },
+        { "key": "D", "text": "El dret de vaga i la negociació col·lectiva, per acord de l'empresa." }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "L'apartat 2 és més estret que l'apartat 1: només detenció preventiva, domicili i secret de les comunicacions, i amb les garanties i l'àmbit que el precepte escriu. La llei orgànica no s'ha obert.",
+      "explanationsIncorrect": {
+        "B": "No és tota la secció primera, i la intervenció judicial és necessària.",
+        "C": "La llibertat de càtedra no és a l'article 55.2 ni a la llista de l'apartat 1.",
+        "D": "La vaga és a l'apartat 1, no a la suspensió individual. L'empresa no és l'òrgan d'aquesta suspensió."
+      },
+      "source": "BOE-A-1978-31229, article 55.2, text consolidat consultat el 16/12/2026",
+      "normativeReference": "Article 55.2 de la Constitució espanyola",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t02-l04-q08",
+      "topic": 2,
+      "lessonId": "t02-l04-garanties-suspensio",
+      "block": "general",
+      "questionType": "normative",
+      "difficulty": "advanced",
+      "prompt": "Quina conseqüència atribueix l'article 55.2 a l'ús injustificat o abusiu d'aquelles facultats?",
+      "options": [
+        { "key": "A", "text": "Cap. És una facultat discrecional." },
+        { "key": "B", "text": "Només una sanció administrativa que l'article quantifica." },
+        { "key": "C", "text": "Responsabilitat penal, com a violació dels drets i llibertats reconeguts per les lleis." },
+        { "key": "D", "text": "La nul·litat del pressupost municipal." }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "El segon paràgraf de l'article 55.2 qualifica aquest ús de responsabilitat penal. No en fixa la pena. Això seria del Codi penal, no obert.",
+      "explanationsIncorrect": {
+        "A": "El precepte no la tracta com a discrecional. En preveu la responsabilitat penal.",
+        "B": "No parla d'una sanció administrativa ni en dona cap import.",
+        "D": "No té cap relació amb el pressupost."
+      },
+      "source": "BOE-A-1978-31229, article 55.2, text consolidat consultat el 16/12/2026",
+      "normativeReference": "Article 55.2 de la Constitució espanyola",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t02-l04-q09",
+      "topic": 2,
+      "lessonId": "t02-l04-garanties-suspensio",
+      "block": "general",
+      "questionType": "normative",
+      "difficulty": "advanced",
+      "prompt": "Quins apartats dels articles 28 i 37 entren a la llista de suspensió de l'article 55.1?",
+      "options": [
+        { "key": "A", "text": "Els quatre: llibertat sindical, vaga, negociació col·lectiva i conflicte col·lectiu." },
+        { "key": "B", "text": "La vaga, article 28.2, i les mesures de conflicte col·lectiu, article 37.2. No la llibertat sindical ni la negociació col·lectiva." },
+        { "key": "C", "text": "Només la llibertat sindical i la negociació col·lectiva." },
+        { "key": "D", "text": "Cap dels dos articles." }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "La llista escriu l'article 28 apartat 2 i l'article 37 apartat 2. No els apartats 1.",
+      "explanationsIncorrect": {
+        "A": "Els apartats 1 no són a la llista.",
+        "C": "És l'invers del que el precepte escriu.",
+        "D": "Els apartats 2 sí que hi són."
+      },
+      "source": "BOE-A-1978-31229, article 55.1, text consolidat consultat el 16/12/2026",
+      "normativeReference": "Article 55.1 de la Constitució espanyola",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t02-l04-q10",
+      "topic": 2,
+      "lessonId": "t02-l04-garanties-suspensio",
+      "block": "general",
+      "questionType": "normative",
+      "difficulty": "advanced",
+      "prompt": "Quina afirmació sobre l'alarma i la llibertat de càtedra és correcta?",
+      "options": [
+        { "key": "A", "text": "L'alarma suspèn la llibertat de càtedra perquè és part de l'article 20." },
+        { "key": "B", "text": "La llibertat de càtedra se suspèn en l'excepció, com la lletra a de l'article 20.1." },
+        { "key": "C", "text": "L'alarma suspèn tot l'article 20, però no la reunió." },
+        { "key": "D", "text": "L'alarma no suspèn la llista de l'article 55.1. La llibertat de càtedra, lletra c de l'article 20.1, tampoc no és en aquesta llista." }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "De l'article 20, la llista inclou les lletres a i d de l'apartat 1 i l'apartat 5, i només en excepció o setge. La lletra c, llibertat de càtedra, no hi és. L'alarma no és el supòsit.",
+      "explanationsIncorrect": {
+        "A": "Ni l'alarma és el supòsit, ni la llibertat de càtedra és a la llista.",
+        "B": "La lletra a sí que hi pot entrar. La lletra c, no.",
+        "C": "L'alarma no suspèn l'article 20. La reunió, article 21, sí que és a la llista, però per a l'excepció i el setge."
+      },
+      "source": "BOE-A-1978-31229, article 55.1, text consolidat consultat el 16/12/2026",
+      "normativeReference": "Article 55.1 de la Constitució espanyola",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    }
+  ]
+}

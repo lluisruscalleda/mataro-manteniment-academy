@@ -1,0 +1,56 @@
+{
+  "conceptId": "t12-l01-objecte-definiticions",
+  "topic": 12,
+  "cards": [
+    {
+      "id": "t12-l01-fc01",
+      "topic": 12,
+      "lessonId": "t12-l01",
+      "front": "Objecte",
+      "back": "Article 1.1: igualtat i no-discriminació per raó de sexe.",
+      "tags": [
+        "tema-12"
+      ]
+    },
+    {
+      "id": "t12-l01-fc02",
+      "topic": 12,
+      "lessonId": "t12-l01",
+      "front": "Paritat",
+      "back": "Ni més del 60 % ni menys del 40 %, tendint al 50 %.",
+      "tags": [
+        "tema-12"
+      ]
+    },
+    {
+      "id": "t12-l01-fc03",
+      "topic": 12,
+      "lessonId": "t12-l01",
+      "front": "Directa i indirecta",
+      "back": "Tracte menys favorable, o regla neutra amb més perjudici.",
+      "tags": [
+        "tema-12"
+      ]
+    },
+    {
+      "id": "t12-l01-fc04",
+      "topic": 12,
+      "lessonId": "t12-l01",
+      "front": "Vigència",
+      "back": "Consolidat des del 18/03/2023. Entrada en vigor: 12/08/2015.",
+      "tags": [
+        "tema-12"
+      ]
+    },
+    {
+      "id": "t12-l01-fc05",
+      "topic": 12,
+      "lessonId": "t12-l01",
+      "front": "Cita de contractes",
+      "back": "L'article 2.a encara cita el text refós de 2011.",
+      "tags": [
+        "tema-12"
+      ]
+    }
+  ]
+}

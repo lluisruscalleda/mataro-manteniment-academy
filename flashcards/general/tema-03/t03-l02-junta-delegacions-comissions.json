@@ -1,0 +1,13 @@
+{
+  "conceptId": "t03-l02-junta-delegacions-comissions",
+  "module": 3,
+  "cards": [
+    { "id": "t03-l02-fc01", "topic": 3, "conceptId": "t03-l02-junta-delegacions-comissions", "front": "Límit i quòrum de la Junta de Govern", "back": "No més d'un terç del nombre legal de regidors. Quòrum: majoria absoluta dels seus membres durant tota la sessió. Acords per majoria simple. Sessió no pública. Convocatòria amb dos dies hàbils.", "tags": ["Junta"] },
+    { "id": "t03-l02-fc02", "topic": 3, "conceptId": "t03-l02-junta-delegacions-comissions", "front": "Qui pot ser tinent d'alcalde?", "back": "Un membre de la Junta de Govern, nomenat lliurement per l'alcalde, que en fixa l'ordre. En la substitució assumeix la totalitat de les atribucions.", "tags": ["tinents"] },
+    { "id": "t03-l02-fc03", "topic": 3, "conceptId": "t03-l02-junta-delegacions-comissions", "front": "Delegació genèrica i comesa sense límit temporal", "back": "La genèrica és per a membres de la Junta i pot incloure llicències, actes que afectin tercers i sanció. La comesa sense límit temporal pot ser per a qualsevol regidor, però no inclou actes que afectin tercers.", "tags": ["delegació"] },
+    { "id": "t03-l02-fc04", "topic": 3, "conceptId": "t03-l02-junta-delegacions-comissions", "front": "Subdelegació i revocació", "back": "No es pot delegar a un tercer el que s'ha rebut per delegació. La revocació escrita no és efectiva fins al cap de cinc dies hàbils des de la comunicació.", "tags": ["delegació"] },
+    { "id": "t03-l02-fc05", "topic": 3, "conceptId": "t03-l02-junta-delegacions-comissions", "front": "Què no fan les comissions informatives?", "back": "No resolen. El vot que s'hi emet no lliga el vot del Ple.", "tags": ["comissions"] },
+    { "id": "t03-l02-fc06", "topic": 3, "conceptId": "t03-l02-junta-delegacions-comissions", "front": "Calendari de la Comissió de Comptes", "back": "Necessària. Reunió possible abans de l'1 de juny. Exposició de quinze dies i vuit més. Aprovació pel Ple, majoria absoluta del nombre legal, abans de l'1 de setembre. Sessions no públiques.", "tags": ["comptes"] },
+    { "id": "t03-l02-fc07", "topic": 3, "conceptId": "t03-l02-junta-delegacions-comissions", "front": "Article 60", "back": "Per majoria simple, la Comissió de Comptes pot requerir documentació i presència de responsables. El requeriment vincula els òrgans de govern i els responsables tècnics.", "tags": ["comptes"] }
+  ]
+}

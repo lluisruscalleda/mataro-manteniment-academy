@@ -1,0 +1,13 @@
+{
+  "conceptId": "t03-l05-atribucions-ple-alcalde",
+  "topic": 3,
+  "cards": [
+    { "id": "t03-l05-fc01", "topic": 3, "lessonId": "t03-l05-atribucions-ple-alcalde", "front": "Què no delega el Ple?", "back": "Control, terme i símbols, planejament general, ordenances, pressupostos, formes de gestió, delegacions rebudes, conflictes, plantilla, domini públic, majories especials i la censura.", "tags": ["Ple"] },
+    { "id": "t03-l05-fc02", "topic": 3, "lessonId": "t03-l05-atribucions-ple-alcalde", "front": "Crèdit: 10 % i 15 %", "back": "Fins al 10 % dels recursos ordinaris, si és al pressupost, l'alcalde. Per sobre, el Ple. Tresoreria: l'alcalde fins al 15 % de les operacions vives sobre els ingressos corrents liquidats.", "tags": ["crèdit"] },
+    { "id": "t03-l05-fc03", "topic": 3, "lessonId": "t03-l05-atribucions-ple-alcalde", "front": "Quanties del text refós", "back": "Contracte o concessió: 6.010.121,04 euros o el 10 %. Adquisició: 3.005.060,52 euros o el 10 %. No són a l'article 22.", "tags": ["quanties"] },
+    { "id": "t03-l05-fc04", "topic": 3, "lessonId": "t03-l05-atribucions-ple-alcalde", "front": "El que l'alcalde no delega", "back": "Convocar i presidir, vot de qualitat, crèdit, prefectura de tot el personal, separació i acomiadament. La llei estatal sí que permet delegar a la Junta la lletra j.", "tags": ["delegació"] },
+    { "id": "t03-l05-fc05", "topic": 3, "lessonId": "t03-l05-atribucions-ple-alcalde", "front": "Article 57", "back": "Delegar atribucions del Ple a la comissió de govern exigeix majoria absoluta del nombre legal.", "tags": ["delegació"] },
+    { "id": "t03-l05-fc06", "topic": 3, "lessonId": "t03-l05-atribucions-ple-alcalde", "front": "Dues lesivitats", "back": "Article 21.1.l estatal: iniciativa de proposar la lesivitat en matèries de l'alcaldia. Article 53.1.l català: a més, lesivitat d'urgència sobre competències del Ple, amb compte a la primera reunió.", "tags": ["lesivitat"] },
+    { "id": "t03-l05-fc07", "topic": 3, "lessonId": "t03-l05-atribucions-ple-alcalde", "front": "Lletres derogades", "back": "Article 22.2.n i o, i article 21.1.ñ i p. No se'n reconstrueix el text. Les llicències vigents són la lletra q.", "tags": ["derogació"] }
+  ]
+}

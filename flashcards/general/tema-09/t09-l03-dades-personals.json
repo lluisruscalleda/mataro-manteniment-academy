@@ -1,0 +1,56 @@
+{
+  "conceptId": "t09-l03-dades-personals",
+  "topic": 9,
+  "cards": [
+    {
+      "id": "t09-l03-fc01",
+      "topic": 9,
+      "lessonId": "t09-l03",
+      "front": "Dada personal",
+      "back": "Persona identificada o identificable. Article 4.1.",
+      "tags": [
+        "tema-9"
+      ]
+    },
+    {
+      "id": "t09-l03-fc02",
+      "topic": 9,
+      "lessonId": "t09-l03",
+      "front": "Seudònim",
+      "back": "Continua sent dada personal. Considerant 26.",
+      "tags": [
+        "tema-9"
+      ]
+    },
+    {
+      "id": "t09-l03-fc03",
+      "topic": 9,
+      "lessonId": "t09-l03",
+      "front": "Article 23",
+      "back": "Consentiment exprés per escrit. No es copia l'article 15 estatal.",
+      "tags": [
+        "tema-9"
+      ]
+    },
+    {
+      "id": "t09-l03-fc04",
+      "topic": 9,
+      "lessonId": "t09-l03",
+      "front": "Dades pròpies",
+      "back": "Article 24.3: legislació de protecció de dades.",
+      "tags": [
+        "tema-9"
+      ]
+    },
+    {
+      "id": "t09-l03-fc05",
+      "topic": 9,
+      "lessonId": "t09-l03",
+      "front": "Orgànica",
+      "back": "Llegits els articles 1 i 2. No la videovigilància.",
+      "tags": [
+        "tema-9"
+      ]
+    }
+  ]
+}

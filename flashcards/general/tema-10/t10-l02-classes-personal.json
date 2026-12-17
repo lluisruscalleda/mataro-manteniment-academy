@@ -1,0 +1,56 @@
+{
+  "conceptId": "t10-l02-classes-personal",
+  "topic": 10,
+  "cards": [
+    {
+      "id": "t10-l02-fc01",
+      "topic": 10,
+      "lessonId": "t10-l02",
+      "front": "Quatre classes",
+      "back": "Carrera, interí, laboral i eventual. El directiu no és la cinquena.",
+      "tags": [
+        "tema-10"
+      ]
+    },
+    {
+      "id": "t10-l02-fc02",
+      "topic": 10,
+      "lessonId": "t10-l02",
+      "front": "Interí vacant",
+      "back": "Màxim tres anys. El nomenament no dona la carrera.",
+      "tags": [
+        "tema-10"
+      ]
+    },
+    {
+      "id": "t10-l02-fc03",
+      "topic": 10,
+      "lessonId": "t10-l02",
+      "front": "Excés",
+      "back": "Nou mesos dins de divuit.",
+      "tags": [
+        "tema-10"
+      ]
+    },
+    {
+      "id": "t10-l02-fc04",
+      "topic": 10,
+      "lessonId": "t10-l02",
+      "front": "Eventual",
+      "back": "Confiança o assessorament. No és mèrit. Cessa amb l'autoritat.",
+      "tags": [
+        "tema-10"
+      ]
+    },
+    {
+      "id": "t10-l02-fc05",
+      "topic": 10,
+      "lessonId": "t10-l02",
+      "front": "Laboral",
+      "back": "Contracte escrit: fix, indefinit o temporal.",
+      "tags": [
+        "tema-10"
+      ]
+    }
+  ]
+}

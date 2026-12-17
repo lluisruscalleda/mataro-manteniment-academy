@@ -1,0 +1,51 @@
+{
+  "topic": 13,
+  "conceptId": "t13-l05-parcs",
+  "cards": [
+    {
+      "id": "t13-l05-fc01",
+      "front": "Quina diferència hi ha entre la capa de parcs i la d’esports?",
+      "back": "Carrers aporta traces amb nom. Equipaments aporta punts de salut que no delimiten les zones verdes.",
+      "tags": [
+        "Mataró",
+        "parcs"
+      ]
+    },
+    {
+      "id": "t13-l05-fc02",
+      "front": "Per què «Central» pot ser insuficient?",
+      "back": "Hi ha dos registres de salut vinculats al Parc Central, un amb el qualificatiu Corregiment.",
+      "tags": [
+        "Mataró",
+        "parcs"
+      ]
+    },
+    {
+      "id": "t13-l05-fc03",
+      "front": "Com situaries els Jardins de l’Antic Escorxador?",
+      "back": "La traça talla Eixample i El Palau-Escorxador; el punt de salut cau a El Palau-Escorxador.",
+      "tags": [
+        "Mataró",
+        "parcs"
+      ]
+    },
+    {
+      "id": "t13-l05-fc04",
+      "front": "Quin parc de l’esquema se situa al Pla d’en Boet?",
+      "back": "La traça del Parc de Mar i el seu punt de salut coincideixen al Pla d’en Boet.",
+      "tags": [
+        "Mataró",
+        "parcs"
+      ]
+    },
+    {
+      "id": "t13-l05-fc05",
+      "front": "Què no s’ha d’inventar en una zona verda?",
+      "back": "Sense inventari no s’assignen aparells, números de portal ni mantenidors.",
+      "tags": [
+        "Mataró",
+        "parcs"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "conceptId": "t03-l01-rom-organs-govern",
+  "module": 3,
+  "cards": [
+    { "id": "t03-l01-fc01", "topic": 3, "conceptId": "t03-l01-rom-organs-govern", "front": "Quan entra en vigor el ROM de 2017 i quants articles té?", "back": "Publicació al BOPB el 10 de març de 2017. Entrada en vigor el 3 d'abril de 2017. 98 articles. Preliminar i tres títols. El CIDO el marca vigent sense modificació posterior registrada el 16 de desembre de 2026.", "tags": ["vigència"] },
+    { "id": "t03-l01-fc02", "topic": 3, "conceptId": "t03-l01-rom-organs-govern", "front": "Òrgans de govern de l'article 6.1", "back": "Ple, alcalde, Junta de Govern, tinents d'alcalde i regidors de regidories delegades.", "tags": ["òrgans"] },
+    { "id": "t03-l01-fc03", "topic": 3, "conceptId": "t03-l01-rom-organs-govern", "front": "Òrgans complementaris de l'article 6.2", "back": "Comissions informatives, Comissió Especial de Comptes, Comissió Especial d'Organització, grups, portaveus i Junta de Portaveus.", "tags": ["òrgans"] },
+    { "id": "t03-l01-fc04", "topic": 3, "conceptId": "t03-l01-rom-organs-govern", "front": "Ple extraordinari a petició dels regidors", "back": "Quarta part del nombre legal. Màxim tres l'any per regidor. Quinze dies hàbils. Si no es convoca: desè dia hàbil, a les dotze hores.", "tags": ["Ple"] },
+    { "id": "t03-l01-fc05", "topic": 3, "conceptId": "t03-l01-rom-organs-govern", "front": "Quòrum del Ple", "back": "Un terç del nombre legal. L'alcalde declara la sessió oberta. Hi han de ser l'alcalde i el secretari, o els substituts legals.", "tags": ["Ple"] },
+    { "id": "t03-l01-fc06", "topic": 3, "conceptId": "t03-l01-rom-organs-govern", "front": "Moció de censura, article 31", "back": "Majoria absoluta del nombre legal. La subscriu almenys un terç. Inclou el candidat. Una sola subscripció per regidor i mandat. Ple en quinze dies com a màxim.", "tags": ["censura"] },
+    { "id": "t03-l01-fc07", "topic": 3, "conceptId": "t03-l01-rom-organs-govern", "front": "Article 3 i article 4", "back": "El ROM cedeix davant la norma superior obligatòria. L'interpreta en primera instància la Junta de Portaveus i de manera definitiva el Ple.", "tags": ["fonts"] }
+  ]
+}

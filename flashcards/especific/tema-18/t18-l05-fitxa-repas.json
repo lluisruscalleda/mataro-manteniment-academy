@@ -1,0 +1,66 @@
+{
+  "conceptId": "t18-l05-fitxa-repas",
+  "topic": 18,
+  "cards": [
+    {
+      "id": "t18-l05-fc01",
+      "topic": 18,
+      "lessonId": "t18-l05",
+      "conceptId": "t18-l05-fitxa-repas",
+      "front": "Quina cadena resumeix un lloc cablejat?",
+      "back": "Terminal, cordó, presa, tram fix, panell, cordó i equip actiu.",
+      "tags": [
+        "tema-18",
+        "fitxa-repas"
+      ]
+    },
+    {
+      "id": "t18-l05-fc02",
+      "topic": 18,
+      "lessonId": "t18-l05",
+      "conceptId": "t18-l05-fitxa-repas",
+      "front": "Què manca si només coneixes la forma del connector òptic?",
+      "back": "Mode de fibra, acabat, compatibilitat dels transceptors i pèrdues.",
+      "tags": [
+        "tema-18",
+        "fitxa-repas"
+      ]
+    },
+    {
+      "id": "t18-l05-fc03",
+      "topic": 18,
+      "lessonId": "t18-l05",
+      "conceptId": "t18-l05-fitxa-repas",
+      "front": "Quins tres recursos es compten per ampliar telefonia alimentada pel cable?",
+      "back": "Ports compatibles, potència per port i potència total.",
+      "tags": [
+        "tema-18",
+        "fitxa-repas"
+      ]
+    },
+    {
+      "id": "t18-l05-fc04",
+      "topic": 18,
+      "lessonId": "t18-l05",
+      "conceptId": "t18-l05-fitxa-repas",
+      "front": "Quina pista dona un subarbre afectat?",
+      "back": "Orienta cap a una dependència comuna al grup; no demostra la causa.",
+      "tags": [
+        "tema-18",
+        "fitxa-repas"
+      ]
+    },
+    {
+      "id": "t18-l05-fc05",
+      "topic": 18,
+      "lessonId": "t18-l05",
+      "conceptId": "t18-l05-fitxa-repas",
+      "front": "Quina confirmació correspon a un avís de trucades fallides?",
+      "back": "Constància que els punts afectats tornen a establir les trucades previstes.",
+      "tags": [
+        "tema-18",
+        "fitxa-repas"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+.t14-workshop {
+  --ink: #10364b;
+  --control: #086766;
+  color: var(--ink);
+  background: #fff;
+  padding: clamp(.75rem, 2vw, 1.5rem);
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+.t14-workshop h2 { margin: 0; font-size: 1.4rem; font-weight: 700; }
+.t14-workshop p { margin: .8rem 0; max-width: 68ch; }
+.t14-workshop :is(label, legend) { display: block; font-weight: 650; }
+.t14-workshop :is(input, select, button) {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 44px;
+  padding: .5rem;
+  margin-top: .3rem;
+  font: inherit;
+  font-variant-numeric: tabular-nums;
+  background: #fff;
+  color: var(--ink);
+  border: 1px solid #527786;
+  border-radius: .35rem;
+}
+.t14-workshop :is(select, button) { cursor: pointer; }
+.t14-workshop button { color: #fff; background: var(--control); margin-top: 1rem; }
+.t14-workshop :focus-visible { outline: 3px solid #ae5200; outline-offset: 2px; }
+.t14-workshop [aria-invalid="true"] { border: 2px solid #ae3200; }
+.t14-bench {
+  display: grid;
+  gap: 1.25rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+  align-items: start;
+}
+.t14-bench fieldset { margin: 0; padding: 0; border: 0; min-width: 0; }
+.t14-bench fieldset div { margin-top: .65rem; }
+.t14-instrument { min-width: 0; background: var(--ink); color: #fff; padding: .85rem; border-radius: .6rem; }
+.t14-instrument svg {
+  width: 100%;
+  max-width: 32rem;
+  margin: auto;
+  display: block;
+  stroke: #bce5eb;
+  stroke-width: 2;
+  fill: none;
+}
+.t14-instrument text { text-anchor: middle; stroke: none; fill: #fff; font: 14px system-ui, sans-serif; }
+.t14-instrument .t14-part { fill: var(--ink); font-weight: bold; }
+.t14-instrument .t14-trace { stroke: #ffd675; stroke-width: 3; }
+.t14-instrument dl { margin: .65rem 0; font-variant-numeric: tabular-nums; }
+.t14-instrument dl div { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .25rem; padding: .45rem 0; border-top: 1px solid #527786; }
+.t14-instrument dd { font-weight: 700; margin: 0; color: #ffd675; }

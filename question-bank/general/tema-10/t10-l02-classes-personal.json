@@ -1,0 +1,356 @@
+{
+  "conceptId": "t10-l02-classes-personal",
+  "topic": 10,
+  "questions": [
+    {
+      "id": "t10-l02-classes-personal-q01",
+      "topic": 10,
+      "conceptId": "t10-l02-classes-personal",
+      "lessonRef": "content/general/tema-10/llicons/02-classes-personal.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Tema 10, lliçó 2. Les classes de l'article 8.2 són:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Només funcionaris."
+        },
+        {
+          "key": "B",
+          "text": "Cinc, perquè el directiu s'hi suma."
+        },
+        {
+          "key": "C",
+          "text": "Carrera, interí, laboral i eventual."
+        },
+        {
+          "key": "D",
+          "text": "Només laboral fix i temporal."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "El directiu de l'article 13 no és la cinquena.",
+      "explanationsIncorrect": {
+        "A": "L'article en llista quatre.",
+        "B": "No s'afegeix.",
+        "D": "El laboral és una de les quatre i inclou fix, indefinit i temporal."
+      }
+    },
+    {
+      "id": "t10-l02-classes-personal-q02",
+      "topic": 10,
+      "conceptId": "t10-l02-classes-personal",
+      "lessonRef": "content/general/tema-10/llicons/02-classes-personal.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Tema 10, lliçó 2. El funcionari de carrera:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Té un nomenament legal i una relació administrativa permanent."
+        },
+        {
+          "key": "B",
+          "text": "Té un contracte escrit."
+        },
+        {
+          "key": "C",
+          "text": "Cessa quan cessa l'alcalde."
+        },
+        {
+          "key": "D",
+          "text": "Adquireix la condició pel sol pas de tres anys."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Article 9.1.",
+      "explanationsIncorrect": {
+        "B": "El contracte és laboral.",
+        "C": "Això és l'eventual.",
+        "D": "El temps no converteix l'interí en carrera."
+      }
+    },
+    {
+      "id": "t10-l02-classes-personal-q03",
+      "topic": 10,
+      "conceptId": "t10-l02-classes-personal",
+      "lessonRef": "content/general/tema-10/llicons/02-classes-personal.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Tema 10, lliçó 2. L'interí per vacant:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "És indefinit."
+        },
+        {
+          "key": "B",
+          "text": "Només nou mesos en tot cas."
+        },
+        {
+          "key": "C",
+          "text": "Esdevé carrera automàticament."
+        },
+        {
+          "key": "D",
+          "text": "Pot estar-hi un màxim de tres anys, en els termes de l'article 10.4."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "L'excepció exigeix convocatòria publicada dins dels tres anys.",
+      "explanationsIncorrect": {
+        "A": "No és indefinit.",
+        "B": "Nou mesos és l'excés de tasques.",
+        "C": "L'article 10.2 ho nega."
+      }
+    },
+    {
+      "id": "t10-l02-classes-personal-q04",
+      "topic": 10,
+      "conceptId": "t10-l02-classes-personal",
+      "lessonRef": "content/general/tema-10/llicons/02-classes-personal.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 10, lliçó 2. L'excés de tasques:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Dura tres anys."
+        },
+        {
+          "key": "B",
+          "text": "Dura com a màxim nou mesos dins d'un període de divuit."
+        },
+        {
+          "key": "C",
+          "text": "No existeix."
+        },
+        {
+          "key": "D",
+          "text": "És personal eventual."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "Article 10.1.d.",
+      "explanationsIncorrect": {
+        "A": "Tres anys és la vacant o el programa.",
+        "C": "La lletra d existeix.",
+        "D": "L'eventual és confiança o assessorament."
+      }
+    },
+    {
+      "id": "t10-l02-classes-personal-q05",
+      "topic": 10,
+      "conceptId": "t10-l02-classes-personal",
+      "lessonRef": "content/general/tema-10/llicons/02-classes-personal.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 10, lliçó 2. El personal laboral:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "No pot ser seleccionat públicament."
+        },
+        {
+          "key": "B",
+          "text": "És sempre de confiança."
+        },
+        {
+          "key": "C",
+          "text": "Presta serveis per contracte escrit, fix, indefinit o temporal."
+        },
+        {
+          "key": "D",
+          "text": "Adquireix la condició de l'article 62."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Article 11. La selecció és pública.",
+      "explanationsIncorrect": {
+        "A": "L'article 11.3 imposa publicitat.",
+        "B": "La confiança és l'article 12.",
+        "D": "L'article 62 és de funcionari de carrera."
+      }
+    },
+    {
+      "id": "t10-l02-classes-personal-q06",
+      "topic": 10,
+      "conceptId": "t10-l02-classes-personal",
+      "lessonRef": "content/general/tema-10/llicons/02-classes-personal.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 10, lliçó 2. L'eventual:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Només fa funcions de confiança o assessorament especial i cessa amb l'autoritat."
+        },
+        {
+          "key": "B",
+          "text": "És mèrit per a l'oposició."
+        },
+        {
+          "key": "C",
+          "text": "Fa per definició el manteniment de les cobertes."
+        },
+        {
+          "key": "D",
+          "text": "Té relació permanent."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Article 12. La condició no és mèrit, apartat 4.",
+      "explanationsIncorrect": {
+        "B": "L'apartat 4 ho prohibeix.",
+        "C": "No és la definició de les seves funcions.",
+        "D": "L'apartat 1 diu que no és permanent."
+      }
+    },
+    {
+      "id": "t10-l02-classes-personal-q07",
+      "topic": 10,
+      "conceptId": "t10-l02-classes-personal",
+      "lessonRef": "content/general/tema-10/llicons/02-classes-personal.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 10, lliçó 2. El nomenament d'interí:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "La dona als tres anys."
+        },
+        {
+          "key": "B",
+          "text": "La dona si la vacant és de manteniment."
+        },
+        {
+          "key": "C",
+          "text": "Equivale al contracte indefinit."
+        },
+        {
+          "key": "D",
+          "text": "No dona la condició de funcionari de carrera."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Article 10.2.",
+      "explanationsIncorrect": {
+        "A": "El temps no la dona.",
+        "B": "La tasca no la dona.",
+        "C": "Són vincles diferents."
+      }
+    },
+    {
+      "id": "t10-l02-classes-personal-q08",
+      "topic": 10,
+      "conceptId": "t10-l02-classes-personal",
+      "lessonRef": "content/general/tema-10/llicons/02-classes-personal.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Tema 10, lliçó 2. La fi de la interinitat de l'article 10.3:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Exigeix sempre indemnització."
+        },
+        {
+          "key": "B",
+          "text": "La formalitza l'Administració d'ofici i sense compensació."
+        },
+        {
+          "key": "C",
+          "text": "Converteix la persona en eventual."
+        },
+        {
+          "key": "D",
+          "text": "És la jubilació de l'article 67."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "Les causes són cobertura, amortització, fi del termini o fi de la causa.",
+      "explanationsIncorrect": {
+        "A": "L'article diu sense compensació.",
+        "C": "No canvia la classe cap a eventual.",
+        "D": "La jubilació és una altra causa, per a qui té la condició."
+      }
+    },
+    {
+      "id": "t10-l02-classes-personal-q09",
+      "topic": 10,
+      "conceptId": "t10-l02-classes-personal",
+      "lessonRef": "content/general/tema-10/llicons/02-classes-personal.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Tema 10, lliçó 2. El directiu professional:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "És la cinquena classe."
+        },
+        {
+          "key": "B",
+          "text": "És sempre l'eventual de manteniment."
+        },
+        {
+          "key": "C",
+          "text": "No és una classe de l'article 8. El seu règim el poden establir el Govern i els òrgans autonòmics."
+        },
+        {
+          "key": "D",
+          "text": "Negocia col·lectivament les seves condicions d'ocupació."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Article 13. Les condicions d'ocupació no són matèria de negociació a l'efecte d'aquesta llei.",
+      "explanationsIncorrect": {
+        "A": "L'article 8 no l'inclou.",
+        "B": "No es confon amb l'article 12.",
+        "D": "L'article 13.4 ho exclou."
+      }
+    },
+    {
+      "id": "t10-l02-classes-personal-q10",
+      "topic": 10,
+      "conceptId": "t10-l02-classes-personal",
+      "lessonRef": "content/general/tema-10/llicons/02-classes-personal.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Tema 10, lliçó 2. Un programa temporal d'interí:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "No pot passar de tres anys, ampliables fins a dotze mesos per llei de funció pública."
+        },
+        {
+          "key": "B",
+          "text": "És il·limitat."
+        },
+        {
+          "key": "C",
+          "text": "Dura nou mesos com a màxim en tot cas."
+        },
+        {
+          "key": "D",
+          "text": "Atorga la carrera."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Article 10.1.c.",
+      "explanationsIncorrect": {
+        "B": "El límit hi és.",
+        "C": "Nou mesos és una altra lletra.",
+        "D": "El nomenament no dona la carrera."
+      }
+    }
+  ]
+}

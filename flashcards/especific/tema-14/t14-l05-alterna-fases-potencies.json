@@ -1,0 +1,66 @@
+{
+  "conceptId": "t14-l05-alterna-fases-potencies",
+  "topic": 14,
+  "cards": [
+    {
+      "id": "t14-l05-fc01",
+      "lessonId": "t14-l05",
+      "topic": 14,
+      "conceptId": "t14-l05-alterna-fases-potencies",
+      "front": "Què és un període de 10 ms en freqüència?",
+      "back": "100 Hz, perquè 10 ms són 0,010 s.",
+      "tags": [
+        "tema-14",
+        "alterna-fases-potencies"
+      ]
+    },
+    {
+      "id": "t14-l05-fc02",
+      "lessonId": "t14-l05",
+      "topic": 14,
+      "conceptId": "t14-l05-alterna-fases-potencies",
+      "front": "Què equipara el valor eficaç?",
+      "back": "L'efecte tèrmic en una resistència amb el d'un corrent continu equivalent.",
+      "tags": [
+        "tema-14",
+        "alterna-fases-potencies"
+      ]
+    },
+    {
+      "id": "t14-l05-fc03",
+      "lessonId": "t14-l05",
+      "topic": 14,
+      "conceptId": "t14-l05-alterna-fases-potencies",
+      "front": "Quan podem identificar el FP amb cos φ?",
+      "back": "Amb tensió i corrent sinusoidals purs.",
+      "tags": [
+        "tema-14",
+        "alterna-fases-potencies"
+      ]
+    },
+    {
+      "id": "t14-l05-fc04",
+      "lessonId": "t14-l05",
+      "topic": 14,
+      "conceptId": "t14-l05-alterna-fases-potencies",
+      "front": "Què separen els 120° en un sistema trifàsic simètric?",
+      "back": "Les tensions successives de fase, no la tensió i el corrent d'un receptor.",
+      "tags": [
+        "tema-14",
+        "alterna-fases-potencies"
+      ]
+    },
+    {
+      "id": "t14-l05-fc05",
+      "lessonId": "t14-l05",
+      "topic": 14,
+      "conceptId": "t14-l05-alterna-fases-potencies",
+      "front": "Quines dades entren a la potència activa trifàsica equilibrada?",
+      "back": "√3 per tensió entre fases, intensitat de línia i factor de potència.",
+      "tags": [
+        "tema-14",
+        "alterna-fases-potencies"
+      ]
+    }
+  ]
+}

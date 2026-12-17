@@ -1,0 +1,61 @@
+{
+  "conceptId": "t15-l04-sobretensions",
+  "topic": 15,
+  "cards": [
+    {
+      "id": "t15-l04-fc01",
+      "topic": 15,
+      "lessonId": "t15-l04",
+      "front": "Què cobreix la ITC-BT-23?",
+      "back": "Transitòries de xarxa en alimentació principal; no l'impacte directe del llamp ni els senyals de dades.",
+      "tags": [
+        "tema-15",
+        "sobretensions"
+      ]
+    },
+    {
+      "id": "t15-l04-fc02",
+      "topic": 15,
+      "lessonId": "t15-l04",
+      "front": "Quan s'assimila una línia aèria a subterrània?",
+      "back": "Quan té conductors aïllats amb pantalla metàl·lica unida a terra als dos extrems.",
+      "tags": [
+        "tema-15",
+        "sobretensions"
+      ]
+    },
+    {
+      "id": "t15-l04-fc03",
+      "topic": 15,
+      "lessonId": "t15-l04",
+      "front": "Què justifica protecció addicional en un cas natural?",
+      "back": "Continuïtat de servei, valor econòmic o risc de pèrdua irreparable, entre altres motius.",
+      "tags": [
+        "tema-15",
+        "sobretensions"
+      ]
+    },
+    {
+      "id": "t15-l04-fc04",
+      "topic": 15,
+      "lessonId": "t15-l04",
+      "front": "Què expressen I, II, III i IV?",
+      "back": "Categories de suport a impuls dels equips; no són nivells de la cascada.",
+      "tags": [
+        "tema-15",
+        "sobretensions"
+      ]
+    },
+    {
+      "id": "t15-l04-fc05",
+      "topic": 15,
+      "lessonId": "t15-l04",
+      "front": "Quina relació exigeix el 3.2 per a la protecció atmosfèrica?",
+      "back": "Nivell de protecció inferior a la tensió suportada a impuls dels equips previstos.",
+      "tags": [
+        "tema-15",
+        "sobretensions"
+      ]
+    }
+  ]
+}

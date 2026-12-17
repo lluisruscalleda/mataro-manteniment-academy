@@ -1,0 +1,356 @@
+{
+  "conceptId": "t12-l01-objecte-definiticions",
+  "topic": 12,
+  "questions": [
+    {
+      "id": "t12-l01-objecte-definiticions-q01",
+      "topic": 12,
+      "conceptId": "t12-l01-objecte-definiticions",
+      "lessonRef": "content/general/tema-12/llicons/01-objecte-definiticions.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Tema 12, lliçó 1. L'objecte de l'article 1.1 és:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Fixar el sou del C1."
+        },
+        {
+          "key": "B",
+          "text": "Estructurar el capítol 2 del pressupost."
+        },
+        {
+          "key": "C",
+          "text": "Fer efectiva la igualtat i la no-discriminació per raó de sexe en tots els àmbits."
+        },
+        {
+          "key": "D",
+          "text": "Aprovar el ROM."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Les finalitats són a l'apartat 2.",
+      "explanationsIncorrect": {
+        "A": "El sou és el tema 10.",
+        "B": "El capítol 2 és el tema 11.",
+        "D": "El ROM no és aquesta llei."
+      }
+    },
+    {
+      "id": "t12-l01-objecte-definiticions-q02",
+      "topic": 12,
+      "conceptId": "t12-l01-objecte-definiticions",
+      "lessonRef": "content/general/tema-12/llicons/01-objecte-definiticions.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Tema 12, lliçó 1. La representació paritària és:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Cap sexe per damunt del 60 % ni per sota del 40 %, tendint al 50 %."
+        },
+        {
+          "key": "B",
+          "text": "Qualsevol presència de dones."
+        },
+        {
+          "key": "C",
+          "text": "El 7 % de l'oferta d'ocupació."
+        },
+        {
+          "key": "D",
+          "text": "La meitat del crèdit de manteniment."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Article 2.i. L'equilibrada no té aquest llindar.",
+      "explanationsIncorrect": {
+        "B": "Això és l'equilibrada, sense xifra.",
+        "C": "El 7 % és l'article 59 del TREBEP.",
+        "D": "No és un percentatge pressupostari."
+      }
+    },
+    {
+      "id": "t12-l01-objecte-definiticions-q03",
+      "topic": 12,
+      "conceptId": "t12-l01-objecte-definiticions",
+      "lessonRef": "content/general/tema-12/llicons/01-objecte-definiticions.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Tema 12, lliçó 1. La discriminació directa és:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Qualsevol tracte diferent, també l'acció positiva."
+        },
+        {
+          "key": "B",
+          "text": "Una regla neutra."
+        },
+        {
+          "key": "C",
+          "text": "Un error de mesura."
+        },
+        {
+          "key": "D",
+          "text": "Un tracte menys favorable per raó de sexe en una situació anàloga."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "L'article 2.k exclou l'acció positiva, la protecció biològica i la coresponsabilitat.",
+      "explanationsIncorrect": {
+        "A": "El mateix precepte les exclou.",
+        "B": "La regla neutra és la indirecta.",
+        "C": "No és un error tècnic."
+      }
+    },
+    {
+      "id": "t12-l01-objecte-definiticions-q04",
+      "topic": 12,
+      "conceptId": "t12-l01-objecte-definiticions",
+      "lessonRef": "content/general/tema-12/llicons/01-objecte-definiticions.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 12, lliçó 1. La discriminació indirecta és:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Un insult explícit pel sexe."
+        },
+        {
+          "key": "B",
+          "text": "Una pràctica aparentment neutra que pot perjudicar més un sexe."
+        },
+        {
+          "key": "C",
+          "text": "La paritat del 40 i el 60."
+        },
+        {
+          "key": "D",
+          "text": "El capítol 6."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "Hi ha una excepció si és adequada, necessària i justificada amb criteris objectius aliens al gènere.",
+      "explanationsIncorrect": {
+        "A": "Això s'acosta més a la directa.",
+        "C": "La paritat és una definició de composició.",
+        "D": "El capítol 6 és pressupostari."
+      }
+    },
+    {
+      "id": "t12-l01-objecte-definiticions-q05",
+      "topic": 12,
+      "conceptId": "t12-l01-objecte-definiticions",
+      "lessonRef": "content/general/tema-12/llicons/01-objecte-definiticions.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 12, lliçó 1. Un estereotip de gènere:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "És la representació paritària."
+        },
+        {
+          "key": "B",
+          "text": "És el pla d'igualtat."
+        },
+        {
+          "key": "C",
+          "text": "Atribueix rols fixos segons el sexe."
+        },
+        {
+          "key": "D",
+          "text": "És una fase pressupostària."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Article 2.j.",
+      "explanationsIncorrect": {
+        "A": "La paritat és l'article 2.i.",
+        "B": "El pla és el capítol III.",
+        "D": "No és execució del pressupost."
+      }
+    },
+    {
+      "id": "t12-l01-objecte-definiticions-q06",
+      "topic": 12,
+      "conceptId": "t12-l01-objecte-definiticions",
+      "lessonRef": "content/general/tema-12/llicons/01-objecte-definiticions.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 12, lliçó 1. El treball domèstic de l'article 2.c:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "És no remunerat i familiar. No és el manteniment municipal."
+        },
+        {
+          "key": "B",
+          "text": "És tota reparació d'un equipament públic."
+        },
+        {
+          "key": "C",
+          "text": "És el capítol 2."
+        },
+        {
+          "key": "D",
+          "text": "És l'article 15."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "La llei posa com a exemple el manteniment de la llar, no el servei públic.",
+      "explanationsIncorrect": {
+        "B": "El servei públic és remunerat i una altra relació.",
+        "C": "No és una classificació econòmica.",
+        "D": "L'article 15 és el pla del personal."
+      }
+    },
+    {
+      "id": "t12-l01-objecte-definiticions-q07",
+      "topic": 12,
+      "conceptId": "t12-l01-objecte-definiticions",
+      "lessonRef": "content/general/tema-12/llicons/01-objecte-definiticions.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 12, lliçó 1. La vigència del consolidat llegit és:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Des del 25 de novembre de 2026."
+        },
+        {
+          "key": "B",
+          "text": "Des de l'1 de gener de 2022 per a tota la llei."
+        },
+        {
+          "key": "C",
+          "text": "Encara no és en vigor."
+        },
+        {
+          "key": "D",
+          "text": "Des del 18 de març de 2023. L'entrada en vigor originària és el 12 d'agost de 2015."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "L'1 de gener de 2022 és l'adscripció de l'Institut, no tota la llei.",
+      "explanationsIncorrect": {
+        "A": "Això és l'article 49 del TREBEP.",
+        "B": "És només l'article 7.1.a.",
+        "C": "El BOE situa l'entrada en vigor originària el 12/08/2015."
+      }
+    },
+    {
+      "id": "t12-l01-objecte-definiticions-q08",
+      "topic": 12,
+      "conceptId": "t12-l01-objecte-definiticions",
+      "lessonRef": "content/general/tema-12/llicons/01-objecte-definiticions.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Tema 12, lliçó 1. L'article 2.a cita:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "La Llei 9/2017, ja substituïda al precepte."
+        },
+        {
+          "key": "B",
+          "text": "El text refós de contractes de 2011."
+        },
+        {
+          "key": "C",
+          "text": "La Llei 30/1992."
+        },
+        {
+          "key": "D",
+          "text": "L'Ordre EHA/3565/2008."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "No es reescriu la cita. La Llei 30/1992 és a l'article 4.",
+      "explanationsIncorrect": {
+        "A": "No s'ha fet aquesta substitució al consolidat.",
+        "C": "És un altre article.",
+        "D": "L'ordre és el tema 11."
+      }
+    },
+    {
+      "id": "t12-l01-objecte-definiticions-q09",
+      "topic": 12,
+      "conceptId": "t12-l01-objecte-definiticions",
+      "lessonRef": "content/general/tema-12/llicons/01-objecte-definiticions.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Tema 12, lliçó 1. L'assetjament sexual de l'article 2.p:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "És un capítol de faltes del TREBEP ja transcrit."
+        },
+        {
+          "key": "B",
+          "text": "No existeix."
+        },
+        {
+          "key": "C",
+          "text": "El defineix la llei i remet a l'article 5 de la Llei 5/2008 i al Codi penal, no oberts."
+        },
+        {
+          "key": "D",
+          "text": "És la paritat."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "No se'n copia el catàleg penal.",
+      "explanationsIncorrect": {
+        "A": "El catàleg disciplinari no s'ha llegit.",
+        "B": "La lletra p existeix.",
+        "D": "La paritat és una altra lletra."
+      }
+    },
+    {
+      "id": "t12-l01-objecte-definiticions-q10",
+      "topic": 12,
+      "conceptId": "t12-l01-objecte-definiticions",
+      "lessonRef": "content/general/tema-12/llicons/01-objecte-definiticions.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Tema 12, lliçó 1. Reservar la coberta als homes i la neteja a les dones, sense motiu de capacitació:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "És un estereotip i un tracte per raó de sexe."
+        },
+        {
+          "key": "B",
+          "text": "És representació paritària."
+        },
+        {
+          "key": "C",
+          "text": "És acció positiva de l'article 2.k."
+        },
+        {
+          "key": "D",
+          "text": "És l'article 17."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "No hi ha la justificació que el precepte admet.",
+      "explanationsIncorrect": {
+        "B": "La paritat no reparteix tasques.",
+        "C": "No és acció positiva.",
+        "D": "L'article 17 és el pressupost de la Generalitat."
+      }
+    }
+  ]
+}

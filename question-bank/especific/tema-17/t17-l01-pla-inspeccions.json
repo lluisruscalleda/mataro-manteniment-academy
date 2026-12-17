@@ -1,0 +1,396 @@
+{
+  "conceptId": "t17-l01-pla-inspeccions",
+  "topic": 17,
+  "questions": [
+    {
+      "id": "t17-l01-pla-inspeccions-q01",
+      "topic": 17,
+      "conceptId": "t17-l01-pla-inspeccions",
+      "lessonId": "t17-l01-pla-inspeccions",
+      "lessonRef": "content/especific/tema-17/llicons/01-pla-inspeccions.md",
+      "difficulty": "basic",
+      "questionType": "conceptual",
+      "prompt": "Una revisió programada abans de cap pèrdua de servei pertany principalment a quin procés?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Correctiu diferit"
+        },
+        {
+          "key": "B",
+          "text": "Preventiu"
+        },
+        {
+          "key": "C",
+          "text": "Inspecció inicial"
+        },
+        {
+          "key": "D",
+          "text": "Reparació urgent"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "L’objectiu és anticipar degradacions.",
+      "explanationsIncorrect": {
+        "A": "No hi ha cap defecte conegut que s’hagi ajornat.",
+        "C": "No es tracta del control abans de la posada en servei.",
+        "D": "L’enunciat no descriu cap avaria ni urgència."
+      },
+      "source": "Aplicació didàctica: Pla de manteniment, verificacions i inspeccions, apartats C–G. Marc de referència: RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), art. 20: https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#a2-2 · RD 614/2001, risc elèctric, art. 3: https://www.boe.es/buscar/act.php?id=BOE-A-2001-11881#a3",
+      "normativeReference": "RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), art. 20; RD 614/2001, risc elèctric, art. 3",
+      "verificationStatus": "Aplicació pedagògica amb marc oficial consultat"
+    },
+    {
+      "id": "t17-l01-pla-inspeccions-q02",
+      "topic": 17,
+      "conceptId": "t17-l01-pla-inspeccions",
+      "lessonId": "t17-l01-pla-inspeccions",
+      "lessonRef": "content/especific/tema-17/llicons/01-pla-inspeccions.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "El titular detecta que necessita modificar la instal·lació elèctrica. A qui atribueix el REBT la modificació?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "A l’organisme de control"
+        },
+        {
+          "key": "B",
+          "text": "Al titular si anota el canvi"
+        },
+        {
+          "key": "C",
+          "text": "A la subministradora per defecte"
+        },
+        {
+          "key": "D",
+          "text": "A una empresa instal·ladora"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "L’art. 20 impedeix al titular modificar-la pel seu compte.",
+      "explanationsIncorrect": {
+        "A": "La seva funció inspectora no és executar el canvi.",
+        "B": "Una anotació no substitueix l’empresa instal·ladora.",
+        "C": "Subministrar energia no assigna automàticament aquesta tasca."
+      },
+      "source": "RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), art. 20: https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#a2-2",
+      "normativeReference": "RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), art. 20",
+      "verificationStatus": "Text oficial consultat"
+    },
+    {
+      "id": "t17-l01-pla-inspeccions-q03",
+      "topic": 17,
+      "conceptId": "t17-l01-pla-inspeccions",
+      "lessonId": "t17-l01-pla-inspeccions",
+      "lessonRef": "content/especific/tema-17/llicons/01-pla-inspeccions.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Quina parella gràfica forma part del mínim de les instruccions de l’art. 19?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Esquema unifilar i croquis del traçat"
+        },
+        {
+          "key": "B",
+          "text": "Plànol d’evacuació i croquis del traçat"
+        },
+        {
+          "key": "C",
+          "text": "Esquema unifilar i gràfic de consums"
+        },
+        {
+          "key": "D",
+          "text": "Plànol de situació i pressupost"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Identifiquen l’estructura, amb les característiques fonamentals, i el recorregut.",
+      "explanationsIncorrect": {
+        "B": "Hi falta l’esquema elèctric unifilar.",
+        "C": "El gràfic no substitueix el croquis del traçat.",
+        "D": "No representen l’estructura elèctrica mínima exigida."
+      },
+      "source": "RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), art. 19: https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#a1-11",
+      "normativeReference": "RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), art. 19",
+      "verificationStatus": "Text oficial consultat"
+    },
+    {
+      "id": "t17-l01-pla-inspeccions-q04",
+      "topic": 17,
+      "conceptId": "t17-l01-pla-inspeccions",
+      "lessonId": "t17-l01-pla-inspeccions",
+      "lessonRef": "content/especific/tema-17/llicons/01-pla-inspeccions.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Quines referències dona l’art. 3.3 del RD 614/2001 per controlar periòdicament els sistemes de protecció?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Només el venciment de la inspecció reglamentària"
+        },
+        {
+          "key": "B",
+          "text": "La garantia comercial dels equips"
+        },
+        {
+          "key": "C",
+          "text": "Instruccions disponibles dels fabricants i instal·ladors i experiència de l’explotador"
+        },
+        {
+          "key": "D",
+          "text": "Un interval mensual únic per a tot edifici"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Combina les instruccions, si existeixen, amb l’experiència d’explotació.",
+      "explanationsIncorrect": {
+        "A": "La inspecció no substitueix el control periòdic de funcionament.",
+        "B": "La durada de la garantia no determina el control preventiu.",
+        "D": "L’article no prescriu aquesta freqüència universal."
+      },
+      "source": "RD 614/2001, risc elèctric, art. 3: https://www.boe.es/buscar/act.php?id=BOE-A-2001-11881#a3",
+      "normativeReference": "RD 614/2001, risc elèctric, art. 3",
+      "verificationStatus": "Text oficial consultat"
+    },
+    {
+      "id": "t17-l01-pla-inspeccions-q05",
+      "topic": 17,
+      "conceptId": "t17-l01-pla-inspeccions",
+      "lessonId": "t17-l01-pla-inspeccions",
+      "lessonRef": "content/especific/tema-17/llicons/01-pla-inspeccions.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "En una instal·lació nova subjecta a inspecció inicial, com es relacionen els controls previs?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "L’organisme inspecciona i això substitueix la verificació"
+        },
+        {
+          "key": "B",
+          "text": "Verifica l’instal·lador i inspecciona l’organisme de control"
+        },
+        {
+          "key": "C",
+          "text": "El titular verifica quan ja hi ha servei"
+        },
+        {
+          "key": "D",
+          "text": "L’instal·lador emet el certificat d’inspecció com a executor"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "La inspecció exigible s’afegeix a la verificació prèvia.",
+      "explanationsIncorrect": {
+        "A": "La instal·lació encara requereix verificació de l’execució.",
+        "C": "La verificació estudiada és prèvia i correspon a l’instal·lador.",
+        "D": "Ser executor no atribueix la funció inspectora."
+      },
+      "source": "RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), art. 18.1: https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#a1-10 · RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-05, apartats 2, 3, 4.1 i 4.2: https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-5",
+      "normativeReference": "RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), art. 18.1; RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-05, apartats 2, 3, 4.1 i 4.2",
+      "verificationStatus": "Text oficial consultat"
+    },
+    {
+      "id": "t17-l01-pla-inspeccions-q06",
+      "topic": 17,
+      "conceptId": "t17-l01-pla-inspeccions",
+      "lessonId": "t17-l01-pla-inspeccions",
+      "lessonRef": "content/especific/tema-17/llicons/01-pla-inspeccions.md",
+      "difficulty": "intermediate",
+      "questionType": "case-study",
+      "prompt": "Una instal·lació nova està classificada com a local de pública concurrència i té 4 kW instal·lats. Què determina la ITC-BT-05?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Requereix inspecció inicial per la classificació del local"
+        },
+        {
+          "key": "B",
+          "text": "Queda exempta perquè no supera 5 kW"
+        },
+        {
+          "key": "C",
+          "text": "La inspecció depèn de si el titular és públic"
+        },
+        {
+          "key": "D",
+          "text": "Només correspon inspecció decennal"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "El punt 4.1.b no imposa el llindar de potència exterior.",
+      "explanationsIncorrect": {
+        "B": "Aquest límit correspon a l’enllumenat exterior.",
+        "C": "La condició rellevant és la classificació del local.",
+        "D": "El supòsit decennal és de serveis comuns d’habitatges amb una potència determinada."
+      },
+      "source": "Aplicació didàctica: Pla de manteniment, verificacions i inspeccions, apartats C–G. Marc de referència: RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-05, apartats 2, 3, 4.1 i 4.2: https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-5",
+      "normativeReference": "RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-05, apartats 2, 3, 4.1 i 4.2",
+      "verificationStatus": "Aplicació pedagògica amb marc oficial consultat"
+    },
+    {
+      "id": "t17-l01-pla-inspeccions-q07",
+      "topic": 17,
+      "conceptId": "t17-l01-pla-inspeccions",
+      "lessonId": "t17-l01-pla-inspeccions",
+      "lessonRef": "content/especific/tema-17/llicons/01-pla-inspeccions.md",
+      "difficulty": "intermediate",
+      "questionType": "case-study",
+      "prompt": "Un certificat favorable recull un defecte lleu nou. Quin seguiment correspon?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Exigir un certificat negatiu immediat"
+        },
+        {
+          "key": "B",
+          "text": "Esperar que el defecte passi a greu"
+        },
+        {
+          "key": "C",
+          "text": "Posar els mitjans per esmenar-lo abans de la inspecció següent"
+        },
+        {
+          "key": "D",
+          "text": "Aplicar sempre sis mesos de termini"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Els lleus poden constar en un favorable i requereixen seguiment.",
+      "explanationsIncorrect": {
+        "A": "El lleu nou no és un defecte molt greu.",
+        "B": "No cal esperar l’agreujament per corregir-lo.",
+        "D": "El límit de sis mesos correspon a la condicionada en servei."
+      },
+      "source": "Aplicació didàctica: Pla de manteniment, verificacions i inspeccions, apartats C–G. Marc de referència: RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-05, apartats 5.2 i 6: https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-5",
+      "normativeReference": "RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-05, apartats 5.2 i 6",
+      "verificationStatus": "Aplicació pedagògica amb marc oficial consultat"
+    },
+    {
+      "id": "t17-l01-pla-inspeccions-q08",
+      "topic": 17,
+      "conceptId": "t17-l01-pla-inspeccions",
+      "lessonId": "t17-l01-pla-inspeccions",
+      "lessonRef": "content/especific/tema-17/llicons/01-pla-inspeccions.md",
+      "difficulty": "advanced",
+      "questionType": "case-study",
+      "prompt": "En una periòdica no apareixen defectes greus ni molt greus, però persisteix un lleu de l’anterior. Quina qualificació correspon?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Negativa per reiteració automàtica"
+        },
+        {
+          "key": "B",
+          "text": "Sense qualificació fins a la reparació"
+        },
+        {
+          "key": "C",
+          "text": "Favorable perquè només és lleu"
+        },
+        {
+          "key": "D",
+          "text": "Condicionada"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "La persistència d’un lleu anterior és un supòsit exprés del punt 5.2.2.",
+      "explanationsIncorrect": {
+        "A": "No es descriu un molt greu ni l’incompliment d’un termini de condicionada.",
+        "B": "L’organisme ja disposa d’un criteri per qualificar la inspecció.",
+        "C": "La resposta ignora que ja constava sense corregir."
+      },
+      "source": "Aplicació didàctica: Pla de manteniment, verificacions i inspeccions, apartats C–G. Marc de referència: RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-05, apartats 5.2 i 6: https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-5",
+      "normativeReference": "RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-05, apartats 5.2 i 6",
+      "verificationStatus": "Aplicació pedagògica amb marc oficial consultat"
+    },
+    {
+      "id": "t17-l01-pla-inspeccions-q09",
+      "topic": 17,
+      "conceptId": "t17-l01-pla-inspeccions",
+      "lessonId": "t17-l01-pla-inspeccions",
+      "lessonRef": "content/especific/tema-17/llicons/01-pla-inspeccions.md",
+      "difficulty": "advanced",
+      "questionType": "case-study",
+      "prompt": "Una instal·lació ja en servei rep una condicionada amb tres mesos de termini. Venç el termini sense esmena. Què preveu el punt 5.2.2?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "L’empresa emet un nou favorable amb reserves"
+        },
+        {
+          "key": "B",
+          "text": "El defecte queda pendent de la periòdica següent"
+        },
+        {
+          "key": "C",
+          "text": "L’organisme remet certificat negatiu a l’òrgan autonòmic competent"
+        },
+        {
+          "key": "D",
+          "text": "El titular disposa automàticament de tres mesos més"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Ha transcorregut el termini específic sense correcció.",
+      "explanationsIncorrect": {
+        "A": "La qualificació inspectora no correspon a l’empresa reparadora.",
+        "B": "El venciment sense esmena té una conseqüència abans d’aquest control.",
+        "D": "Sis mesos és el màxim fixable, no una pròrroga automàtica."
+      },
+      "source": "Aplicació didàctica: Pla de manteniment, verificacions i inspeccions, apartats C–G. Marc de referència: RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-05, apartats 5.2 i 6: https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-5",
+      "normativeReference": "RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-05, apartats 5.2 i 6",
+      "verificationStatus": "Aplicació pedagògica amb marc oficial consultat"
+    },
+    {
+      "id": "t17-l01-pla-inspeccions-q10",
+      "topic": 17,
+      "conceptId": "t17-l01-pla-inspeccions",
+      "lessonId": "t17-l01-pla-inspeccions",
+      "lessonRef": "content/especific/tema-17/llicons/01-pla-inspeccions.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Considerant només el supòsit decennal de la ITC-BT-05, 4.2, quin cas hi encaixa?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Instal·lació comuna d’un edifici d’habitatges de 112 kW totals instal·lats"
+        },
+        {
+          "key": "B",
+          "text": "Instal·lació comuna d’habitatges de 100 kW totals instal·lats"
+        },
+        {
+          "key": "C",
+          "text": "Enllumenat exterior independent de 112 kW"
+        },
+        {
+          "key": "D",
+          "text": "Instal·lació privativa d’un habitatge en un edifici de 120 kW"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "És comuna d’habitatges i supera estrictament els 100 kW totals.",
+      "explanationsIncorrect": {
+        "B": "Exactament 100 no és superior a 100.",
+        "C": "Superar 100 kW no el converteix en instal·lació comuna d’habitatges.",
+        "D": "El supòsit es refereix a la instal·lació comuna."
+      },
+      "source": "RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-05, apartats 2, 3, 4.1 i 4.2: https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-5",
+      "normativeReference": "RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-05, apartats 2, 3, 4.1 i 4.2",
+      "verificationStatus": "Text oficial consultat"
+    }
+  ]
+}

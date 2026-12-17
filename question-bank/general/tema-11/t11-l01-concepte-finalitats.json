@@ -1,0 +1,356 @@
+{
+  "conceptId": "t11-l01-concepte-finalitats",
+  "topic": 11,
+  "questions": [
+    {
+      "id": "t11-l01-concepte-finalitats-q01",
+      "topic": 11,
+      "conceptId": "t11-l01-concepte-finalitats",
+      "lessonRef": "content/general/tema-11/llicons/01-concepte-finalitats.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Tema 11, lliçó 1. L'article 162 defineix el pressupost com:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "El pressupost d'una obra."
+        },
+        {
+          "key": "B",
+          "text": "La nòmina del taller."
+        },
+        {
+          "key": "C",
+          "text": "L'expressió xifrada, conjunta i sistemàtica de les obligacions màximes i dels drets previstos."
+        },
+        {
+          "key": "D",
+          "text": "Un import de Mataró."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "També inclou les previsions de les societats de capital íntegre.",
+      "explanationsIncorrect": {
+        "A": "Això és el tema 34.",
+        "B": "La nòmina és el tema 10.",
+        "D": "El pressupost municipal no s'ha obert."
+      }
+    },
+    {
+      "id": "t11-l01-concepte-finalitats-q02",
+      "topic": 11,
+      "conceptId": "t11-l01-concepte-finalitats",
+      "lessonRef": "content/general/tema-11/llicons/01-concepte-finalitats.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Tema 11, lliçó 1. El pressupost general integra:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "El de l'entitat, el dels organismes autònoms i els estats de les societats de capital íntegre."
+        },
+        {
+          "key": "B",
+          "text": "Només el del Servei de Manteniment."
+        },
+        {
+          "key": "C",
+          "text": "Només les inversions."
+        },
+        {
+          "key": "D",
+          "text": "Els tributs de l'Estat."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Article 164.1.",
+      "explanationsIncorrect": {
+        "B": "L'acord ha de ser únic, article 168.5.",
+        "C": "Les inversions són un annex, no tot el pressupost.",
+        "D": "No és la cessió de tributs."
+      }
+    },
+    {
+      "id": "t11-l01-concepte-finalitats-q03",
+      "topic": 11,
+      "conceptId": "t11-l01-concepte-finalitats",
+      "lessonRef": "content/general/tema-11/llicons/01-concepte-finalitats.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Tema 11, lliçó 1. L'exercici pressupostari:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "És de quatre anys."
+        },
+        {
+          "key": "B",
+          "text": "És el de l'obra."
+        },
+        {
+          "key": "C",
+          "text": "No té imputació de drets."
+        },
+        {
+          "key": "D",
+          "text": "Coincideix amb l'any natural."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Article 163. El pla de quatre anys és l'article 166 i no substitueix l'any.",
+      "explanationsIncorrect": {
+        "A": "El pla no és l'exercici.",
+        "B": "L'obra és el tema 34.",
+        "C": "S'hi imputen drets liquidats i obligacions reconegudes."
+      }
+    },
+    {
+      "id": "t11-l01-concepte-finalitats-q04",
+      "topic": 11,
+      "conceptId": "t11-l01-concepte-finalitats",
+      "lessonRef": "content/general/tema-11/llicons/01-concepte-finalitats.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 11, lliçó 1. Les bases d'execució:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Poden derogar l'article 162."
+        },
+        {
+          "key": "B",
+          "text": "Adapten les disposicions generals i no poden modificar la legislació econòmica."
+        },
+        {
+          "key": "C",
+          "text": "Són el pressupost de Mataró, ja llegit."
+        },
+        {
+          "key": "D",
+          "text": "Fixen el sou del C1."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "Article 165.1. Les bases municipals no s'han llegides.",
+      "explanationsIncorrect": {
+        "A": "No poden modificar la llei.",
+        "C": "No s'han obert.",
+        "D": "El sou és el tema 10."
+      }
+    },
+    {
+      "id": "t11-l01-concepte-finalitats-q05",
+      "topic": 11,
+      "conceptId": "t11-l01-concepte-finalitats",
+      "lessonRef": "content/general/tema-11/llicons/01-concepte-finalitats.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 11, lliçó 1. La pròrroga de l'article 169.6:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Crea crèdits nous."
+        },
+        {
+          "key": "B",
+          "text": "Inclou sempre els programes que han d'acabar."
+        },
+        {
+          "key": "C",
+          "text": "És automàtica, amb els crèdits inicials, fins al pressupost nou."
+        },
+        {
+          "key": "D",
+          "text": "És un acord del taller."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "No afecta programes que acaben ni crèdits amb ingressos específics o afectats.",
+      "explanationsIncorrect": {
+        "A": "No crea crèdit.",
+        "B": "Aquests programes en queden fora.",
+        "D": "No la dicta el taller."
+      }
+    },
+    {
+      "id": "t11-l01-concepte-finalitats-q06",
+      "topic": 11,
+      "conceptId": "t11-l01-concepte-finalitats",
+      "lessonRef": "content/general/tema-11/llicons/01-concepte-finalitats.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 11, lliçó 1. L'equilibri inicial:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Cada pressupost integrat s'aprova sense dèficit inicial."
+        },
+        {
+          "key": "B",
+          "text": "Permet dèficit lliure."
+        },
+        {
+          "key": "C",
+          "text": "És un percentatge de la Llei orgànica 2/2012 ja transcrit."
+        },
+        {
+          "key": "D",
+          "text": "És el romanent de tresoreria."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Article 165.4. La llei orgànica no s'ha oberta.",
+      "explanationsIncorrect": {
+        "B": "No és lliure.",
+        "C": "No se n'ha transcrit el percentatge.",
+        "D": "El romanent és de la liquidació."
+      }
+    },
+    {
+      "id": "t11-l01-concepte-finalitats-q07",
+      "topic": 11,
+      "conceptId": "t11-l01-concepte-finalitats",
+      "lessonRef": "content/general/tema-11/llicons/01-concepte-finalitats.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 11, lliçó 1. La coordinació que s'ha llegit:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "És un article que digui literalment mecanisme general."
+        },
+        {
+          "key": "B",
+          "text": "La fa el cap del taller."
+        },
+        {
+          "key": "C",
+          "text": "És el capítol 2."
+        },
+        {
+          "key": "D",
+          "text": "És la del pla d'inversions amb el planejament, si escau."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Article 166.2. L'enunciat oficial fa servir l'expressió, però no s'atribueix a un article que no la escriu.",
+      "explanationsIncorrect": {
+        "A": "No s'ha trobat aquesta frase com a article.",
+        "B": "No és competència del taller.",
+        "C": "El capítol 2 és econòmic."
+      }
+    },
+    {
+      "id": "t11-l01-concepte-finalitats-q08",
+      "topic": 11,
+      "conceptId": "t11-l01-concepte-finalitats",
+      "lessonRef": "content/general/tema-11/llicons/01-concepte-finalitats.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Tema 11, lliçó 1. La no afectació:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Tot ingrés està afectat a una reparació."
+        },
+        {
+          "key": "B",
+          "text": "Els recursos financen el conjunt de les obligacions, llevat d'ingressos específics afectats."
+        },
+        {
+          "key": "C",
+          "text": "Prohibeix les devolucions d'ingressos indeguts."
+        },
+        {
+          "key": "D",
+          "text": "És el capítol 9."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "Article 165.2 i 165.3.",
+      "explanationsIncorrect": {
+        "A": "L'afectació és l'excepció.",
+        "C": "Les devolucions indegudes s'exceptuen de l'import íntegre.",
+        "D": "El capítol 9 és passius."
+      }
+    },
+    {
+      "id": "t11-l01-concepte-finalitats-q09",
+      "topic": 11,
+      "conceptId": "t11-l01-concepte-finalitats",
+      "lessonRef": "content/general/tema-11/llicons/01-concepte-finalitats.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Tema 11, lliçó 1. L'actualització del 7 d'octubre de 2026:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Canvia la definició de pressupost."
+        },
+        {
+          "key": "B",
+          "text": "Fixa el crèdit de manteniment."
+        },
+        {
+          "key": "C",
+          "text": "És de l'impost sobre béns immobles, no de l'article 162."
+        },
+        {
+          "key": "D",
+          "text": "Encara no té efectes en cap impost."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Els efectes de l'IBI són per als períodes que s'inicien a partir del 8 d'octubre de 2026.",
+      "explanationsIncorrect": {
+        "A": "L'article 162 no és aquest precepte.",
+        "B": "No hi ha crèdit municipal.",
+        "D": "La nota d'efectes existeix per a l'impost."
+      }
+    },
+    {
+      "id": "t11-l01-concepte-finalitats-q10",
+      "topic": 11,
+      "conceptId": "t11-l01-concepte-finalitats",
+      "lessonRef": "content/general/tema-11/llicons/01-concepte-finalitats.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Tema 11, lliçó 1. La unitat de caixa:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Centralitza els fons pressupostaris i extrapressupostaris."
+        },
+        {
+          "key": "B",
+          "text": "És el capítol 2."
+        },
+        {
+          "key": "C",
+          "text": "La decreta el contractista."
+        },
+        {
+          "key": "D",
+          "text": "És la classificació per programes."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Articles 194 i 196.",
+      "explanationsIncorrect": {
+        "B": "No és un capítol de despesa.",
+        "C": "No és de l'adjudicatari.",
+        "D": "La classificació per programes és una altra peça."
+      }
+    }
+  ]
+}

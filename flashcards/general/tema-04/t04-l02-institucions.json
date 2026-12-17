@@ -1,0 +1,13 @@
+{
+  "conceptId": "t04-l02-institucions",
+  "topic": 4,
+  "cards": [
+    { "id": "t04-l02-fc01", "topic": 4, "lessonId": "t04-l02-institucions", "front": "Parlament: composició i mandat", "back": "De 100 a 150 diputats, per a quatre anys. No diu 135.", "tags": ["Parlament"] },
+    { "id": "t04-l02-fc02", "topic": 4, "lessonId": "t04-l02-institucions", "front": "Quòrum i acord", "back": "Presència de la majoria absoluta. Acord ordinari: majoria simple dels presents.", "tags": ["Parlament"] },
+    { "id": "t04-l02-fc03", "topic": 4, "lessonId": "t04-l02-institucions", "front": "Majories qualificades", "back": "Llei electoral: dues terceres parts. Reglament i lleis de desenvolupament bàsic: majoria absoluta, llevat d'una altra de l'Estatut.", "tags": ["majories"] },
+    { "id": "t04-l02-fc04", "topic": 4, "lessonId": "t04-l02-institucions", "front": "Investidura fallida", "back": "Dos mesos des de la primera votació sense elecció: dissolució automàtica. Eleccions entre 40 i 60 dies. La majoria d'investidura no és a l'article 67.", "tags": ["president"] },
+    { "id": "t04-l02-fc05", "topic": 4, "lessonId": "t04-l02-institucions", "front": "Síndic de Greuges", "back": "Tres cinquenes parts. Nul «con carácter exclusivo». No és el Defensor del ROM, que és de quatre cinquenes parts.", "tags": ["Síndic"] },
+    { "id": "t04-l02-fc06", "topic": 4, "lessonId": "t04-l02-institucions", "front": "Article 76.4", "back": "Anul·lat. No se'n reconstrueix el text.", "tags": ["Consell"] },
+    { "id": "t04-l02-fc07", "topic": 4, "lessonId": "t04-l02-institucions", "front": "Article 37.4", "back": "Els drets del títol I no creen competències ni poden reduir els drets fonamentals.", "tags": ["drets"] }
+  ]
+}

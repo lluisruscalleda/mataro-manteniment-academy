@@ -1,0 +1,356 @@
+{
+  "conceptId": "t07-l04",
+  "topic": 7,
+  "questions": [
+    {
+      "id": "t07-l04-q01",
+      "topic": 7,
+      "conceptId": "t07-l04",
+      "lessonRef": "content/general/tema-07/llicons/04-finalitzacio-silenci-caducitat.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Tema 7, lliçó 4. L'article 84.1 acaba el procediment per:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Només pel silenci."
+        },
+        {
+          "key": "B",
+          "text": "Només per la nota del tècnic."
+        },
+        {
+          "key": "C",
+          "text": "Resolució, desistiment, renúncia no prohibida i caducitat."
+        },
+        {
+          "key": "D",
+          "text": "La denúncia."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "També la impossibilitat material sobrevinguda, amb motivació.",
+      "explanationsIncorrect": {
+        "A": "El silenci no és la llista de l'article 84.",
+        "B": "La nota no és una forma de terminació.",
+        "D": "La denúncia inicia, no acaba."
+      }
+    },
+    {
+      "id": "t07-l04-q02",
+      "topic": 7,
+      "conceptId": "t07-l04",
+      "lessonRef": "content/general/tema-07/llicons/04-finalitzacio-silenci-caducitat.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Tema 7, lliçó 4. El silenci de l'article 24.1, sense excepció, és:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Estimatori."
+        },
+        {
+          "key": "B",
+          "text": "Sempre desestimatori."
+        },
+        {
+          "key": "C",
+          "text": "La caducitat de l'article 95."
+        },
+        {
+          "key": "D",
+          "text": "Una dispensa de resoldre."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Les excepcions estan escrites al mateix apartat.",
+      "explanationsIncorrect": {
+        "B": "Aquesta és l'excepció, no la regla.",
+        "C": "Són articles diferents.",
+        "D": "L'article 21 continua obligant."
+      }
+    },
+    {
+      "id": "t07-l04-q03",
+      "topic": 7,
+      "conceptId": "t07-l04",
+      "lessonRef": "content/general/tema-07/llicons/04-finalitzacio-silenci-caducitat.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Tema 7, lliçó 4. És desestimatori per l'article 24.1, entre d'altres:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Qualsevol avís de manteniment, sempre."
+        },
+        {
+          "key": "B",
+          "text": "La prova de l'article 77."
+        },
+        {
+          "key": "C",
+          "text": "L'esmena."
+        },
+        {
+          "key": "D",
+          "text": "La responsabilitat patrimonial i la transferència de facultats sobre el domini públic o el servei públic."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "També el medi ambient, el dret de petició, la impugnació i la revisió d'ofici a sol·licitud.",
+      "explanationsIncorrect": {
+        "A": "No hi ha aquesta regla general de l'avís.",
+        "B": "No és silenci.",
+        "C": "No és silenci."
+      }
+    },
+    {
+      "id": "t07-l04-q04",
+      "topic": 7,
+      "conceptId": "t07-l04",
+      "lessonRef": "content/general/tema-07/llicons/04-finalitzacio-silenci-caducitat.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 7, lliçó 4. En un sancionador d'ofici sense resolució notificada a temps:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "El silenci estima la sanció."
+        },
+        {
+          "key": "B",
+          "text": "Hi ha caducitat, article 25.1.b."
+        },
+        {
+          "key": "C",
+          "text": "L'article 95.1 obliga a esperar tres mesos d'advertiment al sancionat com si hagués paralitzat ell la sol·licitud."
+        },
+        {
+          "key": "D",
+          "text": "El tècnic imposa la multa."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "No és un procediment iniciat a sol·licitud.",
+      "explanationsIncorrect": {
+        "A": "L'article 25 no estima la sanció.",
+        "C": "Aquesta caducitat és la de l'interessat que paralitza una sol·licitud.",
+        "D": "No és competència del lloc."
+      }
+    },
+    {
+      "id": "t07-l04-q05",
+      "topic": 7,
+      "conceptId": "t07-l04",
+      "lessonRef": "content/general/tema-07/llicons/04-finalitzacio-silenci-caducitat.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 7, lliçó 4. L'article 95.1:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "És el termini supletori per resoldre."
+        },
+        {
+          "key": "B",
+          "text": "Produeix prescripció per si sol."
+        },
+        {
+          "key": "C",
+          "text": "Adverteix que, si l'interessat ha paralitzat el procediment, als tres mesos hi ha caducitat."
+        },
+        {
+          "key": "D",
+          "text": "És el rebuig electrònic."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "L'article 95.3 nega que la caducitat sigui prescripció.",
+      "explanationsIncorrect": {
+        "A": "Això és l'article 21.3.",
+        "B": "El precepte diu el contrari.",
+        "D": "És l'article 43.2."
+      }
+    },
+    {
+      "id": "t07-l04-q06",
+      "topic": 7,
+      "conceptId": "t07-l04",
+      "lessonRef": "content/general/tema-07/llicons/04-finalitzacio-silenci-caducitat.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 7, lliçó 4. Si el silenci és estimatori, la resolució posterior:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Només pot confirmar-lo, article 24.3.a."
+        },
+        {
+          "key": "B",
+          "text": "Pot revocar-lo lliurement."
+        },
+        {
+          "key": "C",
+          "text": "Ja no es pot dictar."
+        },
+        {
+          "key": "D",
+          "text": "La dicta el tècnic."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "L'obligació de resolució expressa continua.",
+      "explanationsIncorrect": {
+        "B": "Això seria el cas desestimatori, apartat 3.b.",
+        "C": "L'article 21 no desapareix.",
+        "D": "No és el lloc."
+      }
+    },
+    {
+      "id": "t07-l04-q07",
+      "topic": 7,
+      "conceptId": "t07-l04",
+      "lessonRef": "content/general/tema-07/llicons/04-finalitzacio-silenci-caducitat.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 7, lliçó 4. El desistiment amb un tercer personat:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Acaba sempre el mateix dia."
+        },
+        {
+          "key": "B",
+          "text": "És una denúncia."
+        },
+        {
+          "key": "C",
+          "text": "És el calendari d'inhàbils."
+        },
+        {
+          "key": "D",
+          "text": "No conclou si el tercer demana continuar en deu dies, article 94.4."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "L'acceptació de pla té aquesta excepció.",
+      "explanationsIncorrect": {
+        "A": "El tercer pot demanar la continuació.",
+        "B": "No és l'article 62.",
+        "C": "No és l'article 30."
+      }
+    },
+    {
+      "id": "t07-l04-q08",
+      "topic": 7,
+      "conceptId": "t07-l04",
+      "lessonRef": "content/general/tema-07/llicons/04-finalitzacio-silenci-caducitat.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Tema 7, lliçó 4. L'article 88.2 prohibeix:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Resoldre totes les qüestions."
+        },
+        {
+          "key": "B",
+          "text": "Agreujar la situació inicial en un procediment a sol·licitud."
+        },
+        {
+          "key": "C",
+          "text": "Notificar."
+        },
+        {
+          "key": "D",
+          "text": "Esmenar."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "La resolució ha de ser congruent amb la petició.",
+      "explanationsIncorrect": {
+        "A": "L'apartat 1 mana decidir-les.",
+        "C": "La notificació és obligatòria.",
+        "D": "L'esmena és una fase anterior."
+      }
+    },
+    {
+      "id": "t07-l04-q09",
+      "topic": 7,
+      "conceptId": "t07-l04",
+      "lessonRef": "content/general/tema-07/llicons/04-finalitzacio-silenci-caducitat.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Tema 7, lliçó 4. El certificat de silenci de l'article 24.4:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "El redacta el tècnic en vint-i-quatre hores."
+        },
+        {
+          "key": "B",
+          "text": "Substitueix la llei sectorial no llegida."
+        },
+        {
+          "key": "C",
+          "text": "S'expedeix d'ofici en quinze dies des que expira el termini màxim."
+        },
+        {
+          "key": "D",
+          "text": "És l'esmena de l'article 68."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "L'interessat també el pot demanar.",
+      "explanationsIncorrect": {
+        "A": "No és el termini ni el subjecte.",
+        "B": "No substitueix la norma del procediment.",
+        "D": "L'esmena és un tràmit anterior i d'una altra durada."
+      }
+    },
+    {
+      "id": "t07-l04-q10",
+      "topic": 7,
+      "conceptId": "t07-l04",
+      "lessonRef": "content/general/tema-07/llicons/04-finalitzacio-silenci-caducitat.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Tema 7, lliçó 4. Una ordenança municipal no llegida:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Impedeix afirmar el sentit del silenci d'aquell procediment concret."
+        },
+        {
+          "key": "B",
+          "text": "Sempre estima."
+        },
+        {
+          "key": "C",
+          "text": "Sempre desestima."
+        },
+        {
+          "key": "D",
+          "text": "Deroga l'article 21."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Es respon amb la regla i les excepcions de l'article 24, no amb un cas sectorial tancat.",
+      "explanationsIncorrect": {
+        "B": "No es pot dir sense la norma.",
+        "C": "No es pot dir sense la norma.",
+        "D": "No la deroga."
+      }
+    }
+  ]
+}

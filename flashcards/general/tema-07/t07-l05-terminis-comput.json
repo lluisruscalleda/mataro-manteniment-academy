@@ -1,0 +1,56 @@
+{
+  "conceptId": "t07-l05",
+  "topic": 7,
+  "cards": [
+    {
+      "id": "t07-l05-fc01",
+      "topic": 7,
+      "lessonId": "t07-l05",
+      "front": "Dies",
+      "back": "Hàbils, des de l'endemà. Dissabte, diumenge i festiu, fora.",
+      "tags": [
+        "còmput"
+      ]
+    },
+    {
+      "id": "t07-l05-fc02",
+      "topic": 7,
+      "lessonId": "t07-l05",
+      "front": "Darrer dia inhàbil",
+      "back": "Passa al primer hàbil següent.",
+      "tags": [
+        "còmput"
+      ]
+    },
+    {
+      "id": "t07-l05-fc03",
+      "topic": 7,
+      "lessonId": "t07-l05",
+      "front": "Registre",
+      "back": "Vint-i-quatre hores. Inhàbil: primera hora del primer hàbil següent.",
+      "tags": [
+        "registre"
+      ]
+    },
+    {
+      "id": "t07-l05-fc04",
+      "topic": 7,
+      "lessonId": "t07-l05",
+      "front": "Meitat",
+      "back": "Article 32: ampliació màxima. Article 33: reducció, excepte sol·licituds i recursos.",
+      "tags": [
+        "termini"
+      ]
+    },
+    {
+      "id": "t07-l05-fc05",
+      "topic": 7,
+      "lessonId": "t07-l05",
+      "front": "Tres mesos",
+      "back": "Només si la norma del procediment no fixa el termini màxim.",
+      "tags": [
+        "termini"
+      ]
+    }
+  ]
+}

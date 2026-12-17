@@ -1,0 +1,56 @@
+{
+  "conceptId": "t12-l03-competencies-organitzacio",
+  "topic": 12,
+  "cards": [
+    {
+      "id": "t12-l03-fc01",
+      "topic": 12,
+      "lessonId": "t12-l03",
+      "front": "Article 5 i 6",
+      "back": "Generalitat, i ens locals.",
+      "tags": [
+        "tema-12"
+      ]
+    },
+    {
+      "id": "t12-l03-fc02",
+      "topic": 12,
+      "lessonId": "t12-l03",
+      "front": "Article 6.2",
+      "back": "Finançament sense percentatge.",
+      "tags": [
+        "tema-12"
+      ]
+    },
+    {
+      "id": "t12-l03-fc03",
+      "topic": 12,
+      "lessonId": "t12-l03",
+      "front": "Institut",
+      "back": "Departament d'igualtat i feminismes, des de l'01/01/2022.",
+      "tags": [
+        "tema-12"
+      ]
+    },
+    {
+      "id": "t12-l03-fc04",
+      "topic": 12,
+      "lessonId": "t12-l03",
+      "front": "Presidència",
+      "back": "Article 7.4: òrgans que lideren. No és l'Institut.",
+      "tags": [
+        "tema-12"
+      ]
+    },
+    {
+      "id": "t12-l03-fc05",
+      "topic": 12,
+      "lessonId": "t12-l03",
+      "front": "Article 8",
+      "back": "Òrgan de la Generalitat. No és el ROM.",
+      "tags": [
+        "tema-12"
+      ]
+    }
+  ]
+}

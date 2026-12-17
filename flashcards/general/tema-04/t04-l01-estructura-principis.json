@@ -1,0 +1,13 @@
+{
+  "conceptId": "t04-l01-estructura-principis",
+  "topic": 4,
+  "cards": [
+    { "id": "t04-l01-fc01", "topic": 4, "lessonId": "t04-l01-estructura-principis", "front": "Vigència de la Llei orgànica 6/2006", "back": "Publicada al BOE el 20 de juliol de 2006. En vigor el 9 d'agost de 2006. Ratificada en referèndum, sense data a la capçalera.", "tags": ["vigència"] },
+    { "id": "t04-l01-fc02", "topic": 4, "lessonId": "t04-l01-estructura-principis", "front": "Preàmbul i nació", "back": "Les referències a Catalunya com a nació i a la realitat nacional no tenen eficàcia jurídica. STC 31/2010.", "tags": ["preàmbul"] },
+    { "id": "t04-l01-fc03", "topic": 4, "lessonId": "t04-l01-estructura-principis", "front": "Article 6.1 després de la sentència", "back": "Nul·la l'expressió «y preferente». Roman la llengua pròpia i d'ús normal.", "tags": ["llengua"] },
+    { "id": "t04-l01-fc04", "topic": 4, "lessonId": "t04-l01-estructura-principis", "front": "Llengües oficials", "back": "Català i castellà. Dret a usar-les. Dret i deure dels ciutadans de Catalunya de conèixer-les. Aranès, oficial.", "tags": ["llengua"] },
+    { "id": "t04-l01-fc05", "topic": 4, "lessonId": "t04-l01-estructura-principis", "front": "Símbols i capital", "back": "Quatre barres vermelles, Onze de Setembre, «Els segadors». Capital: Barcelona. L'article 8.1 només val amb el fonament 12.", "tags": ["símbols"] },
+    { "id": "t04-l01-fc06", "topic": 4, "lessonId": "t04-l01-estructura-principis", "front": "Reforma", "back": "Dues terceres parts del Parlament, llei orgànica i referèndum. Títols I i II: article 222. La resta: article 223.", "tags": ["reforma"] },
+    { "id": "t04-l01-fc07", "topic": 4, "lessonId": "t04-l01-estructura-principis", "front": "On no són les competències", "back": "No són l'article 148 ni el 149. Les matèries són als articles 116 a 173 de l'Estatut.", "tags": ["competències"] }
+  ]
+}

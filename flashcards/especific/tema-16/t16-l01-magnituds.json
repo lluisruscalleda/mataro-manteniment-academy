@@ -1,0 +1,61 @@
+{
+  "conceptId": "t16-l01-magnituds",
+  "topic": 16,
+  "cards": [
+    {
+      "id": "t16-l01-fc01",
+      "topic": 16,
+      "lessonId": "t16-l01",
+      "front": "Què pondera el flux lluminós?",
+      "back": "La radiació segons la resposta visual de referència; s’expressa en lm.",
+      "tags": [
+        "tema-16",
+        "magnituds"
+      ]
+    },
+    {
+      "id": "t16-l01-fc02",
+      "topic": 16,
+      "lessonId": "t16-l01",
+      "front": "Què descriuen les candeles?",
+      "back": "El flux per angle sòlid en una direcció.",
+      "tags": [
+        "tema-16",
+        "magnituds"
+      ]
+    },
+    {
+      "id": "t16-l01-fc03",
+      "topic": 16,
+      "lessonId": "t16-l01",
+      "front": "Quan coincideixen mitjana i valor a cada punt?",
+      "back": "Si la il·luminància és uniforme.",
+      "tags": [
+        "tema-16",
+        "magnituds"
+      ]
+    },
+    {
+      "id": "t16-l01-fc04",
+      "topic": 16,
+      "lessonId": "t16-l01",
+      "front": "Quina superfície intervé en la luminància?",
+      "back": "L’àrea aparent projectada perpendicularment a la mirada.",
+      "tags": [
+        "tema-16",
+        "magnituds"
+      ]
+    },
+    {
+      "id": "t16-l01-fc05",
+      "topic": 16,
+      "lessonId": "t16-l01",
+      "front": "Què passa amb la component directa si es triplica d?",
+      "back": "Amb font puntual, angle i intensitat constants, es divideix per nou.",
+      "tags": [
+        "tema-16",
+        "magnituds"
+      ]
+    }
+  ]
+}

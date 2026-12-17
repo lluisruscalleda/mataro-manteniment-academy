@@ -1,0 +1,66 @@
+{
+  "conceptId": "t14-l03-potencia-energia-joule",
+  "topic": 14,
+  "cards": [
+    {
+      "id": "t14-l03-fc01",
+      "lessonId": "t14-l03",
+      "topic": 14,
+      "conceptId": "t14-l03-potencia-energia-joule",
+      "front": "Quants joules té 1 Wh?",
+      "back": "3.600 J.",
+      "tags": [
+        "tema-14",
+        "potencia-energia-joule"
+      ]
+    },
+    {
+      "id": "t14-l03-fc02",
+      "lessonId": "t14-l03",
+      "topic": 14,
+      "conceptId": "t14-l03-potencia-energia-joule",
+      "front": "Què indica un wattímetre?",
+      "back": "Potència activa en watts.",
+      "tags": [
+        "tema-14",
+        "potencia-energia-joule"
+      ]
+    },
+    {
+      "id": "t14-l03-fc03",
+      "lessonId": "t14-l03",
+      "topic": 14,
+      "conceptId": "t14-l03-potencia-energia-joule",
+      "front": "Què representa el salt del comptador entre dues lectures sense reinici?",
+      "back": "L'energia consumida durant l'interval.",
+      "tags": [
+        "tema-14",
+        "potencia-energia-joule"
+      ]
+    },
+    {
+      "id": "t14-l03-fc04",
+      "lessonId": "t14-l03",
+      "topic": 14,
+      "conceptId": "t14-l03-potencia-energia-joule",
+      "front": "Efecte de triplicar I sobre la dissipació?",
+      "back": "Nou vegades la potència inicial si R és constant.",
+      "tags": [
+        "tema-14",
+        "potencia-energia-joule"
+      ]
+    },
+    {
+      "id": "t14-l03-fc05",
+      "lessonId": "t14-l03",
+      "topic": 14,
+      "conceptId": "t14-l03-potencia-energia-joule",
+      "front": "Què passa si tripliquem R amb tensió fixa?",
+      "back": "La potència dissipada queda reduïda a un terç.",
+      "tags": [
+        "tema-14",
+        "potencia-energia-joule"
+      ]
+    }
+  ]
+}

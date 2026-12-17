@@ -1,0 +1,61 @@
+{
+  "conceptId": "t16-l06-fitxa-repas",
+  "topic": 16,
+  "cards": [
+    {
+      "id": "t16-l06-fc01",
+      "topic": 16,
+      "lessonId": "t16-l06",
+      "front": "Què falta si només coneixes el flux emès i l’àrea?",
+      "back": "La fracció que arriba al pla i, per al nivell mantingut, la depreciació prevista.",
+      "tags": [
+        "tema-16",
+        "fitxa-repas"
+      ]
+    },
+    {
+      "id": "t16-l06-fc02",
+      "topic": 16,
+      "lessonId": "t16-l06",
+      "front": "Quin parell permet discutir la lectura d’un text brillant?",
+      "back": "Il·luminància al pla i contrast de luminàncies en la direcció de visió.",
+      "tags": [
+        "tema-16",
+        "fitxa-repas"
+      ]
+    },
+    {
+      "id": "t16-l06-fc03",
+      "topic": 16,
+      "lessonId": "t16-l06",
+      "front": "Poden coincidir els kelvins i no el Ra?",
+      "back": "Sí; aparença similar del blanc no implica igual reproducció de les mostres.",
+      "tags": [
+        "tema-16",
+        "fitxa-repas"
+      ]
+    },
+    {
+      "id": "t16-l06-fc04",
+      "topic": 16,
+      "lessonId": "t16-l06",
+      "front": "Ampliació: què no decideix l’estalvi en kWh?",
+      "back": "Que es mantingui el servei, el confort o el compliment del plec.",
+      "tags": [
+        "tema-16",
+        "fitxa-repas"
+      ]
+    },
+    {
+      "id": "t16-l06-fc05",
+      "topic": 16,
+      "lessonId": "t16-l06",
+      "front": "Ampliació: què no pot substituir una mitjana d’enllumenat normal?",
+      "back": "La comprovació específica d’emergència amb els seus punts i temps.",
+      "tags": [
+        "tema-16",
+        "fitxa-repas"
+      ]
+    }
+  ]
+}

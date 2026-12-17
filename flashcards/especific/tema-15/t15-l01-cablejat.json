@@ -1,0 +1,61 @@
+{
+  "conceptId": "t15-l01-cablejat",
+  "topic": 15,
+  "cards": [
+    {
+      "id": "t15-l01-fc01",
+      "topic": 15,
+      "lessonId": "t15-l01",
+      "front": "Què compta «unipolar»?",
+      "back": "Un únic conductor aïllat, encara que l'ànima contingui molts fils.",
+      "tags": [
+        "tema-15",
+        "cablejat"
+      ]
+    },
+    {
+      "id": "t15-l01-fc02",
+      "topic": 15,
+      "lessonId": "t15-l01",
+      "front": "Principal més suplementari independent?",
+      "back": "Doble aïllament. El reforçat ofereix protecció equivalent.",
+      "tags": [
+        "tema-15",
+        "cablejat"
+      ]
+    },
+    {
+      "id": "t15-l01-fc03",
+      "topic": 15,
+      "lessonId": "t15-l01",
+      "front": "Quin conductor actiu sol ser blau clar?",
+      "back": "El neutre. També es preveu el blau clar per a una fase destinada a passar a neutre.",
+      "tags": [
+        "tema-15",
+        "cablejat"
+      ]
+    },
+    {
+      "id": "t15-l01-fc04",
+      "topic": 15,
+      "lessonId": "t15-l01",
+      "front": "Què expressen els mm² del conductor?",
+      "back": "La secció nominal; no són el diàmetre exterior ni la intensitat.",
+      "tags": [
+        "tema-15",
+        "cablejat"
+      ]
+    },
+    {
+      "id": "t15-l01-fc05",
+      "topic": 15,
+      "lessonId": "t15-l01",
+      "front": "Per què importa l'agrupament?",
+      "back": "Condiciona la dissipació de calor i la intensitat admissible, com també la temperatura i el mètode d'instal·lació.",
+      "tags": [
+        "tema-15",
+        "cablejat"
+      ]
+    }
+  ]
+}

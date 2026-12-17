@@ -1,0 +1,427 @@
+{
+  "conceptId": "t15-l02-tubs-canals",
+  "topic": 15,
+  "lessonId": "t15-l02-tubs-canals",
+  "questions": [
+    {
+      "id": "t15-l02-tubs-canals-q01",
+      "topic": 15,
+      "conceptId": "t15-l02-tubs-canals",
+      "lessonId": "t15-l02-tubs-canals",
+      "lessonRef": "content/especific/tema-15/llicons/02-tubs-canals.md",
+      "block": "specific",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Quin detall identifica una canal protectora davant d'una safata oberta?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Base de material metàl·lic"
+        },
+        {
+          "key": "B",
+          "text": "Parets amb perforacions"
+        },
+        {
+          "key": "C",
+          "text": "Suport longitudinal de cables"
+        },
+        {
+          "key": "D",
+          "text": "Perfil amb tapa desmuntable"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "El perfil allotja els cables i es tanca amb la tapa.",
+      "explanationsIncorrect": {
+        "A": "El metall no defineix per si sol una canal.",
+        "B": "La canal pot tenir parets perforades o no.",
+        "C": "Aquesta descripció també pot correspondre a una safata."
+      },
+      "source": "Reial decret 842/2002, de 2 d’agost. REBT, BOE-A-2002-18099. Text consolidat, darrera actualització publicada el 03/09/2025. https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099 · ITC-BT-21, 3.1",
+      "normativeReference": "ITC-BT-21, 3.1",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t15-l02-tubs-canals-q02",
+      "topic": 15,
+      "conceptId": "t15-l02-tubs-canals",
+      "lessonId": "t15-l02-tubs-canals",
+      "lessonRef": "content/especific/tema-15/llicons/02-tubs-canals.md",
+      "block": "specific",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "A quina dimensió fa referència la denominació del tub protector?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Gruix de la paret"
+        },
+        {
+          "key": "B",
+          "text": "Secció del conductor més gran"
+        },
+        {
+          "key": "C",
+          "text": "Diàmetre exterior"
+        },
+        {
+          "key": "D",
+          "text": "Diàmetre interior mínim"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "És el criteri de denominació de la instrucció.",
+      "explanationsIncorrect": {
+        "A": "El gruix influeix en l'espai interior però no és la denominació.",
+        "B": "No és una dimensió pròpia del tub.",
+        "D": "El fabricant el declara separadament."
+      },
+      "source": "Reial decret 842/2002, de 2 d’agost. REBT, BOE-A-2002-18099. Text consolidat, darrera actualització publicada el 03/09/2025. https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099 · ITC-BT-21, 1.1",
+      "normativeReference": "ITC-BT-21, 1.1",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t15-l02-tubs-canals-q03",
+      "topic": 15,
+      "conceptId": "t15-l02-tubs-canals",
+      "lessonId": "t15-l02-tubs-canals",
+      "lessonRef": "content/especific/tema-15/llicons/02-tubs-canals.md",
+      "block": "specific",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Quina funció pot tenir un registre encara que no contingui cap empalmament?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Garantir per si sol la continuïtat del PE"
+        },
+        {
+          "key": "B",
+          "text": "Facilitar el pas i la retirada dels conductors"
+        },
+        {
+          "key": "C",
+          "text": "Substituir la coberta dels cables"
+        },
+        {
+          "key": "D",
+          "text": "Limitar la intensitat de la línia"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "Pot destinar-se exclusivament a aquesta finalitat.",
+      "explanationsIncorrect": {
+        "A": "L'existència de la caixa no demostra continuïtat.",
+        "C": "Un registre no canvia la construcció del cable.",
+        "D": "Això correspon a una protecció de sobreintensitat."
+      },
+      "source": "Reial decret 842/2002, de 2 d’agost. REBT, BOE-A-2002-18099. Text consolidat, darrera actualització publicada el 03/09/2025. https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099 · ITC-BT-21, 2.1",
+      "normativeReference": "ITC-BT-21, 2.1",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t15-l02-tubs-canals-q04",
+      "topic": 15,
+      "conceptId": "t15-l02-tubs-canals",
+      "lessonId": "t15-l02-tubs-canals",
+      "lessonRef": "content/especific/tema-15/llicons/02-tubs-canals.md",
+      "block": "specific",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Quin cable descriu correctament la condició de muntatge en safata de la ITC-BT-20?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Unipolar o multipolar, aïllat i amb coberta"
+        },
+        {
+          "key": "B",
+          "text": "Conductor nu si la safata és contínua"
+        },
+        {
+          "key": "C",
+          "text": "Unipolar aïllat sense coberta si la safata és metàl·lica"
+        },
+        {
+          "key": "D",
+          "text": "Només multipolar amb coberta"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "La instrucció exigeix coberta i admet ambdues configuracions.",
+      "explanationsIncorrect": {
+        "B": "El suport continu no aporta l'aïllament exigit.",
+        "C": "El material del suport no elimina la coberta.",
+        "D": "No se n'exclouen els unipolars amb coberta."
+      },
+      "source": "Reial decret 842/2002, de 2 d’agost. REBT, BOE-A-2002-18099. Text consolidat, darrera actualització publicada el 03/09/2025. https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099 · ITC-BT-20, 2.2.9",
+      "normativeReference": "ITC-BT-20, 2.2.9",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t15-l02-tubs-canals-q05",
+      "topic": 15,
+      "conceptId": "t15-l02-tubs-canals",
+      "lessonId": "t15-l02-tubs-canals",
+      "lessonRef": "content/especific/tema-15/llicons/02-tubs-canals.md",
+      "block": "specific",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "En una fitxa de tub metàl·lic accessible, quines dades s'han de poder justificar conjuntament?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Continuïtat del tub i substitució del PE pel tub"
+        },
+        {
+          "key": "B",
+          "text": "Terra del tub i ús del tub com a neutre"
+        },
+        {
+          "key": "C",
+          "text": "Aïllament dels cables i exempció de terra del tub"
+        },
+        {
+          "key": "D",
+          "text": "Posada a terra i continuïtat elèctrica del tub"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "L'apartat exigeix totes dues característiques.",
+      "explanationsIncorrect": {
+        "A": "La continuïtat no autoritza l'ús com a PE.",
+        "B": "El tub no pot assumir la funció de neutre.",
+        "C": "El requisit correspon al tub metàl·lic accessible."
+      },
+      "source": "Reial decret 842/2002, de 2 d’agost. REBT, BOE-A-2002-18099. Text consolidat, darrera actualització publicada el 03/09/2025. https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099 · ITC-BT-21, 2.1",
+      "normativeReference": "ITC-BT-21, 2.1",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t15-l02-tubs-canals-q06",
+      "topic": 15,
+      "conceptId": "t15-l02-tubs-canals",
+      "lessonId": "t15-l02-tubs-canals",
+      "lessonRef": "content/especific/tema-15/llicons/02-tubs-canals.md",
+      "block": "specific",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Quin mínim de tensió assignada cita el supòsit general de conductors aïllats sota tub protector?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "450/750 V"
+        },
+        {
+          "key": "B",
+          "text": "230/400 V"
+        },
+        {
+          "key": "C",
+          "text": "0,6/1 kV"
+        },
+        {
+          "key": "D",
+          "text": "300/500 V"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "És el mínim del 2.2.1 i el tub ha de complir la ITC-BT-21.",
+      "explanationsIncorrect": {
+        "B": "És una referència habitual de xarxa, no el mínim d'aquest apartat.",
+        "C": "Correspon al mínim de la fixació directa sobre paret del 2.2.2.",
+        "D": "És el mínim d'un supòsit específic de canal amb coberta estanca."
+      },
+      "source": "Reial decret 842/2002, de 2 d’agost. REBT, BOE-A-2002-18099. Text consolidat, darrera actualització publicada el 03/09/2025. https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099 · ITC-BT-20, 2.2.1",
+      "normativeReference": "ITC-BT-20, 2.2.1",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t15-l02-tubs-canals-q07",
+      "topic": 15,
+      "conceptId": "t15-l02-tubs-canals",
+      "lessonId": "t15-l02-tubs-canals",
+      "lessonRef": "content/especific/tema-15/llicons/02-tubs-canals.md",
+      "block": "specific",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Un plànol mostra 15 m rectes entre dos registres i tres corbes en angle entre els dos següents. Quina lectura és correcta només respecte d'aquests límits?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Les corbes s'han de sumar als metres del tram anterior"
+        },
+        {
+          "key": "B",
+          "text": "El tram recte supera el màxim per un metre"
+        },
+        {
+          "key": "C",
+          "text": "Tots dos trams són als màxims admesos"
+        },
+        {
+          "key": "D",
+          "text": "Només s'admeten dues corbes entre registres"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "No se superen ni 15 m en recta ni tres corbes entre registres.",
+      "explanationsIncorrect": {
+        "A": "Són criteris diferents i afecten parelles de registres diferents.",
+        "B": "El límit és 15 m, no 14 m.",
+        "D": "S'hi permeten fins a tres corbes en angle."
+      },
+      "source": "Reial decret 842/2002, de 2 d’agost. REBT, BOE-A-2002-18099. Text consolidat, darrera actualització publicada el 03/09/2025. https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099 · ITC-BT-21, 2.1",
+      "normativeReference": "ITC-BT-21, 2.1",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t15-l02-tubs-canals-q08",
+      "topic": 15,
+      "conceptId": "t15-l02-tubs-canals",
+      "lessonId": "t15-l02-tubs-canals",
+      "lessonRef": "content/especific/tema-15/llicons/02-tubs-canals.md",
+      "block": "specific",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "La fitxa d'una canal acredita IP4X però indica tapa sense eines. Quina condició és aplicable?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Cable amb qualsevol coberta a partir de 300/500 V"
+        },
+        {
+          "key": "B",
+          "text": "Conductor aïllat sota coberta estanca, mínim 300/500 V"
+        },
+        {
+          "key": "C",
+          "text": "Conductor sense coberta si la tensió assignada és superior a 750 V"
+        },
+        {
+          "key": "D",
+          "text": "Conductor aïllat sense coberta de 450/750 V pel grau IP"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "La tapa sense eines ja activa aquest supòsit.",
+      "explanationsIncorrect": {
+        "A": "Cal que la coberta sigui estanca.",
+        "C": "Augmentar la tensió assignada no acredita estanquitat.",
+        "D": "Per a aquest cas favorable falta la classificació de tapa amb eines."
+      },
+      "source": "Reial decret 842/2002, de 2 d’agost. REBT, BOE-A-2002-18099. Text consolidat, darrera actualització publicada el 03/09/2025. https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099 · ITC-BT-21, 3.1; ITC-BT-20, 2.2.7",
+      "normativeReference": "ITC-BT-21, 3.1; ITC-BT-20, 2.2.7",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t15-l02-tubs-canals-q09",
+      "topic": 15,
+      "conceptId": "t15-l02-tubs-canals",
+      "lessonId": "t15-l02-tubs-canals",
+      "lessonRef": "content/especific/tema-15/llicons/02-tubs-canals.md",
+      "block": "specific",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Un tram elèctric és sota una conducció que pot condensar aigua, a 4 cm entre superfícies. Quina conclusió és defensable?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "La separació superior a 3 cm resol tots els riscos"
+        },
+        {
+          "key": "B",
+          "text": "Només cal comprovar el risc de calor"
+        },
+        {
+          "key": "C",
+          "text": "La disposició és inadmissible fins i tot si hi ha mesures de protecció"
+        },
+        {
+          "key": "D",
+          "text": "Cal acreditar mesures contra els efectes de la condensació"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Superar els 3 cm no eximeix de la protecció en aquest emplaçament.",
+      "explanationsIncorrect": {
+        "A": "La regla geomètrica no cobreix la condensació.",
+        "B": "La condensació té un tractament propi.",
+        "C": "L'apartat preveu una excepció si es prenen mesures necessàries."
+      },
+      "source": "Reial decret 842/2002, de 2 d’agost. REBT, BOE-A-2002-18099. Text consolidat, darrera actualització publicada el 03/09/2025. https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099 · ITC-BT-20, 2.1.1",
+      "normativeReference": "ITC-BT-20, 2.1.1",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t15-l02-tubs-canals-q10",
+      "topic": 15,
+      "conceptId": "t15-l02-tubs-canals",
+      "lessonId": "t15-l02-tubs-canals",
+      "lessonRef": "content/especific/tema-15/llicons/02-tubs-canals.md",
+      "block": "specific",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Dos ramals resulten difícils de distingir i un moble fix impedeix accedir a les connexions. Què ha de recollir la revisió?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Una nota verbal amb el recorregut aproximat"
+        },
+        {
+          "key": "B",
+          "text": "Només la manca d'etiquetes, perquè el plànol substitueix l'accés"
+        },
+        {
+          "key": "C",
+          "text": "Plànol amb identificació llegible i indeleble i incidència d'accés"
+        },
+        {
+          "key": "D",
+          "text": "Només el moble, perquè els ramals poden ser idèntics"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "La identificació difícil i l'accessibilitat són requisits diferents.",
+      "explanationsIncorrect": {
+        "A": "No compleix la identificació duradora ni resol l'obstacle.",
+        "B": "Un plànol no permet accedir físicament a les connexions.",
+        "D": "Quan és difícil identificar-los, cal plànol amb marques adequades."
+      },
+      "source": "Reial decret 842/2002, de 2 d’agost. REBT, BOE-A-2002-18099. Text consolidat, darrera actualització publicada el 03/09/2025. https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099 · ITC-BT-20, 2.1.2 i 2.1.3",
+      "normativeReference": "ITC-BT-20, 2.1.2 i 2.1.3",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    }
+  ]
+}

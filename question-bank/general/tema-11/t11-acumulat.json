@@ -1,0 +1,1056 @@
+{
+  "conceptId": "t11-acumulat",
+  "topic": 11,
+  "questions": [
+    {
+      "id": "t11-acumulat-q01",
+      "topic": 11,
+      "conceptId": "t11-acumulat",
+      "lessonRef": "content/general/tema-11/llicons/05-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 11. L'enunciat del tema 11 demana:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "El sou del funcionari."
+        },
+        {
+          "key": "B",
+          "text": "La Llei 17/2015."
+        },
+        {
+          "key": "C",
+          "text": "El pressupost com a instrument de planificació, administració, gestió i coordinació, i les finalitats."
+        },
+        {
+          "key": "D",
+          "text": "El pressupost d'obra com a tema 34."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "El tema 10 és el personal. El 12 és la igualtat. El 34 és l'obra.",
+      "explanationsIncorrect": {
+        "A": "És el tema 10.",
+        "B": "És el tema 12.",
+        "D": "No es confonen."
+      }
+    },
+    {
+      "id": "t11-acumulat-q02",
+      "topic": 11,
+      "conceptId": "t11-acumulat",
+      "lessonRef": "content/general/tema-11/llicons/05-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 11. Article 162 i article 21:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "L'un defineix el pressupost. L'altre separa conservació i reparació important."
+        },
+        {
+          "key": "B",
+          "text": "Són el mateix."
+        },
+        {
+          "key": "C",
+          "text": "Tots dos fixen euros de Mataró."
+        },
+        {
+          "key": "D",
+          "text": "Són fases de pagament."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Són normes diferents.",
+      "explanationsIncorrect": {
+        "B": "No coincideixen.",
+        "C": "No hi ha euros municipals.",
+        "D": "Les fases són l'article 184."
+      }
+    },
+    {
+      "id": "t11-acumulat-q03",
+      "topic": 11,
+      "conceptId": "t11-acumulat",
+      "lessonRef": "content/general/tema-11/llicons/05-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 11. Any natural i pla de quatre anys:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "El pla deroga l'article 163."
+        },
+        {
+          "key": "B",
+          "text": "Són el tema 34."
+        },
+        {
+          "key": "C",
+          "text": "Són el capítol 5."
+        },
+        {
+          "key": "D",
+          "text": "Conviuen. El pla no substitueix l'exercici."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Articles 163 i 166.",
+      "explanationsIncorrect": {
+        "A": "No el deroga.",
+        "B": "L'obra és un altre tema.",
+        "C": "El 5 és el fons de contingència."
+      }
+    },
+    {
+      "id": "t11-acumulat-q04",
+      "topic": 11,
+      "conceptId": "t11-acumulat",
+      "lessonRef": "content/general/tema-11/llicons/05-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 11. Capítols 2 i 6:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Personal i passius."
+        },
+        {
+          "key": "B",
+          "text": "Corrent en béns i serveis, i inversions reals."
+        },
+        {
+          "key": "C",
+          "text": "Dos programes."
+        },
+        {
+          "key": "D",
+          "text": "Dues fases."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "La frontera de la reparació és l'article 21.",
+      "explanationsIncorrect": {
+        "A": "Són els capítols 1 i 9.",
+        "C": "No són programes.",
+        "D": "No són les fases A i D."
+      }
+    },
+    {
+      "id": "t11-acumulat-q05",
+      "topic": 11,
+      "conceptId": "t11-acumulat",
+      "lessonRef": "content/general/tema-11/llicons/05-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 11. Programa 165 i capítol 2:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Són el mateix codi."
+        },
+        {
+          "key": "B",
+          "text": "El 165 és un import."
+        },
+        {
+          "key": "C",
+          "text": "Poden concórrer: finalitat d'enllumenat i naturalesa corrent."
+        },
+        {
+          "key": "D",
+          "text": "El capítol 2 és un programa."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "L'aplicació els uneix. No s'ha llegit el pressupost real.",
+      "explanationsIncorrect": {
+        "A": "Responen preguntes diferents.",
+        "B": "No és un euro.",
+        "D": "El capítol és econòmic."
+      }
+    },
+    {
+      "id": "t11-acumulat-q06",
+      "topic": 11,
+      "conceptId": "t11-acumulat",
+      "lessonRef": "content/general/tema-11/llicons/05-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 11. Set encàrrecs sense dades:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "No es tanquen en un capítol únic."
+        },
+        {
+          "key": "B",
+          "text": "Són tots capítol 2."
+        },
+        {
+          "key": "C",
+          "text": "Són tots capítol 6."
+        },
+        {
+          "key": "D",
+          "text": "Són tots el 227.99."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Cal saber l'increment de capacitat, rendiment, eficiència o vida útil.",
+      "explanationsIncorrect": {
+        "B": "La conservació no és automàtica.",
+        "C": "La inversió tampoc.",
+        "D": "El tercer no tria el capítol."
+      }
+    },
+    {
+      "id": "t11-acumulat-q07",
+      "topic": 11,
+      "conceptId": "t11-acumulat",
+      "lessonRef": "content/general/tema-11/llicons/05-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 11. Fases A, D, O i P:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Aprovar, publicar, prorrogar i liquidar."
+        },
+        {
+          "key": "B",
+          "text": "Quatre capítols."
+        },
+        {
+          "key": "C",
+          "text": "Quatre programes."
+        },
+        {
+          "key": "D",
+          "text": "Autoritzar, disposar, reconèixer i ordenar el pagament."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Articles 184 i 52 a 58 del reglament.",
+      "explanationsIncorrect": {
+        "A": "Això és el cicle d'aprovació.",
+        "B": "No són capítols.",
+        "C": "No són programes."
+      }
+    },
+    {
+      "id": "t11-acumulat-q08",
+      "topic": 11,
+      "conceptId": "t11-acumulat",
+      "lessonRef": "content/general/tema-11/llicons/05-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 11. Nul·litat sense crèdit:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Article 162, que fixa imports."
+        },
+        {
+          "key": "B",
+          "text": "Article 173.5."
+        },
+        {
+          "key": "C",
+          "text": "Article 21, sempre."
+        },
+        {
+          "key": "D",
+          "text": "La decideix el contractista."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "L'acord que supera el crèdit és nul de ple dret.",
+      "explanationsIncorrect": {
+        "A": "L'article 162 no posa imports.",
+        "C": "L'article 21 classifica.",
+        "D": "No és competència de l'adjudicatari."
+      }
+    },
+    {
+      "id": "t11-acumulat-q09",
+      "topic": 11,
+      "conceptId": "t11-acumulat",
+      "lessonRef": "content/general/tema-11/llicons/05-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 11. Cap euro d'aquest tema:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "És el crèdit municipal vigent."
+        },
+        {
+          "key": "B",
+          "text": "És el sou del C1."
+        },
+        {
+          "key": "C",
+          "text": "No és el pressupost de Mataró ni una factura."
+        },
+        {
+          "key": "D",
+          "text": "És el 5 per cent de l'article 177 aplicat a una obra real."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Les unitats dels exercicis són hipòtesis. Els percentatges legals es diuen com a norma, no com a càlcul municipal.",
+      "explanationsIncorrect": {
+        "A": "No s'ha obert.",
+        "B": "El sou no és aquest tema.",
+        "D": "No s'aplica a una obra concreta."
+      }
+    },
+    {
+      "id": "t11-acumulat-q10",
+      "topic": 11,
+      "conceptId": "t11-acumulat",
+      "lessonRef": "content/general/tema-11/llicons/05-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 11. Pròrroga:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Crèdits inicials, fins al pressupost nou, amb excepcions."
+        },
+        {
+          "key": "B",
+          "text": "Crèdits definitius duplicats."
+        },
+        {
+          "key": "C",
+          "text": "La decreta el taller."
+        },
+        {
+          "key": "D",
+          "text": "Inclou els ingressos afectats."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Article 169.6.",
+      "explanationsIncorrect": {
+        "B": "No duplica el definitiu.",
+        "C": "És automàtica.",
+        "D": "Els afectats en queden fora."
+      }
+    },
+    {
+      "id": "t11-acumulat-q11",
+      "topic": 11,
+      "conceptId": "t11-acumulat",
+      "lessonRef": "content/general/tema-11/llicons/05-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 11. Bases de Mataró:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Ja fixen el capítol de cada reparació."
+        },
+        {
+          "key": "B",
+          "text": "Deroguen l'article 172."
+        },
+        {
+          "key": "C",
+          "text": "Són l'Ordre de 2008."
+        },
+        {
+          "key": "D",
+          "text": "No s'han llegides. No se'n cita el règim de transferències."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "L'article 179 remet el règim de transferències a les bases.",
+      "explanationsIncorrect": {
+        "A": "No s'han obert.",
+        "B": "No poden modificar la llei econòmica.",
+        "C": "L'ordre és estatal."
+      }
+    },
+    {
+      "id": "t11-acumulat-q12",
+      "topic": 11,
+      "conceptId": "t11-acumulat",
+      "lessonRef": "content/general/tema-11/llicons/05-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 11. Article 174.3:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Percentatges d'una coberta."
+        },
+        {
+          "key": "B",
+          "text": "70, 60 i 50 per cent en els exercicis futurs dels paràgrafs a i e."
+        },
+        {
+          "key": "C",
+          "text": "El quòrum no llegit."
+        },
+        {
+          "key": "D",
+          "text": "Minoracions de l'article 193 bis."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "El Ple els pot elevar, apartat 5. La cita de contractes del precepte continua sent la del consolidat.",
+      "explanationsIncorrect": {
+        "A": "No són una obra.",
+        "C": "L'article 47.3 no s'ha rellegit.",
+        "D": "L'article 193 bis és 25, 50, 75 i 100."
+      }
+    },
+    {
+      "id": "t11-acumulat-q13",
+      "topic": 11,
+      "conceptId": "t11-acumulat",
+      "lessonRef": "content/general/tema-11/llicons/05-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 11. Liquidació:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Abans del 15 de setembre, que és un altre termini."
+        },
+        {
+          "key": "B",
+          "text": "L'aprova el taller."
+        },
+        {
+          "key": "C",
+          "text": "Abans de l'1 de març. L'aprova el president."
+        },
+        {
+          "key": "D",
+          "text": "És l'autorització."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "El 15 de setembre és l'enviament de les societats, article 168.3.",
+      "explanationsIncorrect": {
+        "A": "No és la data de la liquidació.",
+        "B": "No és el taller.",
+        "D": "L'autorització és una fase de despesa."
+      }
+    },
+    {
+      "id": "t11-acumulat-q14",
+      "topic": 11,
+      "conceptId": "t11-acumulat",
+      "lessonRef": "content/general/tema-11/llicons/05-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 11. Unitat de caixa i aplicació:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "La caixa centralitza fons. L'aplicació uneix programa i economia."
+        },
+        {
+          "key": "B",
+          "text": "Són el mateix."
+        },
+        {
+          "key": "C",
+          "text": "Totes dues les fixa el contractista."
+        },
+        {
+          "key": "D",
+          "text": "Són el capítol 5."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Articles 196 i 167.4.",
+      "explanationsIncorrect": {
+        "B": "No coincideixen.",
+        "C": "No són de l'adjudicatari.",
+        "D": "El 5 és el fons."
+      }
+    },
+    {
+      "id": "t11-acumulat-q15",
+      "topic": 11,
+      "conceptId": "t11-acumulat",
+      "lessonRef": "content/general/tema-11/llicons/05-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 11. Concepte 227.06:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Tota contractació externa."
+        },
+        {
+          "key": "B",
+          "text": "La conservació ordinària de l'article 21."
+        },
+        {
+          "key": "C",
+          "text": "Un ingrés del capítol 3."
+        },
+        {
+          "key": "D",
+          "text": "Estudis que, si van a un projecte d'inversió, s'imputen al capítol 6."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "No es generalitza a qualsevol contracte.",
+      "explanationsIncorrect": {
+        "A": "El concepte 227 sencer no és aquest subconcepte.",
+        "B": "L'article 21 és conservació.",
+        "C": "El capítol 3 d'ingressos són taxes i preus."
+      }
+    },
+    {
+      "id": "t11-acumulat-q16",
+      "topic": 11,
+      "conceptId": "t11-acumulat",
+      "lessonRef": "content/general/tema-11/llicons/05-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 11. Ús general i servei:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Conceptes 212 i 213, que ja són el capítol 6."
+        },
+        {
+          "key": "B",
+          "text": "Article 61 i article 63."
+        },
+        {
+          "key": "C",
+          "text": "Programes 165 i 163, que són capítols."
+        },
+        {
+          "key": "D",
+          "text": "Fases O i P."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "212 i 213 són conservació del capítol 2.",
+      "explanationsIncorrect": {
+        "A": "No són el 6.",
+        "C": "Són programes, no capítols.",
+        "D": "Són execució."
+      }
+    },
+    {
+      "id": "t11-acumulat-q17",
+      "topic": 11,
+      "conceptId": "t11-acumulat",
+      "lessonRef": "content/general/tema-11/llicons/05-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 11. Crèdit inicial i definitiu:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Són sinònims."
+        },
+        {
+          "key": "B",
+          "text": "El definitiu el crea l'ordre de treball."
+        },
+        {
+          "key": "C",
+          "text": "El segon incorpora les modificacions."
+        },
+        {
+          "key": "D",
+          "text": "El inicial és la factura."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Article 8 de l'ordre.",
+      "explanationsIncorrect": {
+        "A": "Les modificacions els separen.",
+        "B": "L'ordre no crea crèdit.",
+        "D": "La factura no és el crèdit inicial."
+      }
+    },
+    {
+      "id": "t11-acumulat-q18",
+      "topic": 11,
+      "conceptId": "t11-acumulat",
+      "lessonRef": "content/general/tema-11/llicons/05-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 11. Article 175:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Anul·la el crèdit no obligat a fi d'exercici, amb les excepcions de l'article 182."
+        },
+        {
+          "key": "B",
+          "text": "El converteix en sou."
+        },
+        {
+          "key": "C",
+          "text": "El prorroga tot."
+        },
+        {
+          "key": "D",
+          "text": "És el fons de contingència."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "La incorporació no és universal.",
+      "explanationsIncorrect": {
+        "B": "No és el capítol 1.",
+        "C": "La pròrroga és un altre article i no salva qualsevol crèdit.",
+        "D": "El fons és el capítol 5."
+      }
+    },
+    {
+      "id": "t11-acumulat-q19",
+      "topic": 11,
+      "conceptId": "t11-acumulat",
+      "lessonRef": "content/general/tema-11/llicons/05-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 11. Informe d'intervenció en un crèdit extraordinari:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "El substitueix el cap del taller."
+        },
+        {
+          "key": "B",
+          "text": "No existeix."
+        },
+        {
+          "key": "C",
+          "text": "És la fase P."
+        },
+        {
+          "key": "D",
+          "text": "És previ a l'aprovació del Ple."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Article 177.2.",
+      "explanationsIncorrect": {
+        "A": "El Ple aprova.",
+        "B": "L'informe hi és.",
+        "C": "L'ordenació del pagament és una altra fase."
+      }
+    },
+    {
+      "id": "t11-acumulat-q20",
+      "topic": 11,
+      "conceptId": "t11-acumulat",
+      "lessonRef": "content/general/tema-11/llicons/05-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 11. Devolucions d'ingressos indeguts:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Són capítol 6."
+        },
+        {
+          "key": "B",
+          "text": "S'exceptuen de la prohibició d'atendre obligacions rebaixant drets."
+        },
+        {
+          "key": "C",
+          "text": "Són nul·les sempre."
+        },
+        {
+          "key": "D",
+          "text": "Les decideix el taller."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "Article 165.3.",
+      "explanationsIncorrect": {
+        "A": "No són inversió.",
+        "C": "El precepte les exceptua.",
+        "D": "No són competència del taller."
+      }
+    },
+    {
+      "id": "t11-acumulat-q21",
+      "topic": 11,
+      "conceptId": "t11-acumulat",
+      "lessonRef": "content/general/tema-11/llicons/05-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 11. Societats de capital íntegre:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Són organismes autònoms per definició."
+        },
+        {
+          "key": "B",
+          "text": "No remeten res."
+        },
+        {
+          "key": "C",
+          "text": "Entren als estats de previsió de l'article 164."
+        },
+        {
+          "key": "D",
+          "text": "Aproven el pressupost del Ple."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Han de remetre previsions abans del 15 de setembre, article 168.3.",
+      "explanationsIncorrect": {
+        "A": "L'organisme autònom és una altra lletra.",
+        "B": "Sí que remeten.",
+        "D": "L'aprovació és del Ple de la corporació."
+      }
+    },
+    {
+      "id": "t11-acumulat-q22",
+      "topic": 11,
+      "conceptId": "t11-acumulat",
+      "lessonRef": "content/general/tema-11/llicons/05-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 11. Article 172.1:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "El crèdit només serveix per a la finalitat autoritzada."
+        },
+        {
+          "key": "B",
+          "text": "Permet canviar de coberta a enllumenat sense modificació."
+        },
+        {
+          "key": "C",
+          "text": "És la llibertat del gestor."
+        },
+        {
+          "key": "D",
+          "text": "És un principi que l'ordre deroga."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Cal una modificació degudament aprovada per canviar la finalitat.",
+      "explanationsIncorrect": {
+        "B": "El canvi de finalitat no és lliure.",
+        "C": "El gestor no disposa del crèdit fora de la finalitat.",
+        "D": "L'ordre no deroga l'article 172."
+      }
+    },
+    {
+      "id": "t11-acumulat-q23",
+      "topic": 11,
+      "conceptId": "t11-acumulat",
+      "lessonRef": "content/general/tema-11/llicons/05-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 11. Prioritat del pla de fons:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "L'obra que el taller triï."
+        },
+        {
+          "key": "B",
+          "text": "El capítol 6 sempre."
+        },
+        {
+          "key": "C",
+          "text": "El contractista."
+        },
+        {
+          "key": "D",
+          "text": "Personal i obligacions d'exercicis anteriors."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Article 187.",
+      "explanationsIncorrect": {
+        "A": "No és discrecional del taller.",
+        "B": "No és un capítol privilegiat fora del precepte.",
+        "C": "No ho fixa l'adjudicatari."
+      }
+    },
+    {
+      "id": "t11-acumulat-q24",
+      "topic": 11,
+      "conceptId": "t11-acumulat",
+      "lessonRef": "content/general/tema-11/llicons/05-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 11. Llei 18/2001 a l'article 165.1:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "S'ha substituït en aquest article pel text sencer de la Llei orgànica 2/2012."
+        },
+        {
+          "key": "B",
+          "text": "És la cita que el consolidat llegit encara conté."
+        },
+        {
+          "key": "C",
+          "text": "No existeix."
+        },
+        {
+          "key": "D",
+          "text": "És l'Ordre de 2008."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "La llei orgànica es cita al capítol 5 de l'ordre. No se n'ha obert el text i no es reescriu l'article 165.1.",
+      "explanationsIncorrect": {
+        "A": "No s'ha llegit aquesta substitució dins de l'article.",
+        "C": "La cita hi és.",
+        "D": "L'ordre és una altra norma."
+      }
+    },
+    {
+      "id": "t11-acumulat-q25",
+      "topic": 11,
+      "conceptId": "t11-acumulat",
+      "lessonRef": "content/general/tema-11/llicons/05-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 11. Reconeixement de l'obligació:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "El fa l'autorització."
+        },
+        {
+          "key": "B",
+          "text": "El fa el títol de l'ordre de treball."
+        },
+        {
+          "key": "C",
+          "text": "Exigeix acreditar la prestació o el dret del creditor."
+        },
+        {
+          "key": "D",
+          "text": "És anterior a la disposició."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Articles 189.1 i 59 del reglament. Va després del compromís.",
+      "explanationsIncorrect": {
+        "A": "L'autorització no acredita la prestació.",
+        "B": "El títol no és l'acreditació.",
+        "D": "És posterior a la disposició."
+      }
+    },
+    {
+      "id": "t11-acumulat-q26",
+      "topic": 11,
+      "conceptId": "t11-acumulat",
+      "lessonRef": "content/general/tema-11/llicons/05-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 11. Incorporació obligatòria:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Els crèdits de projectes amb ingressos afectats, llevat de desistiment."
+        },
+        {
+          "key": "B",
+          "text": "Tots els de personal."
+        },
+        {
+          "key": "C",
+          "text": "Tots els del capítol 2."
+        },
+        {
+          "key": "D",
+          "text": "Cap."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Article 182.3.",
+      "explanationsIncorrect": {
+        "B": "No és universal per al personal.",
+        "C": "El capítol 2 no té aquesta regla pel sol fet de ser-ho.",
+        "D": "El precepte existeix."
+      }
+    },
+    {
+      "id": "t11-acumulat-q27",
+      "topic": 11,
+      "conceptId": "t11-acumulat",
+      "lessonRef": "content/general/tema-11/llicons/05-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 11. Àmbit del Reial decret 500/1990:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Només l'Estat."
+        },
+        {
+          "key": "B",
+          "text": "Només el taller."
+        },
+        {
+          "key": "C",
+          "text": "Només les diputacions."
+        },
+        {
+          "key": "D",
+          "text": "Entitats de l'article 3 de la Llei 7/1985, organismes autònoms i societats de capital total o majoritari."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Article 1 del reglament. Desenvolupa el pressupost local.",
+      "explanationsIncorrect": {
+        "A": "L'article 1 inclou les entitats locals.",
+        "B": "No es limita al taller.",
+        "C": "No es limita a les diputacions."
+      }
+    },
+    {
+      "id": "t11-acumulat-q28",
+      "topic": 11,
+      "conceptId": "t11-acumulat",
+      "lessonRef": "content/general/tema-11/llicons/05-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 11. Publicitat inicial:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Un mes d'exposició, com a termini únic."
+        },
+        {
+          "key": "B",
+          "text": "Quinze dies i reclamacions davant del Ple."
+        },
+        {
+          "key": "C",
+          "text": "La reclama només el taller."
+        },
+        {
+          "key": "D",
+          "text": "No existeix."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "Article 169.1. Si no hi ha reclamacions, el pressupost queda definitivament aprovat.",
+      "explanationsIncorrect": {
+        "A": "El mes és el termini per resoldre reclamacions, no el de l'exposició.",
+        "C": "L'article 170 legitima més persones que el taller.",
+        "D": "L'article 169.1 existeix."
+      }
+    },
+    {
+      "id": "t11-acumulat-q29",
+      "topic": 11,
+      "conceptId": "t11-acumulat",
+      "lessonRef": "content/general/tema-11/llicons/05-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 11. Romanent de tresoreria negatiu:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "El convaliden les factures del taller."
+        },
+        {
+          "key": "B",
+          "text": "És sempre capítol 6."
+        },
+        {
+          "key": "C",
+          "text": "El Ple ha de reduir despeses del pressupost nou en la primera sessió, en la quantia del dèficit."
+        },
+        {
+          "key": "D",
+          "text": "No té precepte."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Article 193.1. Si la reducció no és possible, l'apartat 2 remet a l'operació de crèdit de l'article 177.5.",
+      "explanationsIncorrect": {
+        "A": "Les factures no el convaliden.",
+        "B": "No és una classificació econòmica.",
+        "D": "L'article existeix."
+      }
+    },
+    {
+      "id": "t11-acumulat-q30",
+      "topic": 11,
+      "conceptId": "t11-acumulat",
+      "lessonRef": "content/general/tema-11/llicons/05-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 11. Tancar el tema exigeix recordar:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Que no hi ha pressupost de Mataró, ni bases llegides, ni capítol tancat sense els fets de l'article 21."
+        },
+        {
+          "key": "B",
+          "text": "Que tot això s'ha copiat del pressupost municipal."
+        },
+        {
+          "key": "C",
+          "text": "Que el taller aprova el pressupost."
+        },
+        {
+          "key": "D",
+          "text": "Que el tema 34 és el mateix."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "El límit de lectura forma part de la resposta.",
+      "explanationsIncorrect": {
+        "B": "No s'ha obert el pressupost municipal.",
+        "C": "L'aprova el Ple.",
+        "D": "El tema 34 és el pressupost d'obra."
+      }
+    }
+  ]
+}

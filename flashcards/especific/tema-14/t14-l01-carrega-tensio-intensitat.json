@@ -1,0 +1,66 @@
+{
+  "conceptId": "t14-l01-carrega-tensio-intensitat",
+  "topic": 14,
+  "cards": [
+    {
+      "id": "t14-l01-fc01",
+      "lessonId": "t14-l01",
+      "topic": 14,
+      "conceptId": "t14-l01-carrega-tensio-intensitat",
+      "front": "Quin sentit té el corrent convencional en un metall?",
+      "back": "L'oposat al moviment net dels electrons.",
+      "tags": [
+        "tema-14",
+        "carrega-tensio-intensitat"
+      ]
+    },
+    {
+      "id": "t14-l01-fc02",
+      "lessonId": "t14-l01",
+      "topic": 14,
+      "conceptId": "t14-l01-carrega-tensio-intensitat",
+      "front": "Què expressa 1 V?",
+      "back": "Una diferència d'energia potencial d'1 J per coulomb.",
+      "tags": [
+        "tema-14",
+        "carrega-tensio-intensitat"
+      ]
+    },
+    {
+      "id": "t14-l01-fc03",
+      "lessonId": "t14-l01",
+      "topic": 14,
+      "conceptId": "t14-l01-carrega-tensio-intensitat",
+      "front": "Quants coulombs són 2 Ah?",
+      "back": "7.200 C. És càrrega, no energia.",
+      "tags": [
+        "tema-14",
+        "carrega-tensio-intensitat"
+      ]
+    },
+    {
+      "id": "t14-l01-fc04",
+      "lessonId": "t14-l01",
+      "topic": 14,
+      "conceptId": "t14-l01-carrega-tensio-intensitat",
+      "front": "Com passes de µA a mA?",
+      "back": "Divideixes el valor per 1.000: 800 µA són 0,8 mA.",
+      "tags": [
+        "tema-14",
+        "carrega-tensio-intensitat"
+      ]
+    },
+    {
+      "id": "t14-l01-fc05",
+      "lessonId": "t14-l01",
+      "topic": 14,
+      "conceptId": "t14-l01-carrega-tensio-intensitat",
+      "front": "Com es calcula el corrent mitjà d'un registre?",
+      "back": "Càrrega neta total dividida per la durada total en segons.",
+      "tags": [
+        "tema-14",
+        "carrega-tensio-intensitat"
+      ]
+    }
+  ]
+}

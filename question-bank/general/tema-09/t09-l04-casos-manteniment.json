@@ -1,0 +1,356 @@
+{
+  "conceptId": "t09-l04-casos-manteniment",
+  "topic": 9,
+  "questions": [
+    {
+      "id": "t09-l04-casos-manteniment-q01",
+      "topic": 9,
+      "conceptId": "t09-l04-casos-manteniment",
+      "lessonRef": "content/general/tema-09/llicons/04-casos-manteniment.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Tema 9, lliçó 4. Un informe de manteniment elaborat pel servei:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "És sempre un secret d'instal·lació."
+        },
+        {
+          "key": "B",
+          "text": "Només és públic si el demana un veí amb motivació."
+        },
+        {
+          "key": "C",
+          "text": "És informació pública."
+        },
+        {
+          "key": "D",
+          "text": "És una dada de salut."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Article 2.b. Els informes són a l'article 8.h.",
+      "explanationsIncorrect": {
+        "A": "No hi ha un secret general.",
+        "B": "No cal motivació.",
+        "D": "El fet tècnic no és la salut."
+      }
+    },
+    {
+      "id": "t09-l04-casos-manteniment-q02",
+      "topic": 9,
+      "conceptId": "t09-l04-casos-manteniment",
+      "lessonRef": "content/general/tema-09/llicons/04-casos-manteniment.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Tema 9, lliçó 4. Una foto de la via pública amb una cara reconeixible:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Conté una dada personal."
+        },
+        {
+          "key": "B",
+          "text": "És anònima perquè el fet és públic."
+        },
+        {
+          "key": "C",
+          "text": "No pot entrar mai a l'expedient."
+        },
+        {
+          "key": "D",
+          "text": "S'ha de publicar sencera al portal."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Article 4.1 i considerant 26.",
+      "explanationsIncorrect": {
+        "B": "La cara identifica.",
+        "C": "El tema 8 ja permet incorporar-la com a document, amb els seus requisits.",
+        "D": "L'accés parcial en reserva la part identificable."
+      }
+    },
+    {
+      "id": "t09-l04-casos-manteniment-q03",
+      "topic": 9,
+      "conceptId": "t09-l04-casos-manteniment",
+      "lessonRef": "content/general/tema-09/llicons/04-casos-manteniment.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Tema 9, lliçó 4. Invocar la seguretat d'una instal·lació:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Converteix en secret qualsevol plànol de manteniment."
+        },
+        {
+          "key": "B",
+          "text": "La decideix l'empresa contractista."
+        },
+        {
+          "key": "C",
+          "text": "No té article."
+        },
+        {
+          "key": "D",
+          "text": "Exigeix perjudici, motivació i proporcionalitat."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Articles 21.1.a, 20 i 22.",
+      "explanationsIncorrect": {
+        "A": "No hi ha aquest secret general.",
+        "B": "No és una decisió de l'adjudicatari.",
+        "C": "L'article 21.1.a existeix."
+      }
+    },
+    {
+      "id": "t09-l04-casos-manteniment-q04",
+      "topic": 9,
+      "conceptId": "t09-l04-casos-manteniment",
+      "lessonRef": "content/general/tema-09/llicons/04-casos-manteniment.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 9, lliçó 4. L'accés parcial:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Entrega també la salut."
+        },
+        {
+          "key": "B",
+          "text": "Entrega el fet tècnic i reserva la part limitada."
+        },
+        {
+          "key": "C",
+          "text": "Denega tot l'expedient per una foto."
+        },
+        {
+          "key": "D",
+          "text": "Substitueix el contracte."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "Article 25.",
+      "explanationsIncorrect": {
+        "A": "La salut segueix l'article 23.",
+        "C": "No és una denegació total automàtica.",
+        "D": "El contracte té el seu article."
+      }
+    },
+    {
+      "id": "t09-l04-casos-manteniment-q05",
+      "topic": 9,
+      "conceptId": "t09-l04-casos-manteniment",
+      "lessonRef": "content/general/tema-09/llicons/04-casos-manteniment.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 9, lliçó 4. La relació de llocs del servei:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Publica la salut de cada oficial."
+        },
+        {
+          "key": "B",
+          "text": "És un esborrany intern."
+        },
+        {
+          "key": "C",
+          "text": "És publicitat activa i no inclou el justificant mèdic."
+        },
+        {
+          "key": "D",
+          "text": "Només existeix a la Llei 19/2013."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Article 8.d de la llei catalana.",
+      "explanationsIncorrect": {
+        "A": "La salut és de l'article 23.",
+        "B": "La relació de llocs no és un esborrany.",
+        "D": "La publica la llei catalana."
+      }
+    },
+    {
+      "id": "t09-l04-casos-manteniment-q06",
+      "topic": 9,
+      "conceptId": "t09-l04-casos-manteniment",
+      "lessonRef": "content/general/tema-09/llicons/04-casos-manteniment.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 9, lliçó 4. L'esborrany intern sense interès públic:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Es pot inadmetre, article 29.1.a."
+        },
+        {
+          "key": "B",
+          "text": "S'ha de publicar com a informe de l'article 8.h."
+        },
+        {
+          "key": "C",
+          "text": "És el contracte menor."
+        },
+        {
+          "key": "D",
+          "text": "Es lliura per silenci encara que sigui una dada de l'article 23."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "No tot paper del servei és l'informe que es publica.",
+      "explanationsIncorrect": {
+        "B": "L'article 29 el separa.",
+        "C": "No és el contracte.",
+        "D": "L'article 35.2 no dona per silenci el que té un límit."
+      }
+    },
+    {
+      "id": "t09-l04-casos-manteniment-q07",
+      "topic": 9,
+      "conceptId": "t09-l04-casos-manteniment",
+      "lessonRef": "content/general/tema-09/llicons/04-casos-manteniment.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 9, lliçó 4. El tècnic de manteniment:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "La resol sempre."
+        },
+        {
+          "key": "B",
+          "text": "Publica els imports reals que recorda."
+        },
+        {
+          "key": "C",
+          "text": "Tria el sentit del silenci."
+        },
+        {
+          "key": "D",
+          "text": "No és, per defecte, qui resol la sol·licitud d'accés."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Article 32.b. La norma de Mataró no s'ha llegida i no s'inventen imports.",
+      "explanationsIncorrect": {
+        "A": "No és l'òrgan per defecte.",
+        "B": "No es fabriquen quantitats.",
+        "C": "El silenci el fixa l'article 35."
+      }
+    },
+    {
+      "id": "t09-l04-casos-manteniment-q08",
+      "topic": 9,
+      "conceptId": "t09-l04-casos-manteniment",
+      "lessonRef": "content/general/tema-09/llicons/04-casos-manteniment.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Tema 9, lliçó 4. Un contracte de manteniment i les nòmines de l'empresa:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Es publiquen junts sencers."
+        },
+        {
+          "key": "B",
+          "text": "El contracte es publica per l'article 13. Les nòmines particulars no són aquesta fitxa."
+        },
+        {
+          "key": "C",
+          "text": "Cap dels dos és informació pública."
+        },
+        {
+          "key": "D",
+          "text": "Les nòmines són el quadre d'ofertes."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "L'article 13 llista unes dades i no les nòmines del personal de l'empresa.",
+      "explanationsIncorrect": {
+        "A": "No es confonen.",
+        "C": "El contracte sí que és informació contractual.",
+        "D": "El quadre d'ofertes és una altra dada de l'article 13."
+      }
+    },
+    {
+      "id": "t09-l04-casos-manteniment-q09",
+      "topic": 9,
+      "conceptId": "t09-l04-casos-manteniment",
+      "lessonRef": "content/general/tema-09/llicons/04-casos-manteniment.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Tema 9, lliçó 4. Tapar el nom i deixar la cara:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Compleix el considerant 26."
+        },
+        {
+          "key": "B",
+          "text": "És la dissociació que impedeix identificar."
+        },
+        {
+          "key": "C",
+          "text": "No converteix la foto en informació anònima."
+        },
+        {
+          "key": "D",
+          "text": "Autoritzar a publicar la salut."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "La persona continua sent identificable.",
+      "explanationsIncorrect": {
+        "A": "El considerant exigeix que deixi de ser-ho.",
+        "B": "La dissociació de l'article 15.4 estatal exigeix impedir la identificació.",
+        "D": "No autoritza la dada de salut."
+      }
+    },
+    {
+      "id": "t09-l04-casos-manteniment-q10",
+      "topic": 9,
+      "conceptId": "t09-l04-casos-manteniment",
+      "lessonRef": "content/general/tema-09/llicons/04-casos-manteniment.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Tema 9, lliçó 4. Denegar tot un expedient perquè conté una dada reservada:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "No és la regla. L'article 25 limita la denegació a la part afectada."
+        },
+        {
+          "key": "B",
+          "text": "És obligatori."
+        },
+        {
+          "key": "C",
+          "text": "Ho mana l'article 13."
+        },
+        {
+          "key": "D",
+          "text": "Ho decideix el veí."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "L'accés parcial és la regla quan el límit no cobreix tot el document.",
+      "explanationsIncorrect": {
+        "B": "No és la regla general.",
+        "C": "L'article 13 és de contractes.",
+        "D": "No ho decideix el sol·licitant."
+      }
+    }
+  ]
+}

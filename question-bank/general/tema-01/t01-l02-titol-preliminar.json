@@ -1,0 +1,277 @@
+{
+  "conceptId": "t01-l02-titol-preliminar",
+  "topic": 1,
+  "lessonId": "t01-l02-titol-preliminar",
+  "questions": [
+    {
+      "id": "t01-l02-q01",
+      "topic": 1,
+      "lessonId": "t01-l02-titol-preliminar",
+      "block": "general",
+      "questionType": "normative",
+      "difficulty": "basic",
+      "prompt": "Quins són els valors superiors de l'ordenament jurídic segons l'article 1.1 de la Constitució?",
+      "options": [
+        { "key": "A", "text": "La unitat, l'autonomia, la solidaritat i la justícia." },
+        { "key": "B", "text": "La llibertat, la justícia, la igualtat i el pluralisme polític." },
+        { "key": "C", "text": "La llibertat, la igualtat, la fraternitat i la legalitat." },
+        { "key": "D", "text": "La dignitat, la llibertat, la seguretat i la propietat." }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "L'article 1.1 propugna com a valors superiors la llibertat, la justícia, la igualtat i el pluralisme polític. La llista és tancada.",
+      "explanationsIncorrect": {
+        "A": "La unitat, l'autonomia i la solidaritat són el contingut de l'article 2, no els valors superiors de l'article 1.1.",
+        "C": "La fraternitat i la legalitat no figuren en aquesta llista. La legalitat és una garantia de l'article 9.3.",
+        "D": "La dignitat de la persona obre l'article 10, al títol I. No és un valor superior de l'article 1.1."
+      },
+      "source": "BOE-A-1978-31229, article 1.1, text consolidat consultat el 15/12/2026",
+      "normativeReference": "Article 1.1 de la Constitució espanyola",
+      "verificationDate": "2026-12-15",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t01-l02-q02",
+      "topic": 1,
+      "lessonId": "t01-l02-titol-preliminar",
+      "block": "general",
+      "questionType": "normative",
+      "difficulty": "basic",
+      "prompt": "Quina és la forma política de l'Estat espanyol segons el títol preliminar?",
+      "options": [
+        { "key": "A", "text": "La república parlamentària." },
+        { "key": "B", "text": "La monarquia absoluta, amb el Rei com a titular de la sobirania." },
+        { "key": "C", "text": "L'Estat federal, segons l'article 2." },
+        { "key": "D", "text": "La monarquia parlamentària." }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "L'article 1.3 diu que la forma política de l'Estat espanyol és la monarquia parlamentària. La sobirania, a l'article 1.2, resideix en el poble espanyol, no en el Rei.",
+      "explanationsIncorrect": {
+        "A": "El títol preliminar no constitueix una república.",
+        "B": "No és absoluta. A més, l'article 1.2 no atribueix la sobirania al Rei.",
+        "C": "L'article 2 reconeix el dret a l'autonomia. No qualifica l'Estat de federal, i la forma política és a l'article 1.3."
+      },
+      "source": "BOE-A-1978-31229, articles 1.2 i 1.3",
+      "normativeReference": "Article 1.3 de la Constitució espanyola",
+      "verificationDate": "2026-12-15",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t01-l02-q03",
+      "topic": 1,
+      "lessonId": "t01-l02-titol-preliminar",
+      "block": "general",
+      "questionType": "normative",
+      "difficulty": "basic",
+      "prompt": "Què disposa l'article 5 de la Constitució?",
+      "options": [
+        { "key": "A", "text": "La capital de l'Estat és la vila de Madrid." },
+        { "key": "B", "text": "La capital de l'Estat és la vila de Madrid, llevat que el Govern la traslladi per decret." },
+        { "key": "C", "text": "La capital és la seu de les Corts Generals, allà on es reuneixin." },
+        { "key": "D", "text": "La capital la fixa l'Estatut de cada comunitat autònoma." }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "L'article 5 és un sol enunciat: la capital de l'Estat és la vila de Madrid. No preveu trasllat per decret ni remet als estatuts.",
+      "explanationsIncorrect": {
+        "B": "L'article no autoritza el Govern a traslladar la capital.",
+        "C": "No identifica la capital amb la seu de les Corts.",
+        "D": "Els estatuts poden reconèixer banderes, segons l'article 4.2. La capital de l'Estat no és competència estatutària."
+      },
+      "source": "BOE-A-1978-31229, article 5",
+      "normativeReference": "Article 5 de la Constitució espanyola",
+      "verificationDate": "2026-12-15",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t01-l02-q04",
+      "topic": 1,
+      "lessonId": "t01-l02-titol-preliminar",
+      "block": "general",
+      "questionType": "normative",
+      "difficulty": "intermediate",
+      "prompt": "Segons l'article 3, quina afirmació és correcta?",
+      "options": [
+        { "key": "A", "text": "El català és la llengua oficial de l'Estat i el castellà ho és només a les comunitats que no tenen llengua pròpia." },
+        { "key": "B", "text": "Tots els espanyols tenen el deure constitucional de conèixer totes les llengües oficials." },
+        { "key": "C", "text": "El castellà és la llengua oficial de l'Estat. Tots els espanyols tenen el deure de conèixer-lo i el dret d'usar-lo. Les altres llengües espanyoles són oficials segons els estatuts." },
+        { "key": "D", "text": "L'article 3 només protegeix les modalitats lingüístiques com a patrimoni i no declara cap llengua oficial." }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "L'apartat 1 fa oficial el castellà i n'estableix el deure de conèixer-lo i el dret d'usar-lo. L'apartat 2 remet l'oficialitat de les altres llengües als estatuts. L'article no anomena el català.",
+      "explanationsIncorrect": {
+        "A": "El castellà és la llengua oficial de l'Estat a tot el territori. El català no és anomenat a l'article 3.",
+        "B": "El deure de conèixer-la de l'apartat 1 es predica del castellà, no de totes les llengües oficials.",
+        "D": "L'apartat 3 sí que parla del patrimoni lingüístic, però els apartats 1 i 2 declaren l'oficialitat."
+      },
+      "source": "BOE-A-1978-31229, article 3",
+      "normativeReference": "Article 3 de la Constitució espanyola",
+      "verificationDate": "2026-12-15",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t01-l02-q05",
+      "topic": 1,
+      "lessonId": "t01-l02-titol-preliminar",
+      "block": "general",
+      "questionType": "normative",
+      "difficulty": "intermediate",
+      "prompt": "On diu la Constitució que reconeix i garanteix el dret a l'autonomia de les nacionalitats i regions i la solidaritat entre totes elles?",
+      "options": [
+        { "key": "A", "text": "A l'article 1.1, com a valor superior juntament amb la llibertat i la justícia." },
+        { "key": "B", "text": "A l'article 2, juntament amb la unitat indissoluble de la Nació espanyola." },
+        { "key": "C", "text": "A l'article 5, en fixar la capital." },
+        { "key": "D", "text": "A l'article 140, que és un precepte del títol preliminar." }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "L'article 2 fonamenta la Constitució en la unitat indissoluble de la Nació espanyola i reconeix el dret a l'autonomia i la solidaritat. L'article 140 garanteix l'autonomia dels municipis i és al títol VIII, no al preliminar.",
+      "explanationsIncorrect": {
+        "A": "L'article 1.1 no inclou l'autonomia entre els valors superiors. Els apunts la hi barregen.",
+        "C": "L'article 5 només fixa la capital a la vila de Madrid.",
+        "D": "L'article 140 no és al títol preliminar i no parla de nacionalitats i regions, sinó dels municipis."
+      },
+      "source": "BOE-A-1978-31229, articles 2 i 140",
+      "normativeReference": "Article 2 de la Constitució espanyola",
+      "verificationDate": "2026-12-15",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t01-l02-q06",
+      "topic": 1,
+      "lessonId": "t01-l02-titol-preliminar",
+      "block": "general",
+      "questionType": "normative",
+      "difficulty": "intermediate",
+      "prompt": "Quina frase correspon a l'article 9.1 i no a l'article 9.3?",
+      "options": [
+        { "key": "A", "text": "La Constitució garanteix la irretroactivitat de qualsevol disposició." },
+        { "key": "B", "text": "Els poders públics han de remoure els obstacles que impedeixin la plenitud de la igualtat." },
+        { "key": "C", "text": "La Constitució garanteix la publicitat de les normes i la jerarquia normativa." },
+        { "key": "D", "text": "Els ciutadans i els poders públics estan subjectes a la Constitució i a la resta de l'ordenament jurídic." }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Aquesta és la redacció de l'article 9.1. Els apunts la col·loquen dins l'explicació de la legalitat de l'article 9.3. L'article 9.3 anomena el principi de legalitat, però no aquesta frase de subjecció.",
+      "explanationsIncorrect": {
+        "A": "L'article 9.3 no estén la irretroactivitat a qualsevol disposició, i en tot cas aquesta garantia és de l'apartat 3, no de l'1.",
+        "B": "Remoure obstacles és el mandat de l'article 9.2.",
+        "C": "La publicitat i la jerarquia són garanties enumerades a l'article 9.3."
+      },
+      "source": "BOE-A-1978-31229, article 9. ERRATA.md, apunts del tema 1",
+      "normativeReference": "Article 9.1 de la Constitució espanyola",
+      "verificationDate": "2026-12-15",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t01-l02-q07",
+      "topic": 1,
+      "lessonId": "t01-l02-titol-preliminar",
+      "block": "general",
+      "questionType": "normative",
+      "difficulty": "intermediate",
+      "prompt": "La irretroactivitat que garanteix l'article 9.3 es refereix a:",
+      "options": [
+        { "key": "A", "text": "Les disposicions sancionadores no favorables o restrictives de drets individuals." },
+        { "key": "B", "text": "Totes les normes, favorables o desfavorables, penals o civils." },
+        { "key": "C", "text": "Només les lleis tributàries." },
+        { "key": "D", "text": "Només els reglaments municipals, no les lleis." }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "L'incís és qualificat: disposicions sancionadores no favorables o restrictives de drets individuals. No prohibeix, per aquest article, tot efecte retroactiu.",
+      "explanationsIncorrect": {
+        "B": "Estendre-la a qualsevol norma, també a la favorable, amplia el precepte.",
+        "C": "L'article 9.3 no limita la garantia a la matèria tributària.",
+        "D": "No distingeix reglaments municipals i lleis. Parla de disposicions sancionadores no favorables o restrictives de drets individuals."
+      },
+      "source": "BOE-A-1978-31229, article 9.3",
+      "normativeReference": "Article 9.3 de la Constitució espanyola",
+      "verificationDate": "2026-12-15",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t01-l02-q08",
+      "topic": 1,
+      "lessonId": "t01-l02-titol-preliminar",
+      "block": "general",
+      "questionType": "normative",
+      "difficulty": "advanced",
+      "prompt": "Quina distribució entre l'article 8 i l'article 62 és la del text consolidat?",
+      "options": [
+        { "key": "A", "text": "L'article 8 atribueix al Rei el comandament suprem i l'article 62 només en descriu la missió." },
+        { "key": "B", "text": "Tots dos articles repeteixen la mateixa missió i el mateix comandament." },
+        { "key": "C", "text": "L'article 8.1 fixa la missió de les Forces Armades. El comandament suprem del Rei és l'article 62.h." },
+        { "key": "D", "text": "L'article 8.1 inclou l'Exèrcit de l'Aire i de l'Espai, segons l'actualització de 20 de maig de 2026." }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "La missió —sobirania i independència, integritat territorial i ordenament constitucional— és a l'article 8.1. L'article 62.h atribueix al Rei el comandament suprem. Els apunts ho posen tot al mateix pas. L'actualització de 20 de maig de 2026 reforma l'article 69.3, no el nom de l'Exèrcit de l'Aire.",
+      "explanationsIncorrect": {
+        "A": "Inverteix les seus. El comandament suprem no és a l'article 8.",
+        "B": "No es repeteixen. Són preceptes de títols diferents.",
+        "D": "El consolidat consultat diu «Exèrcit de l'Aire». La reforma publicada el 20 de maig de 2026 és la de l'article 69.3."
+      },
+      "source": "BOE-A-1978-31229, articles 8.1 i 62.h; BOE-A-2026-10881",
+      "normativeReference": "Articles 8.1 i 62.h de la Constitució espanyola",
+      "verificationDate": "2026-12-15",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t01-l02-q09",
+      "topic": 1,
+      "lessonId": "t01-l02-titol-preliminar",
+      "block": "general",
+      "questionType": "case-study",
+      "difficulty": "advanced",
+      "prompt": "Un cap diu a un tècnic del Servei de Manteniment que no registri la queixa d'una veïna «perquè sempre es queixa». Quin principi del títol preliminar encaixa amb el problema, sense necessitat de declarar res inconstitucional?",
+      "options": [
+        { "key": "A", "text": "L'article 5, perquè la capital de l'Estat determina com es registren les queixes locals." },
+        { "key": "B", "text": "L'article 9.3, en la interdicció de l'arbitrarietat dels poders públics, juntament amb la subjecció de l'article 9.1." },
+        { "key": "C", "text": "L'article 8, perquè la missió de defensar l'ordenament constitucional correspon al tècnic de manteniment." },
+        { "key": "D", "text": "L'article 4.2, perquè la queixa s'ha de formular en un edifici on onegi la bandera." }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "Deixar sense registre una incidència pel perfil de qui la formula és una actuació sense raó jurídica. L'article 9.3 en diu la interdicció. L'article 9.1 recorda que el servei també està subjecte a l'ordenament. El tècnic registra la incidència i la comunica pel conducte del servei. No dicta una sentència constitucional.",
+      "explanationsIncorrect": {
+        "A": "L'article 5 fixa la capital. No regula el registre d'incidències.",
+        "C": "L'article 8 atribueix aquesta missió a les Forces Armades, no al Servei de Manteniment.",
+        "D": "L'article 4.2 regula l'ús conjunt de banderes en edificis públics i actes oficials. No és el criteri per admetre una queixa."
+      },
+      "source": "BOE-A-1978-31229, articles 9.1 i 9.3, aplicats a la funció de gestionar incidències de l'annex C1-04",
+      "normativeReference": "Article 9.3 de la Constitució espanyola",
+      "verificationDate": "2026-12-15",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t01-l02-q10",
+      "topic": 1,
+      "lessonId": "t01-l02-titol-preliminar",
+      "block": "general",
+      "questionType": "normative",
+      "difficulty": "advanced",
+      "prompt": "Què disposa l'article 4 sobre la bandera?",
+      "options": [
+        { "key": "A", "text": "Tres franges verticals, i la groga de la mateixa amplada que cada vermella. Les banderes autonòmiques substitueixen la d'Espanya als edificis públics." },
+        { "key": "B", "text": "El precepte descriu la bandera de cada comunitat i no la de l'Estat." },
+        { "key": "C", "text": "Tres franges horitzontals vermella, groga i vermella, amb la groga de doble amplada. L'article no diu res de les banderes autonòmiques." },
+        { "key": "D", "text": "Tres franges horitzontals, vermella, groga i vermella, amb la groga de doble amplada que cadascuna de les vermelles. Les banderes pròpies reconegudes pels estatuts es fan servir juntament amb la d'Espanya en els edificis públics i els actes oficials." }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "L'apartat 1 fixa les tres franges horitzontals i la doble amplada de la groga. L'apartat 2 permet que els estatuts reconeguin banderes pròpies i en preveu l'ús conjunt, no substitutiu, amb la d'Espanya.",
+      "explanationsIncorrect": {
+        "A": "Les franges són horitzontals, la groga és de doble amplada i les banderes pròpies no substitueixen la d'Espanya en els supòsits de l'apartat 2.",
+        "B": "L'article 4 descriu la bandera d'Espanya. Les banderes autonòmiques només hi entren per la remissió als estatuts i per la regla d'ús conjunt.",
+        "C": "L'amplada és correcta, però l'apartat 2 sí que preveu les banderes i ensenyes pròpies."
+      },
+      "source": "BOE-A-1978-31229, article 4",
+      "normativeReference": "Article 4 de la Constitució espanyola",
+      "verificationDate": "2026-12-15",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    }
+  ]
+}

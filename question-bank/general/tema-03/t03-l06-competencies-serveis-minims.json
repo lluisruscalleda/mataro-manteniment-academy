@@ -1,0 +1,236 @@
+{
+  "conceptId": "t03-l06-competencies-serveis-minims",
+  "topic": 3,
+  "questions": [
+    {
+      "id": "t03-l06-q01",
+      "topic": 3,
+      "conceptId": "t03-l06-competencies-serveis-minims",
+      "lessonRef": "content/general/tema-03/llicons/06-competencies-serveis-minims.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "L'article 26.1.a obliga tots els municipis a prestar:",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "Enllumenat públic, cementiri, recollida de residus, neteja viària, abastament domiciliari d'aigua potable, clavegueram, accés als nuclis i pavimentació de les vies." },
+        { "key": "B", "text": "Biblioteca pública, parc i tractament de residus." },
+        { "key": "C", "text": "Transport col·lectiu urbà i medi ambient urbà." },
+        { "key": "D", "text": "Lectura pública descentralitzada i transport adaptat." }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "La biblioteca i el parc són del tram de més de 5.000. El transport urbà, del de més de 50.000. La lectura descentralitzada i el transport adaptat no són en aquest article.",
+      "explanationsIncorrect": {
+        "B": "Són l'article 26.1.b, per sobre de 5.000 habitants.",
+        "C": "Són l'article 26.1.d, per sobre de 50.000.",
+        "D": "Són de l'article 67 del text refós, no de l'article 26.1.a."
+      }
+    },
+    {
+      "id": "t03-l06-q02",
+      "topic": 3,
+      "conceptId": "t03-l06-competencies-serveis-minims",
+      "lessonRef": "content/general/tema-03/llicons/06-competencies-serveis-minims.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "El tractament de residus, segons l'article 26.1:",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "És obligatori a tots els municipis, igual que la recollida." },
+        { "key": "B", "text": "Només és obligatori per sobre de 50.000 habitants." },
+        { "key": "C", "text": "S'afegeix als municipis de més de 5.000 habitants, juntament amb el parc públic i la biblioteca." },
+        { "key": "D", "text": "És una competència delegable de l'article 27 i no un servei mínim." }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "A tots els municipis hi ha la recollida, no el tractament.",
+      "explanationsIncorrect": {
+        "A": "La recollida i el tractament no són al mateix tram.",
+        "B": "El tram de 50.000 és el del transport col·lectiu urbà i el medi ambient urbà.",
+        "D": "És un servei mínim del tram de més de 5.000, no una simple facultat de delegació."
+      }
+    },
+    {
+      "id": "t03-l06-q03",
+      "topic": 3,
+      "conceptId": "t03-l06-competencies-serveis-minims",
+      "lessonRef": "content/general/tema-03/llicons/06-competencies-serveis-minims.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "L'article 67 del text refós, i no l'article 26.1, afegeix:",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "L'enllumenat públic a tots els municipis." },
+        { "key": "B", "text": "El control d'aliments i begudes a tots els municipis, el mercat per sobre de 5.000, un tram de 30.000 per a la lectura pública descentralitzada i el transport adaptat per sobre de 50.000 i a les capitals de comarca." },
+        { "key": "C", "text": "La supressió del cementiri." },
+        { "key": "D", "text": "Que cap municipi no ha de prestar clavegueram." }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "L'enllumenat i el clavegueram ja són a les dues normes. El tram de 30.000 no existeix a la llei estatal.",
+      "explanationsIncorrect": {
+        "A": "L'enllumenat ja és a l'article 26.1.a.",
+        "C": "El cementiri continua sent obligatori.",
+        "D": "El clavegueram és obligatori a tots els municipis a les dues normes."
+      }
+    },
+    {
+      "id": "t03-l06-q04",
+      "topic": 3,
+      "conceptId": "t03-l06-competencies-serveis-minims",
+      "lessonRef": "content/general/tema-03/llicons/06-competencies-serveis-minims.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "La STC 111/2016 declara nuls, a l'article 26.2:",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "Tot l'article 26, inclosa la llista de serveis mínims." },
+        { "key": "B", "text": "El deure de la diputació de coordinar i la necessitat de conformitat dels municipis." },
+        { "key": "C", "text": "Només el tram de més de 50.000 habitants." },
+        { "key": "D", "text": "Els incisos que atribuïen al Ministeri d'Hisenda la recepció de la proposta i la decisió d'aquesta proposta per reduir els costos efectius." }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "El fall cita els dos incisos. No es pot ensenyar que el Ministeri decideix la forma de prestació.",
+      "explanationsIncorrect": {
+        "A": "L'article 26.1 no és l'objecte d'aquest pronunciament.",
+        "B": "La sentència no anul·la aquests dos elements en el fall llegit.",
+        "C": "L'apartat 2 parla dels municipis de menys de 20.000 habitants."
+      }
+    },
+    {
+      "id": "t03-l06-q05",
+      "topic": 3,
+      "conceptId": "t03-l06-competencies-serveis-minims",
+      "lessonRef": "content/general/tema-03/llicons/06-competencies-serveis-minims.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "La coordinació de l'article 26.2 s'aplica:",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "Als municipis de menys de 20.000 habitants, respecte de residus, aigua i aigües residuals, neteja, accés, pavimentació urbana i enllumenat." },
+        { "key": "B", "text": "A tots els municipis de més de 50.000 habitants." },
+        { "key": "C", "text": "Només a les capitals de comarca." },
+        { "key": "D", "text": "A Mataró, perquè aquesta lliçó n'ha comprovat el padró." }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Sense una xifra oficial d'habitants no es pot dir que el règim s'apliqui, o no, a un municipi concret.",
+      "explanationsIncorrect": {
+        "B": "El llindar és inferior a 20.000, no superior a 50.000.",
+        "C": "El precepte no el limita a les capitals de comarca.",
+        "D": "El padró no s'ha obert."
+      }
+    },
+    {
+      "id": "t03-l06-q06",
+      "topic": 3,
+      "conceptId": "t03-l06-competencies-serveis-minims",
+      "lessonRef": "content/general/tema-03/llicons/06-competencies-serveis-minims.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Una delegació de l'article 27:",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "Pot durar un any i és vàlida sense diners si el municipi la vol." },
+        { "key": "B", "text": "Converteix la matèria en competència pròpia de l'article 25." },
+        { "key": "C", "text": "No pot durar menys de cinc anys, exigeix l'acceptació del municipi i és nul·la si no hi ha dotació adequada i suficient a cada exercici." },
+        { "key": "D", "text": "La renuncia el tècnic de manteniment." }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "La renúncia l'acorda el Ple, article 27.7.",
+      "explanationsIncorrect": {
+        "A": "La durada mínima és de cinc anys i la manca de dotació la fa nul·la.",
+        "B": "Continua sent competència de qui delega, exercida pel municipi en els termes de la delegació.",
+        "D": "La renúncia és un acord del Ple."
+      }
+    },
+    {
+      "id": "t03-l06-q07",
+      "topic": 3,
+      "conceptId": "t03-l06-competencies-serveis-minims",
+      "lessonRef": "content/general/tema-03/llicons/06-competencies-serveis-minims.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "La llista de l'article 27.3, com la vigilància de la contaminació o la gestió d'instal·lacions culturals d'una altra administració:",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "Són serveis mínims de tots els municipis." },
+        { "key": "B", "text": "Són exemples de competències que l'Estat o la comunitat poden delegar, no la llista de competències pròpies de l'article 25." },
+        { "key": "C", "text": "Les ha de prestar Mataró demà, sense delegació ni dotació." },
+        { "key": "D", "text": "Les aprova la comissió informativa." }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "L'article diu «podrán delegar, siguiendo criterios homogéneos, entre otras, las siguientes competencias».",
+      "explanationsIncorrect": {
+        "A": "No són l'article 26.1.",
+        "C": "Sense delegació acceptada i dotada no neix l'obligació d'aquest precepte.",
+        "D": "La comissió no rep la delegació."
+      }
+    },
+    {
+      "id": "t03-l06-q08",
+      "topic": 3,
+      "conceptId": "t03-l06-competencies-serveis-minims",
+      "lessonRef": "content/general/tema-03/llicons/06-competencies-serveis-minims.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Si el Govern de la Generalitat no resol una dispensa de l'article 68 en tres mesos:",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "La dispensa s'entén concedida." },
+        { "key": "B", "text": "El municipi queda exempt per silenci positiu." },
+        { "key": "C", "text": "Ho decideix el tècnic de manteniment." },
+        { "key": "D", "text": "La falta de resolució té efectes desestimatoris." }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Article 68.6. El termini es compta des de l'enviament de l'expedient.",
+      "explanationsIncorrect": {
+        "A": "El precepte diu el contrari.",
+        "B": "No hi ha silenci positiu en aquest article.",
+        "C": "La resolució és del Govern de la Generalitat."
+      }
+    },
+    {
+      "id": "t03-l06-q09",
+      "topic": 3,
+      "conceptId": "t03-l06-competencies-serveis-minims",
+      "lessonRef": "content/general/tema-03/llicons/06-competencies-serveis-minims.md",
+      "difficulty": "advanced",
+      "questionType": "case-study",
+      "prompt": "Una avaria de l'enllumenat públic s'ha de classificar, amb aquestes lleis, com:",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "Una prestació obligatòria de tots els municipis. No és, per l'avaria sola, una competència delegada de l'article 27 ni una dispensa que pugui decidir el tècnic." },
+        { "key": "B", "text": "Un servei només exigible per sobre de 50.000 habitants." },
+        { "key": "C", "text": "Una competència del Ministeri, després de la STC 111/2016." },
+        { "key": "D", "text": "Una matèria que l'article 26.1 no esmenta." }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "L'enllumenat és a l'article 26.1.a i a l'article 67.a. La dispensa la resol el Govern, no el servei de manteniment.",
+      "explanationsIncorrect": {
+        "B": "No és d'aquest tram.",
+        "C": "La sentència treu al Ministeri la decisió de la forma de prestació. No li atribueix l'enllumenat.",
+        "D": "L'article 26.1.a el posa en primer lloc."
+      }
+    },
+    {
+      "id": "t03-l06-q10",
+      "topic": 3,
+      "conceptId": "t03-l06-competencies-serveis-minims",
+      "lessonRef": "content/general/tema-03/llicons/06-competencies-serveis-minims.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "L'article 25.2 i l'article 66.3:",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "Són el mateix text, paraula per paraula." },
+        { "key": "B", "text": "Enumeren només serveis delegats." },
+        { "key": "C", "text": "Són dues llistes de competències pròpies que no coincideixen lletra per lletra. La redacció catalana usada és la vigent el 31 d'octubre de 2025, i les lleis sectorials no s'han obert." },
+        { "key": "D", "text": "Permeten al municipi deixar de prestar l'aigua potable." }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "No es converteix cada lletra en un procediment. El Decret llei 22/2025 modifica l'apartat 2 i afegeix la lletra p de l'article 66.",
+      "explanationsIncorrect": {
+        "A": "El text refós té matèries que l'article 25 no formula igual, com la participació en l'atenció primària de salut.",
+        "B": "Són competències pròpies. Les delegables són a l'article 27.",
+        "D": "L'aigua és competència i servei mínim. No es pot ometre."
+      }
+    }
+  ]
+}

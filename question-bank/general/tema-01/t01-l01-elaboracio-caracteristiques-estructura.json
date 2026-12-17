@@ -1,0 +1,277 @@
+{
+  "conceptId": "t01-l01-elaboracio-caracteristiques-estructura",
+  "topic": 1,
+  "lessonId": "t01-l01-elaboracio-caracteristiques-estructura",
+  "questions": [
+    {
+      "id": "t01-l01-q01",
+      "topic": 1,
+      "lessonId": "t01-l01-elaboracio-caracteristiques-estructura",
+      "block": "general",
+      "questionType": "conceptual",
+      "difficulty": "basic",
+      "prompt": "Quan va entrar en vigor la Constitució espanyola de 1978?",
+      "options": [
+        { "key": "A", "text": "El 6 de desembre de 1978, el dia del referèndum." },
+        { "key": "B", "text": "El 29 de desembre de 1978, el dia de la publicació al BOE." },
+        { "key": "C", "text": "El 27 de desembre de 1978, el dia de la sanció reial." },
+        { "key": "D", "text": "El 31 d'octubre de 1978, el dia de l'aprovació per les Corts." }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "La disposició final fa entrar en vigor la Constitució el mateix dia de la publicació del text oficial al BOE, que va ser el 29 de desembre de 1978.",
+      "explanationsIncorrect": {
+        "A": "El 6 de desembre és la data del referèndum, no la de l'entrada en vigor.",
+        "C": "El 27 de desembre el rei va sancionar el text. L'entrada en vigor espera la publicació.",
+        "D": "El 31 d'octubre les Corts van aprovar el text. Encara faltaven el referèndum, la sanció i la publicació."
+      },
+      "source": "Constitució espanyola, disposició final",
+      "normativeReference": "Disposició final de la Constitució espanyola",
+      "verificationDate": "2026-12-15",
+      "verificationStatus": "partial",
+      "visualRefs": []
+    },
+    {
+      "id": "t01-l01-q02",
+      "topic": 1,
+      "lessonId": "t01-l01-elaboracio-caracteristiques-estructura",
+      "block": "general",
+      "questionType": "conceptual",
+      "difficulty": "basic",
+      "prompt": "Quina és l'estructura articulat de la Constitució, a banda del preàmbul?",
+      "options": [
+        { "key": "A", "text": "170 articles, tres disposicions addicionals i una de transitòria." },
+        { "key": "B", "text": "169 articles, sense disposicions addicionals ni transitòries." },
+        { "key": "C", "text": "169 articles, nou disposicions addicionals i quatre de transitòries." },
+        { "key": "D", "text": "169 articles, quatre disposicions addicionals, nou de transitòries, una de derogatòria i una de final." }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "El text té 169 articles, quatre disposicions addicionals, nou disposicions transitòries, una disposició derogatòria i una disposició final. Les quatre reformes publicades fins al text consolidat de 20 de maig de 2026 no han canviat aquest recompte.",
+      "explanationsIncorrect": {
+        "A": "No són 170 articles ni tres addicionals.",
+        "B": "El nombre d'articles és correcte, però el text també conté disposicions.",
+        "C": "Intercanvia les addicionals i les transitòries: n'hi ha quatre d'addicionals i nou de transitòries."
+      },
+      "source": "Estructura de la Constitució espanyola, coincident amb els apunts del tema 1",
+      "normativeReference": "Constitució espanyola",
+      "verificationDate": "2026-12-15",
+      "verificationStatus": "partial",
+      "visualRefs": []
+    },
+    {
+      "id": "t01-l01-q03",
+      "topic": 1,
+      "lessonId": "t01-l01-elaboracio-caracteristiques-estructura",
+      "block": "general",
+      "questionType": "conceptual",
+      "difficulty": "basic",
+      "prompt": "Quina seqüència d'elaboració és la correcta?",
+      "options": [
+        { "key": "A", "text": "Eleccions del 15 de juny de 1977, aprovació de les Corts el 31 d'octubre de 1978, referèndum el 6 de desembre de 1978." },
+        { "key": "B", "text": "Referèndum el 6 de desembre de 1977, eleccions el 15 de juny de 1978 i aprovació de les Corts el 31 d'octubre de 1978." },
+        { "key": "C", "text": "Aprovació de les Corts el 6 de desembre de 1978, referèndum el 27 de desembre i publicació el 31 d'octubre." },
+        { "key": "D", "text": "Eleccions el 31 d'octubre de 1977, sanció reial el 6 de desembre de 1978 i referèndum el 29 de desembre." }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Les Corts constituents surten de les eleccions del 15 de juny de 1977, aproven el text el 31 d'octubre de 1978 i el referèndum és el 6 de desembre de 1978.",
+      "explanationsIncorrect": {
+        "B": "El referèndum constitucional no és de 1977 ni és anterior a les eleccions constituents.",
+        "C": "El 6 de desembre és el referèndum, no l'aprovació de les Corts, i la publicació no és a l'octubre.",
+        "D": "Les eleccions no són el 31 d'octubre, i el 29 de desembre no és un referèndum."
+      },
+      "source": "Cronologia constituent contrastada amb els apunts del tema 1",
+      "normativeReference": null,
+      "verificationDate": "2026-12-15",
+      "verificationStatus": "partial",
+      "visualRefs": []
+    },
+    {
+      "id": "t01-l01-q04",
+      "topic": 1,
+      "lessonId": "t01-l01-elaboracio-caracteristiques-estructura",
+      "block": "general",
+      "questionType": "normative",
+      "difficulty": "intermediate",
+      "prompt": "L'article 168 de la Constitució exigeix el procediment agreujat de reforma quan es vol revisar:",
+      "options": [
+        { "key": "A", "text": "Qualsevol article del títol I, el títol VII o el títol X." },
+        { "key": "B", "text": "Només els drets de la secció segona del capítol segon del títol I, articles 30 a 38." },
+        { "key": "C", "text": "La Constitució en la seva totalitat, o una part que afecti el títol preliminar, la secció primera del capítol segon del títol I, o el títol II." },
+        { "key": "D", "text": "Únicament el títol IX, relatiu al Tribunal Constitucional." }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "L'article 168 reserva el procediment agreujat a la revisió total i a la reforma que afecti el títol preliminar, els articles 15 a 29 o la Corona.",
+      "explanationsIncorrect": {
+        "A": "Ni tot el títol I, ni el títol VII, ni el títol X activen per si sols l'article 168.",
+        "B": "La secció segona, articles 30 a 38, queda fora de la llista de l'article 168. La secció protegida és la primera, articles 15 a 29.",
+        "D": "El Tribunal Constitucional es regula al títol IX i la seva reforma parcial segueix l'article 167."
+      },
+      "source": "Constitució espanyola, article 168",
+      "normativeReference": "Article 168 de la Constitució espanyola",
+      "verificationDate": "2026-12-15",
+      "verificationStatus": "partial",
+      "visualRefs": []
+    },
+    {
+      "id": "t01-l01-q05",
+      "topic": 1,
+      "lessonId": "t01-l01-elaboracio-caracteristiques-estructura",
+      "block": "general",
+      "questionType": "conceptual",
+      "difficulty": "intermediate",
+      "prompt": "On queda l'article 14 dins l'estructura del títol I?",
+      "options": [
+        { "key": "A", "text": "A la secció primera del capítol segon, juntament amb els articles 15 a 29." },
+        { "key": "B", "text": "Obre el capítol segon del títol I i queda abans de la secció primera, que comença a l'article 15." },
+        { "key": "C", "text": "Al capítol tercer, amb els principis rectors de la política social i econòmica." },
+        { "key": "D", "text": "Al títol preliminar, perquè enuncia un principi general de l'Estat." }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "El capítol segon del títol I comprèn els articles 14 a 38. L'article 14 no entra a la secció primera. Aquesta secció són els articles 15 a 29, i és la que l'article 168 protegeix amb el procediment agreujat.",
+      "explanationsIncorrect": {
+        "A": "És l'error més habitual. La secció primera comença a l'article 15, no al 14.",
+        "C": "El capítol tercer són els articles 39 a 52. L'article 49, després de la reforma de 2024, sí que és allà.",
+        "D": "El títol preliminar acaba a l'article 9. La igualtat de l'article 14 és al títol I."
+      },
+      "source": "Estructura del títol I de la Constitució espanyola",
+      "normativeReference": "Articles 14, 15 i 168 de la Constitució espanyola",
+      "verificationDate": "2026-12-15",
+      "verificationStatus": "partial",
+      "visualRefs": []
+    },
+    {
+      "id": "t01-l01-q06",
+      "topic": 1,
+      "lessonId": "t01-l01-elaboracio-caracteristiques-estructura",
+      "block": "general",
+      "questionType": "conceptual",
+      "difficulty": "intermediate",
+      "prompt": "L'Administració local, dins la Constitució, es regula a:",
+      "options": [
+        { "key": "A", "text": "El títol IV, dedicat al Govern i a l'Administració, articles 97 a 107." },
+        { "key": "B", "text": "El títol preliminar, perquè l'autonomia municipal és un principi general." },
+        { "key": "C", "text": "Un títol propi, el títol XI, afegit per la reforma de 1992." },
+        { "key": "D", "text": "El capítol segon del títol VIII, articles 140 a 142." }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "El títol VIII organitza el territori. El capítol primer en dona els principis, el segon regula l'Administració local i el tercer les comunitats autònomes. No hi ha títol XI.",
+      "explanationsIncorrect": {
+        "A": "El títol IV regula el Govern i l'Administració de l'Estat, inclòs el Consell d'Estat, no els municipis.",
+        "B": "L'autonomia municipal té seu a l'article 140, no al títol preliminar.",
+        "C": "La Constitució té deu títols. La reforma de 1992 va modificar l'article 13.2 i no va crear cap títol."
+      },
+      "source": "Estructura del títol VIII de la Constitució espanyola",
+      "normativeReference": "Articles 140 a 142 de la Constitució espanyola",
+      "verificationDate": "2026-12-15",
+      "verificationStatus": "partial",
+      "visualRefs": []
+    },
+    {
+      "id": "t01-l01-q07",
+      "topic": 1,
+      "lessonId": "t01-l01-elaboracio-caracteristiques-estructura",
+      "block": "general",
+      "questionType": "normative",
+      "difficulty": "intermediate",
+      "prompt": "Quina de les reformes constitucionals següents és la de 15 de febrer de 2024?",
+      "options": [
+        { "key": "A", "text": "La de l'article 49, sobre les persones amb discapacitat." },
+        { "key": "B", "text": "La de l'article 135, sobre l'estabilitat pressupostària." },
+        { "key": "C", "text": "La de l'article 13.2, sobre el sufragi municipal de ciutadans de la Unió Europea." },
+        { "key": "D", "text": "La del títol preliminar, per incorporar la unió europea com a forma d'Estat." }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "La reforma de 15 de febrer de 2024, publicada al BOE del 17 de febrer, dona nova redacció a l'article 49. L'article 135 és la reforma de 2011 i l'article 13.2 la de 1992. El títol preliminar no s'ha reformat.",
+      "explanationsIncorrect": {
+        "B": "L'article 135 es va reformar el 27 de setembre de 2011.",
+        "C": "L'article 13.2 es va reformar el 27 d'agost de 1992 per permetre el sufragi municipal previst al Tractat de Maastricht.",
+        "D": "No hi ha hagut cap reforma del títol preliminar. Una reforma d'aquest títol exigiria l'article 168."
+      },
+      "source": "BOE-A-2024-3099",
+      "normativeReference": "Reforma de l'article 49 de la Constitució espanyola, de 15 de febrer de 2024",
+      "verificationDate": "2026-12-15",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t01-l01-q08",
+      "topic": 1,
+      "lessonId": "t01-l01-elaboracio-caracteristiques-estructura",
+      "block": "general",
+      "questionType": "normative",
+      "difficulty": "advanced",
+      "prompt": "En el procediment ordinari de l'article 167, el referèndum:",
+      "options": [
+        { "key": "A", "text": "És sempre obligatori, igual que a l'article 168." },
+        { "key": "B", "text": "El convoca el Govern dins dels tres mesos següents a la sanció reial." },
+        { "key": "C", "text": "Només se celebra si, dins dels quinze dies següents a l'aprovació per les Corts, ho demana una dècima part dels membres de qualsevol de les cambres." },
+        { "key": "D", "text": "Queda prohibit, perquè la reforma ordinària no es pot sotmetre al cos electoral." }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Aprovada la reforma per les Corts, l'article 167.3 la sotmet a referèndum només si ho sol·licita, en quinze dies, una dècima part dels membres del Congrés o del Senat. A l'article 168 el referèndum és obligatori.",
+      "explanationsIncorrect": {
+        "A": "El referèndum obligatori és el de l'article 168.3, no el de l'article 167.",
+        "B": "L'article 167 no atribueix al Govern un termini de tres mesos per convocar aquest referèndum. La iniciativa de demanar-lo és d'una dècima part dels membres d'una cambra.",
+        "D": "No està prohibit. Està condicionat a la sol·licitud d'una dècima part dels membres d'una cambra."
+      },
+      "source": "Constitució espanyola, article 167.3",
+      "normativeReference": "Article 167.3 de la Constitució espanyola",
+      "verificationDate": "2026-12-15",
+      "verificationStatus": "partial",
+      "visualRefs": []
+    },
+    {
+      "id": "t01-l01-q09",
+      "topic": 1,
+      "lessonId": "t01-l01-elaboracio-caracteristiques-estructura",
+      "block": "general",
+      "questionType": "case-study",
+      "difficulty": "advanced",
+      "prompt": "Es vol reformar només l'article 135. Quin procediment constitucional correspon?",
+      "options": [
+        { "key": "A", "text": "L'article 168, perquè l'estabilitat pressupostària afecta principis de l'Estat." },
+        { "key": "B", "text": "L'article 167, perquè l'article 135 és al títol VII i no és cap de les parts que enumera l'article 168." },
+        { "key": "C", "text": "Una llei orgànica ordinària, perquè l'article 135 no forma part del nucli de drets." },
+        { "key": "D", "text": "L'article 168, perquè qualsevol reforma posterior a 1978 ha de repetir el referèndum constitucional." }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "L'article 135 és al títol VII, economia i hisenda. No toca el títol preliminar, els articles 15 a 29 ni la Corona. La reforma de 2011 va seguir, per aquesta raó d'ubicació, el procediment ordinari. La importància política del precepte no canvia el procediment.",
+      "explanationsIncorrect": {
+        "A": "L'article 168 no s'activa per la matèria econòmica ni per l'expressió «principis de l'Estat». S'activa per les parts del text que ell mateix enumera.",
+        "C": "Reformar un article de la Constitució no es fa per llei orgànica. Cal el títol X. Una altra cosa és que l'article 135 es desplegui després per llei orgànica.",
+        "D": "El referèndum no és automàtic a totes les reformes. A l'article 167 és eventual."
+      },
+      "source": "Constitució espanyola, articles 135, 167 i 168",
+      "normativeReference": "Articles 135, 167 i 168 de la Constitució espanyola",
+      "verificationDate": "2026-12-15",
+      "verificationStatus": "partial",
+      "visualRefs": []
+    },
+    {
+      "id": "t01-l01-q10",
+      "topic": 1,
+      "lessonId": "t01-l01-elaboracio-caracteristiques-estructura",
+      "block": "general",
+      "questionType": "normative",
+      "difficulty": "advanced",
+      "prompt": "Els apunts del tema 1 diuen que, si una norma no indica una altra cosa, entra en vigor als vint dies de la publicació completa al BOE. Quina afirmació és correcta?",
+      "options": [
+        { "key": "A", "text": "És l'article 9.3 de la Constitució, dins del principi de publicitat de les normes." },
+        { "key": "B", "text": "És la disposició final de la Constitució, i per això la Constitució mateixa va esperar vint dies." },
+        { "key": "C", "text": "És una pràctica parlamentària sense seu en cap norma." },
+        { "key": "D", "text": "És la regla general de l'article 2.1 del Codi civil. La Constitució, en canvi, va entrar en vigor el dia de la publicació, i les normes catalanes es publiquen al DOGC." }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "La vacatio de vint dies, si la norma no disposa una altra cosa, és de l'article 2.1 del Codi civil i es refereix a la publicació al BOE. La disposició final constitucional exclou aquesta espera per al text de 1978. Atribuir el precepte a l'article 9.3 és l'error dels apunts, documentat a ERRATA.md.",
+      "explanationsIncorrect": {
+        "A": "L'article 9.3 garanteix la publicitat de les normes, però no fixa el termini de vint dies.",
+        "B": "La disposició final fa el contrari: l'entrada en vigor coincideix amb la publicació, sense vacatio de vint dies.",
+        "C": "No és un costum. Té un precepte, i no és constitucional."
+      },
+      "source": "Codi civil, article 2.1, i disposició final de la Constitució. Discrepància dels apunts a ERRATA.md",
+      "normativeReference": "Article 2.1 del Codi civil; disposició final de la Constitució espanyola",
+      "verificationDate": "2026-12-15",
+      "verificationStatus": "partial",
+      "visualRefs": []
+    }
+  ]
+}

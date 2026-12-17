@@ -1,0 +1,356 @@
+{
+  "conceptId": "t11-l02-estructura",
+  "topic": 11,
+  "questions": [
+    {
+      "id": "t11-l02-estructura-q01",
+      "topic": 11,
+      "conceptId": "t11-l02-estructura",
+      "lessonRef": "content/general/tema-11/llicons/02-estructura.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Tema 11, lliçó 2. Les classificacions obligades de la despesa són:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Només orgànica."
+        },
+        {
+          "key": "B",
+          "text": "Només per l'import."
+        },
+        {
+          "key": "C",
+          "text": "Per programes i econòmica. L'orgànica és optativa."
+        },
+        {
+          "key": "D",
+          "text": "Només el capítol 6."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Article 167.3 i article 3 de l'ordre.",
+      "explanationsIncorrect": {
+        "A": "L'orgànica no és obligatòria.",
+        "B": "L'import no és una classificació.",
+        "D": "El capítol 6 és un nivell econòmic."
+      }
+    },
+    {
+      "id": "t11-l02-estructura-q02",
+      "topic": 11,
+      "conceptId": "t11-l02-estructura",
+      "lessonRef": "content/general/tema-11/llicons/02-estructura.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Tema 11, lliçó 2. Les despeses corrents de l'article 167.3.b inclouen:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Funcionament, interessos i transferències corrents."
+        },
+        {
+          "key": "B",
+          "text": "Només inversions reals."
+        },
+        {
+          "key": "C",
+          "text": "Només passius financers."
+        },
+        {
+          "key": "D",
+          "text": "El pressupost d'obra."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Les inversions reals són capital.",
+      "explanationsIncorrect": {
+        "B": "Són capital.",
+        "C": "Són financeres.",
+        "D": "És el tema 34."
+      }
+    },
+    {
+      "id": "t11-l02-estructura-q03",
+      "topic": 11,
+      "conceptId": "t11-l02-estructura",
+      "lessonRef": "content/general/tema-11/llicons/02-estructura.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Tema 11, lliçó 2. El capítol 2 és:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Inversions reals."
+        },
+        {
+          "key": "B",
+          "text": "Despeses de personal."
+        },
+        {
+          "key": "C",
+          "text": "Passius financers."
+        },
+        {
+          "key": "D",
+          "text": "Despeses corrents en béns i serveis."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Annex de l'ordre.",
+      "explanationsIncorrect": {
+        "A": "Això és el 6.",
+        "B": "Això és l'1.",
+        "C": "Això és el 9."
+      }
+    },
+    {
+      "id": "t11-l02-estructura-q04",
+      "topic": 11,
+      "conceptId": "t11-l02-estructura",
+      "lessonRef": "content/general/tema-11/llicons/02-estructura.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 11, lliçó 2. El capítol 6 és:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Transferències corrents."
+        },
+        {
+          "key": "B",
+          "text": "Inversions reals."
+        },
+        {
+          "key": "C",
+          "text": "Impostos directes."
+        },
+        {
+          "key": "D",
+          "text": "El fons de contingència."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "Les transferències corrents són el 4. Els impostos directes són ingrés.",
+      "explanationsIncorrect": {
+        "A": "El 4 és corrent.",
+        "C": "És un capítol d'ingrés.",
+        "D": "El fons és el 5."
+      }
+    },
+    {
+      "id": "t11-l02-estructura-q05",
+      "topic": 11,
+      "conceptId": "t11-l02-estructura",
+      "lessonRef": "content/general/tema-11/llicons/02-estructura.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 11, lliçó 2. L'aplicació pressupostària exigeix, com a mínim:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Només el nom del taller."
+        },
+        {
+          "key": "B",
+          "text": "Només un import."
+        },
+        {
+          "key": "C",
+          "text": "Programa i classificació econòmica."
+        },
+        {
+          "key": "D",
+          "text": "El codi orgànic de Mataró, ja llegit."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Articles 167.4 i 6 de l'ordre. L'orgànica s'hi afegeix si l'entitat la fa servir.",
+      "explanationsIncorrect": {
+        "A": "El nom del servei no és l'aplicació.",
+        "B": "L'import no la defineix.",
+        "D": "El codi municipal no s'ha llegit."
+      }
+    },
+    {
+      "id": "t11-l02-estructura-q06",
+      "topic": 11,
+      "conceptId": "t11-l02-estructura",
+      "lessonRef": "content/general/tema-11/llicons/02-estructura.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 11, lliçó 2. El capítol 5:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "És el fons de contingència, afegit per a pressupostos de 2015 i següents."
+        },
+        {
+          "key": "B",
+          "text": "És el sou."
+        },
+        {
+          "key": "C",
+          "text": "És l'enllumenat."
+        },
+        {
+          "key": "D",
+          "text": "Deroga el capítol 2."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Ordre HAP/419/2014. La Llei orgànica 2/2012 no s'ha oberta sencera.",
+      "explanationsIncorrect": {
+        "B": "El sou és l'1.",
+        "C": "L'enllumenat és un programa, el 165.",
+        "D": "No deroga el 2."
+      }
+    },
+    {
+      "id": "t11-l02-estructura-q07",
+      "topic": 11,
+      "conceptId": "t11-l02-estructura",
+      "lessonRef": "content/general/tema-11/llicons/02-estructura.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 11, lliçó 2. El crèdit definitiu:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "És sempre l'inicial."
+        },
+        {
+          "key": "B",
+          "text": "És la factura."
+        },
+        {
+          "key": "C",
+          "text": "És el romanent negatiu."
+        },
+        {
+          "key": "D",
+          "text": "És l'inicial modificat."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Article 8 de l'ordre.",
+      "explanationsIncorrect": {
+        "A": "Les modificacions el canvien.",
+        "B": "La factura és execució.",
+        "C": "El romanent és liquidació."
+      }
+    },
+    {
+      "id": "t11-l02-estructura-q08",
+      "topic": 11,
+      "conceptId": "t11-l02-estructura",
+      "lessonRef": "content/general/tema-11/llicons/02-estructura.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Tema 11, lliçó 2. El programa 165 de l'annex és:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Neteja viària."
+        },
+        {
+          "key": "B",
+          "text": "Enllumenat públic."
+        },
+        {
+          "key": "C",
+          "text": "El codi orgànic del taller."
+        },
+        {
+          "key": "D",
+          "text": "Un capítol econòmic."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "El 163 és neteja viària. No s'ha comprovat el codi real de Mataró.",
+      "explanationsIncorrect": {
+        "A": "Això és el 163.",
+        "C": "L'orgànica no s'ha llegida.",
+        "D": "El 165 no és un capítol."
+      }
+    },
+    {
+      "id": "t11-l02-estructura-q09",
+      "topic": 11,
+      "conceptId": "t11-l02-estructura",
+      "lessonRef": "content/general/tema-11/llicons/02-estructura.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Tema 11, lliçó 2. Els ingressos del capítol 3 són:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Inversions reals."
+        },
+        {
+          "key": "B",
+          "text": "Despeses de personal."
+        },
+        {
+          "key": "C",
+          "text": "Taxes, preus públics i altres ingressos."
+        },
+        {
+          "key": "D",
+          "text": "Alienació d'inversions, en tot cas."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "L'alienació d'inversions reals és el capítol 6 d'ingressos.",
+      "explanationsIncorrect": {
+        "A": "No és despesa.",
+        "B": "No és el capítol 1 de despesa.",
+        "D": "El 6 d'ingressos és l'alienació."
+      }
+    },
+    {
+      "id": "t11-l02-estructura-q10",
+      "topic": 11,
+      "conceptId": "t11-l02-estructura",
+      "lessonRef": "content/general/tema-11/llicons/02-estructura.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Tema 11, lliçó 2. El nivell de capítol i article:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Ha de ser el de l'Administració de l'Estat."
+        },
+        {
+          "key": "B",
+          "text": "El tria lliurement el taller."
+        },
+        {
+          "key": "C",
+          "text": "No existeix a l'article 167."
+        },
+        {
+          "key": "D",
+          "text": "És només municipal."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Article 167.3.c. Els conceptes i subconceptes de l'ordre són oberts.",
+      "explanationsIncorrect": {
+        "B": "El taller no el fixa.",
+        "C": "L'article ho diu.",
+        "D": "El ministeri estableix l'estructura general."
+      }
+    }
+  ]
+}

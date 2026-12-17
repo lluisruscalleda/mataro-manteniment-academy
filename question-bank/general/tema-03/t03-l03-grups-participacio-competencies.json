@@ -1,0 +1,236 @@
+{
+  "conceptId": "t03-l03-grups-participacio-competencies",
+  "module": 3,
+  "questions": [
+    {
+      "id": "t03-l03-q01",
+      "topic": 3,
+      "conceptId": "t03-l03-grups-participacio-competencies",
+      "lessonRef": "content/general/tema-03/llicons/03-grups-participacio-competencies.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "La constitució d'un grup municipal, article 66, es fa:",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "Per decret de l'alcalde, sense escrit dels regidors." },
+        { "key": "B", "text": "Per escrit a l'alcalde, subscrit per tots els integrants, dins dels cinc dies hàbils següents a la constitució de la corporació." },
+        { "key": "C", "text": "Davant la Junta de Portaveus, en el termini d'un mes." },
+        { "key": "D", "text": "Automàticament, sense cap escrit ni termini." }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "La denominació no pot diferir substancialment de la de la llista, article 67. Ningú no pot ser de més d'un grup, article 64.",
+      "explanationsIncorrect": {
+        "A": "L'escrit el subscriuen els integrants i es dirigeix a l'alcalde.",
+        "C": "El termini és de cinc dies hàbils, no d'un mes, i el destinatari és l'alcalde.",
+        "D": "Cal l'escrit i el termini."
+      }
+    },
+    {
+      "id": "t03-l03-q02",
+      "topic": 3,
+      "conceptId": "t03-l03-grups-participacio-competencies",
+      "lessonRef": "content/general/tema-03/llicons/03-grups-participacio-competencies.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Dos regidors no adscrits:",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "No poden entrar al Ple." },
+        { "key": "B", "text": "Tenen, cadascun, els drets complets d'un grup." },
+        { "key": "C", "text": "Formen automàticament un grup propi amb denominació lliure." },
+        { "key": "D", "text": "Participen com a mínim al Ple, a les comissions i a la Comissió de Comptes, però conjuntament no poden tenir més drets dels que tindria un grup." }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Article 65.",
+      "explanationsIncorrect": {
+        "A": "El Ple és un dels mínims de participació.",
+        "B": "El sostre conjunt és el d'un grup, no el de dos.",
+        "C": "No adscrit no vol dir grup. El grup exigeix la constitució de l'article 66 i la llista de l'article 64."
+      }
+    },
+    {
+      "id": "t03-l03-q03",
+      "topic": 3,
+      "conceptId": "t03-l03-grups-participacio-competencies",
+      "lessonRef": "content/general/tema-03/llicons/03-grups-participacio-competencies.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "El vot a la Junta de Portaveus, article 72:",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "És ponderat segons el grup, i el vot de l'alcalde val un. El quòrum és un terç, amb un mínim de tres, alcalde inclòs." },
+        { "key": "B", "text": "És secret i per majoria de dues terceres parts." },
+        { "key": "C", "text": "L'alcalde val tants vots com regidors tingui el govern." },
+        { "key": "D", "text": "Només voten els portaveus de l'oposició." }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Els acords són per majoria simple.",
+      "explanationsIncorrect": {
+        "B": "No hi ha vot secret ni dues terceres parts en aquest article.",
+        "C": "L'alcalde té el valor d'un vot. El pes dels grups és el vot ponderat dels portaveus.",
+        "D": "Hi són tots els portaveus, sota la presidència de l'alcaldia."
+      }
+    },
+    {
+      "id": "t03-l03-q04",
+      "topic": 3,
+      "conceptId": "t03-l03-grups-participacio-competencies",
+      "lessonRef": "content/general/tema-03/llicons/03-grups-participacio-competencies.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Una atribució decisòria expressa de la Junta de Portaveus a l'article 71.4 és:",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "Aprovar el pressupost municipal." },
+        { "key": "B", "text": "Nomenar l'alcalde." },
+        { "key": "C", "text": "Acordar declaracions institucionals d'interès polític general o d'abast supramunicipal, de les quals l'alcalde dona compte al primer Ple ordinari." },
+        { "key": "D", "text": "Anul·lar els acords del Ple." }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "També té les que el reglament li doni o li delegui un òrgan amb facultats decisòries originàries. La interpretació definitiva del ROM continua sent del Ple.",
+      "explanationsIncorrect": {
+        "A": "El pressupost no és en aquesta llista. El ROM no el passa a la Junta de Portaveus.",
+        "B": "L'elecció de l'alcalde no és una atribució de la Junta.",
+        "D": "No pot anul·lar els acords del Ple."
+      }
+    },
+    {
+      "id": "t03-l03-q05",
+      "topic": 3,
+      "conceptId": "t03-l03-grups-participacio-competencies",
+      "lessonRef": "content/general/tema-03/llicons/03-grups-participacio-competencies.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "L'article 71.3.d diu que la Junta de Portaveus és consultada si es proposa un debat secret pels motius de l'article 14. Què se'n fa?",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "Es corregeix el ROM i es dona per bo que el secret és a l'article 14, que regula les esmenes." },
+        { "key": "B", "text": "Es llegeix la cita tal com és, i se sap que el règim del secret i de la publicitat és a l'article 15, no a l'article 14." },
+        { "key": "C", "text": "Es conclou que les esmenes de l'article 14 es voten sempre en secret." },
+        { "key": "D", "text": "Es considera que la publicitat del Ple ha quedat derogada." }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "És una remissió interna que no coincideix amb el contingut de l'article que numera. No es corregeix el text publicat en silenci.",
+      "explanationsIncorrect": {
+        "A": "L'article 14 classifica esmenes a la totalitat, de supressió i de modificació. No regula el secret.",
+        "C": "Res a l'article 14 no imposa el vot secret de les esmenes.",
+        "D": "L'article 15 continua dient que, ordinàriament, les sessions són públiques."
+      }
+    },
+    {
+      "id": "t03-l03-q06",
+      "topic": 3,
+      "conceptId": "t03-l03-grups-participacio-competencies",
+      "lessonRef": "content/general/tema-03/llicons/03-grups-participacio-competencies.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "El Defensor del Ciutadà de Mataró s'elegeix:",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "Pel Govern de l'Estat, per cinc anys, i pot anul·lar els actes municipals." },
+        { "key": "B", "text": "Per majoria simple del Ple a la primera votació, i les seves resolucions són recurribles com un acte." },
+        { "key": "C", "text": "Amb la mateixa majoria que l'article 54 de la Constitució, que és de tres cinquenes parts." },
+        { "key": "D", "text": "Pel Ple, per quatre cinquenes parts del nombre legal i, si no s'hi arriba, per majoria absoluta a la segona votació. El mandat és de cinc anys. Les resolucions són recomanacions i no anul·len actes." }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Articles 95 i 96. L'informe anual es presenta abans del 31 de març, article 97. No és el Defensor del Poble.",
+      "explanationsIncorrect": {
+        "A": "L'elegeix el Ple i no pot anul·lar l'acte.",
+        "B": "La primera majoria és de quatre cinquenes parts. La recomanació no es recorre com si fos l'acte.",
+        "C": "L'article 54 constitucional no fixa aquesta majoria. El ROM sí que fixa quatre cinquenes parts, i només per a la institució municipal."
+      }
+    },
+    {
+      "id": "t03-l03-q07",
+      "topic": 3,
+      "conceptId": "t03-l03-grups-participacio-competencies",
+      "lessonRef": "content/general/tema-03/llicons/03-grups-participacio-competencies.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "El Defensor del Ciutadà no pot investigar:",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "Les queixes l'objecte de les quals estigui pendent de resolució judicial." },
+        { "key": "B", "text": "Cap queixa d'una persona jurídica." },
+        { "key": "C", "text": "Cap queixa presentada per escrit." },
+        { "key": "D", "text": "Les queixes sobre organismes que depenen de l'Ajuntament." }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Article 96. També n'exclou, en matèria laboral o contractual, les persones amb dependència de l'administració municipal.",
+      "explanationsIncorrect": {
+        "B": "Hi pot acudir qualsevol persona física o jurídica amb interès legítim, amb les excepcions de l'article.",
+        "C": "Les queixes es presenten per escrit.",
+        "D": "La missió inclou l'administració municipal i els organismes que en depenen."
+      }
+    },
+    {
+      "id": "t03-l03-q08",
+      "topic": 3,
+      "conceptId": "t03-l03-grups-participacio-competencies",
+      "lessonRef": "content/general/tema-03/llicons/03-grups-participacio-competencies.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "La consulta popular de l'article 98:",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "Pot tenir per objecte les finances locals si ho demana el 5 % dels residents." },
+        { "key": "B", "text": "La convoca directament el 5 %, sense Ple ni autorització de l'Estat." },
+        { "key": "C", "text": "No pot tenir per objecte les finances locals. Si ho demana el 5 % de la població resident, l'alcalde sotmet la iniciativa al Ple. L'acord es tramet a la Generalitat perquè l'autoritzi el Govern de l'Estat." },
+        { "key": "D", "text": "Substitueix l'aprovació del pressupost del tema 11." }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "El nombre de signatures de la iniciativa veïnal és el de l'article 38 de la Llei 4/2010, no obert. No s'inventa.",
+      "explanationsIncorrect": {
+        "A": "L'exclusió de les finances no té aquesta excepció.",
+        "B": "El 5 % obliga a portar la iniciativa al Ple. No convoca.",
+        "D": "El pressupost municipal és un altre tema. L'article 98 el deixa fora de la consulta."
+      }
+    },
+    {
+      "id": "t03-l03-q09",
+      "topic": 3,
+      "conceptId": "t03-l03-grups-participacio-competencies",
+      "lessonRef": "content/general/tema-03/llicons/03-grups-participacio-competencies.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Si l'alcalde impulsa una consulta, l'article 98 exigeix:",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "Només el seu decret, sense el Ple." },
+        { "key": "B", "text": "L'acord previ del Ple per majoria absoluta." },
+        { "key": "C", "text": "La majoria de quatre cinquenes parts, la mateixa del Defensor." },
+        { "key": "D", "text": "El vot favorable de la Comissió de Comptes." }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "Després, l'acord es tramet a la Generalitat perquè l'autoritzi l'Estat.",
+      "explanationsIncorrect": {
+        "A": "Cal l'acord previ del Ple.",
+        "C": "Les quatre cinquenes parts són de l'article 95, no de la consulta.",
+        "D": "La Comissió de Comptes no autoritza la consulta."
+      }
+    },
+    {
+      "id": "t03-l03-q10",
+      "topic": 3,
+      "conceptId": "t03-l03-grups-participacio-competencies",
+      "lessonRef": "content/general/tema-03/llicons/03-grups-participacio-competencies.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Sobre les competències materials de l'Ajuntament, el ROM:",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "En copia la llista tancada de la Llei 7/1985, article per article." },
+        { "key": "B", "text": "Atribueix el manteniment d'edificis al tècnic com a competència pròpia." },
+        { "key": "C", "text": "Permet que una comissió informativa assumeixi les competències del Ple si el dictamen és favorable." },
+        { "key": "D", "text": "No les enumera. L'article 7 diu que les del Ple són les de la legislació local. Aquesta llista no s'ha obert i no es pot respondre de memòria." }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "El que el ROM sí que escriu és l'organització: qui governa, qui informa i què no pot decidir una comissió.",
+      "explanationsIncorrect": {
+        "A": "L'article 7 remet. No copia.",
+        "B": "El ROM no crea aquesta competència del lloc de treball.",
+        "C": "Les comissions no tenen atribucions resolutòries, article 52."
+      }
+    }
+  ]
+}

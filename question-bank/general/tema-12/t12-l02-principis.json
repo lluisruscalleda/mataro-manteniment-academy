@@ -1,0 +1,356 @@
+{
+  "conceptId": "t12-l02-principis",
+  "topic": 12,
+  "questions": [
+    {
+      "id": "t12-l02-principis-q01",
+      "topic": 12,
+      "conceptId": "t12-l02-principis",
+      "lessonRef": "content/general/tema-12/llicons/02-principis.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Tema 12, lliçó 2. L'article 3 conté:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Les funcions de l'article 6."
+        },
+        {
+          "key": "B",
+          "text": "Els capítols del pressupost."
+        },
+        {
+          "key": "C",
+          "text": "Vuit principis d'actuació dels poders públics."
+        },
+        {
+          "key": "D",
+          "text": "Només el llenguatge."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "El llenguatge és el vuitè, no l'únic.",
+      "explanationsIncorrect": {
+        "A": "Les funcions locals són l'article 6.",
+        "B": "Els capítols són el tema 11.",
+        "D": "N'hi ha vuit."
+      }
+    },
+    {
+      "id": "t12-l02-principis-q02",
+      "topic": 12,
+      "conceptId": "t12-l02-principis",
+      "lessonRef": "content/general/tema-12/llicons/02-principis.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Tema 12, lliçó 2. El vuitè principi és:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "L'ús no sexista ni estereotipat del llenguatge."
+        },
+        {
+          "key": "B",
+          "text": "La paritat dels tribunals."
+        },
+        {
+          "key": "C",
+          "text": "El finançament local."
+        },
+        {
+          "key": "D",
+          "text": "La liquidació del pressupost."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Inclou formació del personal.",
+      "explanationsIncorrect": {
+        "B": "La paritat dels tribunals és l'article 16.",
+        "C": "El finançament és l'article 6.2.",
+        "D": "La liquidació és el tema 11."
+      }
+    },
+    {
+      "id": "t12-l02-principis-q03",
+      "topic": 12,
+      "conceptId": "t12-l02-principis",
+      "lessonRef": "content/general/tema-12/llicons/02-principis.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Tema 12, lliçó 2. La transversalitat:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Només al pla educatiu."
+        },
+        {
+          "key": "B",
+          "text": "Només a la Generalitat, com a principi."
+        },
+        {
+          "key": "C",
+          "text": "Substitueix l'article 6."
+        },
+        {
+          "key": "D",
+          "text": "S'aplica a totes les etapes i nivells de l'actuació pública."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "És el primer principi. Les competències concretes són els articles 5 i 6.",
+      "explanationsIncorrect": {
+        "A": "No es limita a l'educació.",
+        "B": "El principi obliga els poders públics.",
+        "C": "No deroga les funcions locals."
+      }
+    },
+    {
+      "id": "t12-l02-principis-q04",
+      "topic": 12,
+      "conceptId": "t12-l02-principis",
+      "lessonRef": "content/general/tema-12/llicons/02-principis.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 12, lliçó 2. L'article 4.1 cita:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "La Llei 39/2015, ja posada al precepte."
+        },
+        {
+          "key": "B",
+          "text": "La Llei 30/1992."
+        },
+        {
+          "key": "C",
+          "text": "El TREBEP."
+        },
+        {
+          "key": "D",
+          "text": "L'article 162."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "No es reescriu la cita.",
+      "explanationsIncorrect": {
+        "A": "El consolidat manté la llei de 1992.",
+        "C": "No és l'estatut del personal.",
+        "D": "No és el pressupost."
+      }
+    },
+    {
+      "id": "t12-l02-principis-q05",
+      "topic": 12,
+      "conceptId": "t12-l02-principis",
+      "lessonRef": "content/general/tema-12/llicons/02-principis.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 12, lliçó 2. Una associació de defensa dels drets de les dones:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Aprova el pla municipal."
+        },
+        {
+          "key": "B",
+          "text": "És l'Institut."
+        },
+        {
+          "key": "C",
+          "text": "Pot ser persona interessada, amb el consentiment de la persona en el cas de l'apartat 2."
+        },
+        {
+          "key": "D",
+          "text": "Concedeix els ajuts."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "L'apartat 3 remet la legitimació processal a les lleis processals, no obertes.",
+      "explanationsIncorrect": {
+        "A": "No aprova el pla.",
+        "B": "L'Institut és l'article 7.",
+        "D": "Els ajuts són l'article 11."
+      }
+    },
+    {
+      "id": "t12-l02-principis-q06",
+      "topic": 12,
+      "conceptId": "t12-l02-principis",
+      "lessonRef": "content/general/tema-12/llicons/02-principis.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 12, lliçó 2. Un rètol que prohibeix la sala de màquines a les dones pel sexe:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "No és una instrucció de seguretat. Vulnera el llenguatge i el tracte no estereotipat."
+        },
+        {
+          "key": "B",
+          "text": "És l'article 8."
+        },
+        {
+          "key": "C",
+          "text": "És un crèdit extraordinari."
+        },
+        {
+          "key": "D",
+          "text": "És paritat."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "La prohibició per manca de formació i d'equips no es basa en el sexe.",
+      "explanationsIncorrect": {
+        "B": "L'article 8 és organització de la Generalitat.",
+        "C": "No és pressupost.",
+        "D": "La paritat no és una prohibició d'accés."
+      }
+    },
+    {
+      "id": "t12-l02-principis-q07",
+      "topic": 12,
+      "conceptId": "t12-l02-principis",
+      "lessonRef": "content/general/tema-12/llicons/02-principis.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 12, lliçó 2. El principi no:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Obliga a interpretar la llei."
+        },
+        {
+          "key": "B",
+          "text": "Inclou la no-discriminació per maternitat."
+        },
+        {
+          "key": "C",
+          "text": "Demana formar en llenguatge inclusiu."
+        },
+        {
+          "key": "D",
+          "text": "Aprova el pla d'igualtat del personal."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "El pla és l'article 15. La funció local d'aprovar-lo és l'article 6.f.",
+      "explanationsIncorrect": {
+        "A": "Sí que és regla d'interpretació.",
+        "B": "El segon principi ho inclou.",
+        "C": "El vuitè ho inclou."
+      }
+    },
+    {
+      "id": "t12-l02-principis-q08",
+      "topic": 12,
+      "conceptId": "t12-l02-principis",
+      "lessonRef": "content/general/tema-12/llicons/02-principis.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Tema 12, lliçó 2. L'article 41 de l'Estatut:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Fixa el 40 i el 60."
+        },
+        {
+          "key": "B",
+          "text": "És citat per l'article 3. No es torna a parafrasejar el fonament 61."
+        },
+        {
+          "key": "C",
+          "text": "És l'adscripció de l'Institut."
+        },
+        {
+          "key": "D",
+          "text": "És la Llei 30/1992."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "Els fonaments 59 i 61 continuen sense el castellà oficial.",
+      "explanationsIncorrect": {
+        "A": "El percentatge és l'article 2.i.",
+        "C": "L'Institut és l'article 7.",
+        "D": "La llei de 1992 és l'article 4."
+      }
+    },
+    {
+      "id": "t12-l02-principis-q09",
+      "topic": 12,
+      "conceptId": "t12-l02-principis",
+      "lessonRef": "content/general/tema-12/llicons/02-principis.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Tema 12, lliçó 2. La violència masclista al principi tercer:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "No és un principi."
+        },
+        {
+          "key": "B",
+          "text": "És el capítol 5 del pressupost."
+        },
+        {
+          "key": "C",
+          "text": "S'ha d'afrontar de manera integral. La Llei 5/2008 no s'ha oberta."
+        },
+        {
+          "key": "D",
+          "text": "La resol el taller."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "No se'n descriu un servei municipal no llegit.",
+      "explanationsIncorrect": {
+        "A": "És el tercer principi.",
+        "B": "No és pressupost.",
+        "D": "No és competència del tècnic."
+      }
+    },
+    {
+      "id": "t12-l02-principis-q10",
+      "topic": 12,
+      "conceptId": "t12-l02-principis",
+      "lessonRef": "content/general/tema-12/llicons/02-principis.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Tema 12, lliçó 2. Justícia social, setè principi:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Parla de distribució equitativa i de la feminització de la pobresa."
+        },
+        {
+          "key": "B",
+          "text": "Fixa un percentatge del capítol 2."
+        },
+        {
+          "key": "C",
+          "text": "És la paritat del tribunal."
+        },
+        {
+          "key": "D",
+          "text": "És l'article 174 del pressupost."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "No hi ha import.",
+      "explanationsIncorrect": {
+        "B": "No hi ha percentatge.",
+        "C": "El tribunal és l'article 16.",
+        "D": "L'article 174 és pluriennalitat."
+      }
+    }
+  ]
+}

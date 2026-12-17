@@ -1,0 +1,13 @@
+{
+  "conceptId": "t03-l06-competencies-serveis-minims",
+  "topic": 3,
+  "cards": [
+    { "id": "t03-l06-fc01", "topic": 3, "lessonId": "t03-l06-competencies-serveis-minims", "front": "Serveis de tots els municipis", "back": "Enllumenat, cementiri, recollida de residus, neteja viària, aigua potable, clavegueram, accés als nuclis i pavimentació. El text refós hi afegeix conservació de vies i control d'aliments i begudes.", "tags": ["serveis"] },
+    { "id": "t03-l06-fc02", "topic": 3, "lessonId": "t03-l06-competencies-serveis-minims", "front": "Trams de l'article 26.1", "back": "Més de 5.000: parc, biblioteca i tractament de residus. Més de 20.000: protecció civil, atenció social immediata, incendis i esports. Més de 50.000: transport urbà i medi ambient urbà.", "tags": ["trams"] },
+    { "id": "t03-l06-fc03", "topic": 3, "lessonId": "t03-l06-competencies-serveis-minims", "front": "Què afegeix l'article 67", "back": "Mercat per sobre de 5.000. Serveis socials i plans per sobre de 20.000. Lectura pública descentralitzada per sobre de 30.000. Transport adaptat per sobre de 50.000 i a les capitals de comarca.", "tags": ["Catalunya"] },
+    { "id": "t03-l06-fc04", "topic": 3, "lessonId": "t03-l06-competencies-serveis-minims", "front": "STC 111/2016", "back": "Nuls dos incisos de l'article 26.2: la remissió al Ministeri d'Hisenda i la decisió del Ministeri per reduir costos. No anul·la tot l'apartat.", "tags": ["sentència"] },
+    { "id": "t03-l06-fc05", "topic": 3, "lessonId": "t03-l06-competencies-serveis-minims", "front": "Delegació de l'article 27", "back": "Mínim cinc anys, acceptació del municipi i dotació a cada exercici. Sense dotació, nul·la. La renúncia l'acorda el Ple.", "tags": ["delegació"] },
+    { "id": "t03-l06-fc06", "topic": 3, "lessonId": "t03-l06-competencies-serveis-minims", "front": "Dispensa de l'article 68", "back": "La resol el Govern de la Generalitat en tres mesos. El silenci desestima.", "tags": ["dispensa"] },
+    { "id": "t03-l06-fc07", "topic": 3, "lessonId": "t03-l06-competencies-serveis-minims", "front": "Pròpia o delegada", "back": "L'article 25.2 és competència pròpia. L'article 27.3 és una llista de competències que es poden delegar. No s'intercanvien.", "tags": ["competències"] }
+  ]
+}

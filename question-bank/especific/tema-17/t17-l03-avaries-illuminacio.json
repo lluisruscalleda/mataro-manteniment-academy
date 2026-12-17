@@ -1,0 +1,396 @@
+{
+  "conceptId": "t17-l03-avaries-illuminacio",
+  "topic": 17,
+  "questions": [
+    {
+      "id": "t17-l03-avaries-illuminacio-q01",
+      "topic": 17,
+      "conceptId": "t17-l03-avaries-illuminacio",
+      "lessonId": "t17-l03-avaries-illuminacio",
+      "lessonRef": "content/especific/tema-17/llicons/03-avaries-illuminacio.md",
+      "difficulty": "basic",
+      "questionType": "conceptual",
+      "prompt": "Quina és la funció principal del driver en una lluminària LED?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Mesurar la il·luminància del terra"
+        },
+        {
+          "key": "B",
+          "text": "Distribuir òpticament el feix"
+        },
+        {
+          "key": "C",
+          "text": "Substituir tota la protecció de línia"
+        },
+        {
+          "key": "D",
+          "text": "Adequar l’alimentació al mòdul emissor"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "És l’equip auxiliar electrònic que proporciona l’alimentació requerida.",
+      "explanationsIncorrect": {
+        "A": "Aquesta mesura correspon a instrumentació luminotècnica.",
+        "B": "Aquesta és la funció de l’òptica.",
+        "C": "Alimentar el mòdul no equival a protegir tot el circuit."
+      },
+      "source": "Aplicació didàctica: Avaries de l’enllumenat normal, d’evacuació i exterior, apartats C–G. Marc de referència: RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-44, apartats 1 i 2.1: https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-44",
+      "normativeReference": "RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-44, apartats 1 i 2.1",
+      "verificationStatus": "Aplicació pedagògica amb marc oficial consultat"
+    },
+    {
+      "id": "t17-l03-avaries-illuminacio-q02",
+      "topic": 17,
+      "conceptId": "t17-l03-avaries-illuminacio",
+      "lessonId": "t17-l03-avaries-illuminacio",
+      "lessonRef": "content/especific/tema-17/llicons/03-avaries-illuminacio.md",
+      "difficulty": "basic",
+      "questionType": "conceptual",
+      "prompt": "Quina magnitud expressa un informe en lux?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "La potència elèctrica"
+        },
+        {
+          "key": "B",
+          "text": "La il·luminància rebuda en una superfície"
+        },
+        {
+          "key": "C",
+          "text": "El flux emès total"
+        },
+        {
+          "key": "D",
+          "text": "L’energia consumida durant el mes"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "El lux relaciona flux incident i superfície.",
+      "explanationsIncorrect": {
+        "A": "La potència s’expressa en watts.",
+        "C": "El flux lluminós s’expressa en lúmens.",
+        "D": "El consum es pot expressar en quilowatts hora."
+      },
+      "source": "Aplicació didàctica: Avaries de l’enllumenat normal, d’evacuació i exterior, apartats C–G. Marc de referència: RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-28, apartats 3.1 i 3.3.1: https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-28",
+      "normativeReference": "RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-28, apartats 3.1 i 3.3.1",
+      "verificationStatus": "Aplicació pedagògica amb marc oficial consultat"
+    },
+    {
+      "id": "t17-l03-avaries-illuminacio-q03",
+      "topic": 17,
+      "conceptId": "t17-l03-avaries-illuminacio",
+      "lessonId": "t17-l03-avaries-illuminacio",
+      "lessonRef": "content/especific/tema-17/llicons/03-avaries-illuminacio.md",
+      "difficulty": "basic",
+      "questionType": "case-study",
+      "prompt": "S’apaguen alhora vuit punts que comparteixen ordre de grup. Què convé contrastar primer a l’arxiu?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "L’ordre comuna i l’horari associat al grup"
+        },
+        {
+          "key": "B",
+          "text": "El color de cada difusor"
+        },
+        {
+          "key": "C",
+          "text": "La garantia de la primera làmpada instal·lada"
+        },
+        {
+          "key": "D",
+          "text": "El pressupost d’una renovació completa"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "La simultaneïtat justifica prioritzar dependències compartides.",
+      "explanationsIncorrect": {
+        "B": "El color no explica una apagada conjunta sobtada.",
+        "C": "Una garantia individual explica poc la simultaneïtat.",
+        "D": "Encara no s’ha determinat si la font de llum ha fallat."
+      },
+      "source": "Aplicació didàctica: Avaries de l’enllumenat normal, d’evacuació i exterior, apartats C–G. Marc de referència: RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-44, apartats 1 i 2.1: https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-44",
+      "normativeReference": "RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-44, apartats 1 i 2.1",
+      "verificationStatus": "Aplicació pedagògica amb marc oficial consultat"
+    },
+    {
+      "id": "t17-l03-avaries-illuminacio-q04",
+      "topic": 17,
+      "conceptId": "t17-l03-avaries-illuminacio",
+      "lessonId": "t17-l03-avaries-illuminacio",
+      "lessonRef": "content/especific/tema-17/llicons/03-avaries-illuminacio.md",
+      "difficulty": "intermediate",
+      "questionType": "case-study",
+      "prompt": "Una sala només presenta parpelleig en determinades escenes de regulació. Quina hipòtesi s’ajusta millor al patró?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Fallada permanent de tota l’alimentació"
+        },
+        {
+          "key": "B",
+          "text": "Envelliment uniforme de la pintura"
+        },
+        {
+          "key": "C",
+          "text": "Incompatibilitat entre regulació i equip auxiliar"
+        },
+        {
+          "key": "D",
+          "text": "Brutícia fixa en una òptica"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "La correlació amb les escenes dona prioritat al comportament conjunt dels equips.",
+      "explanationsIncorrect": {
+        "A": "No explicaria la llum estable en altres escenes.",
+        "B": "La reflectància no sol variar amb el comandament electrònic.",
+        "D": "Pot reduir el nivell, però no justifica bé la dependència de l’escena."
+      },
+      "source": "Aplicació didàctica: Avaries de l’enllumenat normal, d’evacuació i exterior, apartats C–G. Marc de referència: RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-44, apartats 1 i 2.1: https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-44",
+      "normativeReference": "RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-44, apartats 1 i 2.1",
+      "verificationStatus": "Aplicació pedagògica amb marc oficial consultat"
+    },
+    {
+      "id": "t17-l03-avaries-illuminacio-q05",
+      "topic": 17,
+      "conceptId": "t17-l03-avaries-illuminacio",
+      "lessonId": "t17-l03-avaries-illuminacio",
+      "lessonRef": "content/especific/tema-17/llicons/03-avaries-illuminacio.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "On situa el punt 3.1.1 de la ITC-BT-28 el mínim horitzontal d’1 lx de les rutes d’evacuació?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Sobre les taules de treball"
+        },
+        {
+          "key": "B",
+          "text": "A terra, a l’eix dels passos principals"
+        },
+        {
+          "key": "C",
+          "text": "A la superfície de cada lluminària"
+        },
+        {
+          "key": "D",
+          "text": "Als quadres de distribució de l’enllumenat"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "La posició forma part del requisit.",
+      "explanationsIncorrect": {
+        "A": "No és un requisit d’il·luminació de tasca.",
+        "C": "El criteri es refereix a la ruta, no a l’emissor.",
+        "D": "En aquests punts el mínim indicat és de 5 lx."
+      },
+      "source": "RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-28, apartats 3.1 i 3.3.1: https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-28",
+      "normativeReference": "RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-28, apartats 3.1 i 3.3.1",
+      "verificationStatus": "Text oficial consultat"
+    },
+    {
+      "id": "t17-l03-avaries-illuminacio-q06",
+      "topic": 17,
+      "conceptId": "t17-l03-avaries-illuminacio",
+      "lessonId": "t17-l03-avaries-illuminacio",
+      "lessonRef": "content/especific/tema-17/llicons/03-avaries-illuminacio.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "En una instal·lació exterior inclosa en el RD 1890/2008, a què s’ajusta la programació dels treballs del pla?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "A la durada del contracte exclusivament"
+        },
+        {
+          "key": "B",
+          "text": "A un únic interval anual per a tota operació"
+        },
+        {
+          "key": "C",
+          "text": "Al termini de conservació dels fulls de treball"
+        },
+        {
+          "key": "D",
+          "text": "Al factor de manteniment adoptat"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "L’art. 12.3 vincula programació i periodicitat al factor adoptat.",
+      "explanationsIncorrect": {
+        "A": "La durada comercial no substitueix el criteri tècnic.",
+        "B": "L’anàlisi anual dels consums no fixa totes les operacions.",
+        "C": "Arxivar documents no determina la freqüència de neteja."
+      },
+      "source": "RD 1890/2008, eficiència energètica en instal·lacions d’enllumenat exterior, art. 12: https://www.boe.es/buscar/act.php?id=BOE-A-2008-18634#a1-4",
+      "normativeReference": "RD 1890/2008, eficiència energètica en instal·lacions d’enllumenat exterior, art. 12",
+      "verificationStatus": "Text oficial consultat"
+    },
+    {
+      "id": "t17-l03-avaries-illuminacio-q07",
+      "topic": 17,
+      "conceptId": "t17-l03-avaries-illuminacio",
+      "lessonId": "t17-l03-avaries-illuminacio",
+      "lessonRef": "content/especific/tema-17/llicons/03-avaries-illuminacio.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "En l’àmbit de la ITC-EA-06, qui ha de fer les mesures elèctriques i luminotècniques incloses al pla?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Un instal·lador autoritzat en baixa tensió"
+        },
+        {
+          "key": "B",
+          "text": "El titular pel sol fet de ser propietari"
+        },
+        {
+          "key": "C",
+          "text": "Qualsevol persona que gestioni l’inventari"
+        },
+        {
+          "key": "D",
+          "text": "Només l’organisme de control de la inspecció inicial"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "L’apartat 3 li atribueix les mesures del pla i el registre d’operacions.",
+      "explanationsIncorrect": {
+        "B": "Garantir l’execució del pla no equival a assumir aquestes mesures.",
+        "C": "Conèixer els codis d’actiu no acredita aquesta competència.",
+        "D": "La instrucció atribueix les mesures de manteniment a l’instal·lador indicat."
+      },
+      "source": "RD 1890/2008, eficiència energètica en instal·lacions d’enllumenat exterior, ITC-EA-06, apartats 1 i 3: https://www.boe.es/buscar/act.php?id=BOE-A-2008-18634#it-6",
+      "normativeReference": "RD 1890/2008, eficiència energètica en instal·lacions d’enllumenat exterior, ITC-EA-06, apartats 1 i 3",
+      "verificationStatus": "Text oficial consultat"
+    },
+    {
+      "id": "t17-l03-avaries-illuminacio-q08",
+      "topic": 17,
+      "conceptId": "t17-l03-avaries-illuminacio",
+      "lessonId": "t17-l03-avaries-illuminacio",
+      "lessonRef": "content/especific/tema-17/llicons/03-avaries-illuminacio.md",
+      "difficulty": "advanced",
+      "questionType": "metrics",
+      "prompt": "L’eix d’una ruta presenta mínim d’1,1 lx i màxim de 44 lx durant 70 minuts. Què falla entre les dades indicades?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "El valor mínim de l’eix"
+        },
+        {
+          "key": "B",
+          "text": "La relació entre el màxim i el mínim"
+        },
+        {
+          "key": "C",
+          "text": "La durada"
+        },
+        {
+          "key": "D",
+          "text": "Cap criteri indicat"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "44 / 1,1 = 40 i es demana un resultat estrictament inferior a 40.",
+      "explanationsIncorrect": {
+        "A": "1,1 lx supera el mínim d’1 lx.",
+        "C": "70 minuts són més d’una hora.",
+        "D": "La igualtat en el límit del quocient no és suficient."
+      },
+      "source": "Aplicació didàctica: Avaries de l’enllumenat normal, d’evacuació i exterior, apartats C–G. Marc de referència: RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-28, apartats 3.1 i 3.3.1: https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-28",
+      "normativeReference": "RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-28, apartats 3.1 i 3.3.1",
+      "verificationStatus": "Aplicació pedagògica amb marc oficial consultat"
+    },
+    {
+      "id": "t17-l03-avaries-illuminacio-q09",
+      "topic": 17,
+      "conceptId": "t17-l03-avaries-illuminacio",
+      "lessonId": "t17-l03-avaries-illuminacio",
+      "lessonRef": "content/especific/tema-17/llicons/03-avaries-illuminacio.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Una instal·lació nova ordinària de la ITC-BT-09 té exactament 1 kW instal·lat. Què diu el criteri de potència de l’art. 2.1 del RD 1890/2008?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Hi entra perquè qualsevol exterior està inclòs"
+        },
+        {
+          "key": "B",
+          "text": "Queda fora de tota normativa elèctrica"
+        },
+        {
+          "key": "C",
+          "text": "No supera el llindar d’aquest reglament"
+        },
+        {
+          "key": "D",
+          "text": "Hi entra per igualtat amb el llindar"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "L’article diu més d’1 kW, no 1 kW o més.",
+      "explanationsIncorrect": {
+        "A": "L’àmbit també exigeix la condició de potència.",
+        "B": "No reunir aquest criteri concret no exclou les altres normes.",
+        "D": "La condició és estricta."
+      },
+      "source": "RD 1890/2008, eficiència energètica en instal·lacions d’enllumenat exterior, art. 2: https://www.boe.es/buscar/act.php?id=BOE-A-2008-18634#a2",
+      "normativeReference": "RD 1890/2008, eficiència energètica en instal·lacions d’enllumenat exterior, art. 2",
+      "verificationStatus": "Text oficial consultat"
+    },
+    {
+      "id": "t17-l03-avaries-illuminacio-q10",
+      "topic": 17,
+      "conceptId": "t17-l03-avaries-illuminacio",
+      "lessonId": "t17-l03-avaries-illuminacio",
+      "lessonRef": "content/especific/tema-17/llicons/03-avaries-illuminacio.md",
+      "difficulty": "advanced",
+      "questionType": "metrics",
+      "prompt": "Els consums anuals homogenis d’un parc passen de 12.000 a 10.200 kWh. Quina lectura és rigorosa?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Reducció demostrada de potència instal·lada de 1.800 kW"
+        },
+        {
+          "key": "B",
+          "text": "Millora acreditada del 15 % en il·luminància"
+        },
+        {
+          "key": "C",
+          "text": "Disminució del 17,65 % respecte de l’any inicial"
+        },
+        {
+          "key": "D",
+          "text": "Disminució del 15 % que cal contrastar amb hores i servei"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "1.800 / 12.000 = 0,15. Cal valorar també si s’han mantingut les prestacions.",
+      "explanationsIncorrect": {
+        "A": "S’ha calculat una diferència d’energia, no de potència.",
+        "B": "L’energia no mesura el nivell de llum rebut.",
+        "C": "El càlcul utilitza com a base el consum final."
+      },
+      "source": "Aplicació didàctica: Avaries de l’enllumenat normal, d’evacuació i exterior, apartats C–G. Marc de referència: RD 1890/2008, eficiència energètica en instal·lacions d’enllumenat exterior, art. 12: https://www.boe.es/buscar/act.php?id=BOE-A-2008-18634#a1-4 · RD 1890/2008, eficiència energètica en instal·lacions d’enllumenat exterior, ITC-EA-06, apartats 1 i 3: https://www.boe.es/buscar/act.php?id=BOE-A-2008-18634#it-6",
+      "normativeReference": "RD 1890/2008, eficiència energètica en instal·lacions d’enllumenat exterior, art. 12; RD 1890/2008, eficiència energètica en instal·lacions d’enllumenat exterior, ITC-EA-06, apartats 1 i 3",
+      "verificationStatus": "Aplicació pedagògica amb marc oficial consultat"
+    }
+  ]
+}

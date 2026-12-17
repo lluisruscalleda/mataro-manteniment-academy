@@ -1,0 +1,427 @@
+{
+  "conceptId": "t15-l03-sobreintensitats",
+  "topic": 15,
+  "lessonId": "t15-l03-sobreintensitats",
+  "questions": [
+    {
+      "id": "t15-l03-sobreintensitats-q01",
+      "topic": 15,
+      "conceptId": "t15-l03-sobreintensitats",
+      "lessonId": "t15-l03-sobreintensitats",
+      "lessonRef": "content/especific/tema-15/llicons/03-sobreintensitats.md",
+      "block": "specific",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Diversos receptors sans provoquen excés de corrent en un circuit sense fallada elèctrica. Què descriu el cas?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Sobrecàrrega"
+        },
+        {
+          "key": "B",
+          "text": "Curtcircuit franc"
+        },
+        {
+          "key": "C",
+          "text": "Sobretensió transitòria"
+        },
+        {
+          "key": "D",
+          "text": "Corrent diferencial necessàriament elevat"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "L'excés sense fallada correspon a la definició de sobrecàrrega.",
+      "explanationsIncorrect": {
+        "B": "Falta el defecte de molt baixa impedància entre actius.",
+        "C": "No s'ha descrit cap impuls de tensió.",
+        "D": "Un excés de corrent pot mantenir el balanç dels actius."
+      },
+      "source": "Reial decret 842/2002, de 2 d’agost. REBT, BOE-A-2002-18099. Text consolidat, darrera actualització publicada el 03/09/2025. https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099 · ITC-BT-01, corrent de sobrecàrrega d'un circuit",
+      "normativeReference": "ITC-BT-01, corrent de sobrecàrrega d'un circuit",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t15-l03-sobreintensitats-q02",
+      "topic": 15,
+      "conceptId": "t15-l03-sobreintensitats",
+      "lessonId": "t15-l03-sobreintensitats",
+      "lessonRef": "content/especific/tema-15/llicons/03-sobreintensitats.md",
+      "block": "specific",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Quin mecanisme interromp el circuit en un fusible calibrat?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Accionament d'un disparador magnètic"
+        },
+        {
+          "key": "B",
+          "text": "Limitació del pic de tensió residual"
+        },
+        {
+          "key": "C",
+          "text": "Obertura per suma residual dels actius"
+        },
+        {
+          "key": "D",
+          "text": "Fusió d'un element"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Depèn del corrent i del temps durant el qual se supera un valor.",
+      "explanationsIncorrect": {
+        "A": "És propi del magnetotèrmic convencional, no de l'element fusible.",
+        "B": "És la funció d'una protecció contra sobretensions transitòries.",
+        "C": "És el principi de la protecció diferencial."
+      },
+      "source": "Reial decret 842/2002, de 2 d’agost. REBT, BOE-A-2002-18099. Text consolidat, darrera actualització publicada el 03/09/2025. https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099 · ITC-BT-01, tallacircuit fusible",
+      "normativeReference": "ITC-BT-01, tallacircuit fusible",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t15-l03-sobreintensitats-q03",
+      "topic": 15,
+      "conceptId": "t15-l03-sobreintensitats",
+      "lessonId": "t15-l03-sobreintensitats",
+      "lessonRef": "content/especific/tema-15/llicons/03-sobreintensitats.md",
+      "block": "specific",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Quin parell de funcions protegeix un magnetotèrmic convencional adequat al circuit?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Contacte directe i protecció contra llamps"
+        },
+        {
+          "key": "B",
+          "text": "Sobrecàrregues i curtcircuits"
+        },
+        {
+          "key": "C",
+          "text": "Sobretensions i defectes diferencials"
+        },
+        {
+          "key": "D",
+          "text": "Fuites diferencials i equipotencialitat"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "Integra les dues funcions de protecció davant sobreintensitats.",
+      "explanationsIncorrect": {
+        "A": "No és una barrera ni un protector del llamp directe.",
+        "C": "No són les dues funcions pròpies del magnetotèrmic.",
+        "D": "No compara residuals ni uneix elements conductors."
+      },
+      "source": "Reial decret 842/2002, de 2 d’agost. REBT, BOE-A-2002-18099. Text consolidat, darrera actualització publicada el 03/09/2025. https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099 · ITC-BT-01, interruptor de control de potència i magnetotèrmic; ITC-BT-22, 1.1",
+      "normativeReference": "ITC-BT-01, interruptor de control de potència i magnetotèrmic; ITC-BT-22, 1.1",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t15-l03-sobreintensitats-q04",
+      "topic": 15,
+      "conceptId": "t15-l03-sobreintensitats",
+      "lessonId": "t15-l03-sobreintensitats",
+      "lessonRef": "content/especific/tema-15/llicons/03-sobreintensitats.md",
+      "block": "specific",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Quina dada és determinant per qualificar un curtcircuit de franc?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Fallada d'aïllament de gran impedància"
+        },
+        {
+          "key": "B",
+          "text": "Demanda sostinguda de receptors sense avaria"
+        },
+        {
+          "key": "C",
+          "text": "Defecte d'impedància negligible entre actius a potencial diferent"
+        },
+        {
+          "key": "D",
+          "text": "Caiguda de tensió per longitud de la línia"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "És la condició específica de la definició.",
+      "explanationsIncorrect": {
+        "A": "La gran impedància és oposada a la del curtcircuit franc.",
+        "B": "Descriu una sobrecàrrega per ús.",
+        "D": "No demostra un camí de defecte entre actius."
+      },
+      "source": "Reial decret 842/2002, de 2 d’agost. REBT, BOE-A-2002-18099. Text consolidat, darrera actualització publicada el 03/09/2025. https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099 · ITC-BT-01, corrent de curtcircuit franc",
+      "normativeReference": "ITC-BT-01, corrent de curtcircuit franc",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t15-l03-sobreintensitats-q05",
+      "topic": 15,
+      "conceptId": "t15-l03-sobreintensitats",
+      "lessonId": "t15-l03-sobreintensitats",
+      "lessonRef": "content/especific/tema-15/llicons/03-sobreintensitats.md",
+      "block": "specific",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Què distingeix l'IGA de l'ICP en la composició del quadre?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "L'IGA és independent de l'ICP i protegeix de sobrecàrrega i curtcircuit"
+        },
+        {
+          "key": "B",
+          "text": "L'IGA només controla la tarifa contractada"
+        },
+        {
+          "key": "C",
+          "text": "L'ICP substitueix l'IGA quan hi ha diferencial"
+        },
+        {
+          "key": "D",
+          "text": "L'ICP és el nom de la funció diferencial de l'IGA"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "El control de potència no substitueix l'interruptor general automàtic.",
+      "explanationsIncorrect": {
+        "B": "La protecció general de sobreintensitat és una funció pròpia de l'IGA.",
+        "C": "El diferencial no anul·la la independència exigida.",
+        "D": "El control de potència i el diferencial tenen objectius diferents."
+      },
+      "source": "Reial decret 842/2002, de 2 d’agost. REBT, BOE-A-2002-18099. Text consolidat, darrera actualització publicada el 03/09/2025. https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099 · ITC-BT-17, 1.2",
+      "normativeReference": "ITC-BT-17, 1.2",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t15-l03-sobreintensitats-q06",
+      "topic": 15,
+      "conceptId": "t15-l03-sobreintensitats",
+      "lessonId": "t15-l03-sobreintensitats",
+      "lessonRef": "content/especific/tema-15/llicons/03-sobreintensitats.md",
+      "block": "specific",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "En un circuit monofàsic amb fase, neutre i PE separats, què vol dir tall omnipolar?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Tall exclusiu de la fase"
+        },
+        {
+          "key": "B",
+          "text": "Tall dels tres conductors per igual"
+        },
+        {
+          "key": "C",
+          "text": "Tall de fase i neutre"
+        },
+        {
+          "key": "D",
+          "text": "Tall de fase i PE"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Afecta tots els actius del circuit, en aquest cas L i N.",
+      "explanationsIncorrect": {
+        "A": "No abasta tots dos actius.",
+        "B": "El PE no forma part del conjunt d'actius.",
+        "D": "El PE no és conductor actiu i s'omet el neutre."
+      },
+      "source": "Reial decret 842/2002, de 2 d’agost. REBT, BOE-A-2002-18099. Text consolidat, darrera actualització publicada el 03/09/2025. https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099 · ITC-BT-01, tall omnipolar i conductors actius",
+      "normativeReference": "ITC-BT-01, tall omnipolar i conductors actius",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t15-l03-sobreintensitats-q07",
+      "topic": 15,
+      "conceptId": "t15-l03-sobreintensitats",
+      "lessonId": "t15-l03-sobreintensitats",
+      "lessonRef": "content/especific/tema-15/llicons/03-sobreintensitats.md",
+      "block": "specific",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Què ha de garantir la protecció contra sobrecàrregues d'una línia?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "La resistència de la presa de terra"
+        },
+        {
+          "key": "B",
+          "text": "El límit de corrent admissible del conductor"
+        },
+        {
+          "key": "C",
+          "text": "La tensió residual màxima d'un impuls"
+        },
+        {
+          "key": "D",
+          "text": "La sensibilitat diferencial de 30 mA"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "Aquest és el criteri de protecció de l'apartat a.",
+      "explanationsIncorrect": {
+        "A": "És un paràmetre diferent del límit admissible del conductor.",
+        "C": "Això correspon a sobretensions, no al límit tèrmic de la línia.",
+        "D": "És una dada de protecció complementària davant contactes directes."
+      },
+      "source": "Reial decret 842/2002, de 2 d’agost. REBT, BOE-A-2002-18099. Text consolidat, darrera actualització publicada el 03/09/2025. https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099 · ITC-BT-22, 1.1.a",
+      "normativeReference": "ITC-BT-22, 1.1.a",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t15-l03-sobreintensitats-q08",
+      "topic": 15,
+      "conceptId": "t15-l03-sobreintensitats",
+      "lessonId": "t15-l03-sobreintensitats",
+      "lessonRef": "content/especific/tema-15/llicons/03-sobreintensitats.md",
+      "block": "specific",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Què demostra, per si sola, una placa d'IGA que declara un poder de tall de 4.500 A?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Que la protecció diferencial queda coberta"
+        },
+        {
+          "key": "B",
+          "text": "Que tots els circuits tenen aquest corrent de defecte"
+        },
+        {
+          "key": "C",
+          "text": "Que admet 4.500 A de servei permanent"
+        },
+        {
+          "key": "D",
+          "text": "Que assoleix el mínim indicat, sense provar suficiència al punt"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "També ha de poder interrompre el curtcircuit previsible en aquell punt.",
+      "explanationsIncorrect": {
+        "A": "La capacitat d'interrupció no informa del corrent diferencial.",
+        "B": "La placa descriu una capacitat de l'aparell, no la instal·lació.",
+        "C": "El poder de tall no és la intensitat de servei."
+      },
+      "source": "Reial decret 842/2002, de 2 d’agost. REBT, BOE-A-2002-18099. Text consolidat, darrera actualització publicada el 03/09/2025. https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099 · ITC-BT-17, 1.3; ITC-BT-01, poder de tall",
+      "normativeReference": "ITC-BT-17, 1.3; ITC-BT-01, poder de tall",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t15-l03-sobreintensitats-q09",
+      "topic": 15,
+      "conceptId": "t15-l03-sobreintensitats",
+      "lessonId": "t15-l03-sobreintensitats",
+      "lessonRef": "content/especific/tema-15/llicons/03-sobreintensitats.md",
+      "block": "specific",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Quan pot una sola protecció general cobrir els curtcircuits de diversos derivats d'un principal?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Quan els cobreix tots i cadascun té protecció de sobrecàrrega"
+        },
+        {
+          "key": "B",
+          "text": "Quan tots els derivats tenen la mateixa longitud"
+        },
+        {
+          "key": "C",
+          "text": "Quan el primer derivat té fusible de sobrecàrrega"
+        },
+        {
+          "key": "D",
+          "text": "Quan cada derivat té només diferencial simple"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "L'excepció combina protecció comuna de curtcircuit i individual de sobrecàrrega.",
+      "explanationsIncorrect": {
+        "B": "La igualtat geomètrica no és el criteri de l'excepció.",
+        "C": "La cobertura de sobrecàrrega ha de ser de cada derivat.",
+        "D": "La funció diferencial no assegura la protecció de sobrecàrrega."
+      },
+      "source": "Reial decret 842/2002, de 2 d’agost. REBT, BOE-A-2002-18099. Text consolidat, darrera actualització publicada el 03/09/2025. https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099 · ITC-BT-22, 1.1.b",
+      "normativeReference": "ITC-BT-22, 1.1.b",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t15-l03-sobreintensitats-q10",
+      "topic": 15,
+      "conceptId": "t15-l03-sobreintensitats",
+      "lessonId": "t15-l03-sobreintensitats",
+      "lessonRef": "content/especific/tema-15/llicons/03-sobreintensitats.md",
+      "block": "specific",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Quin matís evita confondre la definició terminològica de sobrecàrrega amb la llista de causes de la ITC-BT-22?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "La ITC-BT-01 exigeix una fallada de baixa impedància per a tota sobrecàrrega"
+        },
+        {
+          "key": "B",
+          "text": "La ITC-BT-22 també esmenta defectes d'aïllament de gran impedància dins les sobrecàrregues"
+        },
+        {
+          "key": "C",
+          "text": "Tota fallada d'aïllament és un curtcircuit franc"
+        },
+        {
+          "key": "D",
+          "text": "La ITC-BT-22 limita les sobreintensitats als curtcircuits"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "La ITC-BT-01 defineix el corrent de sobrecàrrega sense fallada; la llista de protecció té aquest matís.",
+      "explanationsIncorrect": {
+        "A": "La definició parteix precisament de l'absència de fallada elèctrica.",
+        "C": "La impedància i els conductors afectats són determinants.",
+        "D": "També esmenta sobrecàrregues i descàrregues atmosfèriques."
+      },
+      "source": "Reial decret 842/2002, de 2 d’agost. REBT, BOE-A-2002-18099. Text consolidat, darrera actualització publicada el 03/09/2025. https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099 · ITC-BT-01, corrent de sobrecàrrega; ITC-BT-22, 1.1",
+      "normativeReference": "ITC-BT-01, corrent de sobrecàrrega; ITC-BT-22, 1.1",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    }
+  ]
+}

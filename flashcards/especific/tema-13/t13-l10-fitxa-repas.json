@@ -1,0 +1,51 @@
+{
+  "topic": 13,
+  "conceptId": "t13-l10-fitxa-repas",
+  "cards": [
+    {
+      "id": "t13-l10-fc01",
+      "front": "Quines dues escales no s’han de barrejar en repassar Mataró?",
+      "back": "Els quatre termes veïns descriuen l’entorn; els onze polígons de barri divideixen l’interior.",
+      "tags": [
+        "Mataró",
+        "fitxa-repas"
+      ]
+    },
+    {
+      "id": "t13-l10-fc02",
+      "front": "Què diferencia els dos números de La Riera de la fitxa?",
+      "back": "48 per a l’Ajuntament i 169 per al Teatre Monumental.",
+      "tags": [
+        "Mataró",
+        "fitxa-repas"
+      ]
+    },
+    {
+      "id": "t13-l10-fc03",
+      "front": "Com passes de la plaça de l’Ajuntament a Can Serra?",
+      "back": "La plaça contacta amb El Carreró. El directori situa Can Serra al número 17 d’aquest carrer.",
+      "tags": [
+        "Mataró",
+        "fitxa-repas"
+      ]
+    },
+    {
+      "id": "t13-l10-fc04",
+      "front": "Què valida cada capa de l’atles?",
+      "back": "Barris dona polígons, Carrers dona noms i traces, i Equipaments dona fitxes i punts.",
+      "tags": [
+        "Mataró",
+        "fitxa-repas"
+      ]
+    },
+    {
+      "id": "t13-l10-fc05",
+      "front": "Quina seqüència has de recordar en el supòsit?",
+      "back": "Comunica el risc, precisa el lloc, contrasta l’actiu i l’encàrrec, programa i verifica el resultat.",
+      "tags": [
+        "Mataró",
+        "fitxa-repas"
+      ]
+    }
+  ]
+}

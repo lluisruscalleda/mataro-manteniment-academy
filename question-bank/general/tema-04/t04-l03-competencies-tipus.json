@@ -1,0 +1,236 @@
+{
+  "conceptId": "t04-l03-competencies-tipus",
+  "topic": 4,
+  "questions": [
+    {
+      "id": "t04-l03-q01",
+      "topic": 4,
+      "conceptId": "t04-l03-competencies-tipus",
+      "lessonRef": "content/general/tema-04/llicons/03-competencies-tipus.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "En una competència exclusiva, l'article 110 atribueix a la Generalitat:",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "De forma íntegra, la potestat legislativa, la reglamentària i la funció executiva." },
+        { "key": "B", "text": "Només l'execució de la llei estatal." },
+        { "key": "C", "text": "Només el foment." },
+        { "key": "D", "text": "La competència de l'article 149." }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "L'article no està anul·lat. Només es pot aplicar amb la interpretació del fonament 59 de la STC 31/2010.",
+      "explanationsIncorrect": {
+        "B": "Això s'acosta a la competència executiva de l'article 112, no a l'exclusiva.",
+        "C": "El foment és l'article 114, addicional al tipus.",
+        "D": "L'article 149 reserva competències a l'Estat."
+      }
+    },
+    {
+      "id": "t04-l03-q02",
+      "topic": 4,
+      "conceptId": "t04-l03-competencies-tipus",
+      "lessonRef": "content/general/tema-04/llicons/03-competencies-tipus.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Una competència executiva, article 112, inclou:",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "La llei de la matèria." },
+        { "key": "B", "text": "La reforma de la Constitució." },
+        { "key": "C", "text": "La potestat reglamentària per executar la normativa de l'Estat i la funció executiva, inclosa l'organització de la pròpia administració." },
+        { "key": "D", "text": "La facultat de deixar sense efecte les bases estatals." }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "No està anul·lat. S'interpreta segons el fonament 61. No inclou la llei.",
+      "explanationsIncorrect": {
+        "A": "La llei de la matèria no és en aquest tipus.",
+        "B": "No és una funció executiva.",
+        "D": "Les bases no les deroga la competència executiva."
+      }
+    },
+    {
+      "id": "t04-l03-q03",
+      "topic": 4,
+      "conceptId": "t04-l03-competencies-tipus",
+      "lessonRef": "content/general/tema-04/llicons/03-competencies-tipus.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "L'incís de l'article 111 declarat nul deia que les bases estatals eren:",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "Competència exclusiva de la Generalitat." },
+        { "key": "B", "text": "Principis o mínim comú normatiu en normes amb rang de llei, llevat dels supòsits remesos a la Constitució i a l'Estatut." },
+        { "key": "C", "text": "El preàmbul." },
+        { "key": "D", "text": "L'article 148 sencer." }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "És el punt 2 del fall de la STC 31/2010. Un cop suprimit, roman el marc de les bases que fixi l'Estat.",
+      "explanationsIncorrect": {
+        "A": "Les bases no passen a ser exclusiva autonòmica.",
+        "C": "El preàmbul no defineix les bases.",
+        "D": "L'article 148 no és l'incís anul·lat."
+      }
+    },
+    {
+      "id": "t04-l03-q04",
+      "topic": 4,
+      "conceptId": "t04-l03-competencies-tipus",
+      "lessonRef": "content/general/tema-04/llicons/03-competencies-tipus.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Després de suprimir l'incís nul, l'article 111:",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "Queda tot ell anul·lat." },
+        { "key": "B", "text": "Converteix totes les competències en exclusives." },
+        { "key": "C", "text": "Permet a la Generalitat fixar les bases." },
+        { "key": "D", "text": "Manté la llei, el reglament i l'execució en el marc de les bases que fixi l'Estat. El contingut de les bases és el de la Constitució, no el de l'Estatut." }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "El Parlament desenvolupa i concreta per llei les previsions bàsiques. Pot establir polítiques pròpies.",
+      "explanationsIncorrect": {
+        "A": "La nul·litat és de l'incís, no de tot l'article.",
+        "B": "El tipus compartit continua existint.",
+        "C": "Les bases les fixa l'Estat."
+      }
+    },
+    {
+      "id": "t04-l03-q05",
+      "topic": 4,
+      "conceptId": "t04-l03-competencies-tipus",
+      "lessonRef": "content/general/tema-04/llicons/03-competencies-tipus.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "L'article 110 i l'article 112:",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "No són al punt de les nul·litats. No són inconstitucionals si s'interpreten com diuen els fonaments 59 i 61." },
+        { "key": "B", "text": "Estan declarats nuls sencers." },
+        { "key": "C", "text": "Permeten ignorar la Constitució." },
+        { "key": "D", "text": "Són el preàmbul." }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "El punt 3 del fall els condiciona a aquesta interpretació. No se'n desplega el fonament de memòria.",
+      "explanationsIncorrect": {
+        "B": "No figuren entre els preceptes declarats nuls.",
+        "C": "La interpretació exigida impedeix precisament aquest resultat.",
+        "D": "Són articles del títol competencial."
+      }
+    },
+    {
+      "id": "t04-l03-q06",
+      "topic": 4,
+      "conceptId": "t04-l03-competencies-tipus",
+      "lessonRef": "content/general/tema-04/llicons/03-competencies-tipus.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "El dret de la Unió Europea, article 113:",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "El desenvolupa sempre la Generalitat, en qualsevol matèria." },
+        { "key": "B", "text": "No afecta mai les competències autonòmiques." },
+        { "key": "C", "text": "El desenvolupa, aplica i executa la Generalitat quan afecta l'àmbit de les seves competències, en els termes del títol corresponent." },
+        { "key": "D", "text": "Substitueix l'article 110." }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "No és una competència universal sobre el dret europeu.",
+      "explanationsIncorrect": {
+        "A": "El precepte limita l'abast a les competències de la Generalitat.",
+        "B": "Precisament preveu el desenvolupament quan les afecta.",
+        "D": "És una regla a part, no un substitut del tipus exclusiu."
+      }
+    },
+    {
+      "id": "t04-l03-q07",
+      "topic": 4,
+      "conceptId": "t04-l03-competencies-tipus",
+      "lessonRef": "content/general/tema-04/llicons/03-competencies-tipus.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "En una competència executiva, la subvenció estatal territorialitzable:",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "La concedeix sempre l'Estat, sense gestió autonòmica." },
+        { "key": "B", "text": "La gestiona la Generalitat, inclosa la tramitació i la concessió, segons l'article 114.4." },
+        { "key": "C", "text": "La concedeix el tècnic de manteniment." },
+        { "key": "D", "text": "No existeix en l'Estatut." }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "En les exclusives, la Generalitat també n'especifica els objectius i les condicions. En les compartides, precisa els objectius i completa la regulació.",
+      "explanationsIncorrect": {
+        "A": "L'article 114.4 atribueix la gestió a la Generalitat en aquest tipus.",
+        "C": "No és una atribució del lloc de treball.",
+        "D": "L'article 114 la regula."
+      }
+    },
+    {
+      "id": "t04-l03-q08",
+      "topic": 4,
+      "conceptId": "t04-l03-competencies-tipus",
+      "lessonRef": "content/general/tema-04/llicons/03-competencies-tipus.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "L'àmbit territorial de les competències, article 115:",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "És tot l'Estat." },
+        { "key": "B", "text": "És la Unió Europea." },
+        { "key": "C", "text": "El fixa cada ajuntament." },
+        { "key": "D", "text": "És el territori de Catalunya, llevat dels supòsits d'eficàcia extraterritorial que l'Estatut o una altra llei estableixin." }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Si l'objecte ultrapassa el territori, la Generalitat actua sobre la part situada a Catalunya.",
+      "explanationsIncorrect": {
+        "A": "El precepte el limita a Catalunya, amb excepcions expresses.",
+        "B": "L'article 113 no amplia el territori a tota la Unió.",
+        "C": "No és una decisió municipal."
+      }
+    },
+    {
+      "id": "t04-l03-q09",
+      "topic": 4,
+      "conceptId": "t04-l03-competencies-tipus",
+      "lessonRef": "content/general/tema-04/llicons/03-competencies-tipus.md",
+      "difficulty": "advanced",
+      "questionType": "case-study",
+      "prompt": "Per saber si una matèria concreta és exclusiva, compartida o executiva, què cal fer?",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "Llegir l'article d'aquella matèria, entre el 116 i el 173, inclosa la reserva de l'article 149 que aquell precepte escrigui. No n'hi ha prou amb l'article 148 ni amb l'article 149." },
+        { "key": "B", "text": "Copiar l'article 148 i dir que tot el que hi és és exclusiu de la Generalitat." },
+        { "key": "C", "text": "Copiar l'article 149 i dir que tot és de l'Estat." },
+        { "key": "D", "text": "Mirar el nom de l'ofici de manteniment." }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Aquesta lliçó no examina les matèries una per una. Respondre'n una sense l'article és un error.",
+      "explanationsIncorrect": {
+        "B": "L'article 148 no és el catàleg assumit.",
+        "C": "L'article 149 és una reserva estatal, no el substitut de l'Estatut.",
+        "D": "El tipus no es dedueix de l'ofici."
+      }
+    },
+    {
+      "id": "t04-l03-q10",
+      "topic": 4,
+      "conceptId": "t04-l03-competencies-tipus",
+      "lessonRef": "content/general/tema-04/llicons/03-competencies-tipus.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "L'article 116, sobre agricultura i ramaderia:",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "És una còpia de l'article 148 i no reserva res a l'Estat." },
+        { "key": "B", "text": "Demostra que totes les matèries fins a l'article 173 són exclusives sense reserves." },
+        { "key": "C", "text": "Qualifica una competència i respecta el que els apartats 13 i 16 de l'article 149.1 atribueixen a l'Estat. No autoritza a deduir la resta de matèries." },
+        { "key": "D", "text": "És competència de l'Ajuntament de Mataró." }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "És l'exemple llegit. La resta d'articles no s'han desplegat.",
+      "explanationsIncorrect": {
+        "A": "El mateix article cita la reserva constitucional.",
+        "B": "Un article no qualifica els altres.",
+        "D": "No és una competència municipal d'aquest precepte."
+      }
+    }
+  ]
+}

@@ -1,0 +1,1056 @@
+{
+  "conceptId": "t04-acumulat",
+  "topic": 4,
+  "questions": [
+    {
+      "id": "t04-ac-q01",
+      "topic": 4,
+      "conceptId": "t04-acumulat",
+      "lessonRef": "content/general/tema-04/llicons/04-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 4. L'Estatut va entrar en vigor:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "El 20 de juliol de 2006, que és la publicació."
+        },
+        {
+          "key": "B",
+          "text": "El dia del referèndum, amb data escrita a la capçalera."
+        },
+        {
+          "key": "C",
+          "text": "El 9 d'agost de 2006."
+        },
+        {
+          "key": "D",
+          "text": "El 29 de desembre de 1978."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "La publicació és el 20 de juliol. La data del referèndum no és a la capçalera.",
+      "explanationsIncorrect": {
+        "A": "Aquesta és la publicació.",
+        "B": "La data no és a la capçalera.",
+        "D": "És l'entrada en vigor de la Constitució."
+      }
+    },
+    {
+      "id": "t04-ac-q02",
+      "topic": 4,
+      "conceptId": "t04-acumulat",
+      "lessonRef": "content/general/tema-04/llicons/04-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 4. Les mencions de nació del preàmbul:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "No tenen eficàcia jurídica, segons la STC 31/2010."
+        },
+        {
+          "key": "B",
+          "text": "Obliguen com l'article 1."
+        },
+        {
+          "key": "C",
+          "text": "Són l'article 148."
+        },
+        {
+          "key": "D",
+          "text": "Fixen 135 diputats."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "L'article 1 parla de nacionalitat i de comunitat autònoma.",
+      "explanationsIncorrect": {
+        "B": "No tenen la força d'un precepte.",
+        "C": "L'article 148 no és el preàmbul.",
+        "D": "El Parlament no té aquesta xifra a l'Estatut."
+      }
+    },
+    {
+      "id": "t04-ac-q03",
+      "topic": 4,
+      "conceptId": "t04-acumulat",
+      "lessonRef": "content/general/tema-04/llicons/04-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 4. «Y preferente»:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Continua vigent."
+        },
+        {
+          "key": "B",
+          "text": "És de l'article 111."
+        },
+        {
+          "key": "C",
+          "text": "És del ROM."
+        },
+        {
+          "key": "D",
+          "text": "És un incís nul de l'article 6.1."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "No es pot ensenyar el català com a llengua d'ús preferent.",
+      "explanationsIncorrect": {
+        "A": "La sentència el declara nul.",
+        "B": "L'incís nul de l'article 111 és un altre.",
+        "C": "El ROM no conté aquest incís estatutari."
+      }
+    },
+    {
+      "id": "t04-ac-q04",
+      "topic": 4,
+      "conceptId": "t04-acumulat",
+      "lessonRef": "content/general/tema-04/llicons/04-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 4. L'incís nul de l'article 111:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Converteix totes les competències en exclusives."
+        },
+        {
+          "key": "B",
+          "text": "És el que reduïa les bases a principis o a un mínim comú en normes amb rang de llei."
+        },
+        {
+          "key": "C",
+          "text": "Anul·la tot l'article 110."
+        },
+        {
+          "key": "D",
+          "text": "És l'article 76.4."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "Un cop suprimit, queden les bases que fixa l'Estat.",
+      "explanationsIncorrect": {
+        "A": "El tipus compartit continua.",
+        "C": "L'article 110 no és nul.",
+        "D": "L'article 76.4 és un altre apartat anul·lat."
+      }
+    },
+    {
+      "id": "t04-ac-q05",
+      "topic": 4,
+      "conceptId": "t04-acumulat",
+      "lessonRef": "content/general/tema-04/llicons/04-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 4. Els articles 110 i 112:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Són nuls sencers."
+        },
+        {
+          "key": "B",
+          "text": "Permeten ignorar la Constitució."
+        },
+        {
+          "key": "C",
+          "text": "No són nuls i només valen amb els fonaments 59 i 61, no parafrasejats."
+        },
+        {
+          "key": "D",
+          "text": "Són l'article 148."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "No se'n reconstrueix el fonament de memòria.",
+      "explanationsIncorrect": {
+        "A": "No figuren entre els preceptes declarats nuls.",
+        "B": "La interpretació exigida ho impedeix.",
+        "D": "No són la llista constitucional."
+      }
+    },
+    {
+      "id": "t04-ac-q06",
+      "topic": 4,
+      "conceptId": "t04-acumulat",
+      "lessonRef": "content/general/tema-04/llicons/04-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 4. El Parlament de Catalunya:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Té un mínim de 100 i un màxim de 150 diputats. No es respon 135."
+        },
+        {
+          "key": "B",
+          "text": "Té 720 escons."
+        },
+        {
+          "key": "C",
+          "text": "Té 350 diputats com el Congrés."
+        },
+        {
+          "key": "D",
+          "text": "El formen els regidors."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "El nombre concret dins la forquilla és a la llei electoral, no oberta.",
+      "explanationsIncorrect": {
+        "B": "Aquesta xifra no és de l'Estatut ni del tractat com a cens actual.",
+        "C": "No és la forquilla de l'article 56.",
+        "D": "No és un òrgan municipal."
+      }
+    },
+    {
+      "id": "t04-ac-q07",
+      "topic": 4,
+      "conceptId": "t04-acumulat",
+      "lessonRef": "content/general/tema-04/llicons/04-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 4. El Síndic de Greuges de l'Estatut:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "S'elegeix per quatre cinquenes parts."
+        },
+        {
+          "key": "B",
+          "text": "És el Defensor del ROM."
+        },
+        {
+          "key": "C",
+          "text": "Pot anul·lar actes municipals."
+        },
+        {
+          "key": "D",
+          "text": "S'elegeix per tres cinquenes parts. L'expressió de caràcter exclusiu és nul·la."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "No es dona el mandat: la llei no s'ha oberta.",
+      "explanationsIncorrect": {
+        "A": "Quatre cinquenes parts és el Defensor del ROM.",
+        "B": "Són institucions diferents.",
+        "C": "L'Estatut no diu que anul·li actes."
+      }
+    },
+    {
+      "id": "t04-ac-q08",
+      "topic": 4,
+      "conceptId": "t04-acumulat",
+      "lessonRef": "content/general/tema-04/llicons/04-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 4. L'article 76.4:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Regula el quòrum del Parlament."
+        },
+        {
+          "key": "B",
+          "text": "És nul i no se'n reconstrueix el text."
+        },
+        {
+          "key": "C",
+          "text": "És la majoria del Síndic."
+        },
+        {
+          "key": "D",
+          "text": "És l'article 16.4 del Tractat."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "El dictamen previ no anul·lat és un altre apartat.",
+      "explanationsIncorrect": {
+        "A": "El quòrum del Parlament és un altre article.",
+        "C": "El Síndic és l'article 79.",
+        "D": "És la majoria qualificada europea."
+      }
+    },
+    {
+      "id": "t04-ac-q09",
+      "topic": 4,
+      "conceptId": "t04-acumulat",
+      "lessonRef": "content/general/tema-04/llicons/04-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 4. La competència exclusiva:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "És només l'execució."
+        },
+        {
+          "key": "B",
+          "text": "És l'article 149."
+        },
+        {
+          "key": "C",
+          "text": "És llei, reglament i execució, de forma íntegra, article 110."
+        },
+        {
+          "key": "D",
+          "text": "És una recomanació."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "No està anul·lada. S'interpreta amb el fonament 59.",
+      "explanationsIncorrect": {
+        "A": "Això s'acosta a l'executiva.",
+        "B": "L'article 149 és una reserva estatal.",
+        "D": "La recomanació no és un tipus competencial."
+      }
+    },
+    {
+      "id": "t04-ac-q10",
+      "topic": 4,
+      "conceptId": "t04-acumulat",
+      "lessonRef": "content/general/tema-04/llicons/04-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 4. La competència executiva:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Inclou el reglament d'execució i la funció executiva, no la llei de la matèria."
+        },
+        {
+          "key": "B",
+          "text": "Inclou sempre la llei."
+        },
+        {
+          "key": "C",
+          "text": "És l'article 148 sencer."
+        },
+        {
+          "key": "D",
+          "text": "És nul·la sencera."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "El fonament 61 no es parafraseja.",
+      "explanationsIncorrect": {
+        "B": "La llei de la matèria no és d'aquest tipus.",
+        "C": "No és la llista constitucional.",
+        "D": "L'article 112 no és nul."
+      }
+    },
+    {
+      "id": "t04-ac-q11",
+      "topic": 4,
+      "conceptId": "t04-acumulat",
+      "lessonRef": "content/general/tema-04/llicons/04-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 4. On és cada matèria?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "A l'article 148, copiat sencer."
+        },
+        {
+          "key": "B",
+          "text": "A l'article 149, com a llista de la Generalitat."
+        },
+        {
+          "key": "C",
+          "text": "Al preàmbul."
+        },
+        {
+          "key": "D",
+          "text": "Als articles 116 a 173, que no s'han copiat."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Respondre'n una sense l'article és un error.",
+      "explanationsIncorrect": {
+        "A": "No és el catàleg assumit.",
+        "B": "És una reserva estatal, no el substitut de l'Estatut.",
+        "C": "El preàmbul no distribueix competències."
+      }
+    },
+    {
+      "id": "t04-ac-q12",
+      "topic": 4,
+      "conceptId": "t04-acumulat",
+      "lessonRef": "content/general/tema-04/llicons/04-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 4. La reforma dels títols I i II:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Només exigeix majoria simple."
+        },
+        {
+          "key": "B",
+          "text": "Exigeix dues terceres parts del Parlament, llei orgànica i referèndum."
+        },
+        {
+          "key": "C",
+          "text": "La fa l'alcalde."
+        },
+        {
+          "key": "D",
+          "text": "No existeix."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "Si les Corts es declaren afectades en trenta dies, se segueix l'altra via.",
+      "explanationsIncorrect": {
+        "A": "No és la majoria de l'article.",
+        "C": "No és una competència municipal.",
+        "D": "L'article 222 la regula."
+      }
+    },
+    {
+      "id": "t04-ac-q13",
+      "topic": 4,
+      "conceptId": "t04-acumulat",
+      "lessonRef": "content/general/tema-04/llicons/04-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 4. L'article 37.4:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Crea competències noves."
+        },
+        {
+          "key": "B",
+          "text": "Permet limitar els drets fonamentals."
+        },
+        {
+          "key": "C",
+          "text": "Diu que els drets del títol I no alteren la distribució de competències ni poden reduir els drets fonamentals."
+        },
+        {
+          "key": "D",
+          "text": "És l'incís nul de l'article 111."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "No es fan servir els drets estatutaris com a títol competencial.",
+      "explanationsIncorrect": {
+        "A": "El precepte diu el contrari.",
+        "B": "Ho prohibeix.",
+        "D": "És un altre incís."
+      }
+    },
+    {
+      "id": "t04-ac-q14",
+      "topic": 4,
+      "conceptId": "t04-acumulat",
+      "lessonRef": "content/general/tema-04/llicons/04-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 4. La capital i la festa:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Barcelona i el Dia Onze de Setembre."
+        },
+        {
+          "key": "B",
+          "text": "Madrid i el 6 de desembre."
+        },
+        {
+          "key": "C",
+          "text": "Mataró i el 3 d'abril."
+        },
+        {
+          "key": "D",
+          "text": "No consten a l'Estatut."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "La bandera és la de quatre barres i l'himne és «Els segadors».",
+      "explanationsIncorrect": {
+        "B": "No són les de l'article 8 i 10.",
+        "C": "El 3 d'abril és l'entrada en vigor del ROM.",
+        "D": "Els articles 8 i 10 les escriuen."
+      }
+    },
+    {
+      "id": "t04-ac-q15",
+      "topic": 4,
+      "conceptId": "t04-acumulat",
+      "lessonRef": "content/general/tema-04/llicons/04-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 4. L'aranès:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Substitueix el castellà."
+        },
+        {
+          "key": "B",
+          "text": "És l'incís preferent."
+        },
+        {
+          "key": "C",
+          "text": "No és oficial."
+        },
+        {
+          "key": "D",
+          "text": "És oficial a Catalunya, article 6.5."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "El castellà continua essent oficial, article 6.2.",
+      "explanationsIncorrect": {
+        "A": "No el substitueix.",
+        "B": "L'incís preferent és un altre i és nul.",
+        "C": "El precepte el declara oficial."
+      }
+    },
+    {
+      "id": "t04-ac-q16",
+      "topic": 4,
+      "conceptId": "t04-acumulat",
+      "lessonRef": "content/general/tema-04/llicons/04-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 4. L'article 2.3 i els municipis:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Perden l'autonomia."
+        },
+        {
+          "key": "B",
+          "text": "Integren el sistema institucional com a ens territorials, sense perjudici de la seva autonomia."
+        },
+        {
+          "key": "C",
+          "text": "Són òrgans del Parlament."
+        },
+        {
+          "key": "D",
+          "text": "No hi surten."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "També hi ha les vegueries i les comarques.",
+      "explanationsIncorrect": {
+        "A": "La frase final salva l'autonomia.",
+        "C": "No ho són.",
+        "D": "L'apartat els hi integra."
+      }
+    },
+    {
+      "id": "t04-ac-q17",
+      "topic": 4,
+      "conceptId": "t04-acumulat",
+      "lessonRef": "content/general/tema-04/llicons/04-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 4. Una iniciativa municipal de reforma exigeix:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Un sol regidor."
+        },
+        {
+          "key": "B",
+          "text": "El Defensor del ROM."
+        },
+        {
+          "key": "C",
+          "text": "Almenys el 20 % dels plens que representin almenys el 20 % de la població, o 300.000 signatures."
+        },
+        {
+          "key": "D",
+          "text": "La majoria simple del tècnic."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "És l'article 222.1.a. No és una iniciativa individual.",
+      "explanationsIncorrect": {
+        "A": "No n'hi ha prou.",
+        "B": "No té aquesta atribució.",
+        "D": "No és el subjecte de la iniciativa."
+      }
+    },
+    {
+      "id": "t04-ac-q18",
+      "topic": 4,
+      "conceptId": "t04-acumulat",
+      "lessonRef": "content/general/tema-04/llicons/04-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 4. L'agricultura de l'article 116:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "No autoritza a deduir la resta de matèries ni a ignorar la reserva constitucional que el precepte cita."
+        },
+        {
+          "key": "B",
+          "text": "Demostra que tot és exclusiu sense reserves."
+        },
+        {
+          "key": "C",
+          "text": "És l'article 148."
+        },
+        {
+          "key": "D",
+          "text": "És competència de l'Ajuntament."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "És l'exemple llegit, no el catàleg.",
+      "explanationsIncorrect": {
+        "B": "Un article no qualifica els altres.",
+        "C": "No ho és.",
+        "D": "No és una competència municipal d'aquest precepte."
+      }
+    },
+    {
+      "id": "t04-ac-q19",
+      "topic": 4,
+      "conceptId": "t04-acumulat",
+      "lessonRef": "content/general/tema-04/llicons/04-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 4. El dret de la Unió, article 113:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "El desenvolupa la Generalitat en qualsevol matèria."
+        },
+        {
+          "key": "B",
+          "text": "Substitueix l'article 110."
+        },
+        {
+          "key": "C",
+          "text": "És el procediment legislatiu ordinari."
+        },
+        {
+          "key": "D",
+          "text": "El desenvolupa la Generalitat quan afecta les seves competències."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "No és una competència universal.",
+      "explanationsIncorrect": {
+        "A": "El precepte limita l'abast.",
+        "B": "No el substitueix.",
+        "C": "Això és l'article 289 del Tractat."
+      }
+    },
+    {
+      "id": "t04-ac-q20",
+      "topic": 4,
+      "conceptId": "t04-acumulat",
+      "lessonRef": "content/general/tema-04/llicons/04-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 4. L'àmbit territorial de l'article 115:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "És tot l'Estat."
+        },
+        {
+          "key": "B",
+          "text": "És Catalunya, llevat dels supòsits extraterritorials que l'Estatut o una llei estableixin."
+        },
+        {
+          "key": "C",
+          "text": "El fixa cada tècnic."
+        },
+        {
+          "key": "D",
+          "text": "És la Unió Europea sencera."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "Si l'objecte ultrapassa el territori, s'actua sobre la part situada a Catalunya.",
+      "explanationsIncorrect": {
+        "A": "El precepte el limita.",
+        "C": "No és una decisió del lloc.",
+        "D": "L'article 113 no amplia el territori a tota la Unió."
+      }
+    },
+    {
+      "id": "t04-ac-q21",
+      "topic": 4,
+      "conceptId": "t04-acumulat",
+      "lessonRef": "content/general/tema-04/llicons/04-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 4. La investidura fallida del president de la Generalitat:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Segueix l'article 99 de la Constitució, amb majoria simple al cap de dos mesos."
+        },
+        {
+          "key": "B",
+          "text": "El Rei nomena el més votat."
+        },
+        {
+          "key": "C",
+          "text": "Als dos mesos des de la primera votació sense elecció, el Parlament es dissol."
+        },
+        {
+          "key": "D",
+          "text": "L'article 67 diu que cal majoria absoluta."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "L'article no diu la majoria d'investidura.",
+      "explanationsIncorrect": {
+        "A": "No copia l'esquema estatal.",
+        "B": "El nomenament reial és de qui el Parlament ha elegit.",
+        "D": "Aquesta majoria no és a l'article."
+      }
+    },
+    {
+      "id": "t04-ac-q22",
+      "topic": 4,
+      "conceptId": "t04-acumulat",
+      "lessonRef": "content/general/tema-04/llicons/04-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 4. El quòrum del Parlament per adoptar acords:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Presència de la majoria absoluta dels diputats. L'acord ordinari és la majoria simple dels presents."
+        },
+        {
+          "key": "B",
+          "text": "Un terç, com un Ple extraordinari municipal."
+        },
+        {
+          "key": "C",
+          "text": "Unanimitat."
+        },
+        {
+          "key": "D",
+          "text": "El 55 % de la població."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Les majories especials se salven.",
+      "explanationsIncorrect": {
+        "B": "No és el quòrum dels acords.",
+        "C": "No és la regla ordinària.",
+        "D": "És la majoria del Consell de la Unió."
+      }
+    },
+    {
+      "id": "t04-ac-q23",
+      "topic": 4,
+      "conceptId": "t04-acumulat",
+      "lessonRef": "content/general/tema-04/llicons/04-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 4. La llei electoral del Parlament:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "S'aprova per majoria simple."
+        },
+        {
+          "key": "B",
+          "text": "És un decret de l'alcalde."
+        },
+        {
+          "key": "C",
+          "text": "És la majoria absoluta del reglament."
+        },
+        {
+          "key": "D",
+          "text": "Exigeix dues terceres parts en una votació final sobre el conjunt."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "El reglament es reforma per majoria absoluta. No es confonen.",
+      "explanationsIncorrect": {
+        "A": "És qualificada.",
+        "B": "No és municipal.",
+        "C": "Aquesta majoria és la del reglament, no la de la llei electoral."
+      }
+    },
+    {
+      "id": "t04-ac-q24",
+      "topic": 4,
+      "conceptId": "t04-acumulat",
+      "lessonRef": "content/general/tema-04/llicons/04-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 4. Un ordre de reparació d'enllumenat:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "És competència exclusiva de la Generalitat per l'article 110."
+        },
+        {
+          "key": "B",
+          "text": "No es classifica així. L'enllumenat és un servei mínim municipal."
+        },
+        {
+          "key": "C",
+          "text": "És l'article 148."
+        },
+        {
+          "key": "D",
+          "text": "És un acte delegat de la Comissió Europea."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "El tipus es llegeix a l'article de la matèria, no al servei.",
+      "explanationsIncorrect": {
+        "A": "L'article 110 no qualifica l'enllumenat municipal.",
+        "C": "No és el catàleg.",
+        "D": "No és l'article 290."
+      }
+    },
+    {
+      "id": "t04-ac-q25",
+      "topic": 4,
+      "conceptId": "t04-acumulat",
+      "lessonRef": "content/general/tema-04/llicons/04-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 4. L'article 6.2:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Només fa oficial el català."
+        },
+        {
+          "key": "B",
+          "text": "És l'incís anul·lat."
+        },
+        {
+          "key": "C",
+          "text": "Fa oficials el català i el castellà, amb dret a usar-los i deure dels ciutadans de Catalunya de conèixer-los."
+        },
+        {
+          "key": "D",
+          "text": "Substitueix el castellà per l'aranès."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "L'apartat no és l'incís nul. El fonament 14.b no es desplega.",
+      "explanationsIncorrect": {
+        "A": "El precepte en declara dues.",
+        "B": "L'incís nul és «y preferente», a l'apartat 1.",
+        "D": "L'aranès és oficial a més a més."
+      }
+    },
+    {
+      "id": "t04-ac-q26",
+      "topic": 4,
+      "conceptId": "t04-acumulat",
+      "lessonRef": "content/general/tema-04/llicons/04-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 4. El Consell de Garanties i el Síndic:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "No es confonen. L'apartat 4 del Consell és nul. El Síndic és l'article 79."
+        },
+        {
+          "key": "B",
+          "text": "Són el mateix òrgan."
+        },
+        {
+          "key": "C",
+          "text": "Són el Tribunal de Comptes."
+        },
+        {
+          "key": "D",
+          "text": "Són la Junta de Govern."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "No es reconstrueix l'apartat anul·lat.",
+      "explanationsIncorrect": {
+        "B": "Són institucions diferents.",
+        "C": "És una institució de la Unió.",
+        "D": "És municipal."
+      }
+    },
+    {
+      "id": "t04-ac-q27",
+      "topic": 4,
+      "conceptId": "t04-acumulat",
+      "lessonRef": "content/general/tema-04/llicons/04-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 4. La data del referèndum de l'Estatut:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "És el 18 de juny de 2006, perquè la fitxa la fixa."
+        },
+        {
+          "key": "B",
+          "text": "És el 9 d'agost de 2006."
+        },
+        {
+          "key": "C",
+          "text": "És el 20 de juliol de 2006."
+        },
+        {
+          "key": "D",
+          "text": "No és a la capçalera i no s'inventa."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "El 9 d'agost és l'entrada en vigor i el 20 de juliol, la publicació.",
+      "explanationsIncorrect": {
+        "A": "No es fixa.",
+        "B": "És l'entrada en vigor.",
+        "C": "És la publicació."
+      }
+    },
+    {
+      "id": "t04-ac-q28",
+      "topic": 4,
+      "conceptId": "t04-acumulat",
+      "lessonRef": "content/general/tema-04/llicons/04-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 4. Copiar l'article 148 com a llista de la Generalitat:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "És la resposta correcta."
+        },
+        {
+          "key": "B",
+          "text": "És un error. El catàleg és a l'Estatut."
+        },
+        {
+          "key": "C",
+          "text": "És obligatori perquè la STC ho mana."
+        },
+        {
+          "key": "D",
+          "text": "Substitueix l'article 110."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "L'article 149 tampoc no és aquesta llista.",
+      "explanationsIncorrect": {
+        "A": "No ho és.",
+        "C": "La sentència no converteix l'article 148 en el catàleg.",
+        "D": "L'article 110 és un tipus, no una llista de matèries."
+      }
+    },
+    {
+      "id": "t04-ac-q29",
+      "topic": 4,
+      "conceptId": "t04-acumulat",
+      "lessonRef": "content/general/tema-04/llicons/04-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 4. Els municipis, a l'article 2.3:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Perden l'autonomia perquè integren la Generalitat."
+        },
+        {
+          "key": "B",
+          "text": "No formen part de cap sistema."
+        },
+        {
+          "key": "C",
+          "text": "Hi integren com a ens territorials i conserven l'autonomia."
+        },
+        {
+          "key": "D",
+          "text": "Són diputats."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "No es confon amb una pèrdua de competències municipals.",
+      "explanationsIncorrect": {
+        "A": "La frase final salva l'autonomia.",
+        "B": "L'apartat els hi inclou.",
+        "D": "No ho són."
+      }
+    },
+    {
+      "id": "t04-ac-q30",
+      "topic": 4,
+      "conceptId": "t04-acumulat",
+      "lessonRef": "content/general/tema-04/llicons/04-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 4. El test acumulat no pot donar per vigent:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "«Y preferente», l'incís de les bases de l'article 111 ni l'article 76.4."
+        },
+        {
+          "key": "B",
+          "text": "L'article 110 com a tipus no nul."
+        },
+        {
+          "key": "C",
+          "text": "La forquilla de 100 a 150."
+        },
+        {
+          "key": "D",
+          "text": "La entrada en vigor del 9 d'agost de 2006."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Els fonaments 59 i 61 no es parafrasegen.",
+      "explanationsIncorrect": {
+        "B": "L'article no és nul.",
+        "C": "És la forquilla de l'article 56.",
+        "D": "És la data del consolidat."
+      }
+    }
+  ]
+}

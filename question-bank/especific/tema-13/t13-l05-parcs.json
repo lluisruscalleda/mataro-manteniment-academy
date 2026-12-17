@@ -1,0 +1,445 @@
+{
+  "conceptId": "t13-l05-parcs",
+  "topic": 13,
+  "questions": [
+    {
+      "id": "t13-l05-parcs-q01",
+      "topic": 13,
+      "lessonId": "t13-l05-parcs",
+      "conceptId": "t13-l05-parcs",
+      "lessonRef": "content/especific/tema-13/llicons/05-parcs.md",
+      "difficulty": "basic",
+      "questionType": "conceptual",
+      "prompt": "Quin és el resultat complet del filtre espacial per a «Parc de Mar»?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Cerdanyola"
+        },
+        {
+          "key": "B",
+          "text": "El Palau-Escorxador"
+        },
+        {
+          "key": "C",
+          "text": "Vista Alegre"
+        },
+        {
+          "key": "D",
+          "text": "Pla d'en Boet"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Parc de Mar: la traça coincideix amb Pla d'en Boet. És un resultat espacial, no una adscripció de servei.",
+      "explanationsIncorrect": {
+        "A": "Parc de Cerdanyola: la traça coincideix amb Cerdanyola. És un resultat espacial, no una adscripció de servei.",
+        "B": "Parc del Palau: la traça coincideix amb El Palau-Escorxador. És un resultat espacial, no una adscripció de servei.",
+        "C": "Parc del Nord: la traça coincideix amb Vista Alegre. És un resultat espacial, no una adscripció de servei."
+      },
+      "source": "Carrers · DS_CARRER01 (VIA) · Límit dels barris de Mataró (BAR) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified",
+      "territoryIds": [
+        "v3832",
+        "v141",
+        "v4172",
+        "v1251"
+      ],
+      "relation": "zone"
+    },
+    {
+      "id": "t13-l05-parcs-q02",
+      "topic": 13,
+      "lessonId": "t13-l05-parcs",
+      "conceptId": "t13-l05-parcs",
+      "lessonRef": "content/especific/tema-13/llicons/05-parcs.md",
+      "difficulty": "basic",
+      "questionType": "conceptual",
+      "prompt": "Amb la categoria «Parcs i jardins» i el filtre de barri «Cerdanyola», quin dels quatre registres trobaràs a l’atles?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Parc del Turó de Cerdanyola"
+        },
+        {
+          "key": "B",
+          "text": "Parc de Mar"
+        },
+        {
+          "key": "C",
+          "text": "Parc del Nord"
+        },
+        {
+          "key": "D",
+          "text": "Parc del Palau"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Parc del Turó de Cerdanyola: la traça coincideix amb Cerdanyola. És un resultat espacial, no una adscripció de servei.",
+      "explanationsIncorrect": {
+        "B": "Parc de Mar: la traça coincideix amb Pla d'en Boet. És un resultat espacial, no una adscripció de servei.",
+        "C": "Parc del Nord: la traça coincideix amb Vista Alegre. És un resultat espacial, no una adscripció de servei.",
+        "D": "Parc del Palau: la traça coincideix amb El Palau-Escorxador. És un resultat espacial, no una adscripció de servei."
+      },
+      "source": "Carrers · DS_CARRER01 (VIA) · Límit dels barris de Mataró (BAR) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified",
+      "territoryIds": [
+        "v5907",
+        "v141",
+        "v3832",
+        "v1251"
+      ],
+      "relation": "inside"
+    },
+    {
+      "id": "t13-l05-parcs-q03",
+      "topic": 13,
+      "lessonId": "t13-l05-parcs",
+      "conceptId": "t13-l05-parcs",
+      "lessonRef": "content/especific/tema-13/llicons/05-parcs.md",
+      "difficulty": "basic",
+      "questionType": "conceptual",
+      "prompt": "Quina de les quatre traces té una intersecció amb «Carrer d'Enric Granados» al fitxer de carrers?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Parc de Cerdanyola"
+        },
+        {
+          "key": "B",
+          "text": "Jardins de l'Antic Escorxador"
+        },
+        {
+          "key": "C",
+          "text": "Parc de Mar"
+        },
+        {
+          "key": "D",
+          "text": "Parc del Nord"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "El CSV mostra un contacte entre Jardins de l'Antic Escorxador i Carrer d'Enric Granados.",
+      "explanationsIncorrect": {
+        "A": "La traça de Parc de Cerdanyola no intersecta Carrer d'Enric Granados en aquesta versió; no es pregunta per proximitat.",
+        "C": "La traça de Parc de Mar no intersecta Carrer d'Enric Granados en aquesta versió; no es pregunta per proximitat.",
+        "D": "La traça de Parc del Nord no intersecta Carrer d'Enric Granados en aquesta versió; no es pregunta per proximitat."
+      },
+      "source": "Carrers · DS_CARRER01 (VIA) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified",
+      "territoryIds": [
+        "v4123",
+        "v3832",
+        "v141",
+        "v4172"
+      ],
+      "relation": "touch"
+    },
+    {
+      "id": "t13-l05-parcs-q04",
+      "topic": 13,
+      "lessonId": "t13-l05-parcs",
+      "conceptId": "t13-l05-parcs",
+      "lessonRef": "content/especific/tema-13/llicons/05-parcs.md",
+      "difficulty": "intermediate",
+      "questionType": "conceptual",
+      "prompt": "Quin és el resultat complet del filtre espacial per a «Parc Central»?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Cirera, La Llàntia"
+        },
+        {
+          "key": "B",
+          "text": "Pla d'en Boet"
+        },
+        {
+          "key": "C",
+          "text": "Eixample, El Palau-Escorxador"
+        },
+        {
+          "key": "D",
+          "text": "Eixample, Cirera, Els Molins"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Parc Central: la traça coincideix amb Eixample, Cirera, Els Molins. És un resultat espacial, no una adscripció de servei.",
+      "explanationsIncorrect": {
+        "A": "Parc de la Llàntia: la traça coincideix amb Cirera, La Llàntia. És un resultat espacial, no una adscripció de servei.",
+        "B": "Parc de Mar: la traça coincideix amb Pla d'en Boet. És un resultat espacial, no una adscripció de servei.",
+        "C": "Jardins de l'Antic Escorxador: la traça coincideix amb Eixample, El Palau-Escorxador. És un resultat espacial, no una adscripció de servei."
+      },
+      "source": "Carrers · DS_CARRER01 (VIA) · Límit dels barris de Mataró (BAR) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified",
+      "territoryIds": [
+        "v3473",
+        "v3",
+        "v3832",
+        "v4123"
+      ],
+      "relation": "zone"
+    },
+    {
+      "id": "t13-l05-parcs-q05",
+      "topic": 13,
+      "lessonId": "t13-l05-parcs",
+      "conceptId": "t13-l05-parcs",
+      "lessonRef": "content/especific/tema-13/llicons/05-parcs.md",
+      "difficulty": "intermediate",
+      "questionType": "conceptual",
+      "prompt": "Amb la categoria «Parcs i jardins» i el filtre de barri «El Palau-Escorxador», quin dels quatre registres trobaràs a l’atles?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Parc del Nord"
+        },
+        {
+          "key": "B",
+          "text": "Parc de Cerdanyola"
+        },
+        {
+          "key": "C",
+          "text": "Parc del Palau"
+        },
+        {
+          "key": "D",
+          "text": "Parc de Mar"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Parc del Palau: la traça coincideix amb El Palau-Escorxador. És un resultat espacial, no una adscripció de servei.",
+      "explanationsIncorrect": {
+        "A": "Parc del Nord: la traça coincideix amb Vista Alegre. És un resultat espacial, no una adscripció de servei.",
+        "B": "Parc de Cerdanyola: la traça coincideix amb Cerdanyola. És un resultat espacial, no una adscripció de servei.",
+        "D": "Parc de Mar: la traça coincideix amb Pla d'en Boet. És un resultat espacial, no una adscripció de servei."
+      },
+      "source": "Carrers · DS_CARRER01 (VIA) · Límit dels barris de Mataró (BAR) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified",
+      "territoryIds": [
+        "v1251",
+        "v4172",
+        "v141",
+        "v3832"
+      ],
+      "relation": "inside"
+    },
+    {
+      "id": "t13-l05-parcs-q06",
+      "topic": 13,
+      "lessonId": "t13-l05-parcs",
+      "conceptId": "t13-l05-parcs",
+      "lessonRef": "content/especific/tema-13/llicons/05-parcs.md",
+      "difficulty": "intermediate",
+      "questionType": "conceptual",
+      "prompt": "Quina de les quatre traces té una intersecció amb «Passeig d'Enric Torra i Pòrtulas» al fitxer de carrers?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Parc de Cerdanyola"
+        },
+        {
+          "key": "B",
+          "text": "Parc Central"
+        },
+        {
+          "key": "C",
+          "text": "Parc de Mar"
+        },
+        {
+          "key": "D",
+          "text": "Parc del Nord"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "El CSV mostra un contacte entre Parc Central i Passeig d'Enric Torra i Pòrtulas.",
+      "explanationsIncorrect": {
+        "A": "La traça de Parc de Cerdanyola no intersecta Passeig d'Enric Torra i Pòrtulas en aquesta versió; no es pregunta per proximitat.",
+        "C": "La traça de Parc de Mar no intersecta Passeig d'Enric Torra i Pòrtulas en aquesta versió; no es pregunta per proximitat.",
+        "D": "La traça de Parc del Nord no intersecta Passeig d'Enric Torra i Pòrtulas en aquesta versió; no es pregunta per proximitat."
+      },
+      "source": "Carrers · DS_CARRER01 (VIA) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified",
+      "territoryIds": [
+        "v3473",
+        "v4172",
+        "v3832",
+        "v141"
+      ],
+      "relation": "touch"
+    },
+    {
+      "id": "t13-l05-parcs-q07",
+      "topic": 13,
+      "lessonId": "t13-l05-parcs",
+      "conceptId": "t13-l05-parcs",
+      "lessonRef": "content/especific/tema-13/llicons/05-parcs.md",
+      "difficulty": "intermediate",
+      "questionType": "case-study",
+      "prompt": "Quin és el resultat complet del filtre espacial per a «Parc urbà de salut - Jardins de l'Antic Escorxador»?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "El Palau-Escorxador"
+        },
+        {
+          "key": "B",
+          "text": "Cirera"
+        },
+        {
+          "key": "C",
+          "text": "Pla d'en Boet"
+        },
+        {
+          "key": "D",
+          "text": "Vista Alegre"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Parc urbà de salut - Jardins de l'Antic Escorxador: el punt és dins de El Palau-Escorxador. És un resultat espacial, no una adscripció de servei.",
+      "explanationsIncorrect": {
+        "B": "Parc urbà de salut - Parc Central: el punt és dins de Cirera. És un resultat espacial, no una adscripció de servei.",
+        "C": "Parc urbà de salut - Parc de Mar: el punt és dins de Pla d'en Boet. És un resultat espacial, no una adscripció de servei.",
+        "D": "Parc urbà de salut - Parc del Nord: el punt és dins de Vista Alegre. És un resultat espacial, no una adscripció de servei."
+      },
+      "source": "Equipaments · DS_EQUIP01 (EQU) · Límit dels barris de Mataró (BAR) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified",
+      "territoryIds": [
+        "eaef5fea22cfd",
+        "ed4e23e8d3a2b",
+        "ee691f1f99af4",
+        "e09bf4d6e4066"
+      ],
+      "relation": "zone"
+    },
+    {
+      "id": "t13-l05-parcs-q08",
+      "topic": 13,
+      "lessonId": "t13-l05-parcs",
+      "conceptId": "t13-l05-parcs",
+      "lessonRef": "content/especific/tema-13/llicons/05-parcs.md",
+      "difficulty": "advanced",
+      "questionType": "case-study",
+      "prompt": "Un avís es refereix al parc de salut del Central. Quina precisió diferencia dues fitxes del directori?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Si es tracta d’un parc de salut"
+        },
+        {
+          "key": "B",
+          "text": "Si és la que porta el qualificatiu Corregiment"
+        },
+        {
+          "key": "C",
+          "text": "Si el punt és a Cirera"
+        },
+        {
+          "key": "D",
+          "text": "Si és a la categoria Esports"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "Hi ha una fitxa amb aquesta precisió i una sense.",
+      "explanationsIncorrect": {
+        "A": "És el tipus compartit.",
+        "C": "Els dos punts cauen al mateix polígon.",
+        "D": "Tots dos hi consten."
+      },
+      "source": "Carrers · DS_CARRER01 (VIA) · Equipaments · DS_EQUIP01 (EQU) · Límit dels barris de Mataró (BAR) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "t13-l05-parcs-q09",
+      "topic": 13,
+      "lessonId": "t13-l05-parcs",
+      "conceptId": "t13-l05-parcs",
+      "lessonRef": "content/especific/tema-13/llicons/05-parcs.md",
+      "difficulty": "advanced",
+      "questionType": "case-study",
+      "prompt": "La traça del Parc de Rocafonda apareix a Vista Alegre. Quina decisió conserva l’evidència?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Deduir que tot el recinte pertany a un sol barri"
+        },
+        {
+          "key": "B",
+          "text": "Canviar el nom a Parc de Vista Alegre"
+        },
+        {
+          "key": "C",
+          "text": "Mantenir topònim i resultat de la intersecció diferenciats"
+        },
+        {
+          "key": "D",
+          "text": "Moure la traça al polígon homònim"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Són dues propietats diferents i la línia no és el recinte complet.",
+      "explanationsIncorrect": {
+        "A": "No s’ha consultat cap perímetre del parc.",
+        "B": "La intersecció no canvia el nomenclàtor.",
+        "D": "Es falsejaria la geometria de Carrers."
+      },
+      "source": "Carrers · DS_CARRER01 (VIA) · Equipaments · DS_EQUIP01 (EQU) · Límit dels barris de Mataró (BAR) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "t13-l05-parcs-q10",
+      "topic": 13,
+      "lessonId": "t13-l05-parcs",
+      "conceptId": "t13-l05-parcs",
+      "lessonRef": "content/especific/tema-13/llicons/05-parcs.md",
+      "difficulty": "advanced",
+      "questionType": "case-study",
+      "prompt": "El parc urbà de salut del Parc del Nord no té portal informat. Com localitzes l’avís sense completar dades per intuïció?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Número de la finca més pròxima"
+        },
+        {
+          "key": "B",
+          "text": "Centre geomètric de Vista Alegre"
+        },
+        {
+          "key": "C",
+          "text": "Primer extrem de la línia com a entrada"
+        },
+        {
+          "key": "D",
+          "text": "Nom complet i punt verificat, amb l’actiu pendent de confirmar"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "El directori ofereix un punt encara que manqui l’adreça.",
+      "explanationsIncorrect": {
+        "A": "No certifica l’accés al parc.",
+        "B": "Representa un barri, no l’equipament.",
+        "C": "L’ordre dels vèrtexs no acredita accessos."
+      },
+      "source": "Carrers · DS_CARRER01 (VIA) · Equipaments · DS_EQUIP01 (EQU) · Límit dels barris de Mataró (BAR) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified"
+    }
+  ]
+}

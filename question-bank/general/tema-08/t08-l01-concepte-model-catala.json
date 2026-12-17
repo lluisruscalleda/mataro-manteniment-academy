@@ -1,0 +1,356 @@
+{
+  "conceptId": "t08-l01-concepte-model-catala",
+  "topic": 8,
+  "questions": [
+    {
+      "id": "t08-l01-concepte-model-catala-q01",
+      "topic": 8,
+      "conceptId": "t08-l01-concepte-model-catala",
+      "lessonRef": "content/general/tema-08/llicons/01-concepte-model-catala.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Tema 8, lliçó 1. Qui inclou els ens locals en l'administració electrònica catalana?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "El Decret 76/2020, article 2."
+        },
+        {
+          "key": "B",
+          "text": "La Llei 40/2015, que no s'ha llegit article per article."
+        },
+        {
+          "key": "C",
+          "text": "La Llei 29/2010, article 2.1.a."
+        },
+        {
+          "key": "D",
+          "text": "El ROM, que no regula aquest model."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "L'article 2.1.a inclou la Generalitat i els ens locals.",
+      "explanationsIncorrect": {
+        "A": "L'article 2 del Decret limita l'àmbit a la Generalitat.",
+        "B": "No se'n transcriu l'àmbit perquè no s'ha llegit.",
+        "D": "El ROM no és la llei del model català."
+      }
+    },
+    {
+      "id": "t08-l01-concepte-model-catala-q02",
+      "topic": 8,
+      "conceptId": "t08-l01-concepte-model-catala",
+      "lessonRef": "content/general/tema-08/llicons/01-concepte-model-catala.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Tema 8, lliçó 1. A qui s'aplica el Decret 76/2020?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "A l'Administració de la Generalitat i als organismes i consorcis que en depenen o hi estan adscrits."
+        },
+        {
+          "key": "B",
+          "text": "A l'Ajuntament de Mataró, com a ens local."
+        },
+        {
+          "key": "C",
+          "text": "Només a les empreses contractistes de manteniment."
+        },
+        {
+          "key": "D",
+          "text": "A qualsevol persona que signi un informe."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "L'article 2 del Decret no inclou l'Ajuntament.",
+      "explanationsIncorrect": {
+        "B": "L'ens local entra a la Llei 29/2010, no a aquest decret.",
+        "C": "El decret no és un contracte de manteniment.",
+        "D": "La signatura és un altre article."
+      }
+    },
+    {
+      "id": "t08-l01-concepte-model-catala-q03",
+      "topic": 8,
+      "conceptId": "t08-l01-concepte-model-catala",
+      "lessonRef": "content/general/tema-08/llicons/01-concepte-model-catala.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Tema 8, lliçó 1. Quants principis enumera l'article 4 de la Llei 29/2010?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Sis, els de l'article 2 del Reial decret 203/2021."
+        },
+        {
+          "key": "B",
+          "text": "Tres, els de l'article 5."
+        },
+        {
+          "key": "C",
+          "text": "Cap: el decret els substitueix."
+        },
+        {
+          "key": "D",
+          "text": "Deu."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Són proximitat, transparència i participació, accessibilitat, qualitat, simplificació, seguretat, neutralitat tecnològica, cooperació, proporcionalitat i legalitat.",
+      "explanationsIncorrect": {
+        "A": "Aquests sis són d'un altre reglament.",
+        "B": "L'article 5 defineix el model, no el nombre de principis.",
+        "C": "El decret no deroga l'article 4."
+      }
+    },
+    {
+      "id": "t08-l01-concepte-model-catala-q04",
+      "topic": 8,
+      "conceptId": "t08-l01-concepte-model-catala",
+      "lessonRef": "content/general/tema-08/llicons/01-concepte-model-catala.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 8, lliçó 1. Què és el model català de l'article 5?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "L'organigrama dels departaments de la Generalitat aplicat a l'Ajuntament."
+        },
+        {
+          "key": "B",
+          "text": "Mitjans electrònics en l'activitat ordinària, infraestructures comunes i polítiques que permetin reutilitzar serveis."
+        },
+        {
+          "key": "C",
+          "text": "Un catàleg comercial de productes de l'AOC."
+        },
+        {
+          "key": "D",
+          "text": "La notificació electrònica del tema 7."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "L'article 5 descriu aquestes tres peces. El desenvolupament és de la Generalitat i dels ens locals, article 6.",
+      "explanationsIncorrect": {
+        "A": "Això seria traslladar el Decret 76/2020.",
+        "C": "El catàleg web no s'ha llegit.",
+        "D": "El tema 7 ja explica la notificació i no es repeteix."
+      }
+    },
+    {
+      "id": "t08-l01-concepte-model-catala-q05",
+      "topic": 8,
+      "conceptId": "t08-l01-concepte-model-catala",
+      "lessonRef": "content/general/tema-08/llicons/01-concepte-model-catala.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 8, lliçó 1. Què fa el Consorci de l'article 7?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Substitueix l'òrgan municipal que resol una incidència."
+        },
+        {
+          "key": "B",
+          "text": "És l'Agència de Ciberseguretat de Catalunya."
+        },
+        {
+          "key": "C",
+          "text": "Canalitza la cooperació voluntària i desenvolupa serveis comuns. No resol els expedients de manteniment."
+        },
+        {
+          "key": "D",
+          "text": "Aprova el pressupost municipal."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "L'article 7.2 parla de cooperació ordinària i voluntària. L'article 7.3 en llista les funcions.",
+      "explanationsIncorrect": {
+        "A": "La resolució continua sent municipal.",
+        "B": "L'article 7.5 atribueix la ciberseguretat a l'Agència, no al Consorci.",
+        "D": "El pressupost és el tema 11."
+      }
+    },
+    {
+      "id": "t08-l01-concepte-model-catala-q06",
+      "topic": 8,
+      "conceptId": "t08-l01-concepte-model-catala",
+      "lessonRef": "content/general/tema-08/llicons/01-concepte-model-catala.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 8, lliçó 1. Qui presta els serveis de signatura de l'article 7.4?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "L'Agència Catalana de Certificació."
+        },
+        {
+          "key": "B",
+          "text": "El tècnic de manteniment, amb el seu usuari del taller."
+        },
+        {
+          "key": "C",
+          "text": "El Decret 76/2020, aplicat a l'Ajuntament."
+        },
+        {
+          "key": "D",
+          "text": "L'empresa contractista."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "L'article 7.4 li atribueix confidencialitat, integritat, identitat i no-rebuig. No se n'inventa la marca comercial.",
+      "explanationsIncorrect": {
+        "B": "Un usuari intern no és l'agència.",
+        "C": "El decret no s'aplica a l'Ajuntament.",
+        "D": "L'empresa signa els seus documents, no presta el servei de l'article."
+      }
+    },
+    {
+      "id": "t08-l01-concepte-model-catala-q07",
+      "topic": 8,
+      "conceptId": "t08-l01-concepte-model-catala",
+      "lessonRef": "content/general/tema-08/llicons/01-concepte-model-catala.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 8, lliçó 1. Què s'ha llegit del Reial decret 203/2021?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Tota la Llei 40/2015."
+        },
+        {
+          "key": "B",
+          "text": "El catàleg de serveis de l'AOC."
+        },
+        {
+          "key": "C",
+          "text": "Que el decret municipal de seu electrònica ja s'ha obert."
+        },
+        {
+          "key": "D",
+          "text": "Els articles 1 i 2. Els preceptes reservats a l'àmbit estatal no es prediquen de l'Ajuntament."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "L'article 1 el presenta com a desplegament de les lleis 39 i 40/2015. La Llei 40/2015 no s'ha llegit article per article.",
+      "explanationsIncorrect": {
+        "A": "No se'n transcriu l'articulat.",
+        "B": "El web de l'AOC no s'ha llegit com a catàleg.",
+        "C": "No s'ha obert cap ordre municipal de seu."
+      }
+    },
+    {
+      "id": "t08-l01-concepte-model-catala-q08",
+      "topic": 8,
+      "conceptId": "t08-l01-concepte-model-catala",
+      "lessonRef": "content/general/tema-08/llicons/01-concepte-model-catala.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Tema 8, lliçó 1. Per què no s'ensenya la Llei 59/2003?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Perquè és la llei vigent de la signatura municipal."
+        },
+        {
+          "key": "B",
+          "text": "Perquè els apunts la citen, però la signatura que s'explica és la de la Llei 39/2015."
+        },
+        {
+          "key": "C",
+          "text": "Perquè el Decret 76/2020 la manté per als ajuntaments."
+        },
+        {
+          "key": "D",
+          "text": "Perquè substitueix l'article 10."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "La lliçó no la dona per vigent.",
+      "explanationsIncorrect": {
+        "A": "No és la norma que s'ensenya.",
+        "C": "El decret no la converteix en norma municipal.",
+        "D": "L'article 10 és el que s'explica."
+      }
+    },
+    {
+      "id": "t08-l01-concepte-model-catala-q09",
+      "topic": 8,
+      "conceptId": "t08-l01-concepte-model-catala",
+      "lessonRef": "content/general/tema-08/llicons/01-concepte-model-catala.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Tema 8, lliçó 1. Quin text de la Llei 29/2010 s'ha fet servir?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "El cos català consolidat del portal jurídic, que ha retornat l'articulat."
+        },
+        {
+          "key": "B",
+          "text": "El PDF del Parlament com si fos el consolidat de 2020."
+        },
+        {
+          "key": "C",
+          "text": "El consolidat castellà del BOE-A-2010-13843, amb darrera modificació del 13 de març de 2020."
+        },
+        {
+          "key": "D",
+          "text": "Una ordenança de Mataró."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "El portal no ha retornat el cos. El PDF del Parlament és el text de 2010.",
+      "explanationsIncorrect": {
+        "A": "El portal no ha retornat l'articulat.",
+        "B": "El PDF de 2010 no és el consolidat.",
+        "D": "No s'ha obert aquesta ordenança."
+      }
+    },
+    {
+      "id": "t08-l01-concepte-model-catala-q10",
+      "topic": 8,
+      "conceptId": "t08-l01-concepte-model-catala",
+      "lessonRef": "content/general/tema-08/llicons/01-concepte-model-catala.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Tema 8, lliçó 1. Qui desenvolupa el model, segons l'article 6?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "La Generalitat i els ens locals, cadascun segons el seu règim."
+        },
+        {
+          "key": "B",
+          "text": "Només el Consorci, que resol les incidències."
+        },
+        {
+          "key": "C",
+          "text": "Només el Decret 76/2020."
+        },
+        {
+          "key": "D",
+          "text": "Només l'empresa de manteniment."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "L'article 6.1 ho reparteix així.",
+      "explanationsIncorrect": {
+        "B": "El Consorci coopera, no desenvolupa sol el règim municipal.",
+        "C": "El decret no és la norma de l'Ajuntament.",
+        "D": "L'empresa no desenvolupa el model."
+      }
+    }
+  ]
+}

@@ -1,0 +1,1056 @@
+{
+  "conceptId": "t02-acumulat",
+  "topic": 2,
+  "questions": [
+    {
+      "id": "t02-ac-q01",
+      "topic": 2,
+      "conceptId": "t02-acumulat",
+      "lessonRef": "content/general/tema-02/llicons/05-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 2. Els drets fonamentals de la secció primera ocupen:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Els articles 39 a 52."
+        },
+        {
+          "key": "B",
+          "text": "Els articles 1 a 9."
+        },
+        {
+          "key": "C",
+          "text": "Els articles 15 a 29."
+        },
+        {
+          "key": "D",
+          "text": "Només l'article 55."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Els articles 39 a 52 són principis rectors.",
+      "explanationsIncorrect": {
+        "A": "No són la secció dels drets fonamentals.",
+        "B": "Això és el títol preliminar.",
+        "D": "L'article 55 és la suspensió."
+      }
+    },
+    {
+      "id": "t02-ac-q02",
+      "topic": 2,
+      "conceptId": "t02-acumulat",
+      "lessonRef": "content/general/tema-02/llicons/05-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 2. Els deures i altres drets dels articles 30 a 38:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Entren a l'enunciat pel mot «deures»."
+        },
+        {
+          "key": "B",
+          "text": "Són principis rectors."
+        },
+        {
+          "key": "C",
+          "text": "Són el títol VIII."
+        },
+        {
+          "key": "D",
+          "text": "No s'han llegit."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "L'article 30 conté el deure de defensar Espanya.",
+      "explanationsIncorrect": {
+        "B": "Els principis rectors comencen a l'article 39.",
+        "C": "El títol VIII és territorial.",
+        "D": "La lliçó 2 del tema els cobreix."
+      }
+    },
+    {
+      "id": "t02-ac-q03",
+      "topic": 2,
+      "conceptId": "t02-acumulat",
+      "lessonRef": "content/general/tema-02/llicons/05-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 2. Els articles 39 a 52:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Són drets fonamentals amb empara directa de l'article 53.2."
+        },
+        {
+          "key": "B",
+          "text": "Són la suspensió."
+        },
+        {
+          "key": "C",
+          "text": "Són el ROM."
+        },
+        {
+          "key": "D",
+          "text": "Són principis rectors i només es poden al·legar segons les lleis que els desenvolupin."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "S'han explicat per no confondre'ls amb els drets fonamentals.",
+      "explanationsIncorrect": {
+        "A": "L'empara de l'article 53.2 no és la d'aquest capítol.",
+        "B": "La suspensió és l'article 55.",
+        "C": "El ROM és el tema 3."
+      }
+    },
+    {
+      "id": "t02-ac-q04",
+      "topic": 2,
+      "conceptId": "t02-acumulat",
+      "lessonRef": "content/general/tema-02/llicons/05-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 2. L'article 54:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Fixa tres cinquenes parts i vint dies."
+        },
+        {
+          "key": "B",
+          "text": "Defineix el Defensor del Poble i remet la institució a una llei orgànica."
+        },
+        {
+          "key": "C",
+          "text": "Suspèn l'article 17.3."
+        },
+        {
+          "key": "D",
+          "text": "És la majoria d'edat."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "Les xifres dels apunts no són al precepte.",
+      "explanationsIncorrect": {
+        "A": "Aquestes xifres no s'han de preguntar com a constitucionals.",
+        "C": "Això no és l'article 54.",
+        "D": "La majoria d'edat és al Codi civil."
+      }
+    },
+    {
+      "id": "t02-ac-q05",
+      "topic": 2,
+      "conceptId": "t02-acumulat",
+      "lessonRef": "content/general/tema-02/llicons/05-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 2. En l'estat d'excepció, l'article 55.1:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Suspèn l'article 17.3."
+        },
+        {
+          "key": "B",
+          "text": "Suspèn tot el títol preliminar."
+        },
+        {
+          "key": "C",
+          "text": "Suspèn l'article 17, excepte l'apartat 3, i els apartats 2 i 3 de l'article 18."
+        },
+        {
+          "key": "D",
+          "text": "No existeix."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "No es corregeix el text per incloure-hi l'apartat 3 de l'article 17.",
+      "explanationsIncorrect": {
+        "A": "L'apartat 3 queda exceptuat.",
+        "B": "El títol preliminar no és l'objecte de la suspensió.",
+        "D": "El precepte és al consolidat."
+      }
+    },
+    {
+      "id": "t02-ac-q06",
+      "topic": 2,
+      "conceptId": "t02-acumulat",
+      "lessonRef": "content/general/tema-02/llicons/05-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 2. L'article 55.2:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "No s'ha desplegat. No se n'inventa el procediment."
+        },
+        {
+          "key": "B",
+          "text": "Fixa el quòrum del Ple de Mataró."
+        },
+        {
+          "key": "C",
+          "text": "És la reforma de l'article 49."
+        },
+        {
+          "key": "D",
+          "text": "És el vot ponderat de Niça."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "La fitxa només en registra la remissió.",
+      "explanationsIncorrect": {
+        "B": "El Ple és del tema 3.",
+        "C": "L'article 49 és una altra reforma.",
+        "D": "Niça no és constitucional."
+      }
+    },
+    {
+      "id": "t02-ac-q07",
+      "topic": 2,
+      "conceptId": "t02-acumulat",
+      "lessonRef": "content/general/tema-02/llicons/05-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 2. L'article 49 del consolidat:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Continua en la redacció de 1978 sense cap reforma."
+        },
+        {
+          "key": "B",
+          "text": "És el deure de defensar Espanya."
+        },
+        {
+          "key": "C",
+          "text": "És el Defensor del Poble."
+        },
+        {
+          "key": "D",
+          "text": "És el reformat el 2024."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "La reforma entra en vigor el dia de la publicació, 17 de febrer de 2024.",
+      "explanationsIncorrect": {
+        "A": "Hi ha reforma.",
+        "B": "Aquest deure és l'article 30.",
+        "C": "El Defensor és l'article 54."
+      }
+    },
+    {
+      "id": "t02-ac-q08",
+      "topic": 2,
+      "conceptId": "t02-acumulat",
+      "lessonRef": "content/general/tema-02/llicons/05-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 2. L'empara de l'article 53.2:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Abasta els principis rectors."
+        },
+        {
+          "key": "B",
+          "text": "No és la tutela pròpia dels articles 39 a 52."
+        },
+        {
+          "key": "C",
+          "text": "Suspèn l'article 18."
+        },
+        {
+          "key": "D",
+          "text": "És una competència municipal."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "Els principis rectors es reclamen segons la llei de desenvolupament.",
+      "explanationsIncorrect": {
+        "A": "Precisament no els abasta.",
+        "C": "La suspensió és l'article 55.",
+        "D": "No és una atribució de l'alcalde."
+      }
+    },
+    {
+      "id": "t02-ac-q09",
+      "topic": 2,
+      "conceptId": "t02-acumulat",
+      "lessonRef": "content/general/tema-02/llicons/05-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 2. L'article 13.2:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "És la reforma de 2026."
+        },
+        {
+          "key": "B",
+          "text": "És un principi rector."
+        },
+        {
+          "key": "C",
+          "text": "És la reforma de 1992 i no forma part de l'article 55."
+        },
+        {
+          "key": "D",
+          "text": "Fixen la majoria del Defensor."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Cap de les quatre reformes no reescriu l'article 55.",
+      "explanationsIncorrect": {
+        "A": "El 2026 és l'article 69.3.",
+        "B": "L'article 13 és al capítol dels drets, no als principis rectors del 39 al 52.",
+        "D": "L'article 54 no porta aquesta majoria."
+      }
+    },
+    {
+      "id": "t02-ac-q10",
+      "topic": 2,
+      "conceptId": "t02-acumulat",
+      "lessonRef": "content/general/tema-02/llicons/05-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 2. El deure de defensar Espanya és:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "A l'article 30."
+        },
+        {
+          "key": "B",
+          "text": "A l'article 40."
+        },
+        {
+          "key": "C",
+          "text": "A l'article 54."
+        },
+        {
+          "key": "D",
+          "text": "A l'article 8.1."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "L'article 40 és un principi rector.",
+      "explanationsIncorrect": {
+        "B": "No és el deure de l'article 30.",
+        "C": "És el Defensor del Poble.",
+        "D": "És la missió de les Forces Armades."
+      }
+    },
+    {
+      "id": "t02-ac-q11",
+      "topic": 2,
+      "conceptId": "t02-acumulat",
+      "lessonRef": "content/general/tema-02/llicons/05-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 2. Un principi rector:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Es suspèn sempre amb l'article 55.1."
+        },
+        {
+          "key": "B",
+          "text": "Dona lloc a l'empara de l'article 53.2 pel sol fet de ser-hi."
+        },
+        {
+          "key": "C",
+          "text": "És un servei mínim."
+        },
+        {
+          "key": "D",
+          "text": "Informa la legislació i la pràctica, i s'al·lega segons la llei que el desenvolupa."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Això el separa del dret fonamental.",
+      "explanationsIncorrect": {
+        "A": "L'article 55.1 no diu això dels principis rectors.",
+        "B": "L'empara no és aquesta.",
+        "C": "Els serveis mínims són municipals."
+      }
+    },
+    {
+      "id": "t02-ac-q12",
+      "topic": 2,
+      "conceptId": "t02-acumulat",
+      "lessonRef": "content/general/tema-02/llicons/05-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 2. El tècnic, davant d'un dret fonamental al·legat per un veí:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Atorga l'empara."
+        },
+        {
+          "key": "B",
+          "text": "No reté ningú ni entra en un domicili. Distingeix el tipus de dret i el deriva."
+        },
+        {
+          "key": "C",
+          "text": "Suspèn l'article 17.3."
+        },
+        {
+          "key": "D",
+          "text": "Aplica la vacatio de vint dies."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "L'empara i la suspensió no són de l'ofici.",
+      "explanationsIncorrect": {
+        "A": "No és l'òrgan de l'empara.",
+        "C": "No té aquesta potestat.",
+        "D": "La vacatio no és d'aquest tema."
+      }
+    },
+    {
+      "id": "t02-ac-q13",
+      "topic": 2,
+      "conceptId": "t02-acumulat",
+      "lessonRef": "content/general/tema-02/llicons/05-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 2. Les garanties de l'enunciat són:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Només l'article 55."
+        },
+        {
+          "key": "B",
+          "text": "Els articles 1 a 9."
+        },
+        {
+          "key": "C",
+          "text": "Les de l'article 53 i el Defensor de l'article 54."
+        },
+        {
+          "key": "D",
+          "text": "Els serveis mínims de l'article 26."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "La suspensió és una peça distinta de l'enunciat.",
+      "explanationsIncorrect": {
+        "A": "L'article 55 és la suspensió, no tota la garantia.",
+        "B": "Això és el tema 1.",
+        "D": "Això és el tema 3."
+      }
+    },
+    {
+      "id": "t02-ac-q14",
+      "topic": 2,
+      "conceptId": "t02-acumulat",
+      "lessonRef": "content/general/tema-02/llicons/05-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 2. Es pot preguntar com a constitucional la majoria del Defensor?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "No. L'article 54 no l'escriu i la llei orgànica no s'ha oberta."
+        },
+        {
+          "key": "B",
+          "text": "Sí, tres cinquenes parts."
+        },
+        {
+          "key": "C",
+          "text": "Sí, quatre cinquenes parts del ROM."
+        },
+        {
+          "key": "D",
+          "text": "Sí, dues terceres parts del Parlament català."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Les altres majories són d'institucions diferents.",
+      "explanationsIncorrect": {
+        "B": "És la xifra dels apunts, no del precepte.",
+        "C": "És el Defensor del ROM.",
+        "D": "És una majoria de l'Estatut, no de l'article 54."
+      }
+    },
+    {
+      "id": "t02-ac-q15",
+      "topic": 2,
+      "conceptId": "t02-acumulat",
+      "lessonRef": "content/general/tema-02/llicons/05-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 2. L'estat de setge, a l'article 55.1:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Repeteix per escrit la mateixa excepció de l'article 17.3."
+        },
+        {
+          "key": "B",
+          "text": "Deroga l'article 15."
+        },
+        {
+          "key": "C",
+          "text": "És un principi rector."
+        },
+        {
+          "key": "D",
+          "text": "Té el seu règim sense que la fitxa li copiï l'excepció escrita per a l'excepció."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "No es reescriu el precepte.",
+      "explanationsIncorrect": {
+        "A": "Aquesta excepció està escrita per a l'estat d'excepció.",
+        "B": "No deroga l'article 15.",
+        "C": "No és dels articles 39 a 52."
+      }
+    },
+    {
+      "id": "t02-ac-q16",
+      "topic": 2,
+      "conceptId": "t02-acumulat",
+      "lessonRef": "content/general/tema-02/llicons/05-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 2. L'article 40:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "És un dret fonamental de la secció primera."
+        },
+        {
+          "key": "B",
+          "text": "És un principi rector, no el deure de l'article 30."
+        },
+        {
+          "key": "C",
+          "text": "És la suspensió."
+        },
+        {
+          "key": "D",
+          "text": "És el títol preliminar."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "No se li dona l'empara de l'article 53.2.",
+      "explanationsIncorrect": {
+        "A": "No és dels articles 15 a 29.",
+        "C": "La suspensió és l'article 55.",
+        "D": "El títol preliminar acaba a l'article 9."
+      }
+    },
+    {
+      "id": "t02-ac-q17",
+      "topic": 2,
+      "conceptId": "t02-acumulat",
+      "lessonRef": "content/general/tema-02/llicons/05-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 2. Quina reforma del títol I s'ha de recordar a més de l'article 49?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "La de l'article 69.3, que és un dret fonamental."
+        },
+        {
+          "key": "B",
+          "text": "La de l'article 135, que és un dret de la secció primera."
+        },
+        {
+          "key": "C",
+          "text": "La de l'article 13.2, de 1992."
+        },
+        {
+          "key": "D",
+          "text": "La del ROM."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "L'article 69.3 i l'article 135 no són drets d'aquesta secció.",
+      "explanationsIncorrect": {
+        "A": "L'article 69.3 no és un dret del títol I.",
+        "B": "L'article 135 és al títol VII.",
+        "D": "El ROM no reforma la Constitució."
+      }
+    },
+    {
+      "id": "t02-ac-q18",
+      "topic": 2,
+      "conceptId": "t02-acumulat",
+      "lessonRef": "content/general/tema-02/llicons/05-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 2. Cap de les quatre reformes:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "No reescriu l'article 55."
+        },
+        {
+          "key": "B",
+          "text": "No existeix."
+        },
+        {
+          "key": "C",
+          "text": "Ha suprimit l'article 17."
+        },
+        {
+          "key": "D",
+          "text": "Ha canviat el nombre d'articles a 170."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "El nombre continua sent 169.",
+      "explanationsIncorrect": {
+        "B": "Les quatre consten.",
+        "C": "L'article 17 continua.",
+        "D": "No s'ha afegit un article."
+      }
+    },
+    {
+      "id": "t02-ac-q19",
+      "topic": 2,
+      "conceptId": "t02-acumulat",
+      "lessonRef": "content/general/tema-02/llicons/05-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 2. Confondre l'article 9.1 amb l'article 9.3:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "És un error del tema 3."
+        },
+        {
+          "key": "B",
+          "text": "És correcte."
+        },
+        {
+          "key": "C",
+          "text": "És una regla del Tractat."
+        },
+        {
+          "key": "D",
+          "text": "És un error dels apunts del tema 1, no una lectura del títol I."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "El tema 2 no ha de repetir aquella barreja.",
+      "explanationsIncorrect": {
+        "A": "La barreja és constitucional, no del ROM.",
+        "B": "Els apartats diuen coses diferents.",
+        "C": "No és dret de la Unió."
+      }
+    },
+    {
+      "id": "t02-ac-q20",
+      "topic": 2,
+      "conceptId": "t02-acumulat",
+      "lessonRef": "content/general/tema-02/llicons/05-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 2. Els articles 15 a 29 i els articles 30 a 38:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Són el mateix bloc."
+        },
+        {
+          "key": "B",
+          "text": "Es separen: drets fonamentals, d'una banda, i deures i altres drets, de l'altra."
+        },
+        {
+          "key": "C",
+          "text": "Són principis rectors."
+        },
+        {
+          "key": "D",
+          "text": "Són competències municipals."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "L'enunciat parla de drets i de deures.",
+      "explanationsIncorrect": {
+        "A": "La Constitució els separa.",
+        "C": "Els principis comencen a l'article 39.",
+        "D": "No són l'article 25 de la llei municipal."
+      }
+    },
+    {
+      "id": "t02-ac-q21",
+      "topic": 2,
+      "conceptId": "t02-acumulat",
+      "lessonRef": "content/general/tema-02/llicons/05-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 2. L'article 53.1 i l'article 53.2:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Són la suspensió."
+        },
+        {
+          "key": "B",
+          "text": "Són el Defensor del ROM."
+        },
+        {
+          "key": "C",
+          "text": "Són garanties diferents. L'empara de l'apartat 2 no cobreix els principis rectors."
+        },
+        {
+          "key": "D",
+          "text": "No s'han llegit."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "La fitxa no els fon.",
+      "explanationsIncorrect": {
+        "A": "La suspensió és l'article 55.",
+        "B": "El Defensor municipal és del ROM.",
+        "D": "Són a les lliçons del tema."
+      }
+    },
+    {
+      "id": "t02-ac-q22",
+      "topic": 2,
+      "conceptId": "t02-acumulat",
+      "lessonRef": "content/general/tema-02/llicons/05-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 2. Es pot ensenyar que l'excepció suspèn l'article 17.3?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "No. L'article 55.1 l'exceptua."
+        },
+        {
+          "key": "B",
+          "text": "Sí, perquè els apunts ho diuen."
+        },
+        {
+          "key": "C",
+          "text": "Sí, perquè l'estat de setge i l'excepció són idèntics en aquest punt."
+        },
+        {
+          "key": "D",
+          "text": "Sí, perquè l'article 54 ho diu."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "No es corregeix el text constitucional.",
+      "explanationsIncorrect": {
+        "B": "Els apunts no manen sobre el consolidat.",
+        "C": "La fitxa no copia l'excepció dins del setge.",
+        "D": "L'article 54 no és la suspensió."
+      }
+    },
+    {
+      "id": "t02-ac-q23",
+      "topic": 2,
+      "conceptId": "t02-acumulat",
+      "lessonRef": "content/general/tema-02/llicons/05-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 2. La llei orgànica del Defensor del Poble:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "S'ha obert i fixa vint dies."
+        },
+        {
+          "key": "B",
+          "text": "És el ROM."
+        },
+        {
+          "key": "C",
+          "text": "És la Llei 39/2015."
+        },
+        {
+          "key": "D",
+          "text": "No s'ha oberta. Les xifres queden pendents."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "No es pregunten com si fossin l'article 54.",
+      "explanationsIncorrect": {
+        "A": "No s'ha obert.",
+        "B": "El ROM és municipal.",
+        "C": "La Llei 39/2015 és el procediment administratiu."
+      }
+    },
+    {
+      "id": "t02-ac-q24",
+      "topic": 2,
+      "conceptId": "t02-acumulat",
+      "lessonRef": "content/general/tema-02/llicons/05-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 2. Un principi rector i un dret de l'article 53.2:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Es tutelen igual."
+        },
+        {
+          "key": "B",
+          "text": "No es tutelen igual."
+        },
+        {
+          "key": "C",
+          "text": "Es suspenen els dos per l'article 8."
+        },
+        {
+          "key": "D",
+          "text": "Són serveis mínims."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "Aquesta és la raó de la lliçó d'ampliació.",
+      "explanationsIncorrect": {
+        "A": "La Constitució els separa.",
+        "C": "L'article 8 no és la suspensió dels drets.",
+        "D": "No són matèria municipal."
+      }
+    },
+    {
+      "id": "t02-ac-q25",
+      "topic": 2,
+      "conceptId": "t02-acumulat",
+      "lessonRef": "content/general/tema-02/llicons/05-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 2. L'enunciat oficial del tema 2 no diu:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Drets fonamentals i llibertats."
+        },
+        {
+          "key": "B",
+          "text": "Suspensió, garanties i deures."
+        },
+        {
+          "key": "C",
+          "text": "Principis rectors, com si fossin un enunciat a part."
+        },
+        {
+          "key": "D",
+          "text": "Que hi ha garanties."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Els principis s'han afegit per no confondre'ls.",
+      "explanationsIncorrect": {
+        "A": "Sí que ho diu.",
+        "B": "Sí que ho diu.",
+        "D": "Les garanties són a l'enunciat."
+      }
+    },
+    {
+      "id": "t02-ac-q26",
+      "topic": 2,
+      "conceptId": "t02-acumulat",
+      "lessonRef": "content/general/tema-02/llicons/05-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 2. L'article 30 no és:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Un principi rector de l'article 40."
+        },
+        {
+          "key": "B",
+          "text": "Part del bloc dels articles 30 a 38."
+        },
+        {
+          "key": "C",
+          "text": "El lloc del deure de defensar Espanya."
+        },
+        {
+          "key": "D",
+          "text": "Distint dels articles 15 a 29."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "No es fon amb l'article 40.",
+      "explanationsIncorrect": {
+        "B": "Sí que ho és.",
+        "C": "Sí que ho és.",
+        "D": "Sí que és distint."
+      }
+    },
+    {
+      "id": "t02-ac-q27",
+      "topic": 2,
+      "conceptId": "t02-acumulat",
+      "lessonRef": "content/general/tema-02/llicons/05-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 2. Davant d'un principi rector invocat en una reparació:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "El tècnic el suspèn."
+        },
+        {
+          "key": "B",
+          "text": "El tècnic atorga l'empara."
+        },
+        {
+          "key": "C",
+          "text": "El tècnic el tracta com l'article 17."
+        },
+        {
+          "key": "D",
+          "text": "Recorda que l'eficàcia davant dels jutges depèn de la llei de desenvolupament."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "No crea ell aquesta llei.",
+      "explanationsIncorrect": {
+        "A": "No té la potestat de l'article 55.",
+        "B": "No és el Tribunal Constitucional.",
+        "C": "L'article 17 no és un principi rector."
+      }
+    },
+    {
+      "id": "t02-ac-q28",
+      "topic": 2,
+      "conceptId": "t02-acumulat",
+      "lessonRef": "content/general/tema-02/llicons/05-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 2. La reforma de l'article 49:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Ha modificat l'article 55."
+        },
+        {
+          "key": "B",
+          "text": "És de 2024 i no canvia el règim de suspensió."
+        },
+        {
+          "key": "C",
+          "text": "És la de l'article 135."
+        },
+        {
+          "key": "D",
+          "text": "És la del preàmbul de l'Estatut."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "Les peces de l'enunciat de suspensió continuen a l'article 55.",
+      "explanationsIncorrect": {
+        "A": "No l'ha modificat.",
+        "C": "L'article 135 és de 2011.",
+        "D": "El preàmbul estatutari és un altre tema."
+      }
+    },
+    {
+      "id": "t02-ac-q29",
+      "topic": 2,
+      "conceptId": "t02-acumulat",
+      "lessonRef": "content/general/tema-02/llicons/05-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 2. El bloc que no s'ha d'anomenar dret fonamental és:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Els articles 15 a 29."
+        },
+        {
+          "key": "B",
+          "text": "La secció primera del capítol segon."
+        },
+        {
+          "key": "C",
+          "text": "Els articles 39 a 52."
+        },
+        {
+          "key": "D",
+          "text": "L'objecte propi de l'empara de l'article 53.2, pel que fa a aquesta secció."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Aquesta és la confusió que la lliçó vol evitar.",
+      "explanationsIncorrect": {
+        "A": "Aquests sí que ho són.",
+        "B": "Aquesta secció sí.",
+        "D": "L'empara s'hi refereix, no als principis rectors."
+      }
+    },
+    {
+      "id": "t02-ac-q30",
+      "topic": 2,
+      "conceptId": "t02-acumulat",
+      "lessonRef": "content/general/tema-02/llicons/05-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Acumulat del tema 2. El test acumulat no pot donar per bona:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "La suspensió de l'article 17.3 en l'estat d'excepció."
+        },
+        {
+          "key": "B",
+          "text": "La distinció entre drets i principis rectors."
+        },
+        {
+          "key": "C",
+          "text": "Que l'article 54 remet a una llei orgànica."
+        },
+        {
+          "key": "D",
+          "text": "Que hi ha deures als articles 30 a 38."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "És l'error que no s'ha de «corregir» al revés.",
+      "explanationsIncorrect": {
+        "B": "Aquesta distinció és correcta.",
+        "C": "És el tenor de l'article.",
+        "D": "L'enunciat inclou els deures."
+      }
+    }
+  ]
+}

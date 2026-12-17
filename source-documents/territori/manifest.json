@@ -1,0 +1,22 @@
+{
+  "barris.zip": {
+    "url": "https://serveisweb.mataro.cat/visorSIG/images/RecursosVisor/SSIT/minisite/descarrega_productes/t_c_limit_barris.zip",
+    "modificatHTTP": "Thu, 04 May 2023 13:31:55 GMT",
+    "sha256": "1191d174959fad71ec44f4fe28fcda055466c052693398f72446ec2c59f3fe1e"
+  },
+  "carrer.csv": {
+    "url": "https://dadesobertes.mataro.cat/carrer.csv",
+    "modificatHTTP": "Wed, 16 Dec 2026 10:44:02 GMT",
+    "sha256": "fe36727386baafa9dbf69adc642aa990dfe2dee022f9d396993f0061420783e6"
+  },
+  "equipaments_tots.csv": {
+    "url": "https://dadesobertes.mataro.cat/equipaments_tots.csv",
+    "modificatHTTP": "Wed, 16 Dec 2026 10:31:13 GMT",
+    "sha256": "776105426b695b6739a83a08173bc80de7546cecd5a46a74c821786c5ed41ca6"
+  },
+  "idescat.json": {
+    "url": "https://api.idescat.cat/emex/v1/dades.json?id=081213",
+    "modificatHTTP": null,
+    "sha256": "7949b3a22c39c8a466fec9fcd2dfb438a07b1bcf070dfc5d9ef47be89ec903e9"
+  }
+}

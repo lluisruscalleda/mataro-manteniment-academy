@@ -1,0 +1,356 @@
+{
+  "conceptId": "t12-l04-mecanismes",
+  "topic": 12,
+  "questions": [
+    {
+      "id": "t12-l04-mecanismes-q01",
+      "topic": 12,
+      "conceptId": "t12-l04-mecanismes",
+      "lessonRef": "content/general/tema-12/llicons/04-mecanismes.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Tema 12, lliçó 4. L'article 10 demana als poders adjudicadors:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Aprovar el pressupost."
+        },
+        {
+          "key": "B",
+          "text": "Denegar tot ajut."
+        },
+        {
+          "key": "C",
+          "text": "Procurar clàusules socials i, d'acord amb la contractació, perspectiva, condicions i barems."
+        },
+        {
+          "key": "D",
+          "text": "Fixar el 40 % de la plantilla de l'obra."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "La Llei de contractes no s'ha oberta. No es declara nul un plec.",
+      "explanationsIncorrect": {
+        "A": "Això és el tema 11.",
+        "B": "La denegació és l'article 11.",
+        "D": "El 40 % és paritat d'òrgans, no una quota d'obra."
+      }
+    },
+    {
+      "id": "t12-l04-mecanismes-q02",
+      "topic": 12,
+      "conceptId": "t12-l04-mecanismes",
+      "lessonRef": "content/general/tema-12/llicons/04-mecanismes.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Tema 12, lliçó 4. L'article 11.1:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Denega l'ajut si hi ha sanció o sentència fermes per discriminació laboral per raó de sexe o de gènere."
+        },
+        {
+          "key": "B",
+          "text": "El concedeix sempre que hi hagi declaració responsable."
+        },
+        {
+          "key": "C",
+          "text": "És el capítol 4."
+        },
+        {
+          "key": "D",
+          "text": "El resol el tècnic."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "La declaració responsable acompanya la sol·licitud. No concedeix sola.",
+      "explanationsIncorrect": {
+        "B": "La concessió depèn de les bases, no llegides.",
+        "C": "No és una transferència.",
+        "D": "No és competència del taller."
+      }
+    },
+    {
+      "id": "t12-l04-mecanismes-q03",
+      "topic": 12,
+      "conceptId": "t12-l04-mecanismes",
+      "lessonRef": "content/general/tema-12/llicons/04-mecanismes.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Tema 12, lliçó 4. L'article 12.2:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Imposa el 50 % exacte a aquests òrgans."
+        },
+        {
+          "key": "B",
+          "text": "És la primera renovació."
+        },
+        {
+          "key": "C",
+          "text": "És l'article 17."
+        },
+        {
+          "key": "D",
+          "text": "Treu l'efecte de la paritat als òrgans d'un sol sexe."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "La resta d'òrgans segueixen l'apartat 1 i la transitòria.",
+      "explanationsIncorrect": {
+        "A": "No els imposa la paritat.",
+        "B": "La primera renovació és la transitòria.",
+        "C": "L'article 17 és pressupostari."
+      }
+    },
+    {
+      "id": "t12-l04-mecanismes-q04",
+      "topic": 12,
+      "conceptId": "t12-l04-mecanismes",
+      "lessonRef": "content/general/tema-12/llicons/04-mecanismes.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 12, lliçó 4. La primera renovació periòdica posterior al 12 d'agost de 2015:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Exigeix ja el 40 i el 60."
+        },
+        {
+          "key": "B",
+          "text": "Exigeix representació equilibrada."
+        },
+        {
+          "key": "C",
+          "text": "No té norma."
+        },
+        {
+          "key": "D",
+          "text": "És el termini de dos anys de l'article 15.1."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "La paritat arriba a la renovació següent. Disposició transitòria primera del BOE.",
+      "explanationsIncorrect": {
+        "A": "El 40 i el 60 són la paritat, no l'equilibrada.",
+        "C": "La disposició existeix.",
+        "D": "L'article 15.1 és un altre termini i un altre apartat."
+      }
+    },
+    {
+      "id": "t12-l04-mecanismes-q05",
+      "topic": 12,
+      "conceptId": "t12-l04-mecanismes",
+      "lessonRef": "content/general/tema-12/llicons/04-mecanismes.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 12, lliçó 4. El termini de cinc anys de la transitòria:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "És la liquidació del pressupost."
+        },
+        {
+          "key": "B",
+          "text": "És el pla del personal local."
+        },
+        {
+          "key": "C",
+          "text": "És per a la paritat dels titulars dels òrgans de direcció."
+        },
+        {
+          "key": "D",
+          "text": "És l'adscripció de l'Institut."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Compta des de l'entrada en vigor. No s'ha comprovat cada òrgan de Mataró.",
+      "explanationsIncorrect": {
+        "A": "No és l'1 de març.",
+        "B": "L'article 15.2 no posa aquest termini.",
+        "D": "L'Institut és l'1 de gener de 2022."
+      }
+    },
+    {
+      "id": "t12-l04-mecanismes-q06",
+      "topic": 12,
+      "conceptId": "t12-l04-mecanismes",
+      "lessonRef": "content/general/tema-12/llicons/04-mecanismes.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 12, lliçó 4. L'article 15.2:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Obliga els ens locals amb òrgan específic de representació del personal a aprovar un pla."
+        },
+        {
+          "key": "B",
+          "text": "El fa aprovar al tècnic de manteniment."
+        },
+        {
+          "key": "C",
+          "text": "El situa a l'article 17."
+        },
+        {
+          "key": "D",
+          "text": "Ja s'ha llegit el de Mataró."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Es defineix al conveni, pacte o acord, no llegits.",
+      "explanationsIncorrect": {
+        "B": "L'article 6.f l'atribueix a l'ens.",
+        "C": "L'article 17 és un altre pressupost.",
+        "D": "No s'ha obert."
+      }
+    },
+    {
+      "id": "t12-l04-mecanismes-q07",
+      "topic": 12,
+      "conceptId": "t12-l04-mecanismes",
+      "lessonRef": "content/general/tema-12/llicons/04-mecanismes.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 12, lliçó 4. El termini de dos anys:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "És a l'article 15.2."
+        },
+        {
+          "key": "B",
+          "text": "És el 70 % de l'article 174."
+        },
+        {
+          "key": "C",
+          "text": "És la paritat."
+        },
+        {
+          "key": "D",
+          "text": "És a l'article 15.1, no es copia a l'apartat 2."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Compta des de l'entrada en vigor per als subjectes de l'apartat 1.",
+      "explanationsIncorrect": {
+        "A": "L'apartat 2 no el repeteix.",
+        "B": "És un percentatge pressupostari.",
+        "C": "No és l'article 2.i."
+      }
+    },
+    {
+      "id": "t12-l04-mecanismes-q08",
+      "topic": 12,
+      "conceptId": "t12-l04-mecanismes",
+      "lessonRef": "content/general/tema-12/llicons/04-mecanismes.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Tema 12, lliçó 4. L'article 16.2:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Prohibeix que hi hagi interins, que és l'article 60 del TREBEP."
+        },
+        {
+          "key": "B",
+          "text": "Impulsa la representació paritària dels tribunals de selecció."
+        },
+        {
+          "key": "C",
+          "text": "Fixa el sou."
+        },
+        {
+          "key": "D",
+          "text": "És el capítol 2."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "Les dues normes no es fonen. L'article 60 del TREBEP diu qui no pot ser-ne membre.",
+      "explanationsIncorrect": {
+        "A": "No és el mateix precepte.",
+        "C": "No hi ha sou.",
+        "D": "No és classificació econòmica."
+      }
+    },
+    {
+      "id": "t12-l04-mecanismes-q09",
+      "topic": 12,
+      "conceptId": "t12-l04-mecanismes",
+      "lessonRef": "content/general/tema-12/llicons/04-mecanismes.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Tema 12, lliçó 4. L'article 16.3:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Treu aquest tema de la convocatòria."
+        },
+        {
+          "key": "B",
+          "text": "És l'article 76 del C1."
+        },
+        {
+          "key": "C",
+          "text": "Inclou al temari la normativa d'igualtat i de violència masclista."
+        },
+        {
+          "key": "D",
+          "text": "És un barem de mèrits."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "L'extracte de les bases ja inclou el tema. El PDF no s'ha reobert.",
+      "explanationsIncorrect": {
+        "A": "El tema hi és a l'enunciat oficial.",
+        "B": "El C1 és titulació.",
+        "D": "No és la fase de concurs."
+      }
+    },
+    {
+      "id": "t12-l04-mecanismes-q10",
+      "topic": 12,
+      "conceptId": "t12-l04-mecanismes",
+      "lessonRef": "content/general/tema-12/llicons/04-mecanismes.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Tema 12, lliçó 4. L'article 17:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Incorpora la perspectiva a les memòries dels pressupostos de la Generalitat."
+        },
+        {
+          "key": "B",
+          "text": "Canvia el capítol 2 i el 6 de l'ordre local."
+        },
+        {
+          "key": "C",
+          "text": "Fixa l'import de Mataró."
+        },
+        {
+          "key": "D",
+          "text": "És la contractació."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "No s'imposa a l'Ajuntament un indicador que el precepte no li escriu.",
+      "explanationsIncorrect": {
+        "B": "L'estructura local és una altra norma.",
+        "C": "No hi ha import.",
+        "D": "La contractació és l'article 10."
+      }
+    }
+  ]
+}

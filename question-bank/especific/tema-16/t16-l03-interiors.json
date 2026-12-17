@@ -1,0 +1,396 @@
+{
+  "conceptId": "t16-l03-interiors",
+  "topic": 16,
+  "questions": [
+    {
+      "id": "t16-l03-interiors-q01",
+      "topic": 16,
+      "conceptId": "t16-l03-interiors",
+      "lessonId": "t16-l03-interiors",
+      "lessonRef": "content/especific/tema-16/llicons/03-interiors.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Ampliació. En un lloc inclòs en el RD 486/1997, a quin nivell es valora una via de circulació?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "A 85 cm"
+        },
+        {
+          "key": "B",
+          "text": "A l’altura dels ulls"
+        },
+        {
+          "key": "C",
+          "text": "A l’altura del taulell més proper"
+        },
+        {
+          "key": "D",
+          "text": "Al terra"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "L’annex IV.3 reserva aquest pla per a les vies.",
+      "explanationsIncorrect": {
+        "A": "Aquesta altura és per a àrees d’ús general.",
+        "B": "No és el pla de referència de la via.",
+        "C": "Seria una referència de tasca diferent."
+      },
+      "source": "RD 486/1997, art. 1 i annex IV.1–4: llocs de treball — https://www.boe.es/buscar/act.php?id=BOE-A-1997-8669#aniv",
+      "normativeReference": "RD 486/1997, art. 1 i annex IV.1–4: llocs de treball",
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t16-l03-interiors-q02",
+      "topic": 16,
+      "conceptId": "t16-l03-interiors",
+      "lessonId": "t16-l03-interiors",
+      "lessonRef": "content/especific/tema-16/llicons/03-interiors.md",
+      "difficulty": "basic",
+      "questionType": "conceptual",
+      "prompt": "Quina distribució depèn especialment d’un sostre que reflecteixi bé la llum?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Indirecta cap al sostre"
+        },
+        {
+          "key": "B",
+          "text": "Directa cap al document"
+        },
+        {
+          "key": "C",
+          "text": "Localitzada directa sota una balda"
+        },
+        {
+          "key": "D",
+          "text": "Feix directe cap a un rètol"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "La llum arriba principalment després de reflectir-s’hi.",
+      "explanationsIncorrect": {
+        "B": "El recorregut dominant no passa pel sostre.",
+        "C": "El reforç directe no utilitza el sostre com a reflector principal.",
+        "D": "Arriba al rètol sense aquest rebot principal."
+      },
+      "source": "INSHT (INSST), Iluminación en el puesto de trabajo (2015), § 7, p. 25–29: lluminàries i distribució — https://www.insst.es/documents/94886/789635/Iluminacion+en+el+puesto+de+trabajo.pdf/9f9299b8-ec3c-449e-81af-2f178848fd0a?t=1605802874413#page=25",
+      "normativeReference": null,
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t16-l03-interiors-q03",
+      "topic": 16,
+      "conceptId": "t16-l03-interiors",
+      "lessonId": "t16-l03-interiors",
+      "lessonRef": "content/especific/tema-16/llicons/03-interiors.md",
+      "difficulty": "basic",
+      "questionType": "conceptual",
+      "prompt": "Un reflex de la finestra vela el text d’una pantalla. Quin fenomen descriu?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Enlluernament exclusivament directe"
+        },
+        {
+          "key": "B",
+          "text": "Depreciació de la làmpada"
+        },
+        {
+          "key": "C",
+          "text": "Pèrdua de flux per brutícia de la lluminària"
+        },
+        {
+          "key": "D",
+          "text": "Enlluernament indirecte"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "La superfície reflecteix la font cap a l’usuari.",
+      "explanationsIncorrect": {
+        "A": "Hi ha una reflexió intermèdia.",
+        "B": "El fenomen depèn de la finestra, no de l’envelliment.",
+        "C": "L’enunciat identifica una imatge reflectida."
+      },
+      "source": "INSHT (INSST), Iluminación en el puesto de trabajo (2015), p. 32–38: mesures i enlluernament — https://www.insst.es/documents/94886/789635/Iluminacion+en+el+puesto+de+trabajo.pdf/9f9299b8-ec3c-449e-81af-2f178848fd0a?t=1605802874413#page=32",
+      "normativeReference": null,
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t16-l03-interiors-q04",
+      "topic": 16,
+      "conceptId": "t16-l03-interiors",
+      "lessonId": "t16-l03-interiors",
+      "lessonRef": "content/especific/tema-16/llicons/03-interiors.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Ampliació. Sense motius de duplicació, quina parella correspon a tasques d’exigència baixa i molt alta a l’annex IV?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "100 i 1.000 lx"
+        },
+        {
+          "key": "B",
+          "text": "25 i 50 lx"
+        },
+        {
+          "key": "C",
+          "text": "50 i 100 lx"
+        },
+        {
+          "key": "D",
+          "text": "200 i 500 lx"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Són els extrems de la taula de tasques.",
+      "explanationsIncorrect": {
+        "B": "Corresponen a vies de circulació.",
+        "C": "Corresponen a àrees generals.",
+        "D": "Són les exigències moderades i altes."
+      },
+      "source": "RD 486/1997, art. 1 i annex IV.1–4: llocs de treball — https://www.boe.es/buscar/act.php?id=BOE-A-1997-8669#aniv",
+      "normativeReference": "RD 486/1997, art. 1 i annex IV.1–4: llocs de treball",
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t16-l03-interiors-q05",
+      "topic": 16,
+      "conceptId": "t16-l03-interiors",
+      "lessonId": "t16-l03-interiors",
+      "lessonRef": "content/especific/tema-16/llicons/03-interiors.md",
+      "difficulty": "intermediate",
+      "questionType": "metrics",
+      "prompt": "Ampliació. Sis lluminàries de 5.000 lm, Fu 0,5 i Fm 0,8 cobreixen 40 m². Quina mitjana mantinguda estima el model?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "375 lx"
+        },
+        {
+          "key": "B",
+          "text": "300 lx"
+        },
+        {
+          "key": "C",
+          "text": "600 lx"
+        },
+        {
+          "key": "D",
+          "text": "750 lx"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "30.000 per 0,5 i 0,8 donen 12.000 lm sobre 40 m².",
+      "explanationsIncorrect": {
+        "A": "És la mitjana inicial sense depreciació.",
+        "C": "S’ha omès la fracció d’utilització.",
+        "D": "S’han comptat tots els lúmens sense pèrdues."
+      },
+      "source": "INSHT (INSST), Iluminación en el puesto de trabajo (2015), §§ 2.1–2.5, p. 5–12: magnituds i contrast — https://www.insst.es/documents/94886/789635/Iluminacion+en+el+puesto+de+trabajo.pdf/9f9299b8-ec3c-449e-81af-2f178848fd0a?t=1605802874413#page=5 · RD 1890/2008, ITC-EA-01, § 1: potència i factors d’utilització i manteniment (exterior) — https://www.boe.es/buscar/act.php?id=BOE-A-2008-18634#it",
+      "normativeReference": "RD 1890/2008, ITC-EA-01, § 1: potència i factors d’utilització i manteniment (exterior)",
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t16-l03-interiors-q06",
+      "topic": 16,
+      "conceptId": "t16-l03-interiors",
+      "lessonId": "t16-l03-interiors",
+      "lessonRef": "content/especific/tema-16/llicons/03-interiors.md",
+      "difficulty": "intermediate",
+      "questionType": "metrics",
+      "prompt": "Ampliació. Quatre cel·les iguals del terra d’un passadís ordinari subjecte a SUA 4 donen 100, 200, 300 i 400 lx. Quina uniformitat mitjana resulta?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "25 %"
+        },
+        {
+          "key": "B",
+          "text": "60 %"
+        },
+        {
+          "key": "C",
+          "text": "50 %"
+        },
+        {
+          "key": "D",
+          "text": "40 %"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "El mínim és 100 i la mitjana 250 lx.",
+      "explanationsIncorrect": {
+        "A": "És mínim sobre màxim.",
+        "B": "És el complement de la uniformitat.",
+        "C": "Utilitza 200 lx en comptes de la mitjana dels quatre punts."
+      },
+      "source": "RD 1890/2008, Reglament, art. 3.2, 3.3 i 3.21–22: eficàcia, flux i uniformitats — https://www.boe.es/buscar/act.php?id=BOE-A-2008-18634#a3 · CTE DB SUA 4, § 1, p. 21: circulació normal — https://www.codigotecnico.org/pdf/Documentos/SUA/DBSUA.pdf#page=21",
+      "normativeReference": "RD 1890/2008, Reglament, art. 3.2, 3.3 i 3.21–22: eficàcia, flux i uniformitats; CTE DB SUA 4, § 1, p. 21: circulació normal",
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t16-l03-interiors-q07",
+      "topic": 16,
+      "conceptId": "t16-l03-interiors",
+      "lessonId": "t16-l03-interiors",
+      "lessonRef": "content/especific/tema-16/llicons/03-interiors.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Ampliació. Una via laboral d’ús ocasional té risc apreciable de caigudes pel seu estat. Quin mínim resulta només de l’annex IV?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "25 lx"
+        },
+        {
+          "key": "B",
+          "text": "100 lx"
+        },
+        {
+          "key": "C",
+          "text": "50 lx"
+        },
+        {
+          "key": "D",
+          "text": "200 lx"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Es dupliquen els 25 lx de via ocasional.",
+      "explanationsIncorrect": {
+        "A": "No s’ha aplicat la duplicació.",
+        "B": "Seria la duplicació del valor d’una via habitual.",
+        "D": "Duplica una àrea habitual en lloc d’una via ocasional."
+      },
+      "source": "RD 486/1997, art. 1 i annex IV.1–4: llocs de treball — https://www.boe.es/buscar/act.php?id=BOE-A-1997-8669#aniv",
+      "normativeReference": "RD 486/1997, art. 1 i annex IV.1–4: llocs de treball",
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t16-l03-interiors-q08",
+      "topic": 16,
+      "conceptId": "t16-l03-interiors",
+      "lessonId": "t16-l03-interiors",
+      "lessonRef": "content/especific/tema-16/llicons/03-interiors.md",
+      "difficulty": "advanced",
+      "questionType": "case-study",
+      "prompt": "Ampliació. Un passadís interior ordinari és via laboral habitual sense risc afegit i està subjecte a SUA 4. Amb 75 lx uniformes al terra, què passa amb els mínims?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Supera tots dos perquè és uniforme"
+        },
+        {
+          "key": "B",
+          "text": "Incompleix tots dos mínims"
+        },
+        {
+          "key": "C",
+          "text": "Supera el laboral però no el de SUA 4"
+        },
+        {
+          "key": "D",
+          "text": "Només supera SUA 4"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "L’annex IV demana 50 lx i SUA 4 en demana 100.",
+      "explanationsIncorrect": {
+        "A": "La uniformitat no substitueix els 100 lx.",
+        "B": "75 lx superen els 50 laborals del supòsit.",
+        "D": "S’han intercanviat els dos règims."
+      },
+      "source": "RD 486/1997, art. 1 i annex IV.1–4: llocs de treball — https://www.boe.es/buscar/act.php?id=BOE-A-1997-8669#aniv · CTE DB SUA 4, § 1, p. 21: circulació normal — https://www.codigotecnico.org/pdf/Documentos/SUA/DBSUA.pdf#page=21",
+      "normativeReference": "RD 486/1997, art. 1 i annex IV.1–4: llocs de treball; CTE DB SUA 4, § 1, p. 21: circulació normal",
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t16-l03-interiors-q09",
+      "topic": 16,
+      "conceptId": "t16-l03-interiors",
+      "lessonId": "t16-l03-interiors",
+      "lessonRef": "content/especific/tema-16/llicons/03-interiors.md",
+      "difficulty": "advanced",
+      "questionType": "case-study",
+      "prompt": "Ampliació. Una tasca d’exigència alta té contrast molt feble i un error visual pot causar perill. Quin mínim de partida corregit fixa l’annex IV?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "1.000 lx"
+        },
+        {
+          "key": "B",
+          "text": "500 lx"
+        },
+        {
+          "key": "C",
+          "text": "2.000 lx"
+        },
+        {
+          "key": "D",
+          "text": "400 lx"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "El mínim de 500 es duplica una vegada en concórrer les circumstàncies.",
+      "explanationsIncorrect": {
+        "B": "Omet el supòsit de duplicació.",
+        "C": "La norma no preveu duplicar successivament per cada causa.",
+        "D": "Duplica el valor de la categoria moderada."
+      },
+      "source": "RD 486/1997, art. 1 i annex IV.1–4: llocs de treball — https://www.boe.es/buscar/act.php?id=BOE-A-1997-8669#aniv · INSHT (INSST), Iluminación en el puesto de trabajo (2015), p. 32–38: mesures i enlluernament — https://www.insst.es/documents/94886/789635/Iluminacion+en+el+puesto+de+trabajo.pdf/9f9299b8-ec3c-449e-81af-2f178848fd0a?t=1605802874413#page=32",
+      "normativeReference": "RD 486/1997, art. 1 i annex IV.1–4: llocs de treball",
+      "verificationStatus": "verificada"
+    },
+    {
+      "id": "t16-l03-interiors-q10",
+      "topic": 16,
+      "conceptId": "t16-l03-interiors",
+      "lessonId": "t16-l03-interiors",
+      "lessonRef": "content/especific/tema-16/llicons/03-interiors.md",
+      "difficulty": "advanced",
+      "questionType": "case-study",
+      "prompt": "Una mitjana s’ha calculat amb una lectura de cada sala, de 10 i 90 m² respectivament. Quina precaució és essencial si es busca la mitjana de tot el conjunt?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Usar la mitjana simple pel fet de tenir dos luxímetres"
+        },
+        {
+          "key": "B",
+          "text": "Ponderar per àrea si les lectures representen cada sala i el mateix règim"
+        },
+        {
+          "key": "C",
+          "text": "Adoptar directament el valor màxim"
+        },
+        {
+          "key": "D",
+          "text": "Barrejar els valors del terra i de la taula per compensar"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "La regió gran aporta més superfície a la mitjana global.",
+      "explanationsIncorrect": {
+        "A": "El nombre d’instruments no iguala les àrees.",
+        "C": "Un extrem no és una mitjana espacial.",
+        "D": "Són plans diferents i no resolen la representativitat."
+      },
+      "source": "INSHT (INSST), Iluminación en el puesto de trabajo (2015), §§ 2.1–2.5, p. 5–12: magnituds i contrast — https://www.insst.es/documents/94886/789635/Iluminacion+en+el+puesto+de+trabajo.pdf/9f9299b8-ec3c-449e-81af-2f178848fd0a?t=1605802874413#page=5 · INSHT (INSST), Iluminación en el puesto de trabajo (2015), p. 32–38: mesures i enlluernament — https://www.insst.es/documents/94886/789635/Iluminacion+en+el+puesto+de+trabajo.pdf/9f9299b8-ec3c-449e-81af-2f178848fd0a?t=1605802874413#page=32",
+      "normativeReference": null,
+      "verificationStatus": "verificada"
+    }
+  ]
+}

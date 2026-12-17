@@ -1,0 +1,56 @@
+{
+  "conceptId": "t09-l05-fitxa-repas",
+  "topic": 9,
+  "cards": [
+    {
+      "id": "t09-l05-fc01",
+      "topic": 9,
+      "lessonId": "t09-l05",
+      "front": "Dues vies",
+      "back": "Publicitat activa i accés a petició.",
+      "tags": [
+        "tema-9"
+      ]
+    },
+    {
+      "id": "t09-l05-fc02",
+      "topic": 9,
+      "lessonId": "t09-l05",
+      "front": "Tres terminis",
+      "back": "Cinc anys, un mes i trenta dies. No es confonen.",
+      "tags": [
+        "tema-9"
+      ]
+    },
+    {
+      "id": "t09-l05-fc03",
+      "topic": 9,
+      "lessonId": "t09-l05",
+      "front": "Dues lleis d'accés",
+      "back": "Article 23 català i article 15 estatal: no es fusionen.",
+      "tags": [
+        "tema-9"
+      ]
+    },
+    {
+      "id": "t09-l05-fc04",
+      "topic": 9,
+      "lessonId": "t09-l05",
+      "front": "Anònim",
+      "back": "La persona ja no és identificable. Tapar el nom no basta.",
+      "tags": [
+        "tema-9"
+      ]
+    },
+    {
+      "id": "t09-l05-fc05",
+      "topic": 9,
+      "lessonId": "t09-l05",
+      "front": "Manteniment",
+      "back": "Informe i contracte sí. Salut i cara identificable, no senceres.",
+      "tags": [
+        "tema-9"
+      ]
+    }
+  ]
+}

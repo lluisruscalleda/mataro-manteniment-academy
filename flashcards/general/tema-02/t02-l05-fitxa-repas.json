@@ -1,0 +1,11 @@
+{
+  "conceptId": "t02-l05-fitxa-repas",
+  "topic": 2,
+  "cards": [
+    {"id": "t02-l05-fc01", "topic": 2, "lessonId": "t02-l05-fitxa-repas", "front": "Quatre blocs", "back": "Drets fonamentals: 15 a 29. Deures: 30 a 38. Principis rectors: 39 a 52. Garanties i suspensió: 53 a 55.", "tags": ["repàs"]},
+    {"id": "t02-l05-fc02", "topic": 2, "lessonId": "t02-l05-fitxa-repas", "front": "Article 55.1", "back": "L'estat d'excepció suspèn l'article 17 excepte l'apartat 3, i els apartats 2 i 3 de l'article 18. No es corregeix aquest text.", "tags": ["repàs"]},
+    {"id": "t02-l05-fc03", "topic": 2, "lessonId": "t02-l05-fitxa-repas", "front": "Article 54", "back": "Defineix el Defensor del Poble i remet a una llei orgànica. No conté tres cinquenes parts ni vint dies.", "tags": ["límit"]},
+    {"id": "t02-l05-fc04", "topic": 2, "lessonId": "t02-l05-fitxa-repas", "front": "Article 30 i article 40", "back": "L'article 30 és el deure de defensar Espanya. L'article 40 és un principi rector, no un dret fonamental.", "tags": ["repàs"]},
+    {"id": "t02-l05-fc05", "topic": 2, "lessonId": "t02-l05-fitxa-repas", "front": "Empara", "back": "L'empara de l'article 14 i de la secció 1a del capítol 2 és l'article 53.2. Els articles 39 a 52 no hi entren.", "tags": ["repàs"]}
+  ]
+}

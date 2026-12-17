@@ -1,0 +1,356 @@
+{
+  "conceptId": "t09-l02-acces-limits",
+  "topic": 9,
+  "questions": [
+    {
+      "id": "t09-l02-acces-limits-q01",
+      "topic": 9,
+      "conceptId": "t09-l02-acces-limits",
+      "lessonRef": "content/general/tema-09/llicons/02-acces-limits.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Tema 9, lliçó 2. Per exercir l'accés cal:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Motivar la finalitat."
+        },
+        {
+          "key": "B",
+          "text": "Ser veí del municipi."
+        },
+        {
+          "key": "C",
+          "text": "Identificar-se i precisar la informació, sense motivació, a partir dels setze anys."
+        },
+        {
+          "key": "D",
+          "text": "Invocar l'article."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "L'article 18.2 no exigeix motivació ni interès. L'article 18.3 fixa els setze anys.",
+      "explanationsIncorrect": {
+        "A": "La motivació és potestativa.",
+        "B": "No hi ha aquest veïnatge.",
+        "D": "No cal invocar la norma."
+      }
+    },
+    {
+      "id": "t09-l02-acces-limits-q02",
+      "topic": 9,
+      "conceptId": "t09-l02-acces-limits",
+      "lessonRef": "content/general/tema-09/llicons/02-acces-limits.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Tema 9, lliçó 2. L'edat per exercir l'accés és:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Setze anys."
+        },
+        {
+          "key": "B",
+          "text": "Divuit."
+        },
+        {
+          "key": "C",
+          "text": "Catorze."
+        },
+        {
+          "key": "D",
+          "text": "No n'hi ha cap."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Article 18.3.",
+      "explanationsIncorrect": {
+        "B": "No és la majoria d'edat civil.",
+        "C": "No és l'edat d'un altre precepte.",
+        "D": "L'article la fixa."
+      }
+    },
+    {
+      "id": "t09-l02-acces-limits-q03",
+      "topic": 9,
+      "conceptId": "t09-l02-acces-limits",
+      "lessonRef": "content/general/tema-09/llicons/02-acces-limits.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Tema 9, lliçó 2. El termini per resoldre i notificar és:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Trenta dies per resoldre."
+        },
+        {
+          "key": "B",
+          "text": "Deu dies."
+        },
+        {
+          "key": "C",
+          "text": "Tres mesos sempre."
+        },
+        {
+          "key": "D",
+          "text": "Un mes des de l'endemà de la recepció, prorrogable fins a la meitat."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Article 33. Els trenta dies són els del lliurament.",
+      "explanationsIncorrect": {
+        "A": "L'article 36 és el lliurament.",
+        "B": "Deu dies és un altre tràmit.",
+        "C": "Tres mesos és el supòsit d'informació en elaboració."
+      }
+    },
+    {
+      "id": "t09-l02-acces-limits-q04",
+      "topic": 9,
+      "conceptId": "t09-l02-acces-limits",
+      "lessonRef": "content/general/tema-09/llicons/02-acces-limits.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 9, lliçó 2. El silenci de l'article 35:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Sempre denega."
+        },
+        {
+          "key": "B",
+          "text": "Estima, però no permet adquirir l'accés si hi ha un límit."
+        },
+        {
+          "key": "C",
+          "text": "Estima també la dada de salut."
+        },
+        {
+          "key": "D",
+          "text": "No existeix en aquesta llei."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "L'apartat 2 tanca el silenci quan hi ha límit.",
+      "explanationsIncorrect": {
+        "A": "La regla és estimatòria.",
+        "C": "Un límit impedeix adquirir l'accés per silenci.",
+        "D": "L'article el regula."
+      }
+    },
+    {
+      "id": "t09-l02-acces-limits-q05",
+      "topic": 9,
+      "conceptId": "t09-l02-acces-limits",
+      "lessonRef": "content/general/tema-09/llicons/02-acces-limits.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 9, lliçó 2. Una sol·licitud imprecisa:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "S'inadmet el mateix dia."
+        },
+        {
+          "key": "B",
+          "text": "Es deriva en quinze dies sense demanar res."
+        },
+        {
+          "key": "C",
+          "text": "Suspèn el termini i dona almenys deu dies per concretar-la."
+        },
+        {
+          "key": "D",
+          "text": "S'estima per silenci."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Article 28.",
+      "explanationsIncorrect": {
+        "A": "Primer s'ha de demanar la concreció.",
+        "B": "La derivació és l'article 30.",
+        "D": "El silenci no neix mentre el termini està suspès."
+      }
+    },
+    {
+      "id": "t09-l02-acces-limits-q06",
+      "topic": 9,
+      "conceptId": "t09-l02-acces-limits",
+      "lessonRef": "content/general/tema-09/llicons/02-acces-limits.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 9, lliçó 2. Derivar una sol·licitud a qui té la informació:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "S'ha de fer en quinze dies naturals."
+        },
+        {
+          "key": "B",
+          "text": "En deu dies hàbils."
+        },
+        {
+          "key": "C",
+          "text": "En un mes."
+        },
+        {
+          "key": "D",
+          "text": "No es pot derivar."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Article 30.1.",
+      "explanationsIncorrect": {
+        "B": "Deu dies són les al·legacions o la concreció.",
+        "C": "Un mes és la resolució.",
+        "D": "L'article preveu la derivació."
+      }
+    },
+    {
+      "id": "t09-l02-acces-limits-q07",
+      "topic": 9,
+      "conceptId": "t09-l02-acces-limits",
+      "lessonRef": "content/general/tema-09/llicons/02-acces-limits.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 9, lliçó 2. Els límits de l'article 21:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Els amplia el tècnic si el document és tècnic."
+        },
+        {
+          "key": "B",
+          "text": "No cal motivar-los."
+        },
+        {
+          "key": "C",
+          "text": "Són discrecionals."
+        },
+        {
+          "key": "D",
+          "text": "S'apliquen de manera restrictiva, motivada i sense analogia."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Article 20.",
+      "explanationsIncorrect": {
+        "A": "No hi ha aquesta ampliació.",
+        "B": "La motivació és obligatòria.",
+        "C": "L'article nega la discrecionalitat."
+      }
+    },
+    {
+      "id": "t09-l02-acces-limits-q08",
+      "topic": 9,
+      "conceptId": "t09-l02-acces-limits",
+      "lessonRef": "content/general/tema-09/llicons/02-acces-limits.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Tema 9, lliçó 2. L'accés parcial de l'article 25:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Denega tot el document."
+        },
+        {
+          "key": "B",
+          "text": "Denega només la part limitada i entrega la resta."
+        },
+        {
+          "key": "C",
+          "text": "Publica també la part limitada."
+        },
+        {
+          "key": "D",
+          "text": "Substitueix el consentiment de l'article 23."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "La reserva de la part limitada es manté.",
+      "explanationsIncorrect": {
+        "A": "No és una denegació total automàtica.",
+        "C": "No es revela el que la llei oculta.",
+        "D": "L'article 23 és una denegació pròpia."
+      }
+    },
+    {
+      "id": "t09-l02-acces-limits-q09",
+      "topic": 9,
+      "conceptId": "t09-l02-acces-limits",
+      "lessonRef": "content/general/tema-09/llicons/02-acces-limits.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Tema 9, lliçó 2. El lliurament, un cop estimada la sol·licitud:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Costa sempre una taxa del 10 %."
+        },
+        {
+          "key": "B",
+          "text": "S'ha de fer en paper."
+        },
+        {
+          "key": "C",
+          "text": "Es fa en trenta dies i és gratuït si s'envia en format electrònic."
+        },
+        {
+          "key": "D",
+          "text": "No té termini."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Articles 36.1 i 37.1. No s'inventa el percentatge.",
+      "explanationsIncorrect": {
+        "A": "No hi ha aquest percentatge.",
+        "B": "El format electrònic és gratuït.",
+        "D": "El termini hi és."
+      }
+    },
+    {
+      "id": "t09-l02-acces-limits-q10",
+      "topic": 9,
+      "conceptId": "t09-l02-acces-limits",
+      "lessonRef": "content/general/tema-09/llicons/02-acces-limits.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Tema 9, lliçó 2. Qui resol a l'Administració local, si no hi ha norma organitzativa:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "L'alcalde o el president, o l'òrgan en qui deleguin."
+        },
+        {
+          "key": "B",
+          "text": "El tècnic de manteniment."
+        },
+        {
+          "key": "C",
+          "text": "La Comissió de Garantia, en primera instància."
+        },
+        {
+          "key": "D",
+          "text": "L'empresa contractista."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Article 32.b. La norma de Mataró no s'ha llegida.",
+      "explanationsIncorrect": {
+        "B": "No és l'òrgan legal per defecte.",
+        "C": "La Comissió coneix de la reclamació, article 39.",
+        "D": "L'empresa no resol."
+      }
+    }
+  ]
+}

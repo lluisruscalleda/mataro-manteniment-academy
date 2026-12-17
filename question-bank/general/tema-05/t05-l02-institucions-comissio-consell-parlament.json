@@ -1,0 +1,236 @@
+{
+  "conceptId": "t05-l02-institucions-comissio-consell-parlament",
+  "topic": 5,
+  "questions": [
+    {
+      "id": "t05-l02-q01",
+      "topic": 5,
+      "conceptId": "t05-l02-institucions-comissio-consell-parlament",
+      "lessonRef": "content/general/tema-05/llicons/02-institucions-comissio-consell-parlament.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "El Consell Europeu, segons l'article 15:",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "Legisla conjuntament amb el Parlament." },
+        { "key": "B", "text": "És el Consell d'Europa." },
+        { "key": "C", "text": "Vota sempre per majoria simple." },
+        { "key": "D", "text": "Dona impulsos i defineix orientacions. No exerceix funció legislativa." }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "El formen els caps d'Estat o de Govern, el seu president o presidenta i el de la Comissió.",
+      "explanationsIncorrect": {
+        "A": "La funció legislativa conjunta és del Parlament i del Consell.",
+        "B": "El Consell d'Europa no és a l'article 13.",
+        "C": "Es pronuncia per consens, llevat que els tractats diguin una altra cosa."
+      }
+    },
+    {
+      "id": "t05-l02-q02",
+      "topic": 5,
+      "conceptId": "t05-l02-institucions-comissio-consell-parlament",
+      "lessonRef": "content/general/tema-05/llicons/02-institucions-comissio-consell-parlament.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "La regla general de vot del Consell, article 16.3, és:",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "La majoria simple." },
+        { "key": "B", "text": "La majoria qualificada, llevat que els tractats disposin una altra cosa." },
+        { "key": "C", "text": "La unanimitat en tots els casos." },
+        { "key": "D", "text": "El vot ponderat de Niça." }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "La majoria simple només quan els tractats la demanen, i llavors és la majoria dels membres que componen el Consell.",
+      "explanationsIncorrect": {
+        "A": "No és la regla general de l'apartat 3.",
+        "C": "La unanimitat és l'excepció que els tractats preveuen, no la regla de l'apartat.",
+        "D": "L'article 16.4 no defineix la majoria qualificada amb els vots ponderats de Niça."
+      }
+    },
+    {
+      "id": "t05-l02-q03",
+      "topic": 5,
+      "conceptId": "t05-l02-institucions-comissio-consell-parlament",
+      "lessonRef": "content/general/tema-05/llicons/02-institucions-comissio-consell-parlament.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Qui proposa, com a regla, els actes legislatius?",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "La Comissió, llevat que els tractats disposin una altra cosa." },
+        { "key": "B", "text": "El secretari general del Consell." },
+        { "key": "C", "text": "El Tribunal de Comptes." },
+        { "key": "D", "text": "El Consell d'Europa." }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Article 17.2.",
+      "explanationsIncorrect": {
+        "B": "El secretari general no és l'òrgan de proposta legislativa.",
+        "C": "El Tribunal de Comptes fiscalitza. No és l'autor ordinari de la proposta.",
+        "D": "No és una institució de l'article 13."
+      }
+    },
+    {
+      "id": "t05-l02-q04",
+      "topic": 5,
+      "conceptId": "t05-l02-institucions-comissio-consell-parlament",
+      "lessonRef": "content/general/tema-05/llicons/02-institucions-comissio-consell-parlament.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "La majoria qualificada de l'article 16.4, des de l'1 de novembre de 2014, és:",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "El 72 % en tots els casos." },
+        { "key": "B", "text": "La majoria dels vots ponderats." },
+        { "key": "C", "text": "Un mínim del 55 % dels membres, almenys quinze, que representin almenys el 65 % de la població. La minoria de bloqueig és d'almenys quatre membres." },
+        { "key": "D", "text": "La unanimitat dels caps de govern." }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "El «quinze» és la xifra que escriu el consolidat de 2016. No se'n fa un recàlcul.",
+      "explanationsIncorrect": {
+        "A": "El 72 % és l'excepció de l'article 238.2, quan no hi ha proposta de la Comissió ni de l'Alt Representant.",
+        "B": "Això és el sistema que els apunts encara atribueixen a Niça.",
+        "D": "El consens és la regla del Consell Europeu, no aquesta definició."
+      }
+    },
+    {
+      "id": "t05-l02-q05",
+      "topic": 5,
+      "conceptId": "t05-l02-institucions-comissio-consell-parlament",
+      "lessonRef": "content/general/tema-05/llicons/02-institucions-comissio-consell-parlament.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Quan el Consell no actua a proposta de la Comissió ni de l'Alt Representant, la majoria qualificada és:",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "La mateixa del 55 %." },
+        { "key": "B", "text": "La majoria simple." },
+        { "key": "C", "text": "La unanimitat sempre." },
+        { "key": "D", "text": "Un mínim del 72 % dels membres que representi almenys el 65 % de la població." }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Article 238.2, des de l'1 de novembre de 2014.",
+      "explanationsIncorrect": {
+        "A": "Aquesta és la regla general de l'article 16.4, no l'excepció.",
+        "B": "La majoria simple és l'article 238.1, quan els tractats la preveuen.",
+        "C": "L'article no substitueix aquesta excepció per la unanimitat."
+      }
+    },
+    {
+      "id": "t05-l02-q06",
+      "topic": 5,
+      "conceptId": "t05-l02-institucions-comissio-consell-parlament",
+      "lessonRef": "content/general/tema-05/llicons/02-institucions-comissio-consell-parlament.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "L'Alt Representant:",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "És el secretari general del Consell." },
+        { "key": "B", "text": "Presideix el Consell d'Afers Exteriors i és vicepresident o vicepresidenta de la Comissió." },
+        { "key": "C", "text": "Presideix totes les formacions del Consell." },
+        { "key": "D", "text": "No forma part de cap institució." }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "Articles 18.3 i 18.4. La presidència de les altres formacions rota entre els Estats.",
+      "explanationsIncorrect": {
+        "A": "Els apunts ho deien. El tractat no identifica l'Alt Representant amb el secretari general.",
+        "C": "L'article 16.9 exclou d'aquesta rotació només Afers Exteriors.",
+        "D": "És vicepresident o vicepresidenta de la Comissió i presideix una formació del Consell."
+      }
+    },
+    {
+      "id": "t05-l02-q07",
+      "topic": 5,
+      "conceptId": "t05-l02-institucions-comissio-consell-parlament",
+      "lessonRef": "content/general/tema-05/llicons/02-institucions-comissio-consell-parlament.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "El nombre de diputats del Parlament Europeu, article 14:",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "No passa de 750, més el president o presidenta. Mínim de sis per Estat i màxim de noranta-sis. La composició concreta la fixa una decisió que aquesta lliçó no ha obert." },
+        { "key": "B", "text": "És exactament 720, amb 61 d'Espanya, perquè l'article ho escriu." },
+        { "key": "C", "text": "És el mateix que el Congrés dels Diputats." },
+        { "key": "D", "text": "No té cap sostre." }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "720 i 61 no es pregunten. El mandat és de cinc anys.",
+      "explanationsIncorrect": {
+        "B": "Aquestes xifres són dels apunts, no de l'article 14.",
+        "C": "Són cambres diferents. El sostre del Congrés no és aquest article.",
+        "D": "L'article escriu el sostre, el mínim i el màxim per Estat."
+      }
+    },
+    {
+      "id": "t05-l02-q08",
+      "topic": 5,
+      "conceptId": "t05-l02-institucions-comissio-consell-parlament",
+      "lessonRef": "content/general/tema-05/llicons/02-institucions-comissio-consell-parlament.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Des de l'1 de novembre de 2014, la Comissió:",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "Té sempre un nacional de cada Estat, sense cap excepció possible." },
+        { "key": "B", "text": "Té 27 membres perquè l'article 17.5 escriu aquesta xifra." },
+        { "key": "C", "text": "Es compon d'un nombre equivalent a dos terços dels Estats membres, llevat que el Consell Europeu el modifiqui per unanimitat." },
+        { "key": "D", "text": "No té mandat." }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "La decisió que pot modificar el nombre no s'ha obert. El mandat és de cinc anys.",
+      "explanationsIncorrect": {
+        "A": "Un nacional per Estat és la regla de l'apartat 4, limitada a la Comissió anterior al 31 d'octubre de 2014.",
+        "B": "L'article no escriu 27.",
+        "D": "L'apartat 3 fixa cinc anys."
+      }
+    },
+    {
+      "id": "t05-l02-q09",
+      "topic": 5,
+      "conceptId": "t05-l02-institucions-comissio-consell-parlament",
+      "lessonRef": "content/general/tema-05/llicons/02-institucions-comissio-consell-parlament.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "El president o presidenta del Consell Europeu:",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "S'elegeix per majoria simple per a quatre anys." },
+        { "key": "B", "text": "És el secretari general." },
+        { "key": "C", "text": "Pot acumular un mandat nacional." },
+        { "key": "D", "text": "S'elegeix per majoria qualificada per a dos anys i mig, renovables una sola vegada, i no pot exercir cap mandat nacional." }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Article 15.5 i 15.6.",
+      "explanationsIncorrect": {
+        "A": "Ni la majoria ni el mandat coincideixen.",
+        "B": "Són càrrecs diferents.",
+        "C": "L'article ho prohibeix."
+      }
+    },
+    {
+      "id": "t05-l02-q10",
+      "topic": 5,
+      "conceptId": "t05-l02-institucions-comissio-consell-parlament",
+      "lessonRef": "content/general/tema-05/llicons/02-institucions-comissio-consell-parlament.md",
+      "difficulty": "advanced",
+      "questionType": "case-study",
+      "prompt": "Una nota diu que el Consell d'Europa ha legislat per majoria simple. Què falla?",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "Res: el Consell d'Europa és el Consell de l'article 16." },
+        { "key": "B", "text": "El Consell d'Europa no és a l'article 13. El Consell de la Unió legisla amb el Parlament i, com a regla, per majoria qualificada." },
+        { "key": "C", "text": "Només falla el percentatge, que hauria de ser el vot ponderat." },
+        { "key": "D", "text": "El Consell Europeu és qui legisla per majoria simple." }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "Són tres òrgans diferents. Només un legisla el dret de la Unió amb el Parlament.",
+      "explanationsIncorrect": {
+        "A": "L'article 13 no inclou el Consell d'Europa.",
+        "C": "La regla general no és el vot ponderat.",
+        "D": "El Consell Europeu no exerceix funció legislativa."
+      }
+    }
+  ]
+}

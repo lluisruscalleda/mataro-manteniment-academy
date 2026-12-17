@@ -1,0 +1,356 @@
+{
+  "conceptId": "t08-l02-identificacio-signatura",
+  "topic": 8,
+  "questions": [
+    {
+      "id": "t08-l02-identificacio-signatura-q01",
+      "topic": 8,
+      "conceptId": "t08-l02-identificacio-signatura",
+      "lessonRef": "content/general/tema-08/llicons/02-identificacio-signatura.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Tema 8, lliçó 2. En general, per actuar en el procediment:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Sempre cal signatura qualificada."
+        },
+        {
+          "key": "B",
+          "text": "Només val el segell de l'empresa."
+        },
+        {
+          "key": "C",
+          "text": "N'hi ha prou d'acreditar la identitat, article 11.1."
+        },
+        {
+          "key": "D",
+          "text": "Cal la targeta del personal encara que no s'actuï com a empleat."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "L'article 11.1 ho diu, llevat dels actes de l'apartat 2.",
+      "explanationsIncorrect": {
+        "A": "La signatura només és obligatòria en els cinc actes.",
+        "B": "El segell no és l'única via.",
+        "D": "La targeta és una facultat de la disposició addicional, no un requisit universal."
+      }
+    },
+    {
+      "id": "t08-l02-identificacio-signatura-q02",
+      "topic": 8,
+      "conceptId": "t08-l02-identificacio-signatura",
+      "lessonRef": "content/general/tema-08/llicons/02-identificacio-signatura.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Tema 8, lliçó 2. L'article 11.2 exigeix signatura per:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Sol·licitar, comunicar o declarar, recórrer, desistir i renunciar."
+        },
+        {
+          "key": "B",
+          "text": "Només per consultar l'estat d'un expedient."
+        },
+        {
+          "key": "C",
+          "text": "Per qualsevol fotografia informativa."
+        },
+        {
+          "key": "D",
+          "text": "Per llegir una norma a la seu."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Són els cinc actes de l'apartat.",
+      "explanationsIncorrect": {
+        "B": "La consulta, en general, s'identifica i no se signa.",
+        "C": "L'article 26.3 eximeix de signatura el document merament informatiu.",
+        "D": "Llegir no és un dels cinc actes."
+      }
+    },
+    {
+      "id": "t08-l02-identificacio-signatura-q03",
+      "topic": 8,
+      "conceptId": "t08-l02-identificacio-signatura",
+      "lessonRef": "content/general/tema-08/llicons/02-identificacio-signatura.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Tema 8, lliçó 2. Els certificats de les lletres a i b dels articles 9 i 10:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Són qualsevol contrasenya del taller."
+        },
+        {
+          "key": "B",
+          "text": "Són la Llei 59/2003."
+        },
+        {
+          "key": "C",
+          "text": "Els inventa l'empresa contractista."
+        },
+        {
+          "key": "D",
+          "text": "Són certificats qualificats de signatura o de segell, de prestadors de la llista de confiança."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Així ho escriuen els articles. No se'n copia una marca.",
+      "explanationsIncorrect": {
+        "A": "Una contrasenya interna no és aquest certificat.",
+        "B": "Aquesta llei no s'ensenya com a vigent.",
+        "C": "L'empresa no defineix el sistema."
+      }
+    },
+    {
+      "id": "t08-l02-identificacio-signatura-q04",
+      "topic": 8,
+      "conceptId": "t08-l02-identificacio-signatura",
+      "lessonRef": "content/general/tema-08/llicons/02-identificacio-signatura.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 8, lliçó 2. El funcionari habilitat pot signar per una persona si:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "L'empresa contractista li ho demana per correu."
+        },
+        {
+          "key": "B",
+          "text": "La persona no hi està obligada, no té mitjans, s'identifica, dona consentiment exprés i en queda constància."
+        },
+        {
+          "key": "C",
+          "text": "El tècnic vol acabar abans l'informe de l'empresa."
+        },
+        {
+          "key": "D",
+          "text": "N'hi ha prou amb el nom d'usuari del taller."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "És l'article 12.2. El funcionari ha de constar al registre d'habilitats.",
+      "explanationsIncorrect": {
+        "A": "L'empresa està obligada i signa ella.",
+        "C": "El tècnic no signa l'informe aliè.",
+        "D": "L'usuari no substitueix el consentiment."
+      }
+    },
+    {
+      "id": "t08-l02-identificacio-signatura-q05",
+      "topic": 8,
+      "conceptId": "t08-l02-identificacio-signatura",
+      "lessonRef": "content/general/tema-08/llicons/02-identificacio-signatura.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 8, lliçó 2. L'article 10.5 diu que:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "La signatura no identifica mai."
+        },
+        {
+          "key": "B",
+          "text": "La identificació obliga sempre a signar."
+        },
+        {
+          "key": "C",
+          "text": "Qui signa amb un sistema de l'article 10 ja té la identitat acreditada."
+        },
+        {
+          "key": "D",
+          "text": "El consentiment del funcionari habilitat es presumeix."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "La signatura acredita la identitat de qui signa.",
+      "explanationsIncorrect": {
+        "A": "És el contrari.",
+        "B": "L'article 11 separa els dos actes.",
+        "D": "El consentiment ha de ser exprés i constar."
+      }
+    },
+    {
+      "id": "t08-l02-identificacio-signatura-q06",
+      "topic": 8,
+      "conceptId": "t08-l02-identificacio-signatura",
+      "lessonRef": "content/general/tema-08/llicons/02-identificacio-signatura.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 8, lliçó 2. La disposició addicional primera de la Llei 29/2010:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Mana estendre la signatura electrònica entre el personal i permet facilitar una targeta."
+        },
+        {
+          "key": "B",
+          "text": "Obliga a fer servir un producte comercial concret."
+        },
+        {
+          "key": "C",
+          "text": "S'aplica només a la Generalitat pel Decret 76/2020."
+        },
+        {
+          "key": "D",
+          "text": "Prohibeix que el personal signi."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "No en diu la marca.",
+      "explanationsIncorrect": {
+        "B": "No hi ha nom de producte al precepte.",
+        "C": "La disposició és de la llei, que inclou els ens locals.",
+        "D": "El sentit és estendre'n l'ús."
+      }
+    },
+    {
+      "id": "t08-l02-identificacio-signatura-q07",
+      "topic": 8,
+      "conceptId": "t08-l02-identificacio-signatura",
+      "lessonRef": "content/general/tema-08/llicons/02-identificacio-signatura.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 8, lliçó 2. Un altre sistema d'identificació de l'article 9.2.c:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Val l'endemà sense comunicació."
+        },
+        {
+          "key": "B",
+          "text": "És sempre un certificat qualificat."
+        },
+        {
+          "key": "C",
+          "text": "No existeix."
+        },
+        {
+          "key": "D",
+          "text": "Exigeix registre previ, comunicació i dos mesos abans de l'eficàcia."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "El termini de dos mesos és al mateix apartat.",
+      "explanationsIncorrect": {
+        "A": "El precepte imposa els dos mesos.",
+        "B": "El certificat qualificat és la lletra a, no la c.",
+        "C": "La lletra c existeix."
+      }
+    },
+    {
+      "id": "t08-l02-identificacio-signatura-q08",
+      "topic": 8,
+      "conceptId": "t08-l02-identificacio-signatura",
+      "lessonRef": "content/general/tema-08/llicons/02-identificacio-signatura.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Tema 8, lliçó 2. L'acceptació d'un sistema per l'Administració general de l'Estat, article 9.4:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Només val davant de l'Estat."
+        },
+        {
+          "key": "B",
+          "text": "Acredita la identificació davant de totes les administracions, llevat de prova en contra."
+        },
+        {
+          "key": "C",
+          "text": "Obliga l'Ajuntament a crear la seva seu."
+        },
+        {
+          "key": "D",
+          "text": "Substitueix la signatura dels cinc actes."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "Així ho diu l'apartat.",
+      "explanationsIncorrect": {
+        "A": "L'efecte és general, amb la reserva de la prova.",
+        "C": "No crea la seu municipal.",
+        "D": "L'article 11.2 continua exigint signatura."
+      }
+    },
+    {
+      "id": "t08-l02-identificacio-signatura-q09",
+      "topic": 8,
+      "conceptId": "t08-l02-identificacio-signatura",
+      "lessonRef": "content/general/tema-08/llicons/02-identificacio-signatura.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Tema 8, lliçó 2. Qui signa la comunicació d'una empresa contractista?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "El tècnic, perquè l'informe és seu."
+        },
+        {
+          "key": "B",
+          "text": "Qualsevol company del taller."
+        },
+        {
+          "key": "C",
+          "text": "Qui la presenta, amb un sistema de l'article 10. No el tècnic de manteniment."
+        },
+        {
+          "key": "D",
+          "text": "Ningú: una comunicació no se signa."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "L'article 11.2.b exigeix signatura a la comunicació.",
+      "explanationsIncorrect": {
+        "A": "L'informe propi és un altre document.",
+        "B": "No qualsevol usuari.",
+        "D": "La comunicació és un dels cinc actes."
+      }
+    },
+    {
+      "id": "t08-l02-identificacio-signatura-q10",
+      "topic": 8,
+      "conceptId": "t08-l02-identificacio-signatura",
+      "lessonRef": "content/general/tema-08/llicons/02-identificacio-signatura.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Tema 8, lliçó 2. Una consulta sense sol·licitud:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "En general s'identifica i no exigeix signatura."
+        },
+        {
+          "key": "B",
+          "text": "Sempre exigeix certificat de segell."
+        },
+        {
+          "key": "C",
+          "text": "S'arxiva a l'article 17 abans d'acabar."
+        },
+        {
+          "key": "D",
+          "text": "La fa el Decret 76/2020."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Article 11.1, llevat que la norma del procediment imposi signatura.",
+      "explanationsIncorrect": {
+        "B": "El segell no és obligatori per consultar.",
+        "C": "L'arxiu és de procediments finalitzats.",
+        "D": "El decret no s'aplica a l'Ajuntament."
+      }
+    }
+  ]
+}

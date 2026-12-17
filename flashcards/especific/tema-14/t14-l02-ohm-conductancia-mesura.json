@@ -1,0 +1,66 @@
+{
+  "conceptId": "t14-l02-ohm-conductancia-mesura",
+  "topic": 14,
+  "cards": [
+    {
+      "id": "t14-l02-fc01",
+      "lessonId": "t14-l02",
+      "topic": 14,
+      "conceptId": "t14-l02-ohm-conductancia-mesura",
+      "front": "Quina és la unitat de R?",
+      "back": "L'ohm (Ω), equivalent a V/A.",
+      "tags": [
+        "tema-14",
+        "ohm-conductancia-mesura"
+      ]
+    },
+    {
+      "id": "t14-l02-fc02",
+      "lessonId": "t14-l02",
+      "topic": 14,
+      "conceptId": "t14-l02-ohm-conductancia-mesura",
+      "front": "Quina és la conductància de 2 kΩ?",
+      "back": "1/2.000 S, és a dir, 0,5 mS.",
+      "tags": [
+        "tema-14",
+        "ohm-conductancia-mesura"
+      ]
+    },
+    {
+      "id": "t14-l02-fc03",
+      "lessonId": "t14-l02",
+      "topic": 14,
+      "conceptId": "t14-l02-ohm-conductancia-mesura",
+      "front": "Què passa amb I si R es triplica a U fixa?",
+      "back": "Es redueix a un terç en el model òhmic.",
+      "tags": [
+        "tema-14",
+        "ohm-conductancia-mesura"
+      ]
+    },
+    {
+      "id": "t14-l02-fc04",
+      "lessonId": "t14-l02",
+      "topic": 14,
+      "conceptId": "t14-l02-ohm-conductancia-mesura",
+      "front": "Què significa V en paral·lel al diagrama?",
+      "back": "L'indicador compara la tensió dels mateixos dos nodes.",
+      "tags": [
+        "tema-14",
+        "ohm-conductancia-mesura"
+      ]
+    },
+    {
+      "id": "t14-l02-fc05",
+      "lessonId": "t14-l02",
+      "topic": 14,
+      "conceptId": "t14-l02-ohm-conductancia-mesura",
+      "front": "Què aporta un amperímetre ideal al model?",
+      "back": "Indica el corrent de branca sense introduir cap caiguda de tensió.",
+      "tags": [
+        "tema-14",
+        "ohm-conductancia-mesura"
+      ]
+    }
+  ]
+}

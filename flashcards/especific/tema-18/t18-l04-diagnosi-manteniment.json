@@ -1,0 +1,66 @@
+{
+  "conceptId": "t18-l04-diagnosi-manteniment",
+  "topic": 18,
+  "cards": [
+    {
+      "id": "t18-l04-fc01",
+      "topic": 18,
+      "lessonId": "t18-l04",
+      "conceptId": "t18-l04-diagnosi-manteniment",
+      "front": "Què demostra un indicador d’enllaç actiu?",
+      "back": "L’estat local que defineix el fabricant, no la disponibilitat del servei complet.",
+      "tags": [
+        "tema-18",
+        "diagnosi-manteniment"
+      ]
+    },
+    {
+      "id": "t18-l04-fc02",
+      "topic": 18,
+      "lessonId": "t18-l04",
+      "conceptId": "t18-l04-diagnosi-manteniment",
+      "front": "Què és un circuit obert en un informe?",
+      "back": "Un recorregut elèctric interromput.",
+      "tags": [
+        "tema-18",
+        "diagnosi-manteniment"
+      ]
+    },
+    {
+      "id": "t18-l04-fc03",
+      "topic": 18,
+      "lessonId": "t18-l04",
+      "conceptId": "t18-l04-diagnosi-manteniment",
+      "front": "Quin límit té un certificat del tram fix?",
+      "back": "No cobreix els cordons d’equip ni acredita l’estat futur.",
+      "tags": [
+        "tema-18",
+        "diagnosi-manteniment"
+      ]
+    },
+    {
+      "id": "t18-l04-fc04",
+      "topic": 18,
+      "lessonId": "t18-l04",
+      "conceptId": "t18-l04-diagnosi-manteniment",
+      "front": "Què orienta cap a la resolució de noms?",
+      "back": "Un error explícit de nom amb la comunicació per adreça documentada.",
+      "tags": [
+        "tema-18",
+        "diagnosi-manteniment"
+      ]
+    },
+    {
+      "id": "t18-l04-fc05",
+      "topic": 18,
+      "lessonId": "t18-l04",
+      "conceptId": "t18-l04-diagnosi-manteniment",
+      "front": "Quan és feble una sola mostra favorable?",
+      "back": "Quan la incidència és intermitent i falta constància d’estabilitat.",
+      "tags": [
+        "tema-18",
+        "diagnosi-manteniment"
+      ]
+    }
+  ]
+}

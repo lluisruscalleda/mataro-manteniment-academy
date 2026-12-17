@@ -1,0 +1,1176 @@
+{
+  "conceptId": "t17-acumulat",
+  "topic": 17,
+  "questions": [
+    {
+      "id": "t17-acumulat-q01",
+      "topic": 17,
+      "conceptId": "t17-acumulat",
+      "lessonId": "t17-l05-fitxa-repas",
+      "lessonRef": "content/especific/tema-17/llicons/05-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "case-study",
+      "prompt": "Una campanya preventiva detecta una lluminària avariada i s’acorda reparar-la la setmana entrant. Com es registren les dues actuacions?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Dues correctives perquè s’ha trobat un defecte"
+        },
+        {
+          "key": "B",
+          "text": "Dues preventives perquè consten al calendari"
+        },
+        {
+          "key": "C",
+          "text": "Una inspecció reglamentària i una verificació inicial"
+        },
+        {
+          "key": "D",
+          "text": "Revisió preventiva i reparació correctiva vinculada"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "La revisió anticipava problemes; la reparació respon a un defecte existent.",
+      "explanationsIncorrect": {
+        "A": "La troballa no canvia l’objectiu original de la revisió.",
+        "B": "Programar la reparació no canvia el motiu que l’origina.",
+        "C": "L’enunciat no descriu cap d’aquests controls previs."
+      },
+      "source": "Aplicació didàctica: Fitxa de repàs del tema 17, apartats C–G. Marc de referència: RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), art. 20: https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#a2-2 · RD 614/2001, risc elèctric, art. 3: https://www.boe.es/buscar/act.php?id=BOE-A-2001-11881#a3",
+      "normativeReference": "RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), art. 20; RD 614/2001, risc elèctric, art. 3",
+      "verificationStatus": "Aplicació pedagògica amb marc oficial consultat"
+    },
+    {
+      "id": "t17-acumulat-q02",
+      "topic": 17,
+      "conceptId": "t17-acumulat",
+      "lessonId": "t17-l05-fitxa-repas",
+      "lessonRef": "content/especific/tema-17/llicons/05-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "conceptual",
+      "prompt": "En fallar la llum normal, quina funció específica permet reconèixer i utilitzar el camí de sortida?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Enllumenat d’evacuació"
+        },
+        {
+          "key": "B",
+          "text": "Enllumenat d’ambient o antipànic exclusivament"
+        },
+        {
+          "key": "C",
+          "text": "Il·luminació ordinària de tasca"
+        },
+        {
+          "key": "D",
+          "text": "Enllumenat ornamental"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "La seva finalitat és facilitar l’ús de les rutes d’evacuació.",
+      "explanationsIncorrect": {
+        "B": "Facilita orientar-se i accedir a les rutes, però no designa la funció específica del recorregut.",
+        "C": "Serveix per a l’activitat habitual i no acredita la funció d’emergència.",
+        "D": "La funció ornamental no garanteix que es pugui seguir el recorregut de sortida."
+      },
+      "source": "Aplicació didàctica: Fitxa de repàs del tema 17, apartats C–G. Marc de referència: RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-28, apartats 3.1 i 3.3.1: https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-28",
+      "normativeReference": "RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-28, apartats 3.1 i 3.3.1",
+      "verificationStatus": "Aplicació pedagògica amb marc oficial consultat"
+    },
+    {
+      "id": "t17-acumulat-q03",
+      "topic": 17,
+      "conceptId": "t17-acumulat",
+      "lessonId": "t17-l05-fitxa-repas",
+      "lessonRef": "content/especific/tema-17/llicons/05-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "case-study",
+      "prompt": "Per resoldre una discrepància sobre la qualificació oficial de l’última inspecció, quin document demanaries?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Registre telefònic de l’avís inicial"
+        },
+        {
+          "key": "B",
+          "text": "Certificat d’inspecció de l’organisme de control"
+        },
+        {
+          "key": "C",
+          "text": "Calendari del preventiu"
+        },
+        {
+          "key": "D",
+          "text": "Relació de peces facturades"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "Conté la identificació, els defectes amb la classificació i la qualificació de la instal·lació.",
+      "explanationsIncorrect": {
+        "A": "Recull símptomes, no una qualificació reglamentària.",
+        "C": "Recull previsions, no el resultat d’una inspecció.",
+        "D": "Descriu costos i materials, no el dictamen inspector."
+      },
+      "source": "Aplicació didàctica: Fitxa de repàs del tema 17, apartats C–G. Marc de referència: RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-03, apartats 3, 5 i 7: https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-3 · RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-05, apartats 5.2 i 6: https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-5",
+      "normativeReference": "RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-03, apartats 3, 5 i 7; RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-05, apartats 5.2 i 6",
+      "verificationStatus": "Aplicació pedagògica amb marc oficial consultat"
+    },
+    {
+      "id": "t17-acumulat-q04",
+      "topic": 17,
+      "conceptId": "t17-acumulat",
+      "lessonId": "t17-l05-fitxa-repas",
+      "lessonRef": "content/especific/tema-17/llicons/05-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "case-study",
+      "prompt": "Dos avisos simultanis: una lluminària decorativa fosa en un pati buit i fum en una sala ocupada. Quina decisió virtual té prioritat?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Atendre primer l’avís que tingui menys cost"
+        },
+        {
+          "key": "B",
+          "text": "Prioritzar el pati perquè és exterior"
+        },
+        {
+          "key": "C",
+          "text": "Alertar pel fum i evitar l’exposició segons el pla"
+        },
+        {
+          "key": "D",
+          "text": "Completar l’inventari abans de comunicar el fum"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "La possible afectació immediata de persones preval sobre la pèrdua ornamental.",
+      "explanationsIncorrect": {
+        "A": "El cost no mesura el perill immediat.",
+        "B": "La ubicació exterior no justifica passar per davant del fum en una sala ocupada.",
+        "D": "La documentació no ha de retardar una alerta urgent."
+      },
+      "source": "Aplicació didàctica: Fitxa de repàs del tema 17, apartats C–G. Marc de referència: RD 614/2001, risc elèctric, art. 3: https://www.boe.es/buscar/act.php?id=BOE-A-2001-11881#a3 · RD 614/2001, risc elèctric, art. 4: https://www.boe.es/buscar/act.php?id=BOE-A-2001-11881#a4",
+      "normativeReference": "RD 614/2001, risc elèctric, art. 3; RD 614/2001, risc elèctric, art. 4",
+      "verificationStatus": "Aplicació pedagògica amb marc oficial consultat"
+    },
+    {
+      "id": "t17-acumulat-q05",
+      "topic": 17,
+      "conceptId": "t17-acumulat",
+      "lessonId": "t17-l05-fitxa-repas",
+      "lessonRef": "content/especific/tema-17/llicons/05-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "case-study",
+      "prompt": "Després de redistribuir armaris hi ha ombres noves entre prestatgeries, sense punts apagats. Què aporta més informació?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Deduir una avaria del mòdul emissor més proper"
+        },
+        {
+          "key": "B",
+          "text": "Contrastar la distribució anterior i l’actual amb els nivells útils documentats"
+        },
+        {
+          "key": "C",
+          "text": "Atribuir-ho al consum reactiu anual"
+        },
+        {
+          "key": "D",
+          "text": "Concloure que els nivells són iguals perquè no ha variat la potència"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "La geometria dels obstacles pot canviar la llum rebuda sense variar la potència.",
+      "explanationsIncorrect": {
+        "A": "No s’ha acreditat una fallada local de la font.",
+        "C": "Aquesta magnitud no explica la nova projecció d’ombres.",
+        "D": "Els watts no determinen la distribució de la llum."
+      },
+      "source": "Aplicació didàctica: Fitxa de repàs del tema 17, apartats C–G. Marc de referència: RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-44, apartats 1 i 2.1: https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-44",
+      "normativeReference": "RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-44, apartats 1 i 2.1",
+      "verificationStatus": "Aplicació pedagògica amb marc oficial consultat"
+    },
+    {
+      "id": "t17-acumulat-q06",
+      "topic": 17,
+      "conceptId": "t17-acumulat",
+      "lessonId": "t17-l05-fitxa-repas",
+      "lessonRef": "content/especific/tema-17/llicons/05-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Una actuació comporta una interrupció prevista del subministrament. Quina coordinació esmenta la ITC-BT-03, 7.e, per a l’empresa instal·ladora?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Només amb l’equip d’inspecció després del tall"
+        },
+        {
+          "key": "B",
+          "text": "Només amb qui tramita la factura"
+        },
+        {
+          "key": "C",
+          "text": "Amb la subministradora i els usuaris, quan escaigui"
+        },
+        {
+          "key": "D",
+          "text": "Exclusivament amb l’organisme de control"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "L’apartat identifica tots dos interlocutors per a les interrupcions.",
+      "explanationsIncorrect": {
+        "A": "Això no coordina l’afectació prevista amb els destinataris indicats.",
+        "B": "La gestió econòmica no cobreix els usuaris afectats.",
+        "D": "La inspecció i la coordinació del subministrament són funcions diferents."
+      },
+      "source": "RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-03, apartats 3, 5 i 7: https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-3",
+      "normativeReference": "RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-03, apartats 3, 5 i 7",
+      "verificationStatus": "Text oficial consultat"
+    },
+    {
+      "id": "t17-acumulat-q07",
+      "topic": 17,
+      "conceptId": "t17-acumulat",
+      "lessonId": "t17-l05-fitxa-repas",
+      "lessonRef": "content/especific/tema-17/llicons/05-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "case-study",
+      "prompt": "Diversos equips aporten petites fuites documentades. Un informe valora que el conjunt pot provocar un dispar. Què se’n dedueix?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Cal considerar el corrent residual conjunt i no atribuir-lo sense més a un sol receptor"
+        },
+        {
+          "key": "B",
+          "text": "Cada equip té necessàriament un curtcircuit"
+        },
+        {
+          "key": "C",
+          "text": "Hi ha necessàriament una única connexió fluixa"
+        },
+        {
+          "key": "D",
+          "text": "El consum total en kWh determina el dispar diferencial"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Les contribucions poden sumar-se; la hipòtesi requereix valoració professional.",
+      "explanationsIncorrect": {
+        "B": "Les petites fuites no demostren curtcircuits individuals.",
+        "C": "No hi ha cap dada que localitzi una unió deteriorada.",
+        "D": "L’energia acumulada no és la magnitud diferencial instantània."
+      },
+      "source": "Aplicació didàctica: Fitxa de repàs del tema 17, apartats C–G. Marc de referència: RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-24, apartats 3.5 i 4.1: https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-24 · RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-19, apartats 2.9 i 2.11: https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-19",
+      "normativeReference": "RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-24, apartats 3.5 i 4.1; RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-19, apartats 2.9 i 2.11",
+      "verificationStatus": "Aplicació pedagògica amb marc oficial consultat"
+    },
+    {
+      "id": "t17-acumulat-q08",
+      "topic": 17,
+      "conceptId": "t17-acumulat",
+      "lessonId": "t17-l05-fitxa-repas",
+      "lessonRef": "content/especific/tema-17/llicons/05-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "metrics",
+      "prompt": "Dues unions tenen la mateixa resistència efectiva. Si en una el corrent és 1,5 vegades el de l’altra, quina relació de potències dona el model resistiu?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "3"
+        },
+        {
+          "key": "B",
+          "text": "1,5"
+        },
+        {
+          "key": "C",
+          "text": "0,67"
+        },
+        {
+          "key": "D",
+          "text": "2,25"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "P és proporcional a I² si R no canvia: 1,5² = 2,25.",
+      "explanationsIncorrect": {
+        "A": "El quadrat d’1,5 no és el seu doble.",
+        "B": "Aquesta relació lineal oblida el quadrat del corrent.",
+        "C": "És aproximadament la relació inversa dels corrents, no la de les potències indicades."
+      },
+      "source": "Aplicació didàctica: Fitxa de repàs del tema 17, apartats C–G. Marc de referència: RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-19, apartats 2.9 i 2.11: https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-19 · RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-22, apartat 1.1: https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-22",
+      "normativeReference": "RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-19, apartats 2.9 i 2.11; RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-22, apartat 1.1",
+      "verificationStatus": "Aplicació pedagògica amb marc oficial consultat"
+    },
+    {
+      "id": "t17-acumulat-q09",
+      "topic": 17,
+      "conceptId": "t17-acumulat",
+      "lessonId": "t17-l05-fitxa-repas",
+      "lessonRef": "content/especific/tema-17/llicons/05-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "case-study",
+      "prompt": "Un projecte nou d’exterior ordinari de 2,8 kW, dins la ITC-BT-09, sense exclusions ni altres supòsits d’inicial, quines exigències activa per potència?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Règim d’eficiència exterior, però no inicial pel punt 4.1.g de la ITC-BT-05"
+        },
+        {
+          "key": "B",
+          "text": "Cap règim fins que superi 5 kW"
+        },
+        {
+          "key": "C",
+          "text": "Tots dos règims perquè supera 1 kW"
+        },
+        {
+          "key": "D",
+          "text": "Només inspecció inicial de baixa tensió"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Supera 1 kW però no supera 5 kW. Són controls de normes diferents.",
+      "explanationsIncorrect": {
+        "B": "El criteri de potència d’eficiència ja es compleix.",
+        "C": "La inspecció inicial exterior de baixa tensió té un altre llindar.",
+        "D": "No s’assoleix el llindar de la lletra g i sí el d’eficiència."
+      },
+      "source": "Aplicació didàctica: Fitxa de repàs del tema 17, apartats C–G. Marc de referència: RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-05, apartats 2, 3, 4.1 i 4.2: https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-5 · RD 1890/2008, eficiència energètica en instal·lacions d’enllumenat exterior, art. 2: https://www.boe.es/buscar/act.php?id=BOE-A-2008-18634#a2 · RD 1890/2008, eficiència energètica en instal·lacions d’enllumenat exterior, art. 12: https://www.boe.es/buscar/act.php?id=BOE-A-2008-18634#a1-4",
+      "normativeReference": "RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-05, apartats 2, 3, 4.1 i 4.2; RD 1890/2008, eficiència energètica en instal·lacions d’enllumenat exterior, art. 2; RD 1890/2008, eficiència energètica en instal·lacions d’enllumenat exterior, art. 12",
+      "verificationStatus": "Aplicació pedagògica amb marc oficial consultat"
+    },
+    {
+      "id": "t17-acumulat-q10",
+      "topic": 17,
+      "conceptId": "t17-acumulat",
+      "lessonId": "t17-l05-fitxa-repas",
+      "lessonRef": "content/especific/tema-17/llicons/05-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "case-study",
+      "prompt": "Una instal·lació nova obté qualificació condicionada per defecte greu. Es pot tractar igual que una instal·lació ja en servei amb termini d’esmena?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Sí, té sis mesos automàtics de servei provisional"
+        },
+        {
+          "key": "B",
+          "text": "No, no pot rebre subministrament fins a corregir els defectes i poder obtenir qualificació favorable"
+        },
+        {
+          "key": "C",
+          "text": "No, perquè un greu a la inicial sempre implica qualificació negativa"
+        },
+        {
+          "key": "D",
+          "text": "Sí, si el contractista registra una visita futura"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "El punt 5.2.2.a distingeix expressament les instal·lacions noves.",
+      "explanationsIncorrect": {
+        "A": "El màxim de sis mesos del punt b es refereix a instal·lacions ja en servei.",
+        "C": "La negativa s’associa al molt greu, no a qualsevol greu.",
+        "D": "La visita prevista no acredita la correcció requerida."
+      },
+      "source": "Aplicació didàctica: Fitxa de repàs del tema 17, apartats C–G. Marc de referència: RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-05, apartats 5.2 i 6: https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-5",
+      "normativeReference": "RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-05, apartats 5.2 i 6",
+      "verificationStatus": "Aplicació pedagògica amb marc oficial consultat"
+    },
+    {
+      "id": "t17-acumulat-q11",
+      "topic": 17,
+      "conceptId": "t17-acumulat",
+      "lessonId": "t17-l05-fitxa-repas",
+      "lessonRef": "content/especific/tema-17/llicons/05-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "conceptual",
+      "prompt": "Quin document permet entendre com es relacionen els circuits sense confondre aquesta funció amb el recorregut físic?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Croquis del traçat per si sol"
+        },
+        {
+          "key": "B",
+          "text": "Quadre anual de consums"
+        },
+        {
+          "key": "C",
+          "text": "Acta de coordinació empresarial"
+        },
+        {
+          "key": "D",
+          "text": "Esquema unifilar"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Representa de manera simplificada l’estructura elèctrica.",
+      "explanationsIncorrect": {
+        "A": "Prioritza el recorregut físic, no l’estructura elèctrica completa.",
+        "B": "Descriu energia en el temps, no relacions de circuits.",
+        "C": "Registra acords preventius, no la configuració elèctrica."
+      },
+      "source": "Aplicació didàctica: Fitxa de repàs del tema 17, apartats C–G. Marc de referència: RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), art. 19: https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#a1-11",
+      "normativeReference": "RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), art. 19",
+      "verificationStatus": "Aplicació pedagògica amb marc oficial consultat"
+    },
+    {
+      "id": "t17-acumulat-q12",
+      "topic": 17,
+      "conceptId": "t17-acumulat",
+      "lessonId": "t17-l05-fitxa-repas",
+      "lessonRef": "content/especific/tema-17/llicons/05-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "conceptual",
+      "prompt": "Una oferta anuncia més lúmens amb els mateixos watts. Quina dada ha augmentat segons l’oferta?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "La il·luminància a tots els punts de la sala necessàriament"
+        },
+        {
+          "key": "B",
+          "text": "La potència elèctrica declarada"
+        },
+        {
+          "key": "C",
+          "text": "El flux lluminós declarat"
+        },
+        {
+          "key": "D",
+          "text": "La durada garantida d’emergència"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "El lumen és la unitat del flux lluminós.",
+      "explanationsIncorrect": {
+        "A": "La distribució i els obstacles també influeixen en els lux locals.",
+        "B": "L’enunciat manté els watts constants.",
+        "D": "No s’ha informat cap temps de funcionament."
+      },
+      "source": "Aplicació didàctica: Fitxa de repàs del tema 17, apartats C–G. Marc de referència: RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-44, apartats 1 i 2.1: https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-44",
+      "normativeReference": "RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-44, apartats 1 i 2.1",
+      "verificationStatus": "Aplicació pedagògica amb marc oficial consultat"
+    },
+    {
+      "id": "t17-acumulat-q13",
+      "topic": 17,
+      "conceptId": "t17-acumulat",
+      "lessonId": "t17-l05-fitxa-repas",
+      "lessonRef": "content/especific/tema-17/llicons/05-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "case-study",
+      "prompt": "Un empleat rep una trucada sobre una possible fuita elèctrica. El seu únic paper és registrar i derivar. Quina tasca encaixa amb aquest rol?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Recollir l’abast comunicat i avisar el responsable competent"
+        },
+        {
+          "key": "B",
+          "text": "Qualificar formalment el defecte com a greu"
+        },
+        {
+          "key": "C",
+          "text": "Autoritzar treballs elèctrics per iniciativa pròpia"
+        },
+        {
+          "key": "D",
+          "text": "Certificar que no hi ha risc residual"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "La informació del comunicant permet derivar sense intervenció física.",
+      "explanationsIncorrect": {
+        "B": "La qualificació reglamentària no es decideix a la recepció.",
+        "C": "L’autorització preventiva no deriva de rebre trucades.",
+        "D": "El rol administratiu no inclou aquesta acreditació."
+      },
+      "source": "Aplicació didàctica: Fitxa de repàs del tema 17, apartats C–G. Marc de referència: RD 614/2001, risc elèctric, art. 4: https://www.boe.es/buscar/act.php?id=BOE-A-2001-11881#a4 · RD 614/2001, risc elèctric, annex I, punts 13 i 14: https://www.boe.es/buscar/act.php?id=BOE-A-2001-11881#ani",
+      "normativeReference": "RD 614/2001, risc elèctric, art. 4; RD 614/2001, risc elèctric, annex I, punts 13 i 14",
+      "verificationStatus": "Aplicació pedagògica amb marc oficial consultat"
+    },
+    {
+      "id": "t17-acumulat-q14",
+      "topic": 17,
+      "conceptId": "t17-acumulat",
+      "lessonId": "t17-l05-fitxa-repas",
+      "lessonRef": "content/especific/tema-17/llicons/05-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Quin suport admet la ITC-EA-06 per al registre exterior si s’hi compleixen les exigències de contingut i còpies?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Només llibre relligat en paper"
+        },
+        {
+          "key": "B",
+          "text": "Només programari específic homologat per la distribuïdora"
+        },
+        {
+          "key": "C",
+          "text": "Llibre, fulls de treball o sistema informàtic"
+        },
+        {
+          "key": "D",
+          "text": "Només una memòria anual sense operacions individuals"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "La instrucció admet les tres alternatives.",
+      "explanationsIncorrect": {
+        "A": "No s’exclouen fulls ni suport informàtic.",
+        "B": "La instrucció no imposa aquest únic format.",
+        "D": "La numeració correlativa exigeix conservar el detall d’operacions."
+      },
+      "source": "RD 1890/2008, eficiència energètica en instal·lacions d’enllumenat exterior, ITC-EA-06, apartats 1 i 3: https://www.boe.es/buscar/act.php?id=BOE-A-2008-18634#it-6",
+      "normativeReference": "RD 1890/2008, eficiència energètica en instal·lacions d’enllumenat exterior, ITC-EA-06, apartats 1 i 3",
+      "verificationStatus": "Text oficial consultat"
+    },
+    {
+      "id": "t17-acumulat-q15",
+      "topic": 17,
+      "conceptId": "t17-acumulat",
+      "lessonId": "t17-l05-fitxa-repas",
+      "lessonRef": "content/especific/tema-17/llicons/05-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "case-study",
+      "prompt": "Un informe descriu un camí accidental de molt baixa impedància entre punts a potencial diferent. Quina lectura tècnica correspon?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Pèrdua de rendiment òptic"
+        },
+        {
+          "key": "B",
+          "text": "Curtcircuit compatible amb un corrent de defecte elevat"
+        },
+        {
+          "key": "C",
+          "text": "Disminució prevista del temps d’encesa"
+        },
+        {
+          "key": "D",
+          "text": "Sobrecàrrega per ús ordinari de massa receptors"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "Un camí de molt baixa impedància pot permetre un corrent molt elevat.",
+      "explanationsIncorrect": {
+        "A": "La degradació d’una òptica no descriu aquest camí elèctric.",
+        "C": "El programa horari és independent del defecte descrit.",
+        "D": "La descripció aporta un camí accidental, no una simple demanda simultània."
+      },
+      "source": "Aplicació didàctica: Fitxa de repàs del tema 17, apartats C–G. Marc de referència: RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-22, apartat 1.1: https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-22",
+      "normativeReference": "RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-22, apartat 1.1",
+      "verificationStatus": "Aplicació pedagògica amb marc oficial consultat"
+    },
+    {
+      "id": "t17-acumulat-q16",
+      "topic": 17,
+      "conceptId": "t17-acumulat",
+      "lessonId": "t17-l05-fitxa-repas",
+      "lessonRef": "content/especific/tema-17/llicons/05-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "case-study",
+      "prompt": "Una avaria es repeteix en el mateix actiu després de tres reparacions. Quin ús de l’historial ajuda a evitar un quart tancament incomplet?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Fusionar els avisos eliminant les dates inicials"
+        },
+        {
+          "key": "B",
+          "text": "Valorar únicament el cost de la darrera intervenció"
+        },
+        {
+          "key": "C",
+          "text": "Crear un actiu nou sense vincle amb l’anterior"
+        },
+        {
+          "key": "D",
+          "text": "Comparar condicions, causa atribuïda i resultats de les tres intervencions"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "La vinculació permet contrastar si s’ha tractat l’origen o només el símptoma.",
+      "explanationsIncorrect": {
+        "A": "Es perdria el patró temporal de recurrència.",
+        "B": "El cost no revela si les causes són comunes.",
+        "C": "Trenca la traçabilitat que permet detectar la recurrència."
+      },
+      "source": "Aplicació didàctica: Fitxa de repàs del tema 17, apartats C–G. Marc de referència: RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-03, apartats 3, 5 i 7: https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-3 · RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), art. 20: https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#a2-2",
+      "normativeReference": "RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-03, apartats 3, 5 i 7; RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), art. 20",
+      "verificationStatus": "Aplicació pedagògica amb marc oficial consultat"
+    },
+    {
+      "id": "t17-acumulat-q17",
+      "topic": 17,
+      "conceptId": "t17-acumulat",
+      "lessonId": "t17-l05-fitxa-repas",
+      "lessonRef": "content/especific/tema-17/llicons/05-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "case-study",
+      "prompt": "Durant una actuació apareix una emergència que pot afectar treballadors d’altres empreses del mateix centre. Quin moment de comunicació és correcte?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "En la reunió mensual si ja hi havia informació inicial"
+        },
+        {
+          "key": "B",
+          "text": "Immediatament als altres empresaris afectables presents"
+        },
+        {
+          "key": "C",
+          "text": "Només després de confirmar lesions"
+        },
+        {
+          "key": "D",
+          "text": "Quan es conegui el cost exacte dels danys"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "L’art. 4.3 no permet ajornar una emergència fins al següent intercanvi ordinari.",
+      "explanationsIncorrect": {
+        "A": "La informació prèvia no cobreix automàticament una emergència sobrevinguda.",
+        "C": "La possibilitat d’afectació ja és rellevant.",
+        "D": "La comunicació preventiva no depèn del cost."
+      },
+      "source": "Aplicació didàctica: Fitxa de repàs del tema 17, apartats C–G. Marc de referència: RD 171/2004, coordinació d’activitats empresarials, art. 4: https://www.boe.es/buscar/act.php?id=BOE-A-2004-1848#a4 · RD 171/2004, coordinació d’activitats empresarials, art. 7: https://www.boe.es/buscar/act.php?id=BOE-A-2004-1848#a7",
+      "normativeReference": "RD 171/2004, coordinació d’activitats empresarials, art. 4; RD 171/2004, coordinació d’activitats empresarials, art. 7",
+      "verificationStatus": "Aplicació pedagògica amb marc oficial consultat"
+    },
+    {
+      "id": "t17-acumulat-q18",
+      "topic": 17,
+      "conceptId": "t17-acumulat",
+      "lessonId": "t17-l05-fitxa-repas",
+      "lessonRef": "content/especific/tema-17/llicons/05-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "metrics",
+      "prompt": "Un informe dona 2 lx de mínim i 62 lx de màxim a l’eix, 4,8 lx al quadre de distribució de l’enllumenat i 63 minuts de durada. Quin valor incompleix el criteri estudiat?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Els 4,8 lx del quadre"
+        },
+        {
+          "key": "B",
+          "text": "Els 2 lx de mínim a l’eix"
+        },
+        {
+          "key": "C",
+          "text": "El quocient de l’eix"
+        },
+        {
+          "key": "D",
+          "text": "Els 63 minuts de durada"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "El mínim en aquest punt és 5 lx, encara que l’eix compleixi.",
+      "explanationsIncorrect": {
+        "B": "Superen el mínim d’1 lx.",
+        "C": "62 / 2 = 31, inferior a 40.",
+        "D": "Superen l’hora mínima."
+      },
+      "source": "Aplicació didàctica: Fitxa de repàs del tema 17, apartats C–G. Marc de referència: RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-28, apartats 3.1 i 3.3.1: https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-28",
+      "normativeReference": "RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-28, apartats 3.1 i 3.3.1",
+      "verificationStatus": "Aplicació pedagògica amb marc oficial consultat"
+    },
+    {
+      "id": "t17-acumulat-q19",
+      "topic": 17,
+      "conceptId": "t17-acumulat",
+      "lessonId": "t17-l05-fitxa-repas",
+      "lessonRef": "content/especific/tema-17/llicons/05-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "case-study",
+      "prompt": "Una empresa és titular del centre però no hi desenvolupa activitats amb treballadors propis. Quin matís resulta dels art. 7 i 8 del RD 171/2004?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Les instruccions de l’art. 8 substitueixen sempre la informació de l’art. 7"
+        },
+        {
+          "key": "B",
+          "text": "Desapareix el deure d’informar dels riscos propis del centre"
+        },
+        {
+          "key": "C",
+          "text": "Manté la informació de l’art. 7; no es dona el pressupòsit de personal propi de l’art. 8.1"
+        },
+        {
+          "key": "D",
+          "text": "Les contractistes ja no han de cooperar entre elles"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "El deure específic d’instrucció estudiat està condicionat a la presència de treballadors del titular.",
+      "explanationsIncorrect": {
+        "A": "Són deures diferents i no es produeix el pressupòsit de l’art. 8.1.",
+        "B": "L’art. 7 no imposa aquesta condició de personal propi.",
+        "D": "El deure de cooperació de les concurrents continua aplicant-se."
+      },
+      "source": "Aplicació didàctica: Fitxa de repàs del tema 17, apartats C–G. Marc de referència: RD 171/2004, coordinació d’activitats empresarials, art. 8: https://www.boe.es/buscar/act.php?id=BOE-A-2004-1848#a8 · RD 171/2004, coordinació d’activitats empresarials, art. 7: https://www.boe.es/buscar/act.php?id=BOE-A-2004-1848#a7 · RD 171/2004, coordinació d’activitats empresarials, art. 4: https://www.boe.es/buscar/act.php?id=BOE-A-2004-1848#a4",
+      "normativeReference": "RD 171/2004, coordinació d’activitats empresarials, art. 8; RD 171/2004, coordinació d’activitats empresarials, art. 7; RD 171/2004, coordinació d’activitats empresarials, art. 4",
+      "verificationStatus": "Aplicació pedagògica amb marc oficial consultat"
+    },
+    {
+      "id": "t17-acumulat-q20",
+      "topic": 17,
+      "conceptId": "t17-acumulat",
+      "lessonId": "t17-l05-fitxa-repas",
+      "lessonRef": "content/especific/tema-17/llicons/05-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "case-study",
+      "prompt": "Un organisme detecta un defecte molt greu i dos lleus en una instal·lació en servei. Com s’interpreta el conjunt?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Favorable perquè els lleus són majoria"
+        },
+        {
+          "key": "B",
+          "text": "Condicionada amb sis mesos garantits"
+        },
+        {
+          "key": "C",
+          "text": "Condicionada si el mantenidor promet corregir-lo"
+        },
+        {
+          "key": "D",
+          "text": "Negativa i remissió immediata del certificat a l’òrgan autonòmic competent"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Un sol molt greu ja és suficient i el punt 5.2.3.b determina la remissió.",
+      "explanationsIncorrect": {
+        "A": "La qualificació no es decideix per majoria de defectes.",
+        "B": "El molt greu imposa un resultat diferent de la condicionada.",
+        "C": "La promesa no elimina el defecte molt greu observat."
+      },
+      "source": "Aplicació didàctica: Fitxa de repàs del tema 17, apartats C–G. Marc de referència: RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-05, apartats 5.2 i 6: https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-5",
+      "normativeReference": "RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-05, apartats 5.2 i 6",
+      "verificationStatus": "Aplicació pedagògica amb marc oficial consultat"
+    },
+    {
+      "id": "t17-acumulat-q21",
+      "topic": 17,
+      "conceptId": "t17-acumulat",
+      "lessonId": "t17-l05-fitxa-repas",
+      "lessonRef": "content/especific/tema-17/llicons/05-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "conceptual",
+      "prompt": "Un informe de recepció diu «enfosquiment al voltant d’una presa». Quina frase és una hipòtesi i no una observació directa?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "La zona descrita és el voltant de la presa"
+        },
+        {
+          "key": "B",
+          "text": "L’informe parla d’una presa"
+        },
+        {
+          "key": "C",
+          "text": "Hi podria haver una resistència de contacte elevada"
+        },
+        {
+          "key": "D",
+          "text": "S’ha comunicat un enfosquiment"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "És una explicació física possible pendent de contrast.",
+      "explanationsIncorrect": {
+        "A": "És la localització indicada en el text.",
+        "B": "És una dada literal de l’avís.",
+        "D": "Reprodueix el símptoma, no n’infereix la causa."
+      },
+      "source": "Aplicació didàctica: Fitxa de repàs del tema 17, apartats C–G. Marc de referència: RD 614/2001, risc elèctric, art. 3: https://www.boe.es/buscar/act.php?id=BOE-A-2001-11881#a3 · RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-19, apartats 2.9 i 2.11: https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-19",
+      "normativeReference": "RD 614/2001, risc elèctric, art. 3; RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-19, apartats 2.9 i 2.11",
+      "verificationStatus": "Aplicació pedagògica amb marc oficial consultat"
+    },
+    {
+      "id": "t17-acumulat-q22",
+      "topic": 17,
+      "conceptId": "t17-acumulat",
+      "lessonId": "t17-l05-fitxa-repas",
+      "lessonRef": "content/especific/tema-17/llicons/05-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Quin conjunt correspon a l’inventari fiable de components de l’enllumenat exterior de l’art. 12.5?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Només lectures anuals d’energia activa"
+        },
+        {
+          "key": "B",
+          "text": "Només factures i impostos energètics"
+        },
+        {
+          "key": "C",
+          "text": "Només noms dels contractistes i venciments"
+        },
+        {
+          "key": "D",
+          "text": "Lluminàries, equips auxiliars, regulació i quadres d’enllumenat"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Són components esmentats al registre de la instal·lació.",
+      "explanationsIncorrect": {
+        "A": "Descriuen consum però no els components.",
+        "B": "Són dades econòmiques, no l’inventari físic i funcional.",
+        "C": "Són dades contractuals i no identifiquen els equips."
+      },
+      "source": "RD 1890/2008, eficiència energètica en instal·lacions d’enllumenat exterior, art. 12: https://www.boe.es/buscar/act.php?id=BOE-A-2008-18634#a1-4",
+      "normativeReference": "RD 1890/2008, eficiència energètica en instal·lacions d’enllumenat exterior, art. 12",
+      "verificationStatus": "Text oficial consultat"
+    },
+    {
+      "id": "t17-acumulat-q23",
+      "topic": 17,
+      "conceptId": "t17-acumulat",
+      "lessonId": "t17-l05-fitxa-repas",
+      "lessonRef": "content/especific/tema-17/llicons/05-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "conceptual",
+      "prompt": "Quin estat de l’OT docent correspon a «reparació declarada, encara sense resultat de comprovacions»?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Sense cap avís rebut"
+        },
+        {
+          "key": "B",
+          "text": "Pendent de validació"
+        },
+        {
+          "key": "C",
+          "text": "Tancada amb conformitat definitiva"
+        },
+        {
+          "key": "D",
+          "text": "Inspecció reglamentària favorable"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "Hi ha una actuació declarada però manca evidència del resultat.",
+      "explanationsIncorrect": {
+        "A": "Ja hi ha hagut comunicació i intervenció declarada.",
+        "C": "La conformitat no es pot deduir de la declaració sola.",
+        "D": "El missatge no és un certificat d’inspecció."
+      },
+      "source": "Aplicació didàctica: Fitxa de repàs del tema 17, apartats C–G. Marc de referència: RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), art. 20: https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#a2-2 · RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-03, apartats 3, 5 i 7: https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-3",
+      "normativeReference": "RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), art. 20; RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-03, apartats 3, 5 i 7",
+      "verificationStatus": "Aplicació pedagògica amb marc oficial consultat"
+    },
+    {
+      "id": "t17-acumulat-q24",
+      "topic": 17,
+      "conceptId": "t17-acumulat",
+      "lessonId": "t17-l05-fitxa-repas",
+      "lessonRef": "content/especific/tema-17/llicons/05-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "case-study",
+      "prompt": "Es confirma un defecte d’aïllament produït per una filtració recurrent de la coberta. Quin encàrrec aborda el risc de repetició?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Coordinar la correcció de la filtració i la restitució elèctrica amb resultats diferenciats"
+        },
+        {
+          "key": "B",
+          "text": "Limitar la recepció a la factura del servei de coberta"
+        },
+        {
+          "key": "C",
+          "text": "Tancar tots dos expedients quan deixi de ploure"
+        },
+        {
+          "key": "D",
+          "text": "Acceptar només un informe elèctric sense seguiment de l’aigua"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Cal resoldre la causa ambiental i el dany elèctric amb els professionals corresponents.",
+      "explanationsIncorrect": {
+        "B": "La correcció ambiental no acredita la integritat elèctrica.",
+        "C": "L’absència temporal d’aigua no acredita cap de les correccions.",
+        "D": "La filtració recurrent pot reproduir la degradació."
+      },
+      "source": "Aplicació didàctica: Fitxa de repàs del tema 17, apartats C–G. Marc de referència: RD 614/2001, risc elèctric, art. 3: https://www.boe.es/buscar/act.php?id=BOE-A-2001-11881#a3 · RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-19, apartats 2.9 i 2.11: https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-19 · RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-03, apartats 3, 5 i 7: https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-3",
+      "normativeReference": "RD 614/2001, risc elèctric, art. 3; RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-19, apartats 2.9 i 2.11; RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-03, apartats 3, 5 i 7",
+      "verificationStatus": "Aplicació pedagògica amb marc oficial consultat"
+    },
+    {
+      "id": "t17-acumulat-q25",
+      "topic": 17,
+      "conceptId": "t17-acumulat",
+      "lessonId": "t17-l05-fitxa-repas",
+      "lessonRef": "content/especific/tema-17/llicons/05-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Segons la ITC-EA-06, quina opció descriu bé la neteja de lluminàries i substitució de làmpades avariades, sense oblidar la prevenció?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "El titular les pot assumir directament o subcontractar-les, respectant les competències i la seguretat"
+        },
+        {
+          "key": "B",
+          "text": "La subcontractació elimina la responsabilitat del titular de garantir el pla"
+        },
+        {
+          "key": "C",
+          "text": "La possibilitat de netejar atribueix també les mesures reglades a qualsevol empleat"
+        },
+        {
+          "key": "D",
+          "text": "Només les pot executar l’organisme de control"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Aquesta previsió específica no eximeix de les obligacions preventives.",
+      "explanationsIncorrect": {
+        "B": "Contractar l’execució no elimina la responsabilitat de garantir-la.",
+        "C": "Les mesures del pla tenen atribució pròpia.",
+        "D": "La instrucció no les reserva a l’inspector."
+      },
+      "source": "RD 1890/2008, eficiència energètica en instal·lacions d’enllumenat exterior, ITC-EA-06, apartats 1 i 3: https://www.boe.es/buscar/act.php?id=BOE-A-2008-18634#it-6",
+      "normativeReference": "RD 1890/2008, eficiència energètica en instal·lacions d’enllumenat exterior, ITC-EA-06, apartats 1 i 3",
+      "verificationStatus": "Text oficial consultat"
+    },
+    {
+      "id": "t17-acumulat-q26",
+      "topic": 17,
+      "conceptId": "t17-acumulat",
+      "lessonId": "t17-l05-fitxa-repas",
+      "lessonRef": "content/especific/tema-17/llicons/05-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "case-study",
+      "prompt": "Un informe d’evacuació aporta 90 minuts d’encesa, però omet els nivells durant aquest període. Què falta per valorar la prestació?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Res més perquè supera una hora"
+        },
+        {
+          "key": "B",
+          "text": "Evidència que s’han mantingut les il·luminàncies i la distribució exigibles"
+        },
+        {
+          "key": "C",
+          "text": "Únicament la potència nominal de cada punt"
+        },
+        {
+          "key": "D",
+          "text": "Només una factura de la bateria"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "L’autonomia requereix conservar la prestació prevista, no només emissió visible.",
+      "explanationsIncorrect": {
+        "A": "La durada sola no acredita la qualitat requerida.",
+        "C": "La potència no determina els lux al recorregut.",
+        "D": "El cost del component no demostra nivells ni distribució."
+      },
+      "source": "Aplicació didàctica: Fitxa de repàs del tema 17, apartats C–G. Marc de referència: RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-28, apartats 3.1 i 3.3.1: https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-28",
+      "normativeReference": "RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-28, apartats 3.1 i 3.3.1",
+      "verificationStatus": "Aplicació pedagògica amb marc oficial consultat"
+    },
+    {
+      "id": "t17-acumulat-q27",
+      "topic": 17,
+      "conceptId": "t17-acumulat",
+      "lessonId": "t17-l05-fitxa-repas",
+      "lessonRef": "content/especific/tema-17/llicons/05-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Un registre exterior ja inclou dades d’actiu, mantenidor, ordres, dates, personal i operacions. Quin bloc energètic i luminotècnic el completa millor?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Només la despesa anual i el preu mitjà del kWh"
+        },
+        {
+          "key": "B",
+          "text": "Consum anual i hores contractades, sense lectures ni nivells"
+        },
+        {
+          "key": "C",
+          "text": "Potència instal·lada, color de la carcassa i garantia comercial"
+        },
+        {
+          "key": "D",
+          "text": "Consum anual, temps d’encesa i apagada, energia activa i reactiva per franges amb factor de potència i nivells mantinguts"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Recull les dades dels apartats g a j de la ITC-EA-06, punt 3.",
+      "explanationsIncorrect": {
+        "A": "La despesa no aporta els horaris ni els nivells mantinguts.",
+        "B": "Falten les magnituds energètiques detallades i els nivells reals.",
+        "C": "No cobreix les dades energètiques ni luminotècniques d’explotació."
+      },
+      "source": "RD 1890/2008, eficiència energètica en instal·lacions d’enllumenat exterior, ITC-EA-06, apartats 1 i 3: https://www.boe.es/buscar/act.php?id=BOE-A-2008-18634#it-6",
+      "normativeReference": "RD 1890/2008, eficiència energètica en instal·lacions d’enllumenat exterior, ITC-EA-06, apartats 1 i 3",
+      "verificationStatus": "Text oficial consultat"
+    },
+    {
+      "id": "t17-acumulat-q28",
+      "topic": 17,
+      "conceptId": "t17-acumulat",
+      "lessonId": "t17-l05-fitxa-repas",
+      "lessonRef": "content/especific/tema-17/llicons/05-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "case-study",
+      "prompt": "Una periòdica quinquennal es va fer l’abril de 2023. Una revisió preventiva del setembre de 2025 no altera el règim de la instal·lació. Quin mes correspon a la previsió següent?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Abril de 2033"
+        },
+        {
+          "key": "B",
+          "text": "Setembre de 2030"
+        },
+        {
+          "key": "C",
+          "text": "Abril de 2028"
+        },
+        {
+          "key": "D",
+          "text": "Setembre de 2026"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "El quinquenni es calcula des del control periòdic de 2023, no des del preventiu.",
+      "explanationsIncorrect": {
+        "A": "Aplica deu anys malgrat el règim quinquennal indicat.",
+        "B": "Compta cinc anys des de la revisió de manteniment equivocada.",
+        "D": "Pressuposa un cicle anual iniciat pel manteniment que no correspon al cas."
+      },
+      "source": "Aplicació didàctica: Fitxa de repàs del tema 17, apartats C–G. Marc de referència: RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-05, apartats 2, 3, 4.1 i 4.2: https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-5 · RD 614/2001, risc elèctric, art. 3: https://www.boe.es/buscar/act.php?id=BOE-A-2001-11881#a3",
+      "normativeReference": "RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-05, apartats 2, 3, 4.1 i 4.2; RD 614/2001, risc elèctric, art. 3",
+      "verificationStatus": "Aplicació pedagògica amb marc oficial consultat"
+    },
+    {
+      "id": "t17-acumulat-q29",
+      "topic": 17,
+      "conceptId": "t17-acumulat",
+      "lessonId": "t17-l05-fitxa-repas",
+      "lessonRef": "content/especific/tema-17/llicons/05-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "case-study",
+      "prompt": "Una empresa té categoria adequada i proposa un treballador autoritzat amb coneixements especialitzats per dos anys d’experiència elèctrica certificada. Quin matís és correcte?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Necessita més de dos anys perquè la igualtat no és suficient"
+        },
+        {
+          "key": "B",
+          "text": "Pot encaixar en la definició de qualificat, sense ampliar per això l’abast concret dels treballs autoritzats"
+        },
+        {
+          "key": "C",
+          "text": "No pot ser qualificat sense titulació universitària"
+        },
+        {
+          "key": "D",
+          "text": "La categoria de l’empresa ja autoritza qualsevol feina al treballador"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "El mínim és de dos anys certificats en aquesta via; l’autorització continua referida als treballs determinats.",
+      "explanationsIncorrect": {
+        "A": "L’annex I diu dos anys o més.",
+        "C": "L’experiència certificada és una de les vies previstes.",
+        "D": "L’habilitació empresarial i l’autorització individual no són equivalents."
+      },
+      "source": "Aplicació didàctica: Fitxa de repàs del tema 17, apartats C–G. Marc de referència: RD 614/2001, risc elèctric, annex I, punts 13 i 14: https://www.boe.es/buscar/act.php?id=BOE-A-2001-11881#ani · RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-03, apartats 3, 5 i 7: https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-3",
+      "normativeReference": "RD 614/2001, risc elèctric, annex I, punts 13 i 14; RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-03, apartats 3, 5 i 7",
+      "verificationStatus": "Aplicació pedagògica amb marc oficial consultat"
+    },
+    {
+      "id": "t17-acumulat-q30",
+      "topic": 17,
+      "conceptId": "t17-acumulat",
+      "lessonId": "t17-l05-fitxa-repas",
+      "lessonRef": "content/especific/tema-17/llicons/05-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "case-study",
+      "prompt": "Torna la llum normal a un auditori, però la funció d’evacuació continua pendent de valoració i hi ha dues contractistes. Quina proposta de recepció és més completa?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Mantenir pendent la funció de seguretat, comunicar-ne l’afectació, coordinar les empreses i demanar resultats abans de validar"
+        },
+        {
+          "key": "B",
+          "text": "Deixar la decisió d’ocupació exclusivament a qui factura la reparació"
+        },
+        {
+          "key": "C",
+          "text": "Validar tota la instal·lació perquè ja s’hi pot llegir"
+        },
+        {
+          "key": "D",
+          "text": "Posposar la informació entre empreses fins al certificat periòdic"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "La restitució normal és parcial i no elimina la necessitat de gestionar el risc i la concurrència.",
+      "explanationsIncorrect": {
+        "B": "La gestió del centre requereix valoració pròpia i informació tècnica suficient.",
+        "C": "La visibilitat ordinària no acredita la funció quan falla l’alimentació.",
+        "D": "La coordinació preventiva ha de respondre a la situació actual."
+      },
+      "source": "Aplicació didàctica: Fitxa de repàs del tema 17, apartats C–G. Marc de referència: RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-28, apartats 3.1 i 3.3.1: https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-28 · RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-03, apartats 3, 5 i 7: https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-3 · RD 171/2004, coordinació d’activitats empresarials, art. 4: https://www.boe.es/buscar/act.php?id=BOE-A-2004-1848#a4",
+      "normativeReference": "RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-28, apartats 3.1 i 3.3.1; RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT), ITC-BT-03, apartats 3, 5 i 7; RD 171/2004, coordinació d’activitats empresarials, art. 4",
+      "verificationStatus": "Aplicació pedagògica amb marc oficial consultat"
+    }
+  ]
+}

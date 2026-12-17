@@ -1,0 +1,445 @@
+{
+  "conceptId": "t13-l07-equipaments",
+  "topic": 13,
+  "questions": [
+    {
+      "id": "t13-l07-equipaments-q01",
+      "topic": 13,
+      "lessonId": "t13-l07-equipaments",
+      "conceptId": "t13-l07-equipaments",
+      "lessonRef": "content/especific/tema-13/llicons/07-equipaments.md",
+      "difficulty": "basic",
+      "questionType": "conceptual",
+      "prompt": "Quina adreça publica el directori per a «Escola Angeleta Ferrer»?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Plaça de Ventura Ametller, 1"
+        },
+        {
+          "key": "B",
+          "text": "Carrer de Ciutat Freta, 6"
+        },
+        {
+          "key": "C",
+          "text": "Carrer de Colòmbia, 15"
+        },
+        {
+          "key": "D",
+          "text": "Ronda de Rafael Estrany, 2"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "La fitxa d’equipament de Escola Angeleta Ferrer indica Plaça de Ventura Ametller, 1.",
+      "explanationsIncorrect": {
+        "B": "La fitxa d’equipament de Centre de Promoció Social indica Carrer de Ciutat Freta, 6.",
+        "C": "La fitxa d’equipament de Escola Germanes Bertomeu (educació primària) indica Carrer de Colòmbia, 15.",
+        "D": "La fitxa d’equipament de Escola Germanes Bertomeu (educació infantil) indica Ronda de Rafael Estrany, 2."
+      },
+      "source": "Equipaments · DS_EQUIP01 (EQU) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified",
+      "territoryIds": [
+        "e755e0123a9fd",
+        "e48a3e64e8888",
+        "ea3c59d89202a",
+        "ec6417a40223c"
+      ],
+      "relation": "addr"
+    },
+    {
+      "id": "t13-l07-equipaments-q02",
+      "topic": 13,
+      "lessonId": "t13-l07-equipaments",
+      "conceptId": "t13-l07-equipaments",
+      "lessonRef": "content/especific/tema-13/llicons/07-equipaments.md",
+      "difficulty": "basic",
+      "questionType": "conceptual",
+      "prompt": "Quin tipus concret indica el directori per a «Can Serra. Museu de Mataró»?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Centres Cívics"
+        },
+        {
+          "key": "B",
+          "text": "Ensenyament públic Infantil i Primària"
+        },
+        {
+          "key": "C",
+          "text": "Museus"
+        },
+        {
+          "key": "D",
+          "text": "Biblioteques"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "El directori classifica Can Serra. Museu de Mataró a Cultura i Oci, tipus «Museus».",
+      "explanationsIncorrect": {
+        "A": "El directori classifica Centre Cívic Rocafonda - El Palau a Centres Cívics i Socials, tipus «Centres Cívics».",
+        "B": "El directori classifica Escola Angeleta Ferrer a Educació, tipus «Ensenyament públic Infantil i Primària».",
+        "D": "El directori classifica Biblioteca Pública Pompeu Fabra a Cultura i Oci, tipus «Biblioteques»."
+      },
+      "source": "Equipaments · DS_EQUIP01 (EQU) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified",
+      "territoryIds": [
+        "eec27b2cb5224",
+        "e755e0123a9fd",
+        "e59b18e69cd2a",
+        "ed30d561407d8"
+      ],
+      "relation": "kind"
+    },
+    {
+      "id": "t13-l07-equipaments-q03",
+      "topic": 13,
+      "lessonId": "t13-l07-equipaments",
+      "conceptId": "t13-l07-equipaments",
+      "lessonRef": "content/especific/tema-13/llicons/07-equipaments.md",
+      "difficulty": "basic",
+      "questionType": "conceptual",
+      "prompt": "Quina d’aquestes fitxes correspon a Passatge de Can Bonminyó, 6?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Teatre Monumental"
+        },
+        {
+          "key": "B",
+          "text": "Centre de Promoció Social"
+        },
+        {
+          "key": "C",
+          "text": "Biblioteca Pública Pompeu Fabra"
+        },
+        {
+          "key": "D",
+          "text": "Escola Germanes Bertomeu (educació infantil)"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "La fitxa d’equipament de Biblioteca Pública Pompeu Fabra indica Passatge de Can Bonminyó, 6.",
+      "explanationsIncorrect": {
+        "A": "La fitxa d’equipament de Teatre Monumental indica La Riera, 169.",
+        "B": "La fitxa d’equipament de Centre de Promoció Social indica Carrer de Ciutat Freta, 6.",
+        "D": "La fitxa d’equipament de Escola Germanes Bertomeu (educació infantil) indica Ronda de Rafael Estrany, 2."
+      },
+      "source": "Equipaments · DS_EQUIP01 (EQU) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified",
+      "territoryIds": [
+        "e59b18e69cd2a",
+        "e48a3e64e8888",
+        "e8d8c6500ce6f",
+        "ec6417a40223c"
+      ],
+      "relation": "site"
+    },
+    {
+      "id": "t13-l07-equipaments-q04",
+      "topic": 13,
+      "lessonId": "t13-l07-equipaments",
+      "conceptId": "t13-l07-equipaments",
+      "lessonRef": "content/especific/tema-13/llicons/07-equipaments.md",
+      "difficulty": "intermediate",
+      "questionType": "conceptual",
+      "prompt": "Quin és el resultat complet del filtre espacial per a «Biblioteca Pública Antoni Comas»?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Cirera"
+        },
+        {
+          "key": "B",
+          "text": "El Palau-Escorxador"
+        },
+        {
+          "key": "C",
+          "text": "Cerdanyola"
+        },
+        {
+          "key": "D",
+          "text": "Pla d'en Boet"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "Biblioteca Pública Antoni Comas: el punt és dins de El Palau-Escorxador. És un resultat espacial, no una adscripció de servei.",
+      "explanationsIncorrect": {
+        "A": "Centre Cívic Cirera: el punt és dins de Cirera. És un resultat espacial, no una adscripció de servei.",
+        "C": "Escola Camí del Cros: el punt és dins de Cerdanyola. És un resultat espacial, no una adscripció de servei.",
+        "D": "Centre de Promoció Social: el punt és dins de Pla d'en Boet. És un resultat espacial, no una adscripció de servei."
+      },
+      "source": "Equipaments · DS_EQUIP01 (EQU) · Límit dels barris de Mataró (BAR) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified",
+      "territoryIds": [
+        "e62602a375ce6",
+        "ed0f04c76530c",
+        "e48a3e64e8888",
+        "e0336f26577c5"
+      ],
+      "relation": "zone"
+    },
+    {
+      "id": "t13-l07-equipaments-q05",
+      "topic": 13,
+      "lessonId": "t13-l07-equipaments",
+      "conceptId": "t13-l07-equipaments",
+      "lessonRef": "content/especific/tema-13/llicons/07-equipaments.md",
+      "difficulty": "intermediate",
+      "questionType": "conceptual",
+      "prompt": "En quina categoria del CSV consta «Centre de Promoció Social»?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Serveis socials"
+        },
+        {
+          "key": "B",
+          "text": "Cultura i Oci"
+        },
+        {
+          "key": "C",
+          "text": "Centres Cívics i Socials"
+        },
+        {
+          "key": "D",
+          "text": "Educació"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "El directori classifica Centre de Promoció Social a Serveis socials, tipus «Oficines de Serveis socials».",
+      "explanationsIncorrect": {
+        "B": "El directori classifica Can Serra. Museu de Mataró a Cultura i Oci, tipus «Museus».",
+        "C": "El directori classifica Centre Cívic Cirera a Centres Cívics i Socials, tipus «Centres Cívics».",
+        "D": "El directori classifica Escola Camí del Cros a Educació, tipus «Ensenyament públic Infantil i Primària»."
+      },
+      "source": "Equipaments · DS_EQUIP01 (EQU) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified",
+      "territoryIds": [
+        "e48a3e64e8888",
+        "eec27b2cb5224",
+        "e0336f26577c5",
+        "ed0f04c76530c"
+      ],
+      "relation": "class"
+    },
+    {
+      "id": "t13-l07-equipaments-q06",
+      "topic": 13,
+      "lessonId": "t13-l07-equipaments",
+      "conceptId": "t13-l07-equipaments",
+      "lessonRef": "content/especific/tema-13/llicons/07-equipaments.md",
+      "difficulty": "intermediate",
+      "questionType": "conceptual",
+      "prompt": "Quina d’aquestes fitxes correspon a Carrer de Nicolau Guañabens, 23?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Can Marfà. Museu de Mataró"
+        },
+        {
+          "key": "B",
+          "text": "Escola Germanes Bertomeu (educació infantil)"
+        },
+        {
+          "key": "C",
+          "text": "Teatre Monumental"
+        },
+        {
+          "key": "D",
+          "text": "Centre Cívic Molins"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "La fitxa d’equipament de Centre Cívic Molins indica Carrer de Nicolau Guañabens, 23.",
+      "explanationsIncorrect": {
+        "A": "La fitxa d’equipament de Can Marfà. Museu de Mataró indica Passatge de Can Marfà, 1.",
+        "B": "La fitxa d’equipament de Escola Germanes Bertomeu (educació infantil) indica Ronda de Rafael Estrany, 2.",
+        "C": "La fitxa d’equipament de Teatre Monumental indica La Riera, 169."
+      },
+      "source": "Equipaments · DS_EQUIP01 (EQU) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified",
+      "territoryIds": [
+        "ecdba5bf02144",
+        "ec6417a40223c",
+        "e8d8c6500ce6f",
+        "e8a8d5b44a8f4"
+      ],
+      "relation": "site"
+    },
+    {
+      "id": "t13-l07-equipaments-q07",
+      "topic": 13,
+      "lessonId": "t13-l07-equipaments",
+      "conceptId": "t13-l07-equipaments",
+      "lessonRef": "content/especific/tema-13/llicons/07-equipaments.md",
+      "difficulty": "intermediate",
+      "questionType": "case-study",
+      "prompt": "Quina adreça publica el directori per a «Teatre Monumental»?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Plaça de Ventura Ametller, 1"
+        },
+        {
+          "key": "B",
+          "text": "Carrer de Ciutat Freta, 6"
+        },
+        {
+          "key": "C",
+          "text": "Carrer de Colòmbia, 15"
+        },
+        {
+          "key": "D",
+          "text": "La Riera, 169"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "La fitxa d’equipament de Teatre Monumental indica La Riera, 169.",
+      "explanationsIncorrect": {
+        "A": "La fitxa d’equipament de Escola Angeleta Ferrer indica Plaça de Ventura Ametller, 1.",
+        "B": "La fitxa d’equipament de Centre de Promoció Social indica Carrer de Ciutat Freta, 6.",
+        "C": "La fitxa d’equipament de Escola Germanes Bertomeu (educació primària) indica Carrer de Colòmbia, 15."
+      },
+      "source": "Equipaments · DS_EQUIP01 (EQU) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified",
+      "territoryIds": [
+        "e8d8c6500ce6f",
+        "e48a3e64e8888",
+        "ea3c59d89202a",
+        "e755e0123a9fd"
+      ],
+      "relation": "addr"
+    },
+    {
+      "id": "t13-l07-equipaments-q08",
+      "topic": 13,
+      "lessonId": "t13-l07-equipaments",
+      "conceptId": "t13-l07-equipaments",
+      "lessonRef": "content/especific/tema-13/llicons/07-equipaments.md",
+      "difficulty": "advanced",
+      "questionType": "case-study",
+      "prompt": "Quina distinció evita enviar l’avís de Germanes Bertomeu al portal equivocat?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Infantil a Colòmbia i primària a Rafael Estrany"
+        },
+        {
+          "key": "B",
+          "text": "Infantil a Rafael Estrany, 2 i primària a Colòmbia, 15"
+        },
+        {
+          "key": "C",
+          "text": "Ambdues a Colòmbia, 15"
+        },
+        {
+          "key": "D",
+          "text": "Ambdues al Camí del Mig, 1"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "La denominació de cada fitxa especifica l’etapa.",
+      "explanationsIncorrect": {
+        "A": "Inverteix les dues seus.",
+        "C": "L’adreça d’infantil és diferent.",
+        "D": "És una altra escola."
+      },
+      "source": "Equipaments · DS_EQUIP01 (EQU) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "t13-l07-equipaments-q09",
+      "topic": 13,
+      "lessonId": "t13-l07-equipaments",
+      "conceptId": "t13-l07-equipaments",
+      "lessonRef": "content/especific/tema-13/llicons/07-equipaments.md",
+      "difficulty": "advanced",
+      "questionType": "case-study",
+      "prompt": "Quines dues fitxes de tipus Museus obliguen a precisar la seu del Museu de Mataró?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Antoni Comas i Can Marfà"
+        },
+        {
+          "key": "B",
+          "text": "Can Serra i Can Marfà"
+        },
+        {
+          "key": "C",
+          "text": "Can Serra i Teatre Monumental"
+        },
+        {
+          "key": "D",
+          "text": "Pompeu Fabra i Antoni Comas"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "Totes dues són fitxes de museu d’aquesta institució.",
+      "explanationsIncorrect": {
+        "A": "La primera és una biblioteca.",
+        "C": "El teatre figura a Arts escèniques.",
+        "D": "Són biblioteques."
+      },
+      "source": "Equipaments · DS_EQUIP01 (EQU) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "t13-l07-equipaments-q10",
+      "topic": 13,
+      "lessonId": "t13-l07-equipaments",
+      "conceptId": "t13-l07-equipaments",
+      "lessonRef": "content/especific/tema-13/llicons/07-equipaments.md",
+      "difficulty": "advanced",
+      "questionType": "case-study",
+      "prompt": "Quina afirmació sobre Josep Puig i Cadafalch, 101 és coherent amb el directori?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "OSAI és la fitxa d’una escola"
+        },
+        {
+          "key": "B",
+          "text": "És la seu del Centre de Promoció Social"
+        },
+        {
+          "key": "C",
+          "text": "Benestar Social i OSAI són el mateix registre"
+        },
+        {
+          "key": "D",
+          "text": "OSAI i Benestar Social hi consten en categories diferents"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Serveis socials i Administració municipal respectivament.",
+      "explanationsIncorrect": {
+        "A": "És una oficina de serveis socials.",
+        "B": "Aquest centre figura a Ciutat Freta, 6.",
+        "C": "El directori els diferencia."
+      },
+      "source": "Equipaments · DS_EQUIP01 (EQU) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified"
+    }
+  ]
+}

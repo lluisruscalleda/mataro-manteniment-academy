@@ -1,0 +1,56 @@
+{
+  "conceptId": "t09-l04-casos-manteniment",
+  "topic": 9,
+  "cards": [
+    {
+      "id": "t09-l04-fc01",
+      "topic": 9,
+      "lessonId": "t09-l04",
+      "front": "Informe",
+      "back": "Informació pública. No és un secret general d'instal·lació.",
+      "tags": [
+        "tema-9"
+      ]
+    },
+    {
+      "id": "t09-l04-fc02",
+      "topic": 9,
+      "lessonId": "t09-l04",
+      "front": "Foto",
+      "back": "La cara reconeixible és dada personal.",
+      "tags": [
+        "tema-9"
+      ]
+    },
+    {
+      "id": "t09-l04-fc03",
+      "topic": 9,
+      "lessonId": "t09-l04",
+      "front": "Salut",
+      "back": "Article 23. No va amb la relació de llocs.",
+      "tags": [
+        "tema-9"
+      ]
+    },
+    {
+      "id": "t09-l04-fc04",
+      "topic": 9,
+      "lessonId": "t09-l04",
+      "front": "Seguretat",
+      "back": "Límit motivat. No és un secret de tots els plànols.",
+      "tags": [
+        "tema-9"
+      ]
+    },
+    {
+      "id": "t09-l04-fc05",
+      "topic": 9,
+      "lessonId": "t09-l04",
+      "front": "Qui resol",
+      "back": "Article 32.b. La norma de Mataró no s'ha llegida.",
+      "tags": [
+        "tema-9"
+      ]
+    }
+  ]
+}

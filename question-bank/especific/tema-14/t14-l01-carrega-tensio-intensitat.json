@@ -1,0 +1,396 @@
+{
+  "conceptId": "t14-l01-carrega-tensio-intensitat",
+  "topic": 14,
+  "questions": [
+    {
+      "id": "t14-l01-carrega-tensio-intensitat-q01",
+      "topic": 14,
+      "lessonId": "t14-l01-carrega-tensio-intensitat",
+      "conceptId": "t14-l01-carrega-tensio-intensitat",
+      "lessonRef": "content/especific/tema-14/llicons/01-carrega-tensio-intensitat.md",
+      "difficulty": "basic",
+      "questionType": "conceptual",
+      "prompt": "Quina dada indica el ritme de pas de càrrega per una secció?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Tensió"
+        },
+        {
+          "key": "B",
+          "text": "Càrrega"
+        },
+        {
+          "key": "C",
+          "text": "Intensitat"
+        },
+        {
+          "key": "D",
+          "text": "Energia"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "És càrrega neta per unitat de temps.",
+      "explanationsIncorrect": {
+        "A": "Compara energia per càrrega entre punts.",
+        "B": "Compta la quantitat, sense dividir pel temps.",
+        "D": "Mesura la transferència, no el flux de càrrega."
+      },
+      "source": "OpenStax, College Physics 2e, §20.1 https://openstax.org/books/college-physics-2e/pages/20-1-current",
+      "normativeReference": null,
+      "verificationStatus": "Font tècnica consultada; exercici propi."
+    },
+    {
+      "id": "t14-l01-carrega-tensio-intensitat-q02",
+      "topic": 14,
+      "lessonId": "t14-l01-carrega-tensio-intensitat",
+      "conceptId": "t14-l01-carrega-tensio-intensitat",
+      "lessonRef": "content/especific/tema-14/llicons/01-carrega-tensio-intensitat.md",
+      "difficulty": "basic",
+      "questionType": "conceptual",
+      "prompt": "Com es llegeix físicament un volt?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Un coulomb per joule"
+        },
+        {
+          "key": "B",
+          "text": "Un joule per segon"
+        },
+        {
+          "key": "C",
+          "text": "Un coulomb per segon"
+        },
+        {
+          "key": "D",
+          "text": "Un joule per coulomb"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "La diferència de potencial és energia per càrrega.",
+      "explanationsIncorrect": {
+        "A": "És la relació inversa de la demanada.",
+        "B": "Això és un watt de potència.",
+        "C": "Aquesta és la definició d'ampere."
+      },
+      "source": "OpenStax, College Physics 2e, §19.1 https://openstax.org/books/college-physics-2e/pages/19-1-electric-potential-energy-potential-difference; NIST SP 811, cap. 4, unitats SI i prefixos https://www.nist.gov/pml/special-publication-811/nist-guide-si-chapter-4-two-classes-si-units-and-si-prefixes",
+      "normativeReference": null,
+      "verificationStatus": "Font tècnica consultada; exercici propi."
+    },
+    {
+      "id": "t14-l01-carrega-tensio-intensitat-q03",
+      "topic": 14,
+      "lessonId": "t14-l01-carrega-tensio-intensitat",
+      "conceptId": "t14-l01-carrega-tensio-intensitat",
+      "lessonRef": "content/especific/tema-14/llicons/01-carrega-tensio-intensitat.md",
+      "difficulty": "basic",
+      "questionType": "conceptual",
+      "prompt": "En un conductor metàl·lic, el desplaçament net dels electrons és cap a la dreta. Quin és el sentit convencional del corrent?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Nul perquè la càrrega és negativa"
+        },
+        {
+          "key": "B",
+          "text": "Depèn del nombre de segons observats"
+        },
+        {
+          "key": "C",
+          "text": "Cap a l'esquerra"
+        },
+        {
+          "key": "D",
+          "text": "Cap a la dreta"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Els portadors negatius es mouen en sentit contrari al convencional.",
+      "explanationsIncorrect": {
+        "A": "El signe inverteix el sentit, no anul·la el flux.",
+        "B": "El sentit del desplaçament net ja està especificat.",
+        "D": "Això correspondria a portadors positius."
+      },
+      "source": "OpenStax, College Physics 2e, §20.1 https://openstax.org/books/college-physics-2e/pages/20-1-current",
+      "normativeReference": null,
+      "verificationStatus": "Font tècnica consultada; exercici propi."
+    },
+    {
+      "id": "t14-l01-carrega-tensio-intensitat-q04",
+      "topic": 14,
+      "lessonId": "t14-l01-carrega-tensio-intensitat",
+      "conceptId": "t14-l01-carrega-tensio-intensitat",
+      "lessonRef": "content/especific/tema-14/llicons/01-carrega-tensio-intensitat.md",
+      "difficulty": "intermediate",
+      "questionType": "case-study",
+      "prompt": "Un visor marca 0,035 A. Quina lectura en mil·liamperes conserva el valor?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "3,5 mA"
+        },
+        {
+          "key": "B",
+          "text": "35 mA"
+        },
+        {
+          "key": "C",
+          "text": "0,000035 mA"
+        },
+        {
+          "key": "D",
+          "text": "350 mA"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "Cada ampere conté mil mil·liamperes.",
+      "explanationsIncorrect": {
+        "A": "S'ha multiplicat per cent.",
+        "C": "S'ha dividit per mil en sentit contrari.",
+        "D": "Corresponen a 0,35 A."
+      },
+      "source": "NIST, Metric (SI) Prefixes https://www.nist.gov/pml/owm/metric-si-prefixes",
+      "normativeReference": null,
+      "verificationStatus": "Font tècnica consultada; exercici propi."
+    },
+    {
+      "id": "t14-l01-carrega-tensio-intensitat-q05",
+      "topic": 14,
+      "lessonId": "t14-l01-carrega-tensio-intensitat",
+      "conceptId": "t14-l01-carrega-tensio-intensitat",
+      "lessonRef": "content/especific/tema-14/llicons/01-carrega-tensio-intensitat.md",
+      "difficulty": "intermediate",
+      "questionType": "case-study",
+      "prompt": "Una secció registra 90 C en un minut i mig. Quin és el corrent mitjà?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "1 A"
+        },
+        {
+          "key": "B",
+          "text": "135 A"
+        },
+        {
+          "key": "C",
+          "text": "60 A"
+        },
+        {
+          "key": "D",
+          "text": "1,5 A"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Un minut i mig són 90 s: 90/90 = 1.",
+      "explanationsIncorrect": {
+        "B": "El temps ha de dividir la càrrega, no multiplicar-la.",
+        "C": "S'han fet servir minuts en comptes de segons.",
+        "D": "S'ha comptat només un minut."
+      },
+      "source": "OpenStax, College Physics 2e, §20.1 https://openstax.org/books/college-physics-2e/pages/20-1-current",
+      "normativeReference": null,
+      "verificationStatus": "Font tècnica consultada; exercici propi."
+    },
+    {
+      "id": "t14-l01-carrega-tensio-intensitat-q06",
+      "topic": 14,
+      "lessonId": "t14-l01-carrega-tensio-intensitat",
+      "conceptId": "t14-l01-carrega-tensio-intensitat",
+      "lessonRef": "content/especific/tema-14/llicons/01-carrega-tensio-intensitat.md",
+      "difficulty": "intermediate",
+      "questionType": "case-study",
+      "prompt": "Una càrrega de +4 C augmenta la seva energia potencial en 20 J. Quin és el potencial final menys l'inicial?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "+5 V"
+        },
+        {
+          "key": "B",
+          "text": "+0,2 V"
+        },
+        {
+          "key": "C",
+          "text": "+80 V"
+        },
+        {
+          "key": "D",
+          "text": "−5 V"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "El canvi positiu es divideix per +4 C.",
+      "explanationsIncorrect": {
+        "B": "S'ha fet el quocient invers.",
+        "C": "El producte de joules per coulombs no dona volts.",
+        "D": "S'ha invertit l'ordre dels punts."
+      },
+      "source": "OpenStax, College Physics 2e, §19.1 https://openstax.org/books/college-physics-2e/pages/19-1-electric-potential-energy-potential-difference",
+      "normativeReference": null,
+      "verificationStatus": "Font tècnica consultada; exercici propi."
+    },
+    {
+      "id": "t14-l01-carrega-tensio-intensitat-q07",
+      "topic": 14,
+      "lessonId": "t14-l01-carrega-tensio-intensitat",
+      "conceptId": "t14-l01-carrega-tensio-intensitat",
+      "lessonRef": "content/especific/tema-14/llicons/01-carrega-tensio-intensitat.md",
+      "difficulty": "intermediate",
+      "questionType": "case-study",
+      "prompt": "Quina càrrega neta desplaça un corrent constant de 1,5 mA durant 2 s?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "0,75 mC"
+        },
+        {
+          "key": "B",
+          "text": "3 mC"
+        },
+        {
+          "key": "C",
+          "text": "0,003 mC"
+        },
+        {
+          "key": "D",
+          "text": "3 C"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "1,5 mA per 2 s dona 3 mil·licoulombs.",
+      "explanationsIncorrect": {
+        "A": "S'ha dividit pel temps en lloc de multiplicar.",
+        "C": "S'ha convertit dues vegades el prefix.",
+        "D": "S'ha omès el prefix mil·li."
+      },
+      "source": "OpenStax, College Physics 2e, §20.1 https://openstax.org/books/college-physics-2e/pages/20-1-current; NIST, Metric (SI) Prefixes https://www.nist.gov/pml/owm/metric-si-prefixes",
+      "normativeReference": null,
+      "verificationStatus": "Font tècnica consultada; exercici propi."
+    },
+    {
+      "id": "t14-l01-carrega-tensio-intensitat-q08",
+      "topic": 14,
+      "lessonId": "t14-l01-carrega-tensio-intensitat",
+      "conceptId": "t14-l01-carrega-tensio-intensitat",
+      "lessonRef": "content/especific/tema-14/llicons/01-carrega-tensio-intensitat.md",
+      "difficulty": "advanced",
+      "questionType": "case-study",
+      "prompt": "Un comptador amb signe registra +12 C en 3 s i −8 C en els 5 s següents. Quin és el corrent mitjà amb signe?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "−0,5 A"
+        },
+        {
+          "key": "B",
+          "text": "+2,5 A"
+        },
+        {
+          "key": "C",
+          "text": "+0,5 A"
+        },
+        {
+          "key": "D",
+          "text": "+1,2 A"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "El saldo és 4 C en 8 s.",
+      "explanationsIncorrect": {
+        "A": "El primer tram aporta més càrrega positiva que la negativa del segon.",
+        "B": "S'han sumat mòduls, no càrrega neta.",
+        "D": "És la semisuma dels corrents, però els trams duren diferent."
+      },
+      "source": "OpenStax, College Physics 2e, §20.1 https://openstax.org/books/college-physics-2e/pages/20-1-current",
+      "normativeReference": null,
+      "verificationStatus": "Font tècnica consultada; exercici propi."
+    },
+    {
+      "id": "t14-l01-carrega-tensio-intensitat-q09",
+      "topic": 14,
+      "lessonId": "t14-l01-carrega-tensio-intensitat",
+      "conceptId": "t14-l01-carrega-tensio-intensitat",
+      "lessonRef": "content/especific/tema-14/llicons/01-carrega-tensio-intensitat.md",
+      "difficulty": "advanced",
+      "questionType": "case-study",
+      "prompt": "Dos acumuladors virtuals cedeixen 2 Ah cadascun a tensions constants de 6 i 12 V. Què els diferencia?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "L'energia és idèntica perquè els Ah coincideixen"
+        },
+        {
+          "key": "B",
+          "text": "El primer lliura el doble d'energia"
+        },
+        {
+          "key": "C",
+          "text": "El segon lliura el doble de càrrega"
+        },
+        {
+          "key": "D",
+          "text": "El segon lliura el doble d'energia"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "A igual càrrega, l'energia és proporcional a la tensió.",
+      "explanationsIncorrect": {
+        "A": "Falta multiplicar cada càrrega per la seva tensió.",
+        "B": "A igual càrrega, abaixar la tensió redueix l'energia.",
+        "C": "Tots dos han cedit els mateixos Ah."
+      },
+      "source": "OpenStax, College Physics 2e, §20.1 https://openstax.org/books/college-physics-2e/pages/20-1-current; OpenStax, College Physics 2e, §20.4 https://openstax.org/books/college-physics-2e/pages/20-4-electric-power-and-energy",
+      "normativeReference": null,
+      "verificationStatus": "Font tècnica consultada; exercici propi."
+    },
+    {
+      "id": "t14-l01-carrega-tensio-intensitat-q10",
+      "topic": 14,
+      "lessonId": "t14-l01-carrega-tensio-intensitat",
+      "conceptId": "t14-l01-carrega-tensio-intensitat",
+      "lessonRef": "content/especific/tema-14/llicons/01-carrega-tensio-intensitat.md",
+      "difficulty": "advanced",
+      "questionType": "case-study",
+      "prompt": "Un informe afirma que 2 A constants durant 5 s, amb caiguda de 9 V, transfereixen 18 J. Quina correcció cal fer?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Són 90 J"
+        },
+        {
+          "key": "B",
+          "text": "Són 18 J independentment del temps"
+        },
+        {
+          "key": "C",
+          "text": "Són 10 J"
+        },
+        {
+          "key": "D",
+          "text": "Són 45 J"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Passen 10 C i cadascun cedeix 9 J.",
+      "explanationsIncorrect": {
+        "B": "18 és la potència en watts, no l'energia de 5 s.",
+        "C": "El producte de corrent i temps dona coulombs, no joules.",
+        "D": "Només s'han multiplicat els volts pels segons."
+      },
+      "source": "OpenStax, College Physics 2e, §20.1 https://openstax.org/books/college-physics-2e/pages/20-1-current; OpenStax, College Physics 2e, §19.1 https://openstax.org/books/college-physics-2e/pages/19-1-electric-potential-energy-potential-difference",
+      "normativeReference": null,
+      "verificationStatus": "Font tècnica consultada; exercici propi."
+    }
+  ]
+}

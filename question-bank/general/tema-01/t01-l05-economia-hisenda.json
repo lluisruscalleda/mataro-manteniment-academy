@@ -1,0 +1,277 @@
+{
+  "conceptId": "t01-l05-economia-hisenda",
+  "topic": 1,
+  "lessonId": "t01-l05-economia-hisenda",
+  "questions": [
+    {
+      "id": "t01-l05-q01",
+      "topic": 1,
+      "lessonId": "t01-l05-economia-hisenda",
+      "block": "general",
+      "questionType": "normative",
+      "difficulty": "basic",
+      "prompt": "Què disposa l'article 128 sobre la riquesa i la iniciativa pública?",
+      "options": [
+        { "key": "A", "text": "La riquesa privada queda fora de l'interès general i l'Estat no pot reservar-se cap servei." },
+        { "key": "B", "text": "Tota la riquesa del país, sigui quina sigui la titularitat, està subordinada a l'interès general. Es reconeix la iniciativa pública i, mitjançant llei, es poden reservar al sector públic recursos o serveis essencials." },
+        { "key": "C", "text": "Només la riquesa de titularitat pública està subordinada a l'interès general." },
+        { "key": "D", "text": "La reserva de serveis essencials la pot acordar qualsevol ens local sense llei." }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "L'article 128.1 subordina tota la riquesa a l'interès general. L'article 128.2 reconeix la iniciativa pública i exigeix llei per a la reserva i per a la intervenció d'empreses.",
+      "explanationsIncorrect": {
+        "A": "El precepte diu el contrari: la subordinació no depèn de la titularitat, i la reserva al sector públic és possible mitjançant llei.",
+        "C": "La fórmula és «sigui quina sigui la titularitat». Inclou la riquesa privada.",
+        "D": "La reserva i la intervenció exigeixen llei, no un acord local."
+      },
+      "source": "BOE-A-1978-31229, article 128, text consolidat consultat el 16/12/2026",
+      "normativeReference": "Article 128 de la Constitució espanyola",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t01-l05-q02",
+      "topic": 1,
+      "lessonId": "t01-l05-economia-hisenda",
+      "block": "general",
+      "questionType": "normative",
+      "difficulty": "basic",
+      "prompt": "Quins béns són, en tot cas, de domini públic estatal segons l'article 132.2?",
+      "options": [
+        { "key": "A", "text": "Els carrers municipals, els edificis de l'Ajuntament i els parcs locals." },
+        { "key": "B", "text": "Només el patrimoni nacional, que el precepte identifica amb les platges." },
+        { "key": "C", "text": "Tots els boscos i tots els rius, sense excepció." },
+        { "key": "D", "text": "La zona maritimoterrestre, les platges, el mar territorial i els recursos naturals de la zona econòmica i la plataforma continental." }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "L'article 132.2 declara aquests béns de domini públic estatal en tot cas, a més dels que determini la llei. El règim s'inspira en la inalienabilitat, la imprescriptibilitat i la inembargabilitat.",
+      "explanationsIncorrect": {
+        "A": "Els béns municipals no són la llista de l'article 132.2. Aquest apartat és de domini públic estatal.",
+        "B": "El patrimoni nacional el regula l'article 132.3, a part. No s'identifica amb les platges.",
+        "C": "Boscos i rius no figuren en la llista tancada de l'apartat 2."
+      },
+      "source": "BOE-A-1978-31229, article 132.2, text consolidat consultat el 16/12/2026",
+      "normativeReference": "Article 132.2 de la Constitució espanyola",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t01-l05-q03",
+      "topic": 1,
+      "lessonId": "t01-l05-economia-hisenda",
+      "block": "general",
+      "questionType": "normative",
+      "difficulty": "basic",
+      "prompt": "Qui elabora i qui aprova els pressupostos generals de l'Estat?",
+      "options": [
+        { "key": "A", "text": "Els elabora el Govern i els examinen, esmenen i aproven les Corts Generals. Tenen caràcter anual." },
+        { "key": "B", "text": "Els elabora i els aprova el Govern. Les Corts només en reben compte." },
+        { "key": "C", "text": "Els elabora el Tribunal de Comptes i els aprova el Senat en solitari." },
+        { "key": "D", "text": "Els aprova cada ajuntament per al seu municipi, perquè l'article 134 és el pressupost local." }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "L'article 134.1 separa l'elaboració, que és del Govern, de l'examen, l'esmena i l'aprovació, que són de les Corts. L'article 134.2 els dona caràcter anual.",
+      "explanationsIncorrect": {
+        "B": "El Govern no els aprova. Aquesta funció és de les Corts.",
+        "C": "El Tribunal de Comptes fiscalitza els comptes, article 136. No elabora la llei de pressupostos.",
+        "D": "L'article 134 parla dels pressupostos generals de l'Estat. El pressupost municipal és el tema 11, no aquest precepte."
+      },
+      "source": "BOE-A-1978-31229, article 134.1 i 134.2, text consolidat consultat el 16/12/2026",
+      "normativeReference": "Article 134 de la Constitució espanyola",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t01-l05-q04",
+      "topic": 1,
+      "lessonId": "t01-l05-economia-hisenda",
+      "block": "general",
+      "questionType": "normative",
+      "difficulty": "intermediate",
+      "prompt": "Què passa si la llei de pressupostos no s'aprova abans del primer dia de l'exercici, i què no pot fer aquesta llei amb els tributs?",
+      "options": [
+        { "key": "A", "text": "L'Estat es queda sense pressupost i la llei, quan s'aprovi, ha de crear tots els tributs de l'any." },
+        { "key": "B", "text": "Cal un reial decret perquè continuïn els pressupostos vells, i la llei de pressupostos pot crear tributs nous." },
+        { "key": "C", "text": "Els pressupostos de l'exercici anterior es prorroguen automàticament fins a l'aprovació dels nous. La llei de pressupostos no pot crear tributs. Els pot modificar quan una llei tributària substantiva ho prevegi." },
+        { "key": "D", "text": "Es prorroguen només les despeses de personal, i la llei de pressupostos pot suprimir tributs sense cap altra llei." }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "L'article 134.4 disposa la pròrroga automàtica. L'article 134.7 prohibeix crear tributs i només permet modificar-los quan ho prevegi una llei tributària substantiva.",
+      "explanationsIncorrect": {
+        "A": "No hi ha buit pressupostari: la pròrroga és automàtica. I la llei de pressupostos no crea tributs.",
+        "B": "No cal un decret per prorrogar. La creació de tributs està prohibida a la llei de pressupostos.",
+        "D": "La pròrroga afecta els pressupostos de l'exercici anterior, no només les despeses de personal. El precepte no autoritza a suprimir tributs lliurement."
+      },
+      "source": "BOE-A-1978-31229, article 134.4 i 134.7, text consolidat consultat el 16/12/2026",
+      "normativeReference": "Article 134 de la Constitució espanyola",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t01-l05-q05",
+      "topic": 1,
+      "lessonId": "t01-l05-economia-hisenda",
+      "block": "general",
+      "questionType": "normative",
+      "difficulty": "intermediate",
+      "prompt": "Quan necessita conformitat del Govern una iniciativa parlamentària sobre els pressupostos?",
+      "options": [
+        { "key": "A", "text": "Sempre que qualsevol diputat vulgui parlar del pressupost, encara que no en canviï les xifres." },
+        { "key": "B", "text": "Quan una proposició o una esmena suposi augment dels crèdits o disminució dels ingressos pressupostaris." },
+        { "key": "C", "text": "Només si rebaixa la despesa i augmenta els ingressos." },
+        { "key": "D", "text": "Mai. L'article 134 prohibeix al Govern opinar sobre les esmenes." }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "L'article 134.6 condiciona la tramitació d'aquestes proposicions i esmenes a la conformitat del Govern. No és una prohibició de tota esmena.",
+      "explanationsIncorrect": {
+        "A": "La conformitat no es demana per al simple debat, sinó per a l'augment de crèdits o la disminució d'ingressos.",
+        "C": "És el supòsit invers. Rebaixar despesa o apujar ingressos no és el que l'apartat 6 sotmet a conformitat.",
+        "D": "L'apartat 6 atribueix precisament al Govern aquesta conformitat. L'apartat 5, a més, li permet presentar projectes que augmentin la despesa o rebaixin els ingressos del mateix exercici."
+      },
+      "source": "BOE-A-1978-31229, article 134.6, text consolidat consultat el 16/12/2026",
+      "normativeReference": "Article 134.6 de la Constitució espanyola",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t01-l05-q06",
+      "topic": 1,
+      "lessonId": "t01-l05-economia-hisenda",
+      "block": "general",
+      "questionType": "normative",
+      "difficulty": "intermediate",
+      "prompt": "Què exigeix l'article 135.2 a les entitats locals, a diferència de l'Estat i de les comunitats autònomes?",
+      "options": [
+        { "key": "A", "text": "El mateix dèficit estructural màxim que fixi la Unió Europea per als estats membres." },
+        { "key": "B", "text": "No tenir cap pressupost, perquè l'estabilitat només obliga l'Estat." },
+        { "key": "C", "text": "Presentar superàvit, en un percentatge que l'article 135 fixa en el tres per cent." },
+        { "key": "D", "text": "Presentar equilibri pressupostari. El dèficit estructural màxim, en relació amb el producte interior brut, el fixa una llei orgànica per a l'Estat i les comunitats autònomes." }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "L'article 135.2 distingeix el dèficit estructural de l'Estat i de les comunitats, que no pot passar dels marges que fixi la llei orgànica, de l'equilibri pressupostari que han de presentar les entitats locals.",
+      "explanationsIncorrect": {
+        "A": "Aquest marge és el de l'Estat i de les comunitats, no el de les entitats locals.",
+        "B": "L'article 135.1 imposa l'estabilitat a totes les administracions. No dispensa les locals de tenir pressupost.",
+        "C": "L'article no diu superàvit ni cap percentatge. El tres per cent no és en aquest precepte. La llei orgànica i el Tractat no s'han obert per citar-ne xifres."
+      },
+      "source": "BOE-A-1978-31229, article 135.2, text consolidat consultat el 16/12/2026",
+      "normativeReference": "Article 135.2 de la Constitució espanyola",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t01-l05-q07",
+      "topic": 1,
+      "lessonId": "t01-l05-economia-hisenda",
+      "block": "general",
+      "questionType": "normative",
+      "difficulty": "intermediate",
+      "prompt": "En quins casos es poden superar els límits de dèficit estructural i de deute de l'article 135.4?",
+      "options": [
+        { "key": "A", "text": "En cas de catàstrofes naturals, recessió econòmica o emergència extraordinària fora del control de l'Estat que perjudiqui considerablement la situació financera o la sostenibilitat econòmica o social, apreciades per la majoria absoluta dels membres del Congrés." },
+        { "key": "B", "text": "Quan ho decideixi el Govern per decret llei, sense el Congrés." },
+        { "key": "C", "text": "Quan ho apreciï la majoria simple del Senat, per qualsevol motiu d'interès local." },
+        { "key": "D", "text": "Només en temps de guerra, i la decisió correspon al Rei." }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "L'article 135.4 tanca els supòsits i atribueix l'apreciació a la majoria absoluta dels membres del Congrés dels Diputats.",
+      "explanationsIncorrect": {
+        "B": "El Govern no aprecia sol aquests supòsits. El precepte exigeix la majoria absoluta dels membres del Congrés.",
+        "C": "Ni la cambra ni la majoria ni els motius coincideixen amb l'article 135.4.",
+        "D": "La guerra no és el supòsit de l'apartat 4, i el Rei no n'és l'òrgan."
+      },
+      "source": "BOE-A-1978-31229, article 135.4, text consolidat consultat el 16/12/2026",
+      "normativeReference": "Article 135.4 de la Constitució espanyola",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t01-l05-q08",
+      "topic": 1,
+      "lessonId": "t01-l05-economia-hisenda",
+      "block": "general",
+      "questionType": "normative",
+      "difficulty": "advanced",
+      "prompt": "Com es reparteix la potestat d'establir tributs entre l'article 133.1 i l'article 133.2?",
+      "options": [
+        { "key": "A", "text": "La potestat originària és de les comunitats autònomes i l'Estat només en percep la recaptació." },
+        { "key": "B", "text": "Només les Corts poden exigir tributs. Les corporacions locals no en poden establir cap." },
+        { "key": "C", "text": "La potestat originària correspon exclusivament a l'Estat, mitjançant llei. Les comunitats autònomes i les corporacions locals poden establir i exigir tributs d'acord amb la Constitució i les lleis." },
+        { "key": "D", "text": "Els tributs els crea la llei de pressupostos i no cal cap altra llei." }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "L'apartat 1 reserva a l'Estat la potestat originària. L'apartat 2 obre a les comunitats i a les corporacions locals l'establiment i l'exigència, dins la Constitució i les lleis. L'article 134.7 impedeix que la llei de pressupostos creï tributs.",
+      "explanationsIncorrect": {
+        "A": "La potestat originària no és de les comunitats. És exclusiva de l'Estat.",
+        "B": "L'article 133.2 diu el contrari: les corporacions locals poden establir i exigir tributs d'acord amb la Constitució i les lleis.",
+        "D": "L'article 134.7 prohibeix a la llei de pressupostos crear tributs. L'article 133.3 exigeix llei per a tot benefici fiscal que afecti els tributs de l'Estat."
+      },
+      "source": "BOE-A-1978-31229, article 133, text consolidat consultat el 16/12/2026",
+      "normativeReference": "Article 133 de la Constitució espanyola",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t01-l05-q09",
+      "topic": 1,
+      "lessonId": "t01-l05-economia-hisenda",
+      "block": "general",
+      "questionType": "normative",
+      "difficulty": "advanced",
+      "prompt": "De qui depèn el Tribunal de Comptes i quin estatut tenen els seus membres?",
+      "options": [
+        { "key": "A", "text": "Depèn del Govern i els membres tenen la mateixa responsabilitat política que els ministres." },
+        { "key": "B", "text": "Depèn directament de les Corts Generals. Els membres tenen la mateixa independència i inamovibilitat, i les mateixes incompatibilitats, que els jutges." },
+        { "key": "C", "text": "És una sala del Tribunal Constitucional i els membres es renoven per terços cada tres anys." },
+        { "key": "D", "text": "Depèn del Consell General del Poder Judicial i no informa les Corts." }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "L'article 136.1 el fa dependre directament de les Corts. L'article 136.3 equipara els membres als jutges en independència, inamovibilitat i incompatibilitats. La composició la remet a una llei orgànica que no s'ha obert.",
+      "explanationsIncorrect": {
+        "A": "No depèn del Govern. La dependència és de les Corts, i l'estatut dels membres no és el dels ministres.",
+        "C": "No és una sala del Tribunal Constitucional. La renovació per terços és la dels membres del Constitucional, article 159.3, no la del Tribunal de Comptes.",
+        "D": "No depèn del Consell General del Poder Judicial. L'article 136.2 l'obliga a remetre a les Corts un informe anual."
+      },
+      "source": "BOE-A-1978-31229, article 136, text consolidat consultat el 16/12/2026",
+      "normativeReference": "Article 136 de la Constitució espanyola",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t01-l05-q10",
+      "topic": 1,
+      "lessonId": "t01-l05-economia-hisenda",
+      "block": "general",
+      "questionType": "normative",
+      "difficulty": "advanced",
+      "prompt": "Quina afirmació separa bé l'article 134, l'article 142, el tema 11 i el tema 34?",
+      "options": [
+        { "key": "A", "text": "Els quatre textos regulen el mateix pressupost d'obra municipal." },
+        { "key": "B", "text": "L'article 134 és el pressupost de l'Ajuntament i l'article 142 és la llei de pressupostos de l'Estat." },
+        { "key": "C", "text": "El tema 34 fixa el dèficit estructural de l'article 135." },
+        { "key": "D", "text": "L'article 134 són els pressupostos generals de l'Estat. L'article 142 garanteix mitjans a les hisendes locals. El tema 11 és el pressupost local com a instrument de planificació i gestió. El tema 34 és el pressupost d'obra." }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Són quatre seus diferents. Confondre-les fa respondre amb un precepte constitucional una pregunta de pressupost municipal o d'obra, o a l'inrevés.",
+      "explanationsIncorrect": {
+        "A": "Només el tema 34 és el pressupost d'obra. Els altres tres no en fixen preus unitaris ni benefici industrial.",
+        "B": "És l'atribució inversa. L'article 134 és de l'Estat i l'article 142 és de les hisendes locals.",
+        "C": "El dèficit estructural és a l'article 135 i el desenvolupa una llei orgànica no oberta. El tema 34 no el fixa."
+      },
+      "source": "BOE-A-1978-31229, articles 134 i 142, i enunciats oficials dels temes 11 i 34",
+      "normativeReference": "Articles 134 i 142 de la Constitució espanyola",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    }
+  ]
+}

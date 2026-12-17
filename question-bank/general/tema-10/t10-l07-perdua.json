@@ -1,0 +1,356 @@
+{
+  "conceptId": "t10-l07-perdua",
+  "topic": 10,
+  "questions": [
+    {
+      "id": "t10-l07-perdua-q01",
+      "topic": 10,
+      "conceptId": "t10-l07-perdua",
+      "lessonRef": "content/general/tema-10/llicons/07-perdua.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Tema 10, lliçó 7. Les causes de l'article 63 són:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "El trasllat d'edifici."
+        },
+        {
+          "key": "B",
+          "text": "El cessament de l'interí."
+        },
+        {
+          "key": "C",
+          "text": "Cinc: renúncia, nacionalitat, jubilació total, separació ferma i inhabilitació ferma."
+        },
+        {
+          "key": "D",
+          "text": "La fi d'una obra."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "No se n'afegeixen d'altres.",
+      "explanationsIncorrect": {
+        "A": "Canviar de lloc no és la llista.",
+        "B": "L'interí no perd una condició de carrera que no té.",
+        "D": "Acabar una obra no és l'article."
+      }
+    },
+    {
+      "id": "t10-l07-perdua-q02",
+      "topic": 10,
+      "conceptId": "t10-l07-perdua",
+      "lessonRef": "content/general/tema-10/llicons/07-perdua.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Tema 10, lliçó 7. La renúncia:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Ha de ser escrita i acceptada. No s'accepta amb expedient disciplinari obert."
+        },
+        {
+          "key": "B",
+          "text": "És verbal."
+        },
+        {
+          "key": "C",
+          "text": "Inhabilita per sempre."
+        },
+        {
+          "key": "D",
+          "text": "És automàtica sense acceptació."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Article 64.",
+      "explanationsIncorrect": {
+        "B": "Cal l'escrit.",
+        "C": "L'apartat 3 permet tornar a ingressar pel procés selectiu.",
+        "D": "Cal l'acceptació expressa."
+      }
+    },
+    {
+      "id": "t10-l07-perdua-q03",
+      "topic": 10,
+      "conceptId": "t10-l07-perdua",
+      "lessonRef": "content/general/tema-10/llicons/07-perdua.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Tema 10, lliçó 7. La inhabilitació especial ferma:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Fa perdre tots els càrrecs en tot cas."
+        },
+        {
+          "key": "B",
+          "text": "No és ferma mai."
+        },
+        {
+          "key": "C",
+          "text": "És una jubilació."
+        },
+        {
+          "key": "D",
+          "text": "Fa perdre la condició respecte dels càrrecs que la sentència especifica."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "L'absoluta afecta tots els càrrecs. Article 66.",
+      "explanationsIncorrect": {
+        "A": "Això seria l'absoluta.",
+        "B": "L'article exigeix fermesa.",
+        "C": "La jubilació és una altra lletra."
+      }
+    },
+    {
+      "id": "t10-l07-perdua-q04",
+      "topic": 10,
+      "conceptId": "t10-l07-perdua",
+      "lessonRef": "content/general/tema-10/llicons/07-perdua.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 10, lliçó 7. La jubilació forçosa de l'article 67.3:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "És sempre als setanta."
+        },
+        {
+          "key": "B",
+          "text": "Es declara d'ofici als seixanta-cinc anys, sens perjudici de l'apartat 4."
+        },
+        {
+          "key": "C",
+          "text": "És voluntària."
+        },
+        {
+          "key": "D",
+          "text": "No existeix per al règim general."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "L'apartat 4 remet, per a qui és al règim general, a l'edat de la pensió contributiva sense coeficient reductor.",
+      "explanationsIncorrect": {
+        "A": "Setanta és el màxim de la prolongació, no l'edat ordinària.",
+        "C": "La voluntària és una altra lletra.",
+        "D": "L'apartat 4 precisament en parla."
+      }
+    },
+    {
+      "id": "t10-l07-perdua-q05",
+      "topic": 10,
+      "conceptId": "t10-l07-perdua",
+      "lessonRef": "content/general/tema-10/llicons/07-perdua.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 10, lliçó 7. La rehabilitació per inhabilitació:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "És deguda sempre."
+        },
+        {
+          "key": "B",
+          "text": "És automàtica en complir-se la pena."
+        },
+        {
+          "key": "C",
+          "text": "És excepcional i el silenci la desestima."
+        },
+        {
+          "key": "D",
+          "text": "La concedeix l'empresa contractista."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Article 68.2. La de l'apartat 1, per nacionalitat o incapacitat, sí que s'ha de concedir si desapareix la causa.",
+      "explanationsIncorrect": {
+        "A": "No és la de l'apartat 1.",
+        "B": "Cal la petició i la resolució.",
+        "D": "No és competència de l'adjudicatari."
+      }
+    },
+    {
+      "id": "t10-l07-perdua-q06",
+      "topic": 10,
+      "conceptId": "t10-l07-perdua",
+      "lessonRef": "content/general/tema-10/llicons/07-perdua.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 10, lliçó 7. Perdre la nacionalitat d'un estat membre i adquirir alhora l'espanyola:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "No fa perdre la condició, article 65."
+        },
+        {
+          "key": "B",
+          "text": "La fa perdre sempre."
+        },
+        {
+          "key": "C",
+          "text": "És una separació del servei."
+        },
+        {
+          "key": "D",
+          "text": "És una renúncia."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "El precepte salva l'adquisició simultània d'una nacionalitat de les previstes.",
+      "explanationsIncorrect": {
+        "B": "No és automàtica en aquest cas.",
+        "C": "No és sanció.",
+        "D": "No és l'article 64."
+      }
+    },
+    {
+      "id": "t10-l07-perdua-q07",
+      "topic": 10,
+      "conceptId": "t10-l07-perdua",
+      "lessonRef": "content/general/tema-10/llicons/07-perdua.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Tema 10, lliçó 7. La separació del servei:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Pot ser una amonestació no ferma."
+        },
+        {
+          "key": "B",
+          "text": "És el trasllat."
+        },
+        {
+          "key": "C",
+          "text": "És el cessament de l'eventual."
+        },
+        {
+          "key": "D",
+          "text": "Ha de ser una sanció ferma."
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "El catàleg de faltes no s'ha llegit.",
+      "explanationsIncorrect": {
+        "A": "La fermesa és al precepte.",
+        "B": "El trasllat no és sanció d'aquest article.",
+        "C": "L'eventual cessa per l'article 12."
+      }
+    },
+    {
+      "id": "t10-l07-perdua-q08",
+      "topic": 10,
+      "conceptId": "t10-l07-perdua",
+      "lessonRef": "content/general/tema-10/llicons/07-perdua.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Tema 10, lliçó 7. L'interí que cessa perquè cobreixen la vacant:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "La perd per l'article 63."
+        },
+        {
+          "key": "B",
+          "text": "No perd la condició de carrera: no la tenia."
+        },
+        {
+          "key": "C",
+          "text": "S'ha de rehabilitar per l'article 68."
+        },
+        {
+          "key": "D",
+          "text": "Es jubila."
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "És l'article 10.3.a.",
+      "explanationsIncorrect": {
+        "A": "L'article 63 és de qui ja és carrera.",
+        "C": "No hi ha condició a rehabilitar.",
+        "D": "No és jubilació."
+      }
+    },
+    {
+      "id": "t10-l07-perdua-q09",
+      "topic": 10,
+      "conceptId": "t10-l07-perdua",
+      "lessonRef": "content/general/tema-10/llicons/07-perdua.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Tema 10, lliçó 7. La prolongació fins als setanta:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "És automàtica."
+        },
+        {
+          "key": "B",
+          "text": "És obligatòria per al tècnic de manteniment."
+        },
+        {
+          "key": "C",
+          "text": "Es pot sol·licitar en els termes de les lleis de desplegament, i s'ha de resoldre de manera motivada."
+        },
+        {
+          "key": "D",
+          "text": "Substitueix l'article 67.4."
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Aquestes lleis no s'han llegides.",
+      "explanationsIncorrect": {
+        "A": "No és automàtica.",
+        "B": "No hi ha aquesta obligació.",
+        "D": "L'apartat 4 continua per al règim general."
+      }
+    },
+    {
+      "id": "t10-l07-perdua-q10",
+      "topic": 10,
+      "conceptId": "t10-l07-perdua",
+      "lessonRef": "content/general/tema-10/llicons/07-perdua.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Tema 10, lliçó 7. Una jubilació parcial:",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "No és, per ella sola, la causa de l'article 63.c, que diu jubilació total."
+        },
+        {
+          "key": "B",
+          "text": "És sempre pèrdua de la condició."
+        },
+        {
+          "key": "C",
+          "text": "És la renúncia."
+        },
+        {
+          "key": "D",
+          "text": "És la inhabilitació."
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "No s'afegeix una causa que l'article no escriu.",
+      "explanationsIncorrect": {
+        "B": "L'article diu total.",
+        "C": "La renúncia és una altra lletra.",
+        "D": "La inhabilitació és pena."
+      }
+    }
+  ]
+}

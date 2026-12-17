@@ -1,0 +1,277 @@
+{
+  "conceptId": "t01-l03-organitzacio-constitucional",
+  "topic": 1,
+  "lessonId": "t01-l03-organitzacio-constitucional",
+  "questions": [
+    {
+      "id": "t01-l03-q01",
+      "topic": 1,
+      "lessonId": "t01-l03-organitzacio-constitucional",
+      "block": "general",
+      "questionType": "normative",
+      "difficulty": "basic",
+      "prompt": "Què estableix l'article 66 sobre les Corts Generals?",
+      "options": [
+        { "key": "A", "text": "Són el Govern i el Congrés, i dirigeixen la política interior i exterior." },
+        { "key": "B", "text": "Representen el poble espanyol i estan formades pel Congrés i el Senat. Exerceixen la potestat legislativa, aproven els pressupostos de l'Estat i controlen el Govern." },
+        { "key": "C", "text": "Són el Senat i el Tribunal Constitucional, com a òrgans de representació territorial." },
+        { "key": "D", "text": "Són el Congrés, el Senat i el Consell d'Estat." }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "L'article 66.1 i 66.2 componen les Corts amb les dues cambres i els atribueixen la representació del poble, la potestat legislativa, els pressupostos i el control del Govern.",
+      "explanationsIncorrect": {
+        "A": "Dirigir la política és funció del Govern, article 97. El Govern no forma part de les Corts Generals.",
+        "C": "El Tribunal Constitucional no és una cambra de les Corts. La representació territorial del Senat és a l'article 69.1.",
+        "D": "El Consell d'Estat és l'òrgan consultiu suprem del Govern, article 107. No és una tercera cambra."
+      },
+      "source": "BOE-A-1978-31229, article 66, text consolidat consultat el 15/12/2026",
+      "normativeReference": "Article 66 de la Constitució espanyola",
+      "verificationDate": "2026-12-15",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t01-l03-q02",
+      "topic": 1,
+      "lessonId": "t01-l03-organitzacio-constitucional",
+      "block": "general",
+      "questionType": "normative",
+      "difficulty": "basic",
+      "prompt": "L'article 56.3 declara inviolable la persona del Rei i diu que no està subjecta a responsabilitat. Què disposa sobre els seus actes?",
+      "options": [
+        { "key": "A", "text": "Tots valen sense refrendament, perquè la inviolabilitat ja els cobreix." },
+        { "key": "B", "text": "Els refrenda sempre el president del Congrés." },
+        { "key": "C", "text": "Només necessiten refrendament el dret de gràcia i la declaració de guerra." },
+        { "key": "D", "text": "Han d'anar refrendats segons l'article 64. Sense aquest refrendament no tenen validesa, llevat del que disposa l'article 65.2." }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "L'article 56.3 lliga la inviolabilitat al refrendament de l'article 64 i n'exceptua només l'article 65.2: el nomenament i la separació lliures dels membres civils i militars de la Casa.",
+      "explanationsIncorrect": {
+        "A": "La inviolabilitat no substitueix el refrendament. Sense refrendament, l'acte no té validesa, llevat de l'excepció expressa.",
+        "B": "El president del Congrés refrenda la proposta i el nomenament del president del Govern i la dissolució de l'article 99. La regla general de l'article 64.1 és el president del Govern i, si escau, els ministres competents.",
+        "C": "La gràcia i la guerra són funcions dels articles 62.i i 63.3. No són la llista dels actes que necessiten refrendament: el necessiten els actes del Rei, amb l'excepció de l'article 65.2."
+      },
+      "source": "BOE-A-1978-31229, articles 56.3, 64 i 65.2, text consolidat consultat el 15/12/2026",
+      "normativeReference": "Articles 56.3, 64 i 65.2 de la Constitució espanyola",
+      "verificationDate": "2026-12-15",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t01-l03-q03",
+      "topic": 1,
+      "lessonId": "t01-l03-organitzacio-constitucional",
+      "block": "general",
+      "questionType": "normative",
+      "difficulty": "basic",
+      "prompt": "Quina funció atribueix l'article 97 al Govern?",
+      "options": [
+        { "key": "A", "text": "Dirigeix la política interior i exterior, l'Administració civil i militar i la defensa de l'Estat. Exerceix la funció executiva i la potestat reglamentària d'acord amb la Constitució i les lleis." },
+        { "key": "B", "text": "Exerceix la potestat jurisdiccional en nom del Rei, jutjant i fent executar el que s'ha jutjat." },
+        { "key": "C", "text": "Representa el poble espanyol i aprova els pressupostos generals de l'Estat." },
+        { "key": "D", "text": "Declara la inconstitucionalitat de les lleis i resol els conflictes de competència." }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "L'article 97 concentra en el Govern la direcció política, la de l'Administració i la de la defensa, més la funció executiva i la potestat reglamentària.",
+      "explanationsIncorrect": {
+        "B": "La potestat jurisdiccional correspon exclusivament als jutjats i tribunals, article 117.3. S'administra en nom del Rei, però no l'exerceix el Govern.",
+        "C": "Representar el poble, legislar i aprovar els pressupostos de l'Estat és de les Corts Generals, article 66.",
+        "D": "La inconstitucionalitat i els conflictes de competència són competències del Tribunal Constitucional, article 161."
+      },
+      "source": "BOE-A-1978-31229, article 97, text consolidat consultat el 15/12/2026",
+      "normativeReference": "Article 97 de la Constitució espanyola",
+      "verificationDate": "2026-12-15",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t01-l03-q04",
+      "topic": 1,
+      "lessonId": "t01-l03-organitzacio-constitucional",
+      "block": "general",
+      "questionType": "normative",
+      "difficulty": "intermediate",
+      "prompt": "Com es concedeix la confiança en la investidura de l'article 99 i què passa si ningú no l'obté?",
+      "options": [
+        { "key": "A", "text": "Cal la majoria de tres cinquenes parts del Congrés i del Senat. Si no s'hi arriba, queda de president en funcions el president del Senat." },
+        { "key": "B", "text": "N'hi ha prou amb la majoria simple a la primera votació. Si no s'hi arriba, el Rei nomena igualment el candidat proposat." },
+        { "key": "C", "text": "La primera votació exigeix la majoria absoluta dels membres del Congrés. Si no s'hi arriba, la mateixa proposta es vota 48 hores després per majoria simple. Si passen dos mesos des de la primera votació sense confiança, el Rei dissol les dues cambres." },
+        { "key": "D", "text": "La votació és del Senat per majoria absoluta. Els dos mesos es compten des de la renovació del Congrés i només es dissol el Congrés." }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "L'article 99.3 distingeix la majoria absoluta dels membres i, a les 48 hores, la majoria simple de la mateixa proposta. L'article 99.5 compta dos mesos des de la primera votació i dissol les dues cambres, amb el refrendament del president del Congrés.",
+      "explanationsIncorrect": {
+        "A": "Tres cinquenes parts no és la majoria de la investidura. El president del Senat no substitueix el president del Govern.",
+        "B": "La primera votació no és per majoria simple. Si no hi ha confiança, el Rei no nomena el candidat.",
+        "D": "La confiança de la investidura la vota el Congrés, no el Senat. El termini corre des de la primera votació, i la dissolució afecta les dues cambres."
+      },
+      "source": "BOE-A-1978-31229, article 99, apartats 3 i 5, text consolidat consultat el 15/12/2026",
+      "normativeReference": "Article 99 de la Constitució espanyola",
+      "verificationDate": "2026-12-15",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t01-l03-q05",
+      "topic": 1,
+      "lessonId": "t01-l03-organitzacio-constitucional",
+      "block": "general",
+      "questionType": "normative",
+      "difficulty": "intermediate",
+      "prompt": "Quins requisits exigeix l'article 113 per a la moció de censura?",
+      "options": [
+        { "key": "A", "text": "La pot proposar un sol diputat, es vota l'endemà i s'aprova per majoria simple." },
+        { "key": "B", "text": "L'han de proposar almenys la desena part dels diputats, ha d'incloure un candidat a la presidència, no es vota fins que passin cinc dies i s'adopta per majoria absoluta." },
+        { "key": "C", "text": "L'aprova el Senat per majoria absoluta i no cal que inclogui cap candidat." },
+        { "key": "D", "text": "La planteja el president del Govern i s'aprova per la mateixa majoria que la qüestió de confiança." }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "L'article 113.1 a 113.3 exigeix majoria absoluta, una proposta d'almenys la desena part dels diputats, un candidat inclòs i un termini de cinc dies abans de la votació. En els dos primers dies es poden presentar mocions alternatives.",
+      "explanationsIncorrect": {
+        "A": "Ni la iniciativa d'un sol diputat, ni la votació l'endemà, ni la majoria simple compleixen l'article 113.",
+        "C": "La censura és del Congrés, article 108 i 113, no del Senat. El candidat és un requisit del precepte.",
+        "D": "Qui planteja la qüestió de confiança és el president, article 112, i la majoria d'aquella qüestió és la simple. La censura la plantegen els diputats i exigeix majoria absoluta."
+      },
+      "source": "BOE-A-1978-31229, article 113, text consolidat consultat el 15/12/2026",
+      "normativeReference": "Article 113 de la Constitució espanyola",
+      "verificationDate": "2026-12-15",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t01-l03-q06",
+      "topic": 1,
+      "lessonId": "t01-l03-organitzacio-constitucional",
+      "block": "general",
+      "questionType": "normative",
+      "difficulty": "intermediate",
+      "prompt": "Quin enunciat s'ajusta a l'article 86 sobre els decrets llei?",
+      "options": [
+        { "key": "A", "text": "Són la forma amb què el Govern exerceix una delegació atorgada per una llei de bases." },
+        { "key": "B", "text": "Poden modificar el dret electoral general si el Congrés els convalida dins de trenta dies." },
+        { "key": "C", "text": "Els ha d'aprovar el Senat per majoria absoluta abans de la promulgació." },
+        { "key": "D", "text": "No poden afectar, entre d'altres, el dret electoral general ni els drets, deures i llibertats del títol I. El Congrés s'ha de pronunciar sobre la convalidació o la derogació en els trenta dies següents a la promulgació." }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "L'article 86.1 exclou l'ordenament de les institucions bàsiques, el títol I, el règim de les comunitats autònomes i el dret electoral general. L'article 86.2 fixa el pronunciament exprés del Congrés dins dels trenta dies següents a la promulgació.",
+      "explanationsIncorrect": {
+        "A": "La delegació d'una llei de bases produeix un decret legislatiu, articles 82 i 85. El decret llei no neix d'una delegació prèvia.",
+        "B": "La convalidació no obre una matèria que l'article 86.1 prohibeix. El dret electoral general hi és exclòs.",
+        "C": "El control immediat és un debat i una votació de totalitat al Congrés, no una aprovació prèvia del Senat."
+      },
+      "source": "BOE-A-1978-31229, article 86, text consolidat consultat el 15/12/2026",
+      "normativeReference": "Article 86 de la Constitució espanyola",
+      "verificationDate": "2026-12-15",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t01-l03-q07",
+      "topic": 1,
+      "lessonId": "t01-l03-organitzacio-constitucional",
+      "block": "general",
+      "questionType": "normative",
+      "difficulty": "intermediate",
+      "prompt": "Què diu l'article 69.3 del text consolidat, amb l'actualització publicada el 20 de maig de 2026, sobre Formentera?",
+      "options": [
+        { "key": "A", "text": "És circumscripció pròpia i li correspon un senador. L'eficàcia electoral d'aquesta circumscripció, i la d'Eivissa, queda ajornada fins a la primera convocatòria d'eleccions al Senat posterior a l'entrada en vigor de la reforma." },
+        { "key": "B", "text": "Elegeix tres senadors, com Mallorca, i aquesta xifra es va aplicar el mateix 20 de maig de 2026." },
+        { "key": "C", "text": "El text consolidat la manté unida a Eivissa en una sola circumscripció." },
+        { "key": "D", "text": "Designa, ella sola, el senador autonòmic de les Illes Balears previst a l'article 69.5." }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "La reforma de 19 de maig de 2026, BOE-A-2026-10881, dóna un senador a Formentera i un a Eivissa. La disposició transitòria en posposa l'eficàcia electoral fins a la primera convocatòria d'eleccions al Senat posterior a l'entrada en vigor.",
+      "explanationsIncorrect": {
+        "B": "Tres senadors corresponen a les illes majors: Gran Canària, Mallorca i Tenerife. Formentera és al grup d'un senador, i l'efecte electoral no és immediat.",
+        "C": "El text consolidat les separa. El que queda ajornat és l'eficàcia electoral, no la redacció de l'apartat.",
+        "D": "El senador autonòmic de l'article 69.5 el designa la comunitat, a més dels senadors de l'apartat 3. No el designa Formentera pel seu compte."
+      },
+      "source": "BOE-A-1978-31229, article 69.3, i BOE-A-2026-10881, consultats el 15/12/2026",
+      "normativeReference": "Article 69.3 de la Constitució espanyola, reforma de 19 de maig de 2026",
+      "verificationDate": "2026-12-15",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t01-l03-q08",
+      "topic": 1,
+      "lessonId": "t01-l03-organitzacio-constitucional",
+      "block": "general",
+      "questionType": "normative",
+      "difficulty": "advanced",
+      "prompt": "Quina incompatibilitat d'actes escriu l'article 67.1?",
+      "options": [
+        { "key": "A", "text": "Prohibeix ser senador i, alhora, membre d'una assemblea de comunitat autònoma." },
+        { "key": "B", "text": "Prohibeix ser alhora diputat al Congrés i membre del Govern." },
+        { "key": "C", "text": "Prohibeix ser membre de les dues cambres alhora i acumular l'acta d'una assemblea de comunitat autònoma amb la de diputat al Congrés." },
+        { "key": "D", "text": "Prohibeix acumular qualsevol acta autonòmica tant amb la de diputat com amb la de senador." }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "L'article 67.1 té dues prohibicions: la doble cambra i l'acumulació de l'acta autonòmica amb la de diputat al Congrés. No escriu la mateixa acumulació per al Senat.",
+      "explanationsIncorrect": {
+        "A": "El precepte no estén a l'acta de senador la prohibició d'acumular-la amb la d'una assemblea autonòmica.",
+        "B": "L'article 70.1.b exceptua els membres del Govern de la inelegibilitat dels alts càrrecs. L'article 98.3 els permet les funcions representatives del mandat parlamentari. L'article 67.1 no prohibeix aquesta acumulació.",
+        "D": "La segona prohibició es predica de la de diputat al Congrés. Afegir-hi el Senat és ampliar el precepte."
+      },
+      "source": "BOE-A-1978-31229, article 67.1, text consolidat consultat el 15/12/2026",
+      "normativeReference": "Article 67.1 de la Constitució espanyola",
+      "verificationDate": "2026-12-15",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t01-l03-q09",
+      "topic": 1,
+      "lessonId": "t01-l03-organitzacio-constitucional",
+      "block": "general",
+      "questionType": "normative",
+      "difficulty": "advanced",
+      "prompt": "Quin enunciat reprodueix l'article 116 sobre l'alarma, l'excepció i el setge?",
+      "options": [
+        { "key": "A", "text": "Els tres estats els declara el Govern, sempre per un màxim de quinze dies i sense intervenció del Congrés." },
+        { "key": "B", "text": "L'alarma la declara el Govern per un màxim de quinze dies i la pròrroga exigeix autorització del Congrés. L'excepció exigeix autorització prèvia i no pot passar de trenta dies, prorrogables per un altre termini igual. El setge el declara la majoria absoluta del Congrés a proposta exclusiva del Govern." },
+        { "key": "C", "text": "El setge el declara el Rei, amb el refrendament del president del Congrés, per un màxim de trenta dies." },
+        { "key": "D", "text": "Mentre duri qualsevol d'aquests estats, el president del Govern pot dissoldre el Congrés si ho autoritza la Diputació Permanent." }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "Els apartats 2, 3 i 4 de l'article 116 reparteixen així l'òrgan, l'autorització i la durada. L'article 116.5 prohibeix dissoldre el Congrés mentre n'hi hagi un de declarat.",
+      "explanationsIncorrect": {
+        "A": "Només l'alarma la declara el Govern amb un màxim de quinze dies, i fins i tot aquesta pròrroga demana el Congrés. L'excepció i el setge tenen un règim diferent.",
+        "C": "El setge no el declara el Rei. El declara la majoria absoluta del Congrés, a proposta exclusiva del Govern, i l'article 116.4 no li fixa un màxim de trenta dies.",
+        "D": "L'article 116.5 diu el contrari: no es pot dissoldre el Congrés mentre estiguin declarats aquests estats. Si ja està dissolt, les competències les assumeix la Diputació Permanent."
+      },
+      "source": "BOE-A-1978-31229, article 116, text consolidat consultat el 15/12/2026",
+      "normativeReference": "Article 116 de la Constitució espanyola",
+      "verificationDate": "2026-12-15",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t01-l03-q10",
+      "topic": 1,
+      "lessonId": "t01-l03-organitzacio-constitucional",
+      "block": "general",
+      "questionType": "normative",
+      "difficulty": "advanced",
+      "prompt": "Qui està legitimat per interposar el recurs d'empara segons l'article 162.1.b?",
+      "options": [
+        { "key": "A", "text": "Cinquanta diputats, cinquanta senadors i el president del Govern." },
+        { "key": "B", "text": "Només el Defensor del Poble." },
+        { "key": "C", "text": "L'òrgan judicial que, en un procés, consideri que una norma amb rang de llei aplicable al cas pot ser contrària a la Constitució." },
+        { "key": "D", "text": "Tota persona natural o jurídica que invoqui un interès legítim, el Defensor del Poble i el Ministeri Fiscal." }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "L'article 162.1.b reserva l'empara a qui invoqui un interès legítim i, a més, al Defensor del Poble i al Ministeri Fiscal. No és la llista del recurs d'inconstitucionalitat.",
+      "explanationsIncorrect": {
+        "A": "Aquesta llista, juntament amb el Defensor del Poble i els òrgans autonòmics, és la del recurs d'inconstitucionalitat, article 162.1.a. Cinquanta diputats no figuren a l'empara.",
+        "B": "El Defensor del Poble hi és legitimat, però no en té l'exclusiva. També hi són la persona amb interès legítim i el Ministeri Fiscal.",
+        "C": "Això és la qüestió d'inconstitucionalitat de l'article 163, que planteja un òrgan judicial i que no té efectes suspensius. No és el recurs d'empara."
+      },
+      "source": "BOE-A-1978-31229, articles 162.1.b i 163, text consolidat consultat el 15/12/2026",
+      "normativeReference": "Article 162.1.b de la Constitució espanyola",
+      "verificationDate": "2026-12-15",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    }
+  ]
+}

@@ -1,0 +1,1330 @@
+{
+  "conceptId": "t13-l10-fitxa-repas",
+  "topic": 13,
+  "questions": [
+    {
+      "id": "t13-l10-fitxa-repas-q01",
+      "topic": 13,
+      "lessonId": "t13-l10-fitxa-repas",
+      "conceptId": "t13-l10-fitxa-repas",
+      "lessonRef": "content/especific/tema-13/llicons/10-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "conceptual",
+      "prompt": "Un croquis posa Dosrius a la franja marítima sud-oest de Mataró. Quin nom hi correspon com a terme veí?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Argentona"
+        },
+        {
+          "key": "B",
+          "text": "Sant Andreu de Llavaneres"
+        },
+        {
+          "key": "C",
+          "text": "Cabrera de Mar"
+        },
+        {
+          "key": "D",
+          "text": "Dosrius"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "És la referència sud-occidental.",
+      "explanationsIncorrect": {
+        "A": "És a l’oest i nord-oest.",
+        "B": "És a llevant.",
+        "D": "És al nord."
+      },
+      "source": "Una pinzellada sobre Mataró (MUN) · Pla de mobilitat urbana sostenible. Estudi ambiental estratègic (PMU) · El municipi en xifres, 081213 (ID) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "t13-l10-fitxa-repas-q02",
+      "topic": 13,
+      "lessonId": "t13-l10-fitxa-repas",
+      "conceptId": "t13-l10-fitxa-repas",
+      "lessonRef": "content/especific/tema-13/llicons/10-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "conceptual",
+      "prompt": "Quina font permet justificar directament la capitalitat sense ordenar municipis per població?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "La taula de carrers"
+        },
+        {
+          "key": "B",
+          "text": "El nombre de barris"
+        },
+        {
+          "key": "C",
+          "text": "La columna de superfície f271"
+        },
+        {
+          "key": "D",
+          "text": "Una pinzellada sobre Mataró"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "L’Ajuntament ho manifesta expressament.",
+      "explanationsIncorrect": {
+        "A": "Descriu vials.",
+        "B": "No és un criteri documental de capitalitat.",
+        "C": "Mesura territori, no capitalitat."
+      },
+      "source": "Una pinzellada sobre Mataró (MUN) · Pla de mobilitat urbana sostenible. Estudi ambiental estratègic (PMU) · El municipi en xifres, 081213 (ID) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "t13-l10-fitxa-repas-q03",
+      "topic": 13,
+      "lessonId": "t13-l10-fitxa-repas",
+      "conceptId": "t13-l10-fitxa-repas",
+      "lessonRef": "content/especific/tema-13/llicons/10-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "conceptual",
+      "prompt": "Quina operació comprova el total censal de Mataró amb els dos subtotals de la mateixa taula del 2026?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "65.795 + 66.754"
+        },
+        {
+          "key": "B",
+          "text": "398,53 ÷ 22,53"
+        },
+        {
+          "key": "C",
+          "text": "132.549 + 66.754"
+        },
+        {
+          "key": "D",
+          "text": "481.706 − 132.549"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Són les dues files municipals i sumen 132.549.",
+      "explanationsIncorrect": {
+        "B": "Compara superfícies i no persones.",
+        "C": "Duplicaria una part del total.",
+        "D": "Exclou Mataró del total comarcal."
+      },
+      "source": "Una pinzellada sobre Mataró (MUN) · Pla de mobilitat urbana sostenible. Estudi ambiental estratègic (PMU) · El municipi en xifres, 081213 (ID) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "t13-l10-fitxa-repas-q04",
+      "topic": 13,
+      "lessonId": "t13-l10-fitxa-repas",
+      "conceptId": "t13-l10-fitxa-repas",
+      "lessonRef": "content/especific/tema-13/llicons/10-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "conceptual",
+      "prompt": "Entre les referències següents, quina combina un corredor ecològic de llevant i un eix paral·lel a aquest corredor?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Sant Simó i avinguda del Maresme"
+        },
+        {
+          "key": "B",
+          "text": "Sant Simó i ronda de Miguel de Cervantes"
+        },
+        {
+          "key": "C",
+          "text": "Argentona i ronda de Barceló"
+        },
+        {
+          "key": "D",
+          "text": "Argentona i Camí Ral"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "El pla descriu el paral·lelisme a llevant.",
+      "explanationsIncorrect": {
+        "A": "L’avinguda és l’eix litoral.",
+        "C": "La ronda forma part de l’eix central.",
+        "D": "La riera és a ponent i el camí segueix la costa."
+      },
+      "source": "Una pinzellada sobre Mataró (MUN) · Pla de mobilitat urbana sostenible. Estudi ambiental estratègic (PMU) · El municipi en xifres, 081213 (ID) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "t13-l10-fitxa-repas-q05",
+      "topic": 13,
+      "lessonId": "t13-l10-fitxa-repas",
+      "conceptId": "t13-l10-fitxa-repas",
+      "lessonRef": "content/especific/tema-13/llicons/10-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "conceptual",
+      "prompt": "Quin és el resultat complet del filtre espacial per a «Camí Ral»?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Pla d'en Boet, Eixample, Centre, El Palau-Escorxador"
+        },
+        {
+          "key": "B",
+          "text": "Pla d'en Boet, Eixample, Peramàs"
+        },
+        {
+          "key": "C",
+          "text": "Eixample, Centre"
+        },
+        {
+          "key": "D",
+          "text": "Eixample, Cirera, Els Molins"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Camí Ral: la traça coincideix amb Pla d'en Boet, Eixample, Centre, El Palau-Escorxador. És un resultat espacial, no una adscripció de servei.",
+      "explanationsIncorrect": {
+        "B": "Camí del Mig: la traça coincideix amb Pla d'en Boet, Eixample, Peramàs. És un resultat espacial, no una adscripció de servei.",
+        "C": "Carrer de Barcelona: la traça coincideix amb Eixample, Centre. És un resultat espacial, no una adscripció de servei.",
+        "D": "Parc Central: la traça coincideix amb Eixample, Cirera, Els Molins. És un resultat espacial, no una adscripció de servei."
+      },
+      "source": "Carrers · DS_CARRER01 (VIA) · Límit dels barris de Mataró (BAR) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified",
+      "territoryIds": [
+        "v780",
+        "v3473",
+        "v730",
+        "v510"
+      ],
+      "relation": "zone"
+    },
+    {
+      "id": "t13-l10-fitxa-repas-q06",
+      "topic": 13,
+      "lessonId": "t13-l10-fitxa-repas",
+      "conceptId": "t13-l10-fitxa-repas",
+      "lessonRef": "content/especific/tema-13/llicons/10-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "conceptual",
+      "prompt": "Amb la categoria «Vies» i el filtre de barri «Centre», quin dels quatre registres trobaràs a l’atles?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Carrer de Pablo Iglesias"
+        },
+        {
+          "key": "B",
+          "text": "Carrer de Cadis"
+        },
+        {
+          "key": "C",
+          "text": "Carrer El Carreró"
+        },
+        {
+          "key": "D",
+          "text": "Carrer de Cuba"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Carrer El Carreró: la traça coincideix amb Centre. És un resultat espacial, no una adscripció de servei.",
+      "explanationsIncorrect": {
+        "A": "Carrer de Pablo Iglesias: la traça coincideix amb Pla d'en Boet. És un resultat espacial, no una adscripció de servei.",
+        "B": "Carrer de Cadis: la traça coincideix amb Cirera. És un resultat espacial, no una adscripció de servei.",
+        "D": "Carrer de Cuba: la traça coincideix amb Eixample. És un resultat espacial, no una adscripció de servei."
+      },
+      "source": "Carrers · DS_CARRER01 (VIA) · Límit dels barris de Mataró (BAR) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified",
+      "territoryIds": [
+        "v900",
+        "v670",
+        "v3745",
+        "v1190"
+      ],
+      "relation": "inside"
+    },
+    {
+      "id": "t13-l10-fitxa-repas-q07",
+      "topic": 13,
+      "lessonId": "t13-l10-fitxa-repas",
+      "conceptId": "t13-l10-fitxa-repas",
+      "lessonRef": "content/especific/tema-13/llicons/10-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "case-study",
+      "prompt": "Quin és el resultat complet del filtre espacial per a «Via d'Europa»?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Pla d'en Boet, Eixample, Peramàs"
+        },
+        {
+          "key": "B",
+          "text": "Eixample, Cirera, Peramàs, Els Molins"
+        },
+        {
+          "key": "C",
+          "text": "Eixample, Centre"
+        },
+        {
+          "key": "D",
+          "text": "Cirera, Cerdanyola, Peramàs"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Via d'Europa: la traça coincideix amb Cirera, Cerdanyola, Peramàs. És un resultat espacial, no una adscripció de servei.",
+      "explanationsIncorrect": {
+        "A": "Camí del Mig: la traça coincideix amb Pla d'en Boet, Eixample, Peramàs. És un resultat espacial, no una adscripció de servei.",
+        "B": "Camí de la Geganta: la traça coincideix amb Eixample, Cirera, Peramàs, Els Molins. És un resultat espacial, no una adscripció de servei.",
+        "C": "Carrer de Barcelona: la traça coincideix amb Eixample, Centre. És un resultat espacial, no una adscripció de servei."
+      },
+      "source": "Carrers · DS_CARRER01 (VIA) · Límit dels barris de Mataró (BAR) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified",
+      "territoryIds": [
+        "v1845",
+        "v730",
+        "v510",
+        "v720"
+      ],
+      "relation": "zone"
+    },
+    {
+      "id": "t13-l10-fitxa-repas-q08",
+      "topic": 13,
+      "lessonId": "t13-l10-fitxa-repas",
+      "conceptId": "t13-l10-fitxa-repas",
+      "lessonRef": "content/especific/tema-13/llicons/10-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "case-study",
+      "prompt": "Quina de les quatre traces té una intersecció amb «Carrer de Magí de Vilallonga» al fitxer de carrers?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Plaça de Cuba"
+        },
+        {
+          "key": "B",
+          "text": "Plaça de Sant Simó"
+        },
+        {
+          "key": "C",
+          "text": "Plaça Gran"
+        },
+        {
+          "key": "D",
+          "text": "Plaça de Santa Anna"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "El CSV mostra un contacte entre Plaça Gran i Carrer de Magí de Vilallonga.",
+      "explanationsIncorrect": {
+        "A": "La traça de Plaça de Cuba no intersecta Carrer de Magí de Vilallonga en aquesta versió; no es pregunta per proximitat.",
+        "B": "La traça de Plaça de Sant Simó no intersecta Carrer de Magí de Vilallonga en aquesta versió; no es pregunta per proximitat.",
+        "D": "La traça de Plaça de Santa Anna no intersecta Carrer de Magí de Vilallonga en aquesta versió; no es pregunta per proximitat."
+      },
+      "source": "Carrers · DS_CARRER01 (VIA) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified",
+      "territoryIds": [
+        "v2280",
+        "v1180",
+        "v4900",
+        "v4885"
+      ],
+      "relation": "touch"
+    },
+    {
+      "id": "t13-l10-fitxa-repas-q09",
+      "topic": 13,
+      "lessonId": "t13-l10-fitxa-repas",
+      "conceptId": "t13-l10-fitxa-repas",
+      "lessonRef": "content/especific/tema-13/llicons/10-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "case-study",
+      "prompt": "Quina de les quatre traces té una intersecció amb «Carrer de la Concepció» al fitxer de carrers?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Plaça Gran"
+        },
+        {
+          "key": "B",
+          "text": "Plaça de les Tereses"
+        },
+        {
+          "key": "C",
+          "text": "Plaça de Manuel Serra i Xifra"
+        },
+        {
+          "key": "D",
+          "text": "Plaça de Sant Simó"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "El CSV mostra un contacte entre Plaça de les Tereses i Carrer de la Concepció.",
+      "explanationsIncorrect": {
+        "A": "La traça de Plaça Gran no intersecta Carrer de la Concepció en aquesta versió; no es pregunta per proximitat.",
+        "C": "La traça de Plaça de Manuel Serra i Xifra no intersecta Carrer de la Concepció en aquesta versió; no es pregunta per proximitat.",
+        "D": "La traça de Plaça de Sant Simó no intersecta Carrer de la Concepció en aquesta versió; no es pregunta per proximitat."
+      },
+      "source": "Carrers · DS_CARRER01 (VIA) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified",
+      "territoryIds": [
+        "v1410",
+        "v2280",
+        "v4885",
+        "v90"
+      ],
+      "relation": "touch"
+    },
+    {
+      "id": "t13-l10-fitxa-repas-q10",
+      "topic": 13,
+      "lessonId": "t13-l10-fitxa-repas",
+      "conceptId": "t13-l10-fitxa-repas",
+      "lessonRef": "content/especific/tema-13/llicons/10-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "case-study",
+      "prompt": "Quin és el resultat complet del filtre espacial per a «Plaça de Sant Simó»?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Centre"
+        },
+        {
+          "key": "B",
+          "text": "El Palau-Escorxador"
+        },
+        {
+          "key": "C",
+          "text": "Pla d'en Boet, Peramàs"
+        },
+        {
+          "key": "D",
+          "text": "Eixample"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "Plaça de Sant Simó: la traça coincideix amb El Palau-Escorxador. És un resultat espacial, no una adscripció de servei.",
+      "explanationsIncorrect": {
+        "A": "Plaça de l'Ajuntament: la traça coincideix amb Centre. És un resultat espacial, no una adscripció de servei.",
+        "C": "Plaça de Manuel Serra i Xifra: la traça coincideix amb Pla d'en Boet, Peramàs. És un resultat espacial, no una adscripció de servei.",
+        "D": "Plaça de Cuba: la traça coincideix amb Eixample. És un resultat espacial, no una adscripció de servei."
+      },
+      "source": "Carrers · DS_CARRER01 (VIA) · Límit dels barris de Mataró (BAR) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified",
+      "territoryIds": [
+        "v4885",
+        "v1180",
+        "v90",
+        "v1260"
+      ],
+      "relation": "zone"
+    },
+    {
+      "id": "t13-l10-fitxa-repas-q11",
+      "topic": 13,
+      "lessonId": "t13-l10-fitxa-repas",
+      "conceptId": "t13-l10-fitxa-repas",
+      "lessonRef": "content/especific/tema-13/llicons/10-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "conceptual",
+      "prompt": "Amb la categoria «Parcs i jardins» i el filtre de barri «Vista Alegre», quin dels quatre registres trobaràs a l’atles?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Parc del Nord"
+        },
+        {
+          "key": "B",
+          "text": "Parc del Palau"
+        },
+        {
+          "key": "C",
+          "text": "Parc de Cerdanyola"
+        },
+        {
+          "key": "D",
+          "text": "Parc de Mar"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Parc del Nord: la traça coincideix amb Vista Alegre. És un resultat espacial, no una adscripció de servei.",
+      "explanationsIncorrect": {
+        "B": "Parc del Palau: la traça coincideix amb El Palau-Escorxador. És un resultat espacial, no una adscripció de servei.",
+        "C": "Parc de Cerdanyola: la traça coincideix amb Cerdanyola. És un resultat espacial, no una adscripció de servei.",
+        "D": "Parc de Mar: la traça coincideix amb Pla d'en Boet. És un resultat espacial, no una adscripció de servei."
+      },
+      "source": "Carrers · DS_CARRER01 (VIA) · Límit dels barris de Mataró (BAR) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified",
+      "territoryIds": [
+        "v141",
+        "v3832",
+        "v4172",
+        "v1251"
+      ],
+      "relation": "inside"
+    },
+    {
+      "id": "t13-l10-fitxa-repas-q12",
+      "topic": 13,
+      "lessonId": "t13-l10-fitxa-repas",
+      "conceptId": "t13-l10-fitxa-repas",
+      "lessonRef": "content/especific/tema-13/llicons/10-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "conceptual",
+      "prompt": "Quin és el resultat complet del filtre espacial per a «Jardins de l'Antic Escorxador»?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Cirera, La Llàntia"
+        },
+        {
+          "key": "B",
+          "text": "Eixample, Cirera, Els Molins"
+        },
+        {
+          "key": "C",
+          "text": "Vista Alegre"
+        },
+        {
+          "key": "D",
+          "text": "Eixample, El Palau-Escorxador"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Jardins de l'Antic Escorxador: la traça coincideix amb Eixample, El Palau-Escorxador. És un resultat espacial, no una adscripció de servei.",
+      "explanationsIncorrect": {
+        "A": "Parc de la Llàntia: la traça coincideix amb Cirera, La Llàntia. És un resultat espacial, no una adscripció de servei.",
+        "B": "Parc Central: la traça coincideix amb Eixample, Cirera, Els Molins. És un resultat espacial, no una adscripció de servei.",
+        "C": "Parc del Nord: la traça coincideix amb Vista Alegre. És un resultat espacial, no una adscripció de servei."
+      },
+      "source": "Carrers · DS_CARRER01 (VIA) · Límit dels barris de Mataró (BAR) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified",
+      "territoryIds": [
+        "v4123",
+        "v3473",
+        "v141",
+        "v3"
+      ],
+      "relation": "zone"
+    },
+    {
+      "id": "t13-l10-fitxa-repas-q13",
+      "topic": 13,
+      "lessonId": "t13-l10-fitxa-repas",
+      "conceptId": "t13-l10-fitxa-repas",
+      "lessonRef": "content/especific/tema-13/llicons/10-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "conceptual",
+      "prompt": "Amb la categoria «Parcs i jardins» i el filtre de barri «Els Molins», quin dels quatre registres trobaràs a l’atles?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Parc dels Garrofers"
+        },
+        {
+          "key": "B",
+          "text": "Parc de Can Clavell"
+        },
+        {
+          "key": "C",
+          "text": "Parc del Palau"
+        },
+        {
+          "key": "D",
+          "text": "Parc Espai Firal"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "Parc de Can Clavell: la traça coincideix amb Els Molins. És un resultat espacial, no una adscripció de servei.",
+      "explanationsIncorrect": {
+        "A": "Parc dels Garrofers: la traça coincideix amb Cerdanyola. És un resultat espacial, no una adscripció de servei.",
+        "C": "Parc del Palau: la traça coincideix amb El Palau-Escorxador. És un resultat espacial, no una adscripció de servei.",
+        "D": "Parc Espai Firal: la traça coincideix amb Cirera. És un resultat espacial, no una adscripció de servei."
+      },
+      "source": "Carrers · DS_CARRER01 (VIA) · Límit dels barris de Mataró (BAR) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified",
+      "territoryIds": [
+        "v1",
+        "v541",
+        "v724",
+        "v1251"
+      ],
+      "relation": "inside"
+    },
+    {
+      "id": "t13-l10-fitxa-repas-q14",
+      "topic": 13,
+      "lessonId": "t13-l10-fitxa-repas",
+      "conceptId": "t13-l10-fitxa-repas",
+      "lessonRef": "content/especific/tema-13/llicons/10-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "conceptual",
+      "prompt": "Quina adreça publica el directori per a «Servei de Mobilitat»?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Avinguda de Josep Puig i Cadafalch, 101"
+        },
+        {
+          "key": "B",
+          "text": "Carrer de Comadaran, 1"
+        },
+        {
+          "key": "C",
+          "text": "La Riera, 48"
+        },
+        {
+          "key": "D",
+          "text": "Carrer de Pablo Iglesias, 63"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "La fitxa d’equipament de Servei de Mobilitat indica Carrer de Comadaran, 1.",
+      "explanationsIncorrect": {
+        "A": "La fitxa d’equipament de Servei de Benestar Social indica Avinguda de Josep Puig i Cadafalch, 101.",
+        "C": "La fitxa d’equipament de Ajuntament de Mataró indica La Riera, 48.",
+        "D": "La fitxa d’equipament de Servei de Llicències d'Obres i Activitats indica Carrer de Pablo Iglesias, 63."
+      },
+      "source": "Equipaments · DS_EQUIP01 (EQU) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified",
+      "territoryIds": [
+        "ea2213f72fe2a",
+        "e0d400d02b084",
+        "e43b7761b32e0",
+        "e4316050b9dc2"
+      ],
+      "relation": "addr"
+    },
+    {
+      "id": "t13-l10-fitxa-repas-q15",
+      "topic": 13,
+      "lessonId": "t13-l10-fitxa-repas",
+      "conceptId": "t13-l10-fitxa-repas",
+      "lessonRef": "content/especific/tema-13/llicons/10-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "conceptual",
+      "prompt": "Quina d’aquestes fitxes correspon a Carrer de Josep Punsola, 47?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Oficina d'Atenció Ciutadana (OFIAC) - Molins"
+        },
+        {
+          "key": "B",
+          "text": "Ajuntament de Mataró"
+        },
+        {
+          "key": "C",
+          "text": "Oficina d'Atenció Ciutadana (OFIAC) - Rocafonda"
+        },
+        {
+          "key": "D",
+          "text": "Oficina d'Atenció Ciutadana (OFIAC) - Pla d'en Boet"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "La fitxa d’equipament de Oficina d'Atenció Ciutadana (OFIAC) - Rocafonda indica Carrer de Josep Punsola, 47.",
+      "explanationsIncorrect": {
+        "A": "La fitxa d’equipament de Oficina d'Atenció Ciutadana (OFIAC) - Molins indica Carrer de Nicolau Guañabens, 23.",
+        "B": "La fitxa d’equipament de Ajuntament de Mataró indica La Riera, 48.",
+        "D": "La fitxa d’equipament de Oficina d'Atenció Ciutadana (OFIAC) - Pla d'en Boet indica Carrer de Juan Sebastián Elcano, 6."
+      },
+      "source": "Equipaments · DS_EQUIP01 (EQU) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified",
+      "territoryIds": [
+        "e7f24f26472bc",
+        "e4b66d2db42fd",
+        "e0b419baa286d",
+        "e0d400d02b084"
+      ],
+      "relation": "site"
+    },
+    {
+      "id": "t13-l10-fitxa-repas-q16",
+      "topic": 13,
+      "lessonId": "t13-l10-fitxa-repas",
+      "conceptId": "t13-l10-fitxa-repas",
+      "lessonRef": "content/especific/tema-13/llicons/10-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "conceptual",
+      "prompt": "En quina categoria del CSV consta «Direcció d'Esports»?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Administració municipal"
+        },
+        {
+          "key": "B",
+          "text": "Serveis socials"
+        },
+        {
+          "key": "C",
+          "text": "Cultura i Oci"
+        },
+        {
+          "key": "D",
+          "text": "Esports"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "El directori classifica Direcció d'Esports a Administració municipal, tipus «Àrea de Serveis a la Ciutadania».",
+      "explanationsIncorrect": {
+        "B": "El directori classifica Centre de Promoció Social a Serveis socials, tipus «Oficines de Serveis socials».",
+        "C": "El directori classifica Biblioteca Pública Antoni Comas a Cultura i Oci, tipus «Biblioteques».",
+        "D": "El directori classifica Piscina Municipal a Esports, tipus «Altres -instal·lacions esportives-»."
+      },
+      "source": "Equipaments · DS_EQUIP01 (EQU) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified",
+      "territoryIds": [
+        "e972ed41cface",
+        "e48a3e64e8888",
+        "e62602a375ce6",
+        "ec8e5e78faebf"
+      ],
+      "relation": "class"
+    },
+    {
+      "id": "t13-l10-fitxa-repas-q17",
+      "topic": 13,
+      "lessonId": "t13-l10-fitxa-repas",
+      "conceptId": "t13-l10-fitxa-repas",
+      "lessonRef": "content/especific/tema-13/llicons/10-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "case-study",
+      "prompt": "Quina adreça publica el directori per a «Biblioteca Pública Antoni Comas»?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Carrer de Nicolau Guañabens, 23"
+        },
+        {
+          "key": "B",
+          "text": "Passatge de Can Bonminyó, 6"
+        },
+        {
+          "key": "C",
+          "text": "Carrer d'Enric Prat de la Riba, 110"
+        },
+        {
+          "key": "D",
+          "text": "Carrer de Cadis, 1"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "La fitxa d’equipament de Biblioteca Pública Antoni Comas indica Carrer d'Enric Prat de la Riba, 110.",
+      "explanationsIncorrect": {
+        "A": "La fitxa d’equipament de Centre Cívic Molins indica Carrer de Nicolau Guañabens, 23.",
+        "B": "La fitxa d’equipament de Biblioteca Pública Pompeu Fabra indica Passatge de Can Bonminyó, 6.",
+        "D": "La fitxa d’equipament de Centre Cívic Cirera indica Carrer de Cadis, 1."
+      },
+      "source": "Equipaments · DS_EQUIP01 (EQU) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified",
+      "territoryIds": [
+        "e62602a375ce6",
+        "e59b18e69cd2a",
+        "ed0f04c76530c",
+        "ecdba5bf02144"
+      ],
+      "relation": "addr"
+    },
+    {
+      "id": "t13-l10-fitxa-repas-q18",
+      "topic": 13,
+      "lessonId": "t13-l10-fitxa-repas",
+      "conceptId": "t13-l10-fitxa-repas",
+      "lessonRef": "content/especific/tema-13/llicons/10-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "case-study",
+      "prompt": "Quina d’aquestes fitxes correspon a Carrer de Ciutat Freta, 6?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Centre de Promoció Social"
+        },
+        {
+          "key": "B",
+          "text": "Oficina Social d'Atenció Integral (OSAI)"
+        },
+        {
+          "key": "C",
+          "text": "Ajuntament de Mataró"
+        },
+        {
+          "key": "D",
+          "text": "Can Serra. Museu de Mataró"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "La fitxa d’equipament de Centre de Promoció Social indica Carrer de Ciutat Freta, 6.",
+      "explanationsIncorrect": {
+        "B": "La fitxa d’equipament de Oficina Social d'Atenció Integral (OSAI) indica Avinguda de Josep Puig i Cadafalch, 101.",
+        "C": "La fitxa d’equipament de Ajuntament de Mataró indica La Riera, 48.",
+        "D": "La fitxa d’equipament de Can Serra. Museu de Mataró indica Carrer El Carreró, 17."
+      },
+      "source": "Equipaments · DS_EQUIP01 (EQU) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified",
+      "territoryIds": [
+        "e48a3e64e8888",
+        "e651b6f6ec13d",
+        "eec27b2cb5224",
+        "e0d400d02b084"
+      ],
+      "relation": "site"
+    },
+    {
+      "id": "t13-l10-fitxa-repas-q19",
+      "topic": 13,
+      "lessonId": "t13-l10-fitxa-repas",
+      "conceptId": "t13-l10-fitxa-repas",
+      "lessonRef": "content/especific/tema-13/llicons/10-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "case-study",
+      "prompt": "Quin és el resultat complet del filtre espacial per a «Escola Germanes Bertomeu (educació infantil)»?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Vista Alegre"
+        },
+        {
+          "key": "B",
+          "text": "Pla d'en Boet"
+        },
+        {
+          "key": "C",
+          "text": "Rocafonda"
+        },
+        {
+          "key": "D",
+          "text": "Cerdanyola"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Escola Germanes Bertomeu (educació infantil): el punt és dins de Vista Alegre. És un resultat espacial, no una adscripció de servei.",
+      "explanationsIncorrect": {
+        "B": "Escola Camí del Mig: el punt és dins de Pla d'en Boet. És un resultat espacial, no una adscripció de servei.",
+        "C": "Escola Germanes Bertomeu (educació primària): el punt és dins de Rocafonda. És un resultat espacial, no una adscripció de servei.",
+        "D": "Escola Camí del Cros: el punt és dins de Cerdanyola. És un resultat espacial, no una adscripció de servei."
+      },
+      "source": "Equipaments · DS_EQUIP01 (EQU) · Límit dels barris de Mataró (BAR) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified",
+      "territoryIds": [
+        "ec6417a40223c",
+        "ea3c59d89202a",
+        "e55f282eae854",
+        "e0336f26577c5"
+      ],
+      "relation": "zone"
+    },
+    {
+      "id": "t13-l10-fitxa-repas-q20",
+      "topic": 13,
+      "lessonId": "t13-l10-fitxa-repas",
+      "conceptId": "t13-l10-fitxa-repas",
+      "lessonRef": "content/especific/tema-13/llicons/10-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "case-study",
+      "prompt": "Quin tipus concret indica el directori per a «Teatre Monumental»?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Museus"
+        },
+        {
+          "key": "B",
+          "text": "Arts escèniques"
+        },
+        {
+          "key": "C",
+          "text": "Biblioteques"
+        },
+        {
+          "key": "D",
+          "text": "Centres Cívics"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "El directori classifica Teatre Monumental a Cultura i Oci, tipus «Arts escèniques».",
+      "explanationsIncorrect": {
+        "A": "El directori classifica Can Serra. Museu de Mataró a Cultura i Oci, tipus «Museus».",
+        "C": "El directori classifica Biblioteca Pública Pompeu Fabra a Cultura i Oci, tipus «Biblioteques».",
+        "D": "El directori classifica Centre Cívic Cirera a Centres Cívics i Socials, tipus «Centres Cívics»."
+      },
+      "source": "Equipaments · DS_EQUIP01 (EQU) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified",
+      "territoryIds": [
+        "e8d8c6500ce6f",
+        "eec27b2cb5224",
+        "e59b18e69cd2a",
+        "ed0f04c76530c"
+      ],
+      "relation": "kind"
+    },
+    {
+      "id": "t13-l10-fitxa-repas-q21",
+      "topic": 13,
+      "lessonId": "t13-l10-fitxa-repas",
+      "conceptId": "t13-l10-fitxa-repas",
+      "lessonRef": "content/especific/tema-13/llicons/10-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "conceptual",
+      "prompt": "En quina categoria del CSV consta «Centre Cívic Molins»?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Cultura i Oci"
+        },
+        {
+          "key": "B",
+          "text": "Administració municipal"
+        },
+        {
+          "key": "C",
+          "text": "Serveis socials"
+        },
+        {
+          "key": "D",
+          "text": "Centres Cívics i Socials"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "El directori classifica Centre Cívic Molins a Centres Cívics i Socials, tipus «Centres Cívics».",
+      "explanationsIncorrect": {
+        "A": "El directori classifica Teatre Monumental a Cultura i Oci, tipus «Arts escèniques».",
+        "B": "El directori classifica Ajuntament de Mataró a Administració municipal, tipus «Ajuntament».",
+        "C": "El directori classifica Centre de Promoció Social a Serveis socials, tipus «Oficines de Serveis socials»."
+      },
+      "source": "Equipaments · DS_EQUIP01 (EQU) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified",
+      "territoryIds": [
+        "ecdba5bf02144",
+        "e48a3e64e8888",
+        "e0d400d02b084",
+        "e8d8c6500ce6f"
+      ],
+      "relation": "class"
+    },
+    {
+      "id": "t13-l10-fitxa-repas-q22",
+      "topic": 13,
+      "lessonId": "t13-l10-fitxa-repas",
+      "conceptId": "t13-l10-fitxa-repas",
+      "lessonRef": "content/especific/tema-13/llicons/10-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "conceptual",
+      "prompt": "Quina adreça publica el directori per a «Escola Camí del Mig»?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Plaça de Ventura Ametller, 1"
+        },
+        {
+          "key": "B",
+          "text": "Camí del Mig, 1"
+        },
+        {
+          "key": "C",
+          "text": "Carrer de Nicolau Guañabens, 23"
+        },
+        {
+          "key": "D",
+          "text": "Ronda del Cros, 13"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "La fitxa d’equipament de Escola Camí del Mig indica Camí del Mig, 1.",
+      "explanationsIncorrect": {
+        "A": "La fitxa d’equipament de Escola Angeleta Ferrer indica Plaça de Ventura Ametller, 1.",
+        "C": "La fitxa d’equipament de Centre Cívic Molins indica Carrer de Nicolau Guañabens, 23.",
+        "D": "La fitxa d’equipament de Escola Camí del Cros indica Ronda del Cros, 13."
+      },
+      "source": "Equipaments · DS_EQUIP01 (EQU) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified",
+      "territoryIds": [
+        "e55f282eae854",
+        "e0336f26577c5",
+        "e755e0123a9fd",
+        "ecdba5bf02144"
+      ],
+      "relation": "addr"
+    },
+    {
+      "id": "t13-l10-fitxa-repas-q23",
+      "topic": 13,
+      "lessonId": "t13-l10-fitxa-repas",
+      "conceptId": "t13-l10-fitxa-repas",
+      "lessonRef": "content/especific/tema-13/llicons/10-fitxa-repas.md",
+      "difficulty": "basic",
+      "questionType": "conceptual",
+      "prompt": "Quina adreça publica el directori per a «Poliesportiu Municipal Teresa Maria Roca i Vallmajor»?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Carrer de l'Estadi, 5"
+        },
+        {
+          "key": "B",
+          "text": "Avinguda del Corregiment de Mataró, 62"
+        },
+        {
+          "key": "C",
+          "text": "Carrer de Terrassa, 33"
+        },
+        {
+          "key": "D",
+          "text": "Carrer de Sant Cugat, 146"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "La fitxa d’equipament de Poliesportiu Municipal Teresa Maria Roca i Vallmajor indica Carrer de Terrassa, 33.",
+      "explanationsIncorrect": {
+        "A": "La fitxa d’equipament de Pista Municipal Remigio Herrero indica Carrer de l'Estadi, 5.",
+        "B": "La fitxa d’equipament de Poliesportiu Municipal Jaume Parera i León indica Avinguda del Corregiment de Mataró, 62.",
+        "D": "La fitxa d’equipament de Poliesportiu Municipal Eusebi Millán indica Carrer de Sant Cugat, 146."
+      },
+      "source": "Equipaments · DS_EQUIP01 (EQU) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified",
+      "territoryIds": [
+        "eb2ad31884f5c",
+        "e8a0abb18173d",
+        "e4b936d4c0fc4",
+        "e1f876beb4641"
+      ],
+      "relation": "addr"
+    },
+    {
+      "id": "t13-l10-fitxa-repas-q24",
+      "topic": 13,
+      "lessonId": "t13-l10-fitxa-repas",
+      "conceptId": "t13-l10-fitxa-repas",
+      "lessonRef": "content/especific/tema-13/llicons/10-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "conceptual",
+      "prompt": "Quina d’aquestes fitxes correspon a Carrer de Pablo Iglesias, 64?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Camp Municipal d'Esports del Centenari"
+        },
+        {
+          "key": "B",
+          "text": "Camp Municipal de Futbol Pla d'en Boet"
+        },
+        {
+          "key": "C",
+          "text": "Camp Municipal d'Hoquei"
+        },
+        {
+          "key": "D",
+          "text": "Camp Municipal de Futbol Can Xalant"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "La fitxa d’equipament de Camp Municipal de Futbol Can Xalant indica Carrer de Pablo Iglesias, 64.",
+      "explanationsIncorrect": {
+        "A": "La fitxa d’equipament de Camp Municipal d'Esports del Centenari indica Passeig de Carles Padrós, 14.",
+        "B": "La fitxa d’equipament de Camp Municipal de Futbol Pla d'en Boet indica Avinguda de Lluís Companys, 65.",
+        "C": "La fitxa d’equipament de Camp Municipal d'Hoquei indica Carrer de Galícia, 180."
+      },
+      "source": "Equipaments · DS_EQUIP01 (EQU) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified",
+      "territoryIds": [
+        "e9169fe670a4a",
+        "e5dae51eb6781",
+        "e70bb954fae9c",
+        "e9b5216f9767e"
+      ],
+      "relation": "site"
+    },
+    {
+      "id": "t13-l10-fitxa-repas-q25",
+      "topic": 13,
+      "lessonId": "t13-l10-fitxa-repas",
+      "conceptId": "t13-l10-fitxa-repas",
+      "lessonRef": "content/especific/tema-13/llicons/10-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "conceptual",
+      "prompt": "Quin és el resultat complet del filtre espacial per a «Pista Municipal Remigio Herrero»?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Cirera"
+        },
+        {
+          "key": "B",
+          "text": "Cerdanyola"
+        },
+        {
+          "key": "C",
+          "text": "Els Molins"
+        },
+        {
+          "key": "D",
+          "text": "Eixample"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "Pista Municipal Remigio Herrero: el punt és dins de Cerdanyola. És un resultat espacial, no una adscripció de servei.",
+      "explanationsIncorrect": {
+        "A": "Camp Municipal d'Hoquei: el punt és dins de Cirera. És un resultat espacial, no una adscripció de servei.",
+        "C": "Piscina Municipal: el punt és dins de Els Molins. És un resultat espacial, no una adscripció de servei.",
+        "D": "Camp Municipal d'Esports del Centenari: el punt és dins de Eixample. És un resultat espacial, no una adscripció de servei."
+      },
+      "source": "Equipaments · DS_EQUIP01 (EQU) · Límit dels barris de Mataró (BAR) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified",
+      "territoryIds": [
+        "e1f876beb4641",
+        "e9b5216f9767e",
+        "e70bb954fae9c",
+        "ec8e5e78faebf"
+      ],
+      "relation": "zone"
+    },
+    {
+      "id": "t13-l10-fitxa-repas-q26",
+      "topic": 13,
+      "lessonId": "t13-l10-fitxa-repas",
+      "conceptId": "t13-l10-fitxa-repas",
+      "lessonRef": "content/especific/tema-13/llicons/10-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "conceptual",
+      "prompt": "Quin tipus concret indica el directori per a «Camp Municipal d'Esports del Centenari»?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Altres -instal·lacions esportives-"
+        },
+        {
+          "key": "B",
+          "text": "Pistes i Poliesportius"
+        },
+        {
+          "key": "C",
+          "text": "Parc de Salut"
+        },
+        {
+          "key": "D",
+          "text": "Camps esportius municipals"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "El directori classifica Camp Municipal d'Esports del Centenari a Esports, tipus «Camps esportius municipals».",
+      "explanationsIncorrect": {
+        "A": "El directori classifica Piscina Municipal a Esports, tipus «Altres -instal·lacions esportives-».",
+        "B": "El directori classifica Palau Municipal d'Esports Josep Mora a Esports, tipus «Pistes i Poliesportius».",
+        "C": "El directori classifica Parc urbà de salut - Parc del Nord a Esports, tipus «Parc de Salut»."
+      },
+      "source": "Equipaments · DS_EQUIP01 (EQU) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified",
+      "territoryIds": [
+        "e9b5216f9767e",
+        "e4aca6819697e",
+        "ec8e5e78faebf",
+        "e09bf4d6e4066"
+      ],
+      "relation": "kind"
+    },
+    {
+      "id": "t13-l10-fitxa-repas-q27",
+      "topic": 13,
+      "lessonId": "t13-l10-fitxa-repas",
+      "conceptId": "t13-l10-fitxa-repas",
+      "lessonRef": "content/especific/tema-13/llicons/10-fitxa-repas.md",
+      "difficulty": "intermediate",
+      "questionType": "case-study",
+      "prompt": "Una visita comença al carrer El Carreró, 17 i acaba a La Riera, 169. Quins usos enllaces segons les fitxes estudiades?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Museu i arts escèniques"
+        },
+        {
+          "key": "B",
+          "text": "Biblioteca i ajuntament"
+        },
+        {
+          "key": "C",
+          "text": "Arts escèniques i museu"
+        },
+        {
+          "key": "D",
+          "text": "Centre cívic i escola"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Can Serra i Teatre Monumental respectivament.",
+      "explanationsIncorrect": {
+        "B": "Les biblioteques treballades són en altres vies i la seu és al 48.",
+        "C": "Inverteix les funcions.",
+        "D": "Cap d’aquestes dues fitxes correspon a l’itinerari."
+      },
+      "source": "Equipaments · DS_EQUIP01 (EQU) · Carrers · DS_CARRER01 (VIA) · Límit dels barris de Mataró (BAR) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "t13-l10-fitxa-repas-q28",
+      "topic": 13,
+      "lessonId": "t13-l10-fitxa-repas",
+      "conceptId": "t13-l10-fitxa-repas",
+      "lessonRef": "content/especific/tema-13/llicons/10-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "case-study",
+      "prompt": "Quina comparació permet entendre que un punt i una línia amb el mateix topònim no responen la mateixa pregunta?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Can Serra i Can Marfà: una única fitxa"
+        },
+        {
+          "key": "B",
+          "text": "Palau i Centenari: un únic portal"
+        },
+        {
+          "key": "C",
+          "text": "Oficina i centre cívic de Molins: sempre dos carrers"
+        },
+        {
+          "key": "D",
+          "text": "Parc Central: dues fitxes de salut a Cirera i traça en tres barris"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Un punt localitza una instal·lació i la línia representa el nom viari.",
+      "explanationsIncorrect": {
+        "A": "El museu té fitxes diferents.",
+        "B": "Els portals són el 12 i el 14.",
+        "C": "Comparteixen el portal publicat."
+      },
+      "source": "Equipaments · DS_EQUIP01 (EQU) · Carrers · DS_CARRER01 (VIA) · Límit dels barris de Mataró (BAR) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "t13-l10-fitxa-repas-q29",
+      "topic": 13,
+      "lessonId": "t13-l10-fitxa-repas",
+      "conceptId": "t13-l10-fitxa-repas",
+      "lessonRef": "content/especific/tema-13/llicons/10-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "case-study",
+      "prompt": "Es rep un avís a Josep Punsola, 47 sense unitat ni element. Quin pas redueix millor l’ambigüitat?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Escollir el primer servei de la llista"
+        },
+        {
+          "key": "B",
+          "text": "Substituir l’adreça per Nicolau Guañabens, 23"
+        },
+        {
+          "key": "C",
+          "text": "Crear una avaria per a cada fitxa"
+        },
+        {
+          "key": "D",
+          "text": "Preguntar si és l’oficina, el centre cívic o un espai compartit"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Hi coincideixen diverses fitxes i cal identificar l’actiu.",
+      "explanationsIncorrect": {
+        "A": "L’ordre del CSV no és evidència.",
+        "B": "És una altra seu.",
+        "C": "Es multiplicarien els avisos sense observacions independents."
+      },
+      "source": "Equipaments · DS_EQUIP01 (EQU) · Carrers · DS_CARRER01 (VIA) · Límit dels barris de Mataró (BAR) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "t13-l10-fitxa-repas-q30",
+      "topic": 13,
+      "lessonId": "t13-l10-fitxa-repas",
+      "conceptId": "t13-l10-fitxa-repas",
+      "lessonRef": "content/especific/tema-13/llicons/10-fitxa-repas.md",
+      "difficulty": "advanced",
+      "questionType": "case-study",
+      "prompt": "En revisar una agenda, dues OT tenen el mateix barri calculat però no hi ha informació d’accés. Quina conclusió és prudent?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "S’han de fusionar sota un únic actiu"
+        },
+        {
+          "key": "B",
+          "text": "El mantenidor és necessàriament el mateix"
+        },
+        {
+          "key": "C",
+          "text": "Formen una agrupació candidata, pendent de risc, horari i recorregut"
+        },
+        {
+          "key": "D",
+          "text": "La segona visita es pot garantir cinc minuts després"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "La coincidència de polígon és un filtre inicial.",
+      "explanationsIncorrect": {
+        "A": "El barri no identifica l’element.",
+        "B": "El polígon no descriu els encàrrecs.",
+        "D": "No hi ha temps de circulació comprovat."
+      },
+      "source": "Equipaments · DS_EQUIP01 (EQU) · Carrers · DS_CARRER01 (VIA) · Límit dels barris de Mataró (BAR) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified"
+    }
+  ]
+}

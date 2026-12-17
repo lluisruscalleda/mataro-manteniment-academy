@@ -1,0 +1,236 @@
+{
+  "conceptId": "t03-l01-rom-organs-govern",
+  "module": 3,
+  "questions": [
+    {
+      "id": "t03-l01-q01",
+      "topic": 3,
+      "conceptId": "t03-l01-rom-organs-govern",
+      "lessonRef": "content/general/tema-03/llicons/01-rom-organs-govern.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "El text del ROM que l'Ajuntament publica i que el CIDO marca vigent va entrar en vigor:",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "El 12 de gener de 2017, el dia de l'aprovació inicial, i té 70 articles." },
+        { "key": "B", "text": "El 3 d'abril de 2017, després de la publicació al BOPB del 10 de març de 2017, i el text té 98 articles." },
+        { "key": "C", "text": "El 6 de juny de 1985, data de l'acord que cita l'article 1, i des d'aleshores no s'ha modificat." },
+        { "key": "D", "text": "El 15 d'octubre de 1985, data de la Carta europea d'autonomia local." }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "La diligència del PDF municipal ho diu així. El CIDO, consultat el 16 de desembre de 2026, no registra una modificació posterior i el marca vigent.",
+      "explanationsIncorrect": {
+        "A": "El 12 de gener de 2017 és l'aprovació inicial. L'entrada en vigor és el 3 d'abril, i el text arriba a l'article 98.",
+        "C": "L'article 1 cita l'acord de 1985 com a antecedent. No és la data d'entrada en vigor del text de 2017.",
+        "D": "La Carta és un fonament citat a l'article 1, no la data del reglament."
+      }
+    },
+    {
+      "id": "t03-l01-q02",
+      "topic": 3,
+      "conceptId": "t03-l01-rom-organs-govern",
+      "lessonRef": "content/general/tema-03/llicons/01-rom-organs-govern.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Segons l'article 6.1, quins són òrgans de govern?",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "Les comissions informatives, els grups i la Junta de Portaveus." },
+        { "key": "B", "text": "Només el Ple i l'alcalde. La Junta de Govern és complementària." },
+        { "key": "C", "text": "El Defensor del Ciutadà i la consulta popular." },
+        { "key": "D", "text": "El Ple, l'alcalde, la Junta de Govern, les tinences d'alcaldia i les regidories delegades." }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "L'article 6.1 els enumera com a òrgans de govern, en els termes de les lleis.",
+      "explanationsIncorrect": {
+        "A": "Són els òrgans complementaris de l'article 6.2.",
+        "B": "La Junta de Govern és al primer apartat, no entre els complementaris.",
+        "C": "El Defensor és al títol tercer. La consulta és l'article 98. No són la llista de govern de l'article 6.1."
+      }
+    },
+    {
+      "id": "t03-l01-q03",
+      "topic": 3,
+      "conceptId": "t03-l01-rom-organs-govern",
+      "lessonRef": "content/general/tema-03/llicons/01-rom-organs-govern.md",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "L'article 5 del ROM diu que la llengua pròpia de l'Ajuntament és:",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "El català, i la documentació oficial s'ha de redactar en català." },
+        { "key": "B", "text": "El castellà, perquè la Constitució no anomena el català a l'article 3." },
+        { "key": "C", "text": "Indistintament qualsevol de les dues, sense regla de redacció." },
+        { "key": "D", "text": "El català només en les sessions del Ple, i el castellà en els decrets." }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "L'article 5 ho diu. El castellà s'afegeix quan els trasllats s'han de notificar fora de Catalunya i la situació ho requereix.",
+      "explanationsIncorrect": {
+        "B": "L'article 3 de la Constitució no és la regla lingüística de l'Ajuntament. El ROM té la seva.",
+        "C": "Hi ha una llengua pròpia i una regla de redacció.",
+        "D": "La regla no parteix la documentació entre Ple i decrets d'aquesta manera."
+      }
+    },
+    {
+      "id": "t03-l01-q04",
+      "topic": 3,
+      "conceptId": "t03-l01-rom-organs-govern",
+      "lessonRef": "content/general/tema-03/llicons/01-rom-organs-govern.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Les sessions ordinàries del Ple, segons l'article 12:",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "S'han de fer cada setmana, també a l'agost." },
+        { "key": "B", "text": "Només es fan si ho demana la quarta part dels regidors." },
+        { "key": "C", "text": "S'han de fer com a mínim un cop al mes, a excepció de l'agost, i la data la fixa el Ple." },
+        { "key": "D", "text": "Les fixa lliurement la Junta de Portaveus, sense intervenció del Ple." }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Article 12, primer incís.",
+      "explanationsIncorrect": {
+        "A": "El mínim és mensual, i l'agost n'és l'excepció.",
+        "B": "La quarta part és la via de l'extraordinari, no la de l'ordinari.",
+        "D": "La data la fixa el Ple. La Junta de Portaveus pot opinar sobre un canvi provisional, no substitueix aquesta regla."
+      }
+    },
+    {
+      "id": "t03-l01-q05",
+      "topic": 3,
+      "conceptId": "t03-l01-rom-organs-govern",
+      "lessonRef": "content/general/tema-03/llicons/01-rom-organs-govern.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Un Ple extraordinari demanat pels regidors:",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "El pot demanar un sol regidor, sense límit anual, i s'ha de fer en deu dies naturals." },
+        { "key": "B", "text": "El demana almenys la quarta part del nombre legal. Cap regidor no en pot sol·licitar més de tres l'any. S'ha de celebrar en quinze dies hàbils." },
+        { "key": "C", "text": "Exigeix la majoria absoluta dels regidors i no té termini." },
+        { "key": "D", "text": "Només el pot convocar la presidència. Els regidors no tenen iniciativa." }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "Article 12. Si no es convoca, queda automàticament convocat el desè dia hàbil següent, a les dotze hores.",
+      "explanationsIncorrect": {
+        "A": "No és un sol regidor ni dies naturals. El desè dia hàbil és la convocatòria automàtica si la presidència no convoca.",
+        "C": "La majoria absoluta no és el quòrum de la sol·licitud.",
+        "D": "La presidència també pot requerir-lo, però la quarta part té iniciativa pròpia."
+      }
+    },
+    {
+      "id": "t03-l01-q06",
+      "topic": 3,
+      "conceptId": "t03-l01-rom-organs-govern",
+      "lessonRef": "content/general/tema-03/llicons/01-rom-organs-govern.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "El Ple es constitueix, segons l'article 16, quan:",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "Hi és la majoria absoluta, encara que no hi hagi secretari." },
+        { "key": "B", "text": "Hi són l'alcalde i dos regidors, sense cap fracció del nombre legal." },
+        { "key": "C", "text": "Ho decideix la Junta de Portaveus, amb independència de qui assisteixi." },
+        { "key": "D", "text": "Assisteix un terç del nombre legal i l'alcalde declara la sessió oberta. En qualsevol cas hi han de ser l'alcalde i el secretari, o els seus substituts." }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "L'article 16 cita el terç de la Llei 7/1985 i afegeix l'assistència de l'alcalde i del secretari o de qui legalment els substitueixi.",
+      "explanationsIncorrect": {
+        "A": "El ROM no posa la majoria absoluta com a quòrum de constitució del Ple, i el secretari és exigit.",
+        "B": "El terç del nombre legal no es redueix a dues persones.",
+        "C": "La constitució no és una decisió de la Junta de Portaveus."
+      }
+    },
+    {
+      "id": "t03-l01-q07",
+      "topic": 3,
+      "conceptId": "t03-l01-rom-organs-govern",
+      "lessonRef": "content/general/tema-03/llicons/01-rom-organs-govern.md",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Ampliar l'ordre del dia d'una sessió ordinària per urgència exigeix:",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "Majoria absoluta del Ple. Si no s'aprecia la urgència, l'assumpte queda sobre la taula." },
+        { "key": "B", "text": "Majoria simple, i el dictamen de la comissió continua sent obligatori." },
+        { "key": "C", "text": "La decisió unilateral de l'alcalde, sense votació." },
+        { "key": "D", "text": "La quarta part dels regidors, la mateixa xifra de l'extraordinari." }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Article 22. L'apreciació de la urgència eximeix del dictamen de la comissió informativa.",
+      "explanationsIncorrect": {
+        "B": "La majoria és l'absoluta, i la urgència apreciada eximeix del dictamen.",
+        "C": "La proposta pot ser del president o d'un portaveu, però l'acord és del Ple.",
+        "D": "La quarta part no és la majoria de l'article 22."
+      }
+    },
+    {
+      "id": "t03-l01-q08",
+      "topic": 3,
+      "conceptId": "t03-l01-rom-organs-govern",
+      "lessonRef": "content/general/tema-03/llicons/01-rom-organs-govern.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "La moció de censura de l'article 31 del ROM:",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "S'aprova per majoria simple, no cal candidat i cada regidor en pot signar tantes com vulgui." },
+        { "key": "B", "text": "La signa l'alcalde i el Ple té trenta dies per debatre-la juntament amb el pressupost." },
+        { "key": "C", "text": "S'adopta per la majoria absoluta del nombre legal, la subscriu almenys un terç, inclou el candidat i cap regidor no en pot subscriure més d'una durant el mandat." },
+        { "key": "D", "text": "És la mateixa moció de l'article 113 de la Constitució, amb un dècim dels diputats." }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "L'article 31 ho escriu i remet a l'article 197 de la LOREG. El Ple s'ha de convocar en quinze dies com a màxim i l'únic punt és la moció, llevat d'altres mocions de censura.",
+      "explanationsIncorrect": {
+        "A": "Inverteix la majoria, oblida el candidat i ignora el límit d'una subscripció per mandat.",
+        "B": "Ni la signa l'alcalde ni el termini és de trenta dies ni es barreja amb el pressupost.",
+        "D": "L'article 113 és la censura al president del Govern. No és la censura a l'alcalde."
+      }
+    },
+    {
+      "id": "t03-l01-q09",
+      "topic": 3,
+      "conceptId": "t03-l01-rom-organs-govern",
+      "lessonRef": "content/general/tema-03/llicons/01-rom-organs-govern.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "En un Ple ordinari, el màxim de precs i preguntes és:",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "Il·limitat per a cada grup, i es voten al final de la sessió." },
+        { "key": "B", "text": "Sis per a un grup de vuit o més regidors, quatre per a un de quatre a set, dues per a un de menys de quatre, i dues pel conjunt dels no adscrits. Els de l'ordre del dia no es voten." },
+        { "key": "C", "text": "Dues per a qualsevol grup, sense distingir la mida." },
+        { "key": "D", "text": "Una per regidor, i el govern té un mes per contestar les que no caben." }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "Article 13. Les que no caben es contesten per escrit en el termini màxim d'una setmana des del Ple.",
+      "explanationsIncorrect": {
+        "A": "Hi ha un escalat i els precs i preguntes de l'ordre del dia no es poden votar.",
+        "C": "Dues és el tram dels grups de menys de quatre regidors, no la regla única.",
+        "D": "No és una per regidor, i el termini escrit és d'una setmana, no d'un mes."
+      }
+    },
+    {
+      "id": "t03-l01-q10",
+      "topic": 3,
+      "conceptId": "t03-l01-rom-organs-govern",
+      "lessonRef": "content/general/tema-03/llicons/01-rom-organs-govern.md",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Si una instrucció interna contradiu una llei d'observança obligatòria, l'article 3 del ROM disposa que:",
+      "codeSnippet": null,
+      "options": [
+        { "key": "A", "text": "El ROM s'aplica sempre amb preferència, també contra la llei." },
+        { "key": "B", "text": "Decideix el tècnic de manteniment, perquè executa l'acord." },
+        { "key": "C", "text": "La Junta de Portaveus pot deixar sense efecte la llei." },
+        { "key": "D", "text": "Les normes del ROM s'apliquen amb preferència llevat que contradiguin una norma superior d'observança obligatòria." }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Article 3. La interpretació definitiva del ROM és del Ple, article 4, però ni el Ple ni la Junta no deroguen la llei.",
+      "explanationsIncorrect": {
+        "A": "La preferència té l'excepció expressa de la norma superior.",
+        "B": "El tècnic no interpreta el ROM ni la llei.",
+        "C": "La Junta interpreta el ROM en primera instància. No deixa sense efecte una llei."
+      }
+    }
+  ]
+}

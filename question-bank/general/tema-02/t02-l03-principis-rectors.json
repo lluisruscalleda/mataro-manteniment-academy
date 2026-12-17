@@ -1,0 +1,277 @@
+{
+  "conceptId": "t02-l03-principis-rectors",
+  "topic": 2,
+  "lessonId": "t02-l03-principis-rectors",
+  "questions": [
+    {
+      "id": "t02-l03-q01",
+      "topic": 2,
+      "lessonId": "t02-l03-principis-rectors",
+      "block": "general",
+      "questionType": "normative",
+      "difficulty": "basic",
+      "prompt": "Què diu l'article 39.2 sobre els fills?",
+      "options": [
+        { "key": "A", "text": "Només són iguals davant la llei els fills nascuts dins del matrimoni." },
+        { "key": "B", "text": "Els poders públics asseguren la protecció integral dels fills, iguals davant la llei amb independència de la filiació, i la llei possibilitarà la investigació de la paternitat." },
+        { "key": "C", "text": "La igualtat dels fills la decideix cada família, sense mandat constitucional." },
+        { "key": "D", "text": "Els pares només deuen assistència als fills nascuts dins del matrimoni." }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "L'article 39.2 iguala els fills amb independència de la filiació i remet a la llei la investigació de la paternitat. L'article 39.3 estén l'assistència dels pares als fills haguts dins o fora del matrimoni.",
+      "explanationsIncorrect": {
+        "A": "La igualtat no depèn de la filiació.",
+        "C": "És un mandat dels poders públics, no una opció familiar.",
+        "D": "L'article 39.3 diu el contrari: dins o fora del matrimoni."
+      },
+      "source": "BOE-A-1978-31229, article 39, text consolidat consultat el 16/12/2026",
+      "normativeReference": "Article 39 de la Constitució espanyola",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t02-l03-q02",
+      "topic": 2,
+      "lessonId": "t02-l03-principis-rectors",
+      "block": "general",
+      "questionType": "normative",
+      "difficulty": "basic",
+      "prompt": "Què reconeix i què imposa l'article 45.1?",
+      "options": [
+        { "key": "A", "text": "Només un dret dels poders públics a explotar els recursos." },
+        { "key": "B", "text": "Només el deure de pagar una taxa ambiental, amb un import fixat a l'article." },
+        { "key": "C", "text": "El dret a un salari ambiental i el deure de reciclar un percentatge concret." },
+        { "key": "D", "text": "El dret de tothom a gaudir d'un medi ambient adequat i el deure de conservar-lo." }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "L'article 45.1 junta el dret i el deure. Les sancions i la reparació del dany depenen de la llei, article 45.3, que no s'ha obert.",
+      "explanationsIncorrect": {
+        "A": "El dret és de tothom, i va acompanyat del deure de conservar el medi. L'aprofitament racional és un mandat als poders públics, apartat 2.",
+        "B": "L'article no crea una taxa ni en fixa l'import.",
+        "C": "No hi ha salari ni percentatge de reciclatge en el precepte."
+      },
+      "source": "BOE-A-1978-31229, article 45.1, text consolidat consultat el 16/12/2026",
+      "normativeReference": "Article 45.1 de la Constitució espanyola",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t02-l03-q03",
+      "topic": 2,
+      "lessonId": "t02-l03-principis-rectors",
+      "block": "general",
+      "questionType": "normative",
+      "difficulty": "basic",
+      "prompt": "A qui reconeix l'article 47 el dret a un habitatge digne i adequat?",
+      "options": [
+        { "key": "A", "text": "A tots els espanyols. Els poders públics han de fer-lo efectiu i la comunitat participarà en les plusvàlues de l'acció urbanística dels ens públics." },
+        { "key": "B", "text": "Només a les persones empadronades a la capital de l'Estat." },
+        { "key": "C", "text": "A tothom, amb el mateix tenor literal que l'article 15." },
+        { "key": "D", "text": "Només als propietaris. Els altres tenen un dret de lloguer que l'article quantifica." }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "El subjecte de l'article 47 són els espanyols. El precepte encomana als poders públics les condicions i les normes, i preveu la participació de la comunitat en les plusvàlues. No fixa metres ni preus.",
+      "explanationsIncorrect": {
+        "B": "No limita el dret a la capital ni a l'empadronament.",
+        "C": "L'article 15 diu «tots». L'article 47 diu «tots els espanyols». No es poden intercanviar els subjectes.",
+        "D": "No és un dret només dels propietaris ni quantifica cap lloguer."
+      },
+      "source": "BOE-A-1978-31229, article 47, text consolidat consultat el 16/12/2026",
+      "normativeReference": "Article 47 de la Constitució espanyola",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t02-l03-q04",
+      "topic": 2,
+      "lessonId": "t02-l03-principis-rectors",
+      "block": "general",
+      "questionType": "normative",
+      "difficulty": "intermediate",
+      "prompt": "Quin és el contingut vigent de l'article 49 després de la reforma de 2024?",
+      "options": [
+        { "key": "A", "text": "Continua parlant de disminuïts físics, sensorials i psíquics, perquè la reforma no va entrar en vigor." },
+        { "key": "B", "text": "Trasllada la discapacitat a l'article 14, com un motiu exprés de la llista." },
+        { "key": "C", "text": "Les persones amb discapacitat exerceixen els drets del títol en condicions de llibertat i igualtat reals i efectives. Els poders públics impulsaran l'autonomia i la inclusió en entorns universalment accessibles, amb atenció particular a dones i menors." },
+        { "key": "D", "text": "Converteix la discapacitat en un dret de la secció primera, amb empara directa." }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "La reforma de 15 de febrer de 2024, en vigor el 17 de febrer, és la redacció del text consolidat. L'article continua al capítol tercer. La llei de protecció especial no s'ha obert.",
+      "explanationsIncorrect": {
+        "A": "El text vigent no usa aquella fórmula. La reforma es va publicar i va entrar en vigor el dia de la publicació.",
+        "B": "L'article 14 no va ser reformat. La discapacitat no és un dels motius que aquell article escriu.",
+        "D": "Continua sent un principi rector. L'empara de l'article 53.2 no s'estén al capítol tercer."
+      },
+      "source": "BOE-A-1978-31229, article 49, i BOE-A-2024-3099, consultats el 16/12/2026",
+      "normativeReference": "Article 49 de la Constitució espanyola",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t02-l03-q05",
+      "topic": 2,
+      "lessonId": "t02-l03-principis-rectors",
+      "block": "general",
+      "questionType": "normative",
+      "difficulty": "intermediate",
+      "prompt": "Què diu l'article 41 de la Seguretat Social?",
+      "options": [
+        { "key": "A", "text": "Només cobreix els funcionaris i no esmenta l'atur." },
+        { "key": "B", "text": "Els poders públics mantindran un règim públic per a tots els ciutadans, amb assistència i prestacions suficients davant situacions de necessitat, especialment l'atur. Les prestacions complementàries seran lliures." },
+        { "key": "C", "text": "Les prestacions complementàries són obligatòries i l'article en fixa l'import." },
+        { "key": "D", "text": "Prohibeix qualsevol prestació pública en cas d'atur." }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "L'article 41 manté un règim públic per a tots els ciutadans, destaca l'atur i declara lliures l'assistència i les prestacions complementàries. No en fixa imports.",
+      "explanationsIncorrect": {
+        "A": "El subjecte són tots els ciutadans, i l'atur hi és esmentat de manera especial.",
+        "C": "Les complementàries són lliures, i no hi ha cap import al precepte.",
+        "D": "L'atur és precisament la situació que el precepte destaca."
+      },
+      "source": "BOE-A-1978-31229, article 41, text consolidat consultat el 16/12/2026",
+      "normativeReference": "Article 41 de la Constitució espanyola",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t02-l03-q06",
+      "topic": 2,
+      "lessonId": "t02-l03-principis-rectors",
+      "block": "general",
+      "questionType": "normative",
+      "difficulty": "intermediate",
+      "prompt": "Què han de protegir els poders públics en la defensa dels consumidors, segons l'article 51.1?",
+      "options": [
+        { "key": "A", "text": "Només el preu màxim dels productes, que l'article fixa." },
+        { "key": "B", "text": "Només la llibertat d'empresa dels fabricants." },
+        { "key": "C", "text": "La nacionalitat dels productes i res més." },
+        { "key": "D", "text": "La seguretat, la salut i els interessos econòmics legítims, mitjançant procediments eficaços." }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "L'article 51.1 protegeix aquests tres béns. L'apartat 2 afegeix informació, educació, organitzacions i audiència. No fixa preus.",
+      "explanationsIncorrect": {
+        "A": "No hi ha un preu màxim a l'article.",
+        "B": "La llibertat d'empresa és l'article 38. L'article 51 protegeix els consumidors i usuaris.",
+        "C": "La nacionalitat dels productes no és el contingut de l'apartat 1."
+      },
+      "source": "BOE-A-1978-31229, article 51.1, text consolidat consultat el 16/12/2026",
+      "normativeReference": "Article 51.1 de la Constitució espanyola",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t02-l03-q07",
+      "topic": 2,
+      "lessonId": "t02-l03-principis-rectors",
+      "block": "general",
+      "questionType": "normative",
+      "difficulty": "intermediate",
+      "prompt": "Què reconeix l'article 43 i a qui encomana organitzar la salut pública?",
+      "options": [
+        { "key": "A", "text": "Reconeix el dret a la protecció de la salut. Competeix als poders públics organitzar i tutelar la salut pública amb mesures preventives i les prestacions i serveis necessaris." },
+        { "key": "B", "text": "Reconeix només el dret a l'esport professional i no parla de salut." },
+        { "key": "C", "text": "Encomana la salut pública exclusivament als municipis, sense llei." },
+        { "key": "D", "text": "És un dret de la secció primera, article 15, amb el mateix número." }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "L'article 43.1 reconeix el dret. L'article 43.2 encomana l'organització i la tutela als poders públics i remet a la llei els drets i deures de tothom. Aquesta llei no s'ha obert.",
+      "explanationsIncorrect": {
+        "B": "L'esport i l'educació física són a l'apartat 3, a més de la salut, no en lloc de la salut.",
+        "C": "El precepte parla dels poders públics i d'una llei. No atribueix la salut pública en exclusiva als municipis.",
+        "D": "L'article 15 és la vida i la integritat. L'article 43 és un altre precepte, al capítol tercer."
+      },
+      "source": "BOE-A-1978-31229, article 43, text consolidat consultat el 16/12/2026",
+      "normativeReference": "Article 43 de la Constitució espanyola",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t02-l03-q08",
+      "topic": 2,
+      "lessonId": "t02-l03-principis-rectors",
+      "block": "general",
+      "questionType": "normative",
+      "difficulty": "advanced",
+      "prompt": "Com es poden al·legar els articles 39 a 52 davant un jutge, segons l'article 53.3?",
+      "options": [
+        { "key": "A", "text": "Sempre per recurs d'empara, com l'article 17." },
+        { "key": "B", "text": "Directament, encara que cap llei no els hagi desenvolupat." },
+        { "key": "C", "text": "Només davant la jurisdicció ordinària d'acord amb el que disposin les lleis que els desenvolupin." },
+        { "key": "D", "text": "No informen ni la llei ni l'actuació dels poders públics." }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "L'article 53.3 diu que aquests principis informen la legislació, la pràctica judicial i l'actuació dels poders públics, però davant la jurisdicció ordinària només s'al·leguen com disposin les lleis de desenvolupament.",
+      "explanationsIncorrect": {
+        "A": "L'empara de l'article 53.2 no inclou el capítol tercer.",
+        "B": "Sense la llei de desenvolupament no es poden al·legar com si el principi fos ja la norma del cas.",
+        "D": "Sí que informen la legislació, la pràctica judicial i l'actuació dels poders públics. El límit és la via judicial."
+      },
+      "source": "BOE-A-1978-31229, article 53.3, text consolidat consultat el 16/12/2026",
+      "normativeReference": "Article 53.3 de la Constitució espanyola",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t02-l03-q09",
+      "topic": 2,
+      "lessonId": "t02-l03-principis-rectors",
+      "block": "general",
+      "questionType": "normative",
+      "difficulty": "advanced",
+      "prompt": "Què és, i què no és, la seguretat i la higiene de l'article 40.2?",
+      "options": [
+        { "key": "A", "text": "És el catàleg d'equips de protecció i fixa la jornada en quaranta hores." },
+        { "key": "B", "text": "És un mandat als poders públics, juntament amb la formació, el descans, la limitació de la jornada i les vacances retribuïdes. No és la llei de prevenció ni fixa hores." },
+        { "key": "C", "text": "És un dret de la secció primera, amb el mateix règim que l'article 28." },
+        { "key": "D", "text": "Prohibeix les vacances retribuïdes." }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "L'article 40.2 no conté el règim de la Llei 31/1995 ni cap xifra de jornada. Aquesta llei no s'ha obert en la lliçó.",
+      "explanationsIncorrect": {
+        "A": "No hi ha catàleg d'equips ni el nombre de quaranta hores.",
+        "C": "És al capítol tercer, no a la secció primera. L'article 28 és la sindicació i la vaga.",
+        "D": "El precepte diu que els poders públics garantiran el descans mitjançant, entre d'altres, les vacances periòdiques retribuïdes."
+      },
+      "source": "BOE-A-1978-31229, article 40.2, text consolidat consultat el 16/12/2026",
+      "normativeReference": "Article 40.2 de la Constitució espanyola",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t02-l03-q10",
+      "topic": 2,
+      "lessonId": "t02-l03-principis-rectors",
+      "block": "general",
+      "questionType": "normative",
+      "difficulty": "advanced",
+      "prompt": "Quina diferència hi ha entre l'article 46 i l'article 36?",
+      "options": [
+        { "key": "A", "text": "Tots dos regulen els col·legis professionals." },
+        { "key": "B", "text": "L'article 46 només protegeix el patrimoni de titularitat estatal." },
+        { "key": "C", "text": "L'article 36 és el patrimoni històric i l'article 46 els col·legis." },
+        { "key": "D", "text": "L'article 46 garanteix la conservació del patrimoni històric, cultural i artístic sigui quin sigui el règim i la titularitat. L'article 36 és el dels col·legis professionals i les professions titulades." }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Són preceptes diferents. L'article 46 afegeix que la llei penal sancionarà els atemptats. L'article del Codi penal no s'ha obert. L'article 52, no el 36, és el de les organitzacions professionals d'interessos econòmics.",
+      "explanationsIncorrect": {
+        "A": "Només l'article 36 parla dels col·legis professionals.",
+        "B": "L'article 46 diu «sigui quin sigui el règim jurídic i la titularitat».",
+        "C": "És l'atribució inversa."
+      },
+      "source": "BOE-A-1978-31229, articles 46 i 36, text consolidat consultat el 16/12/2026",
+      "normativeReference": "Article 46 de la Constitució espanyola",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "conceptId": "t10-l04-deures-conducta",
+  "topic": 10,
+  "cards": [
+    {
+      "id": "t10-l04-fc01",
+      "topic": 10,
+      "lessonId": "t10-l04",
+      "front": "Codi",
+      "back": "Articles 52, 53 i 54.",
+      "tags": [
+        "tema-10"
+      ]
+    },
+    {
+      "id": "t10-l04-fc02",
+      "topic": 10,
+      "lessonId": "t10-l04",
+      "front": "Conflicte",
+      "back": "Abstenir-se i no intervenir en el negoci.",
+      "tags": [
+        "tema-10"
+      ]
+    },
+    {
+      "id": "t10-l04-fc03",
+      "topic": 10,
+      "lessonId": "t10-l04",
+      "front": "Vehicle",
+      "back": "Article 54.5: ni profit propi ni falta de conservació.",
+      "tags": [
+        "tema-10"
+      ]
+    },
+    {
+      "id": "t10-l04-fc04",
+      "topic": 10,
+      "lessonId": "t10-l04",
+      "front": "Informació",
+      "back": "Article 53.12: discreció i prohibició d'aprofitar-la.",
+      "tags": [
+        "tema-10"
+      ]
+    },
+    {
+      "id": "t10-l04-fc05",
+      "topic": 10,
+      "lessonId": "t10-l04",
+      "front": "Ordre il·legal",
+      "back": "Article 54.3: no obeir la infracció manifesta i comunicar-la.",
+      "tags": [
+        "tema-10"
+      ]
+    }
+  ]
+}

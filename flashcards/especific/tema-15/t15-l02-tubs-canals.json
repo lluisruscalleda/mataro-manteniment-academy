@@ -1,0 +1,61 @@
+{
+  "conceptId": "t15-l02-tubs-canals",
+  "topic": 15,
+  "cards": [
+    {
+      "id": "t15-l02-fc01",
+      "topic": 15,
+      "lessonId": "t15-l02",
+      "front": "Què inclou la canalització?",
+      "back": "Conductors, fixació i, quan escau, protecció mecànica.",
+      "tags": [
+        "tema-15",
+        "tubs-canals"
+      ]
+    },
+    {
+      "id": "t15-l02-fc02",
+      "topic": 15,
+      "lessonId": "t15-l02",
+      "front": "Què diferencia la canal protectora?",
+      "back": "El perfil amb tapa desmuntable, que ha de quedar accessible.",
+      "tags": [
+        "tema-15",
+        "tubs-canals"
+      ]
+    },
+    {
+      "id": "t15-l02-fc03",
+      "topic": 15,
+      "lessonId": "t15-l02",
+      "front": "Quin doble requisit permet el cas de conductor aïllat de 450/750 V en canal?",
+      "back": "IP4X o superior i tapa que només s'obre amb eines, ITC-BT-21, 3.1.",
+      "tags": [
+        "tema-15",
+        "tubs-canals"
+      ]
+    },
+    {
+      "id": "t15-l02-fc04",
+      "topic": 15,
+      "lessonId": "t15-l02",
+      "front": "Quines dues xifres cal associar als registres dels tubs?",
+      "back": "15 m com a màxim en trams rectes i tres corbes en angle com a màxim entre registres consecutius.",
+      "tags": [
+        "tema-15",
+        "tubs-canals"
+      ]
+    },
+    {
+      "id": "t15-l02-fc05",
+      "topic": 15,
+      "lessonId": "t15-l02",
+      "front": "Què exigeix la safata quant al cable?",
+      "back": "Aïllament i coberta, tant en cables unipolars com multipolars.",
+      "tags": [
+        "tema-15",
+        "tubs-canals"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,427 @@
+{
+  "conceptId": "t15-l05-contactes-terra",
+  "topic": 15,
+  "lessonId": "t15-l05-contactes-terra",
+  "questions": [
+    {
+      "id": "t15-l05-contactes-terra-q01",
+      "topic": 15,
+      "conceptId": "t15-l05-contactes-terra",
+      "lessonId": "t15-l05-contactes-terra",
+      "lessonRef": "content/especific/tema-15/llicons/05-contactes-terra.md",
+      "block": "specific",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Com es classifica el contacte d'una persona amb una part activa d'un receptor en servei normal?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Directe"
+        },
+        {
+          "key": "B",
+          "text": "Curtcircuit franc"
+        },
+        {
+          "key": "C",
+          "text": "Sobrecàrrega"
+        },
+        {
+          "key": "D",
+          "text": "Indirecte"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "El criteri és haver tocat una part activa.",
+      "explanationsIncorrect": {
+        "B": "El contacte no estableix per si sol un defecte negligible entre actius.",
+        "C": "Caldria acreditar un corrent excessiu en el circuit.",
+        "D": "En l'indirecte la part ha quedat en tensió per fallada d'aïllament."
+      },
+      "source": "Reial decret 842/2002, de 2 d’agost. REBT, BOE-A-2002-18099. Text consolidat, darrera actualització publicada el 03/09/2025. https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099 · ITC-BT-01, contacte directe; ITC-BT-24, 3",
+      "normativeReference": "ITC-BT-01, contacte directe; ITC-BT-24, 3",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t15-l05-contactes-terra-q02",
+      "topic": 15,
+      "conceptId": "t15-l05-contactes-terra",
+      "lessonId": "t15-l05-contactes-terra",
+      "lessonRef": "content/especific/tema-15/llicons/05-contactes-terra.md",
+      "block": "specific",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Una persona toca una carcassa normalment aïllada que ha quedat en tensió per defecte. Quin terme correspon al contacte?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Contacte amb una part activa en servei normal"
+        },
+        {
+          "key": "B",
+          "text": "Indirecte"
+        },
+        {
+          "key": "C",
+          "text": "Directe perquè toca el metall sense guants"
+        },
+        {
+          "key": "D",
+          "text": "Directe perquè el defecte prové d'una fase"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "La carcassa s'ha posat en tensió per una fallada d'aïllament.",
+      "explanationsIncorrect": {
+        "A": "La carcassa estava aïllada de les parts actives en servei normal.",
+        "C": "El tipus depèn de la part tocada, no de la indumentària.",
+        "D": "El que es toca és la massa, no la fase."
+      },
+      "source": "Reial decret 842/2002, de 2 d’agost. REBT, BOE-A-2002-18099. Text consolidat, darrera actualització publicada el 03/09/2025. https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099 · ITC-BT-01, massa i contacte indirecte",
+      "normativeReference": "ITC-BT-01, massa i contacte indirecte",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t15-l05-contactes-terra-q03",
+      "topic": 15,
+      "conceptId": "t15-l05-contactes-terra",
+      "lessonId": "t15-l05-contactes-terra",
+      "lessonRef": "content/especific/tema-15/llicons/05-contactes-terra.md",
+      "block": "specific",
+      "difficulty": "basic",
+      "questionType": "normative",
+      "prompt": "Quina magnitud és pròpia del funcionament de l'interruptor diferencial?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "La tensió de servei entre fase i neutre"
+        },
+        {
+          "key": "B",
+          "text": "La resistència de la presa de terra aïlladament"
+        },
+        {
+          "key": "C",
+          "text": "La suma dels valors absoluts dels corrents"
+        },
+        {
+          "key": "D",
+          "text": "La suma algebraica dels corrents instantanis dels actius"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "El desequilibri dels actius és el corrent diferencial residual.",
+      "explanationsIncorrect": {
+        "A": "No és la magnitud residual que defineix l'aparell.",
+        "B": "La resistència pot intervenir en la coordinació, però no és el corrent que detecta.",
+        "C": "Sense signe no es compensen anada i retorn."
+      },
+      "source": "Reial decret 842/2002, de 2 d’agost. REBT, BOE-A-2002-18099. Text consolidat, darrera actualització publicada el 03/09/2025. https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099 · ITC-BT-01, corrent diferencial residual i interruptor diferencial",
+      "normativeReference": "ITC-BT-01, corrent diferencial residual i interruptor diferencial",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t15-l05-contactes-terra-q04",
+      "topic": 15,
+      "conceptId": "t15-l05-contactes-terra",
+      "lessonId": "t15-l05-contactes-terra",
+      "lessonRef": "content/especific/tema-15/llicons/05-contactes-terra.md",
+      "block": "specific",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Quin recobriment compleix el criteri funcional de l'aïllament de parts actives contra contactes directes?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Pintura convencional de diverses mans"
+        },
+        {
+          "key": "B",
+          "text": "Laca d'acabat sobre el metall"
+        },
+        {
+          "key": "C",
+          "text": "Aïllament que només es pot eliminar destruint-lo"
+        },
+        {
+          "key": "D",
+          "text": "Vernís com a única mesura de protecció"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "És la condició de l'apartat 3.1.",
+      "explanationsIncorrect": {
+        "A": "La pintura no és per si sola aïllament suficient.",
+        "B": "La laca és un dels productes que el text considera insuficients.",
+        "D": "El vernís sol no acredita la protecció exigida."
+      },
+      "source": "Reial decret 842/2002, de 2 d’agost. REBT, BOE-A-2002-18099. Text consolidat, darrera actualització publicada el 03/09/2025. https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099 · ITC-BT-24, 3.1",
+      "normativeReference": "ITC-BT-24, 3.1",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t15-l05-contactes-terra-q05",
+      "topic": 15,
+      "conceptId": "t15-l05-contactes-terra",
+      "lessonId": "t15-l05-contactes-terra",
+      "lessonRef": "content/especific/tema-15/llicons/05-contactes-terra.md",
+      "block": "specific",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Quina protecció mínima específica correspon a la superfície superior horitzontal fàcilment accessible d'una envolupant?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "IP2X en tots els casos"
+        },
+        {
+          "key": "B",
+          "text": "IP4X o IP XXD"
+        },
+        {
+          "key": "C",
+          "text": "IP XXB sense cap altra condició"
+        },
+        {
+          "key": "D",
+          "text": "Qualsevol IP si hi ha diferencial"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "El 3.2 eleva el requisit per a aquesta superfície.",
+      "explanationsIncorrect": {
+        "A": "No és el llindar específic de la cara superior accessible.",
+        "C": "És la regla general d'accés, no l'específica de la superfície superior.",
+        "D": "La protecció diferencial no elimina el requisit de l'envolupant."
+      },
+      "source": "Reial decret 842/2002, de 2 d’agost. REBT, BOE-A-2002-18099. Text consolidat, darrera actualització publicada el 03/09/2025. https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099 · ITC-BT-24, 3.2",
+      "normativeReference": "ITC-BT-24, 3.2",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t15-l05-contactes-terra-q06",
+      "topic": 15,
+      "conceptId": "t15-l05-contactes-terra",
+      "lessonId": "t15-l05-contactes-terra",
+      "lessonRef": "content/especific/tema-15/llicons/05-contactes-terra.md",
+      "block": "specific",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Quin paper té un diferencial de corrent diferencial assignat de 30 mA respecte dels contactes directes?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Complement d'una altra mesura de protecció"
+        },
+        {
+          "key": "B",
+          "text": "Substitut complet de l'aïllament i les barreres"
+        },
+        {
+          "key": "C",
+          "text": "Límit del corrent de servei del receptor"
+        },
+        {
+          "key": "D",
+          "text": "Protecció només si el valor és estrictament inferior a 30 mA"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "El límit inclou 30 mA i no constitueix protecció completa per si mateix.",
+      "explanationsIncorrect": {
+        "B": "El 3.5 exigeix una altra mesura dels apartats 3.1 a 3.4.",
+        "C": "Els 30 mA descriuen el corrent diferencial assignat de funcionament.",
+        "D": "El límit és inferior o igual, no només inferior."
+      },
+      "source": "Reial decret 842/2002, de 2 d’agost. REBT, BOE-A-2002-18099. Text consolidat, darrera actualització publicada el 03/09/2025. https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099 · ITC-BT-24, 3.5",
+      "normativeReference": "ITC-BT-24, 3.5",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t15-l05-contactes-terra-q07",
+      "topic": 15,
+      "conceptId": "t15-l05-contactes-terra",
+      "lessonId": "t15-l05-contactes-terra",
+      "lessonRef": "content/especific/tema-15/llicons/05-contactes-terra.md",
+      "block": "specific",
+      "difficulty": "intermediate",
+      "questionType": "normative",
+      "prompt": "Quin conjunt de conductors correspon al born principal de terra?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Fases, neutre i conductor de terra de cada càrrega"
+        },
+        {
+          "key": "B",
+          "text": "Només el conductor de terra de la presa"
+        },
+        {
+          "key": "C",
+          "text": "Terra, protecció, equipotencial principal i, si cal, terra funcional"
+        },
+        {
+          "key": "D",
+          "text": "Exclusivament les unions equipotencials locals"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Coincideix amb la relació del 3.3.",
+      "explanationsIncorrect": {
+        "A": "El born principal de terra no és un distribuïdor dels actius.",
+        "B": "S'ometen PE i unió equipotencial principal.",
+        "D": "No recull els conductors de terra i protecció ni la unió principal."
+      },
+      "source": "Reial decret 842/2002, de 2 d’agost. REBT, BOE-A-2002-18099. Text consolidat, darrera actualització publicada el 03/09/2025. https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099 · ITC-BT-18, 3.3 i 3.4",
+      "normativeReference": "ITC-BT-18, 3.3 i 3.4",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t15-l05-contactes-terra-q08",
+      "topic": 15,
+      "conceptId": "t15-l05-contactes-terra",
+      "lessonId": "t15-l05-contactes-terra",
+      "lessonRef": "content/especific/tema-15/llicons/05-contactes-terra.md",
+      "block": "specific",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "En TT, quina relació hi ha entre les masses d'un grup protegit pel mateix dispositiu i la terra de l'alimentació?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "No hi ha cap punt de l'alimentació connectat a terra"
+        },
+        {
+          "key": "B",
+          "text": "Totes les masses es connecten al punt de terra de la font mitjançant PE com a tret definitori"
+        },
+        {
+          "key": "C",
+          "text": "Cada massa del grup necessita una presa independent de les altres"
+        },
+        {
+          "key": "D",
+          "text": "Comparteixen una presa de les masses separada de la de l'alimentació"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "El grup comparteix presa mitjançant PE i l'esquema TT la separa de la font.",
+      "explanationsIncorrect": {
+        "A": "En TT hi ha un punt de l'alimentació directament a terra.",
+        "B": "Aquesta és la descripció de TN, no de TT.",
+        "C": "El 4.1.2 demana interconnexió i una mateixa presa per al grup."
+      },
+      "source": "Reial decret 842/2002, de 2 d’agost. REBT, BOE-A-2002-18099. Text consolidat, darrera actualització publicada el 03/09/2025. https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099 · ITC-BT-08, 1.2; ITC-BT-24, 4.1.2",
+      "normativeReference": "ITC-BT-08, 1.2; ITC-BT-24, 4.1.2",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t15-l05-contactes-terra-q09",
+      "topic": 15,
+      "conceptId": "t15-l05-contactes-terra",
+      "lessonId": "t15-l05-contactes-terra",
+      "lessonRef": "content/especific/tema-15/llicons/05-contactes-terra.md",
+      "block": "specific",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "En la condició TT «RA × Ia ≤ U», què inclou RA?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Resistències de la presa de terra i dels conductors de protecció de les masses"
+        },
+        {
+          "key": "B",
+          "text": "El corrent assignat del diferencial"
+        },
+        {
+          "key": "C",
+          "text": "La tensió límit convencional de contacte"
+        },
+        {
+          "key": "D",
+          "text": "Només la resistència de l'elèctrode"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "RA és la suma d'aquestes contribucions.",
+      "explanationsIncorrect": {
+        "B": "És Ia quan la protecció és diferencial, no RA.",
+        "C": "La tensió límit és U.",
+        "D": "També s'hi compten els conductors de protecció."
+      },
+      "source": "Reial decret 842/2002, de 2 d’agost. REBT, BOE-A-2002-18099. Text consolidat, darrera actualització publicada el 03/09/2025. https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099 · ITC-BT-24, 4.1.2",
+      "normativeReference": "ITC-BT-24, 4.1.2",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    },
+    {
+      "id": "t15-l05-contactes-terra-q10",
+      "topic": 15,
+      "conceptId": "t15-l05-contactes-terra",
+      "lessonId": "t15-l05-contactes-terra",
+      "lessonRef": "content/especific/tema-15/llicons/05-contactes-terra.md",
+      "block": "specific",
+      "difficulty": "advanced",
+      "questionType": "normative",
+      "prompt": "Quina comparació entre classe II i molt baixa tensió de seguretat és correcta?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Classe II: necessàriament dos aïllaments independents; MBTS: només una font de seguretat"
+        },
+        {
+          "key": "B",
+          "text": "Classe II: doble aïllament o reforçat; MBTS: condicions de tensió, font i circuit"
+        },
+        {
+          "key": "C",
+          "text": "Classe II: conductor PE duplicat; MBTS: diferencial de 30 mA"
+        },
+        {
+          "key": "D",
+          "text": "Classe II: dues cobertes visibles; MBTS: qualsevol tensió reduïda"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "Són estratègies diferents i la MBTS requereix més que una xifra de tensió.",
+      "explanationsIncorrect": {
+        "A": "El reforçat també és vàlid i la font sola no és suficient.",
+        "C": "Ni el nombre de PE ni el llindar diferencial defineixen aquestes mesures.",
+        "D": "Les capes visibles no acrediten classe II i falta la conformitat de font i circuit."
+      },
+      "source": "Reial decret 842/2002, de 2 d’agost. REBT, BOE-A-2002-18099. Text consolidat, darrera actualització publicada el 03/09/2025. https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099 · ITC-BT-24, 2 i 4.2",
+      "normativeReference": "ITC-BT-24, 2 i 4.2",
+      "verificationDate": "2026-12-16",
+      "verificationStatus": "verified",
+      "visualRefs": []
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "conceptId": "t03-l03-grups-participacio-competencies",
+  "module": 3,
+  "cards": [
+    { "id": "t03-l03-fc01", "topic": 3, "conceptId": "t03-l03-grups-participacio-competencies", "front": "Constitució del grup municipal", "back": "Escrit a l'alcalde, subscrit per tots, dins de cinc dies hàbils. Denominació no substancialment diferent de la llista. Ningú en més d'un grup.", "tags": ["grups"] },
+    { "id": "t03-l03-fc02", "topic": 3, "conceptId": "t03-l03-grups-participacio-competencies", "front": "No adscrits", "back": "Participen com a mínim al Ple, a les comissions i a Comptes. Si n'hi ha més d'un, conjuntament no superen els drets d'un grup.", "tags": ["grups"] },
+    { "id": "t03-l03-fc03", "topic": 3, "conceptId": "t03-l03-grups-participacio-competencies", "front": "Vot de la Junta de Portaveus", "back": "Vot ponderat. L'alcalde val un vot. Quòrum: un terç, mínim tres, amb l'alcalde. Majoria simple.", "tags": ["Junta de Portaveus"] },
+    { "id": "t03-l03-fc04", "topic": 3, "conceptId": "t03-l03-grups-participacio-competencies", "front": "Elecció del Defensor del Ciutadà", "back": "Quatre cinquenes parts del nombre legal. Si no, majoria absoluta a la segona votació. Cinc anys. Recomanacions: no anul·la actes. Informe abans del 31 de març.", "tags": ["Defensor"] },
+    { "id": "t03-l03-fc05", "topic": 3, "conceptId": "t03-l03-grups-participacio-competencies", "front": "Consulta popular, article 98", "back": "No finances locals. El 5 % de la població resident obliga l'alcalde a portar la iniciativa al Ple. Si la impulsa l'alcalde, cal majoria absoluta prèvia del Ple. L'autoritza el Govern de l'Estat.", "tags": ["consulta"] },
+    { "id": "t03-l03-fc06", "topic": 3, "conceptId": "t03-l03-grups-participacio-competencies", "front": "Article 71.3.d i article 15", "back": "La Junta es consulta per al debat secret. El ROM cita l'article 14, que regula esmenes. El règim de publicitat i secret és l'article 15.", "tags": ["errata interna"] },
+    { "id": "t03-l03-fc07", "topic": 3, "conceptId": "t03-l03-grups-participacio-competencies", "front": "On són les competències materials?", "back": "El ROM no les enumera. L'article 7 remet a la legislació local. La Llei 7/1985 i el Decret legislatiu 2/2003 no s'han obert per a aquesta llista.", "tags": ["competències"] }
+  ]
+}

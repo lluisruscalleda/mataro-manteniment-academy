@@ -1,0 +1,396 @@
+{
+  "conceptId": "t14-l03-potencia-energia-joule",
+  "topic": 14,
+  "questions": [
+    {
+      "id": "t14-l03-potencia-energia-joule-q01",
+      "topic": 14,
+      "lessonId": "t14-l03-potencia-energia-joule",
+      "conceptId": "t14-l03-potencia-energia-joule",
+      "lessonRef": "content/especific/tema-14/llicons/03-potencia-energia-joule.md",
+      "difficulty": "basic",
+      "questionType": "case-study",
+      "prompt": "Quina magnitud identifica una lectura de 60 J/s?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Potència"
+        },
+        {
+          "key": "B",
+          "text": "Energia acumulada"
+        },
+        {
+          "key": "C",
+          "text": "Tensió"
+        },
+        {
+          "key": "D",
+          "text": "Càrrega"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "La taxa de transferència d'energia s'expressa en watts.",
+      "explanationsIncorrect": {
+        "B": "Cal conèixer la durada per obtenir joules totals.",
+        "C": "És energia per càrrega, no per temps.",
+        "D": "S'expressa en coulombs."
+      },
+      "source": "OpenStax, College Physics 2e, §20.4 https://openstax.org/books/college-physics-2e/pages/20-4-electric-power-and-energy; NIST SP 811, cap. 4, unitats SI i prefixos https://www.nist.gov/pml/special-publication-811/nist-guide-si-chapter-4-two-classes-si-units-and-si-prefixes",
+      "normativeReference": null,
+      "verificationStatus": "Font tècnica consultada; exercici propi."
+    },
+    {
+      "id": "t14-l03-potencia-energia-joule-q02",
+      "topic": 14,
+      "lessonId": "t14-l03-potencia-energia-joule",
+      "conceptId": "t14-l03-potencia-energia-joule",
+      "lessonRef": "content/especific/tema-14/llicons/03-potencia-energia-joule.md",
+      "difficulty": "basic",
+      "questionType": "conceptual",
+      "prompt": "Quina anotació pot representar directament el consum energètic diari d'una sala?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "8 A"
+        },
+        {
+          "key": "B",
+          "text": "8 kWh"
+        },
+        {
+          "key": "C",
+          "text": "8 kW"
+        },
+        {
+          "key": "D",
+          "text": "8 kW/h"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "La potència multiplicada per temps és energia.",
+      "explanationsIncorrect": {
+        "A": "El corrent sol no fixa el consum.",
+        "C": "Això descriu potència.",
+        "D": "És un canvi de potència per temps."
+      },
+      "source": "OpenStax, College Physics 2e, §20.4 https://openstax.org/books/college-physics-2e/pages/20-4-electric-power-and-energy",
+      "normativeReference": null,
+      "verificationStatus": "Font tècnica consultada; exercici propi."
+    },
+    {
+      "id": "t14-l03-potencia-energia-joule-q03",
+      "topic": 14,
+      "lessonId": "t14-l03-potencia-energia-joule",
+      "conceptId": "t14-l03-potencia-energia-joule",
+      "lessonRef": "content/especific/tema-14/llicons/03-potencia-energia-joule.md",
+      "difficulty": "basic",
+      "questionType": "case-study",
+      "prompt": "Un receptor de CC estable absorbeix 3 A amb una caiguda de 15 V. Què indica el wattímetre ideal?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "5 W"
+        },
+        {
+          "key": "B",
+          "text": "45 W"
+        },
+        {
+          "key": "C",
+          "text": "18 W"
+        },
+        {
+          "key": "D",
+          "text": "0,2 W"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "El producte de tensió i corrent és 45 W.",
+      "explanationsIncorrect": {
+        "A": "15/3 dona una resistència en ohms.",
+        "C": "No es poden sumar volts i amperes.",
+        "D": "3/15 dona una conductància en siemens."
+      },
+      "source": "OpenStax, College Physics 2e, §20.4 https://openstax.org/books/college-physics-2e/pages/20-4-electric-power-and-energy",
+      "normativeReference": null,
+      "verificationStatus": "Font tècnica consultada; exercici propi."
+    },
+    {
+      "id": "t14-l03-potencia-energia-joule-q04",
+      "topic": 14,
+      "lessonId": "t14-l03-potencia-energia-joule",
+      "conceptId": "t14-l03-potencia-energia-joule",
+      "lessonRef": "content/especific/tema-14/llicons/03-potencia-energia-joule.md",
+      "difficulty": "intermediate",
+      "questionType": "case-study",
+      "prompt": "Quina energia consumeix una bomba virtual de 750 W constants durant 40 min?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "0,3 kWh"
+        },
+        {
+          "key": "B",
+          "text": "500 kWh"
+        },
+        {
+          "key": "C",
+          "text": "30 kWh"
+        },
+        {
+          "key": "D",
+          "text": "0,5 kWh"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "0,75 kW durant dos terços d'hora donen mig kWh.",
+      "explanationsIncorrect": {
+        "A": "40 min no són 0,40 h.",
+        "B": "El valor 500 s'obté en Wh.",
+        "C": "S'han emprat minuts com si fossin hores."
+      },
+      "source": "OpenStax, College Physics 2e, §20.4 https://openstax.org/books/college-physics-2e/pages/20-4-electric-power-and-energy",
+      "normativeReference": null,
+      "verificationStatus": "Font tècnica consultada; exercici propi."
+    },
+    {
+      "id": "t14-l03-potencia-energia-joule-q05",
+      "topic": 14,
+      "lessonId": "t14-l03-potencia-energia-joule",
+      "conceptId": "t14-l03-potencia-energia-joule",
+      "lessonRef": "content/especific/tema-14/llicons/03-potencia-energia-joule.md",
+      "difficulty": "intermediate",
+      "questionType": "case-study",
+      "prompt": "Un comptador sense reinici passa de 1.245,8 a 1.248,2 kWh en 3 h. Quina és la potència mitjana?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "2,4 kW"
+        },
+        {
+          "key": "B",
+          "text": "416,07 kW aproximadament"
+        },
+        {
+          "key": "C",
+          "text": "0,8 kW"
+        },
+        {
+          "key": "D",
+          "text": "7,2 kW"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "La diferència és 2,4 kWh i cal dividir per 3 h.",
+      "explanationsIncorrect": {
+        "A": "La diferència de lectures és energia, no la mitjana.",
+        "B": "S'ha fet servir la lectura final sencera.",
+        "D": "La durada divideix l'energia."
+      },
+      "source": "OpenStax, College Physics 2e, §20.4 https://openstax.org/books/college-physics-2e/pages/20-4-electric-power-and-energy",
+      "normativeReference": null,
+      "verificationStatus": "Font tècnica consultada; exercici propi."
+    },
+    {
+      "id": "t14-l03-potencia-energia-joule-q06",
+      "topic": 14,
+      "lessonId": "t14-l03-potencia-energia-joule",
+      "conceptId": "t14-l03-potencia-energia-joule",
+      "lessonRef": "content/especific/tema-14/llicons/03-potencia-energia-joule.md",
+      "difficulty": "intermediate",
+      "questionType": "case-study",
+      "prompt": "Sobre un resistor de 8 Ω es manté una tensió contínua de 16 V. Quina potència dissipa?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "2 W"
+        },
+        {
+          "key": "B",
+          "text": "128 W"
+        },
+        {
+          "key": "C",
+          "text": "32 W"
+        },
+        {
+          "key": "D",
+          "text": "4 W"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "16²/8 = 32 W.",
+      "explanationsIncorrect": {
+        "A": "16/8 dona 2 A, no watts.",
+        "B": "Multiplicar volts per ohms no dona potència.",
+        "D": "Falta multiplicar el quadrat dels 2 A per R."
+      },
+      "source": "OpenStax, College Physics 2e, §20.4 https://openstax.org/books/college-physics-2e/pages/20-4-electric-power-and-energy",
+      "normativeReference": null,
+      "verificationStatus": "Font tècnica consultada; exercici propi."
+    },
+    {
+      "id": "t14-l03-potencia-energia-joule-q07",
+      "topic": 14,
+      "lessonId": "t14-l03-potencia-energia-joule",
+      "conceptId": "t14-l03-potencia-energia-joule",
+      "lessonRef": "content/especific/tema-14/llicons/03-potencia-energia-joule.md",
+      "difficulty": "intermediate",
+      "questionType": "case-study",
+      "prompt": "Quina energia tèrmica es produeix en 10 Ω a 0,5 A constants durant 20 s?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "50 J"
+        },
+        {
+          "key": "B",
+          "text": "2,5 J"
+        },
+        {
+          "key": "C",
+          "text": "500 J"
+        },
+        {
+          "key": "D",
+          "text": "100 J"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "0,5² · 10 · 20 dona 50 J.",
+      "explanationsIncorrect": {
+        "B": "És el valor de la potència en watts.",
+        "C": "S'ha elevat també la resistència al quadrat.",
+        "D": "Falta elevar el corrent al quadrat."
+      },
+      "source": "OpenStax, College Physics 2e, §20.4 https://openstax.org/books/college-physics-2e/pages/20-4-electric-power-and-energy",
+      "normativeReference": null,
+      "verificationStatus": "Font tècnica consultada; exercici propi."
+    },
+    {
+      "id": "t14-l03-potencia-energia-joule-q08",
+      "topic": 14,
+      "lessonId": "t14-l03-potencia-energia-joule",
+      "conceptId": "t14-l03-potencia-energia-joule",
+      "lessonRef": "content/especific/tema-14/llicons/03-potencia-energia-joule.md",
+      "difficulty": "advanced",
+      "questionType": "conceptual",
+      "prompt": "Es duplica R en dos models diferents: un manté I i l'altre manté U. Com varia P respectivament?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Es redueix a la meitat en tots dos"
+        },
+        {
+          "key": "B",
+          "text": "Es quadruplica i es redueix a un quart"
+        },
+        {
+          "key": "C",
+          "text": "Es duplica en tots dos"
+        },
+        {
+          "key": "D",
+          "text": "Es duplica i es redueix a la meitat"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Amb I fixa, P és proporcional a R; amb U fixa és inversament proporcional.",
+      "explanationsIncorrect": {
+        "A": "En el primer model el corrent no disminueix.",
+        "B": "El quadrat correspon a I o U, no a R.",
+        "C": "En el segon model també varia I."
+      },
+      "source": "OpenStax, College Physics 2e, §20.4 https://openstax.org/books/college-physics-2e/pages/20-4-electric-power-and-energy",
+      "normativeReference": null,
+      "verificationStatus": "Font tècnica consultada; exercici propi."
+    },
+    {
+      "id": "t14-l03-potencia-energia-joule-q09",
+      "topic": 14,
+      "lessonId": "t14-l03-potencia-energia-joule",
+      "conceptId": "t14-l03-potencia-energia-joule",
+      "lessonRef": "content/especific/tema-14/llicons/03-potencia-energia-joule.md",
+      "difficulty": "advanced",
+      "questionType": "case-study",
+      "prompt": "Un control virtual alterna 2 kW durant 10 min i repòs de 20 min a 0 W. Quin consum hi ha en tres cicles complets?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "3 kWh"
+        },
+        {
+          "key": "B",
+          "text": "2 kWh"
+        },
+        {
+          "key": "C",
+          "text": "1 kWh"
+        },
+        {
+          "key": "D",
+          "text": "0,333 kWh aproximadament"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "El temps actiu acumulat és de mitja hora.",
+      "explanationsIncorrect": {
+        "A": "S'ha suposat activitat contínua durant 90 min.",
+        "B": "Correspon a una hora activa, el doble de la real.",
+        "D": "És el consum d'un únic cicle."
+      },
+      "source": "OpenStax, College Physics 2e, §20.4 https://openstax.org/books/college-physics-2e/pages/20-4-electric-power-and-energy",
+      "normativeReference": null,
+      "verificationStatus": "Font tècnica consultada; exercici propi."
+    },
+    {
+      "id": "t14-l03-potencia-energia-joule-q10",
+      "topic": 14,
+      "lessonId": "t14-l03-potencia-energia-joule",
+      "conceptId": "t14-l03-potencia-energia-joule",
+      "lessonRef": "content/especific/tema-14/llicons/03-potencia-energia-joule.md",
+      "difficulty": "advanced",
+      "questionType": "case-study",
+      "prompt": "Per un resistor de 4 Ω circulen 0 A la meitat del temps i 4 A l'altra meitat. Quina potència mitjana dissipa?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "8 W"
+        },
+        {
+          "key": "B",
+          "text": "32 W"
+        },
+        {
+          "key": "C",
+          "text": "16 W"
+        },
+        {
+          "key": "D",
+          "text": "64 W"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "La mitjana temporal de 0 W i 64 W és 32 W.",
+      "explanationsIncorrect": {
+        "A": "La mitjana dels quadrats és 8 A²; falta R.",
+        "C": "S'ha elevat al quadrat la mitjana dels corrents.",
+        "D": "Només és la potència durant el tram actiu."
+      },
+      "source": "OpenStax, College Physics 2e, §20.4 https://openstax.org/books/college-physics-2e/pages/20-4-electric-power-and-energy",
+      "normativeReference": null,
+      "verificationStatus": "Font tècnica consultada; exercici propi."
+    }
+  ]
+}

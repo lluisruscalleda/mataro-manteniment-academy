@@ -1,0 +1,61 @@
+{
+  "conceptId": "t17-l04-ordre-coordinacio",
+  "topic": 17,
+  "cards": [
+    {
+      "id": "t17-l04-fc01",
+      "topic": 17,
+      "lessonId": "t17-l04-ordre-coordinacio",
+      "front": "Què separa l’OT de l’autorització preventiva?",
+      "back": "L’OT organitza l’encàrrec; l’autorització per a treballs concrets amb risc elèctric correspon a l’empresari.",
+      "tags": [
+        "tema-17",
+        "ordre-coordinacio"
+      ]
+    },
+    {
+      "id": "t17-l04-fc02",
+      "topic": 17,
+      "lessonId": "t17-l04-ordre-coordinacio",
+      "front": "Què afegeix la qualificació a l’autorització?",
+      "back": "Coneixement especialitzat per formació acreditada o per experiència certificada d’almenys dos anys.",
+      "tags": [
+        "tema-17",
+        "ordre-coordinacio"
+      ]
+    },
+    {
+      "id": "t17-l04-fc03",
+      "topic": 17,
+      "lessonId": "t17-l04-ordre-coordinacio",
+      "front": "Qui rep les instruccions de l’art. 8 del RD 171/2004?",
+      "back": "Els altres empresaris concurrents, quan també hi treballa personal de l’empresari titular.",
+      "tags": [
+        "tema-17",
+        "ordre-coordinacio"
+      ]
+    },
+    {
+      "id": "t17-l04-fc04",
+      "topic": 17,
+      "lessonId": "t17-l04-ordre-coordinacio",
+      "front": "Què exigeix un canvi de riscos rellevant entre concurrents?",
+      "back": "Actualitzar l’intercanvi preventiu i incorporar-lo a l’avaluació i la planificació.",
+      "tags": [
+        "tema-17",
+        "ordre-coordinacio"
+      ]
+    },
+    {
+      "id": "t17-l04-fc05",
+      "topic": 17,
+      "lessonId": "t17-l04-ordre-coordinacio",
+      "front": "Quin registre manté actualitzat l’empresa segons la ITC-BT-03, 7.h?",
+      "back": "El de les instal·lacions executades o mantingudes.",
+      "tags": [
+        "tema-17",
+        "ordre-coordinacio"
+      ]
+    }
+  ]
+}

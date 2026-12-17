@@ -1,0 +1,417 @@
+{
+  "conceptId": "t13-l02-barris",
+  "topic": 13,
+  "questions": [
+    {
+      "id": "t13-l02-barris-q01",
+      "topic": 13,
+      "lessonId": "t13-l02-barris",
+      "conceptId": "t13-l02-barris",
+      "lessonRef": "content/especific/tema-13/llicons/02-barris.md",
+      "difficulty": "basic",
+      "questionType": "conceptual",
+      "prompt": "Quantes entitats de barri conté el SHP descarregat?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "13"
+        },
+        {
+          "key": "B",
+          "text": "12"
+        },
+        {
+          "key": "C",
+          "text": "11"
+        },
+        {
+          "key": "D",
+          "text": "10"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "És el recompte de registres de NOM_BARRIS.",
+      "explanationsIncorrect": {
+        "A": "Les zones de transport de l’estudi no són polígons de barri.",
+        "B": "Separar El Palau i Escorxador afegiria una entitat inexistent a la capa.",
+        "D": "Faltaria una geometria de les onze publicades."
+      },
+      "source": "Límit dels barris de Mataró (BAR) · Pla de mobilitat urbana sostenible. Estudi ambiental estratègic (PMU) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "t13-l02-barris-q02",
+      "topic": 13,
+      "lessonId": "t13-l02-barris",
+      "conceptId": "t13-l02-barris",
+      "lessonRef": "content/especific/tema-13/llicons/02-barris.md",
+      "difficulty": "basic",
+      "questionType": "conceptual",
+      "prompt": "Quin nom correspon a una sola entitat de la capa?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Cerdanyola Sud"
+        },
+        {
+          "key": "B",
+          "text": "El Palau-Escorxador"
+        },
+        {
+          "key": "C",
+          "text": "Escorxador"
+        },
+        {
+          "key": "D",
+          "text": "Cerdanyola Nord"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "El fitxer el tracta com un únic barri.",
+      "explanationsIncorrect": {
+        "A": "És una divisió descriptiva, no un polígon propi.",
+        "C": "Forma part d’una denominació conjunta.",
+        "D": "El pla parla de sectors, la capa registra Cerdanyola."
+      },
+      "source": "Límit dels barris de Mataró (BAR) · Pla de mobilitat urbana sostenible. Estudi ambiental estratègic (PMU) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "t13-l02-barris-q03",
+      "topic": 13,
+      "lessonId": "t13-l02-barris",
+      "conceptId": "t13-l02-barris",
+      "lessonRef": "content/especific/tema-13/llicons/02-barris.md",
+      "difficulty": "basic",
+      "questionType": "conceptual",
+      "prompt": "Quin grup situa el pla al sector occidental?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Pla d’en Boet, Peramàs i Els Molins"
+        },
+        {
+          "key": "B",
+          "text": "Cerdanyola, Peramàs i La Llàntia"
+        },
+        {
+          "key": "C",
+          "text": "Centre, Cirera i Eixample"
+        },
+        {
+          "key": "D",
+          "text": "Els Molins, Vista Alegre i Rocafonda"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "És l’agrupació occidental de la lectura urbana.",
+      "explanationsIncorrect": {
+        "A": "Inclou el Pla i un barri del grup nord.",
+        "C": "Barreja nucli, interior i expansió.",
+        "D": "El pla situa aquest grup al nord."
+      },
+      "source": "Límit dels barris de Mataró (BAR) · Pla de mobilitat urbana sostenible. Estudi ambiental estratègic (PMU) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "t13-l02-barris-q04",
+      "topic": 13,
+      "lessonId": "t13-l02-barris",
+      "conceptId": "t13-l02-barris",
+      "lessonRef": "content/especific/tema-13/llicons/02-barris.md",
+      "difficulty": "intermediate",
+      "questionType": "conceptual",
+      "prompt": "Què explica la trama menys regular dels barris al voltant de la plana?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "L’adaptació al relleu més accidentat"
+        },
+        {
+          "key": "B",
+          "text": "La separació dels codis postals"
+        },
+        {
+          "key": "C",
+          "text": "L’ordre alfabètic del nomenclàtor"
+        },
+        {
+          "key": "D",
+          "text": "La divisió en zones de transport"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "L’orografia condiciona també els accessos.",
+      "explanationsIncorrect": {
+        "B": "La delimitació postal no és l’explicació del pla.",
+        "C": "Ordena noms, no explica la forma urbana.",
+        "D": "És una zonificació d’estudi, no una causa del relleu."
+      },
+      "source": "Límit dels barris de Mataró (BAR) · Pla de mobilitat urbana sostenible. Estudi ambiental estratègic (PMU) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "t13-l02-barris-q05",
+      "topic": 13,
+      "lessonId": "t13-l02-barris",
+      "conceptId": "t13-l02-barris",
+      "lessonRef": "content/especific/tema-13/llicons/02-barris.md",
+      "difficulty": "intermediate",
+      "questionType": "conceptual",
+      "prompt": "Quin és el resultat complet del filtre espacial per a «Biblioteca Pública Pompeu Fabra»?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "El Palau-Escorxador"
+        },
+        {
+          "key": "B",
+          "text": "Cirera"
+        },
+        {
+          "key": "C",
+          "text": "Peramàs"
+        },
+        {
+          "key": "D",
+          "text": "Centre"
+        }
+      ],
+      "correctOption": "C",
+      "explanationCorrect": "Biblioteca Pública Pompeu Fabra: el punt és dins de Peramàs. És un resultat espacial, no una adscripció de servei.",
+      "explanationsIncorrect": {
+        "A": "Biblioteca Pública Antoni Comas: el punt és dins de El Palau-Escorxador. És un resultat espacial, no una adscripció de servei.",
+        "B": "Centre Cívic Cirera: el punt és dins de Cirera. És un resultat espacial, no una adscripció de servei.",
+        "D": "Ajuntament de Mataró: el punt és dins de Centre. És un resultat espacial, no una adscripció de servei."
+      },
+      "source": "Equipaments · DS_EQUIP01 (EQU) · Límit dels barris de Mataró (BAR) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified",
+      "territoryIds": [
+        "e59b18e69cd2a",
+        "e62602a375ce6",
+        "e0d400d02b084",
+        "ed0f04c76530c"
+      ],
+      "relation": "zone"
+    },
+    {
+      "id": "t13-l02-barris-q06",
+      "topic": 13,
+      "lessonId": "t13-l02-barris",
+      "conceptId": "t13-l02-barris",
+      "lessonRef": "content/especific/tema-13/llicons/02-barris.md",
+      "difficulty": "intermediate",
+      "questionType": "conceptual",
+      "prompt": "Amb la categoria «Educació» i el filtre de barri «Cerdanyola», quin dels quatre registres trobaràs a l’atles?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Biblioteca Pública Antoni Comas"
+        },
+        {
+          "key": "B",
+          "text": "Escola Angeleta Ferrer"
+        },
+        {
+          "key": "C",
+          "text": "Ajuntament de Mataró"
+        },
+        {
+          "key": "D",
+          "text": "Escola Camí del Cros"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "Escola Camí del Cros: el punt és dins de Cerdanyola. És un resultat espacial, no una adscripció de servei.",
+      "explanationsIncorrect": {
+        "A": "Biblioteca Pública Antoni Comas: el punt és dins de El Palau-Escorxador. És un resultat espacial, no una adscripció de servei.",
+        "B": "Escola Angeleta Ferrer: el punt és dins de Eixample. És un resultat espacial, no una adscripció de servei.",
+        "C": "Ajuntament de Mataró: el punt és dins de Centre. És un resultat espacial, no una adscripció de servei."
+      },
+      "source": "Equipaments · DS_EQUIP01 (EQU) · Límit dels barris de Mataró (BAR) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified",
+      "territoryIds": [
+        "e0336f26577c5",
+        "e62602a375ce6",
+        "e755e0123a9fd",
+        "e0d400d02b084"
+      ],
+      "relation": "inside"
+    },
+    {
+      "id": "t13-l02-barris-q07",
+      "topic": 13,
+      "lessonId": "t13-l02-barris",
+      "conceptId": "t13-l02-barris",
+      "lessonRef": "content/especific/tema-13/llicons/02-barris.md",
+      "difficulty": "intermediate",
+      "questionType": "case-study",
+      "prompt": "Quin és el resultat complet del filtre espacial per a «Centre Cívic Pla d'en Boet»?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Eixample"
+        },
+        {
+          "key": "B",
+          "text": "Cerdanyola"
+        },
+        {
+          "key": "C",
+          "text": "Pla d'en Boet"
+        },
+        {
+          "key": "D",
+          "text": "Els Molins"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "Centre Cívic Pla d'en Boet: el punt és dins de Eixample. És un resultat espacial, no una adscripció de servei.",
+      "explanationsIncorrect": {
+        "B": "Escola Camí del Cros: el punt és dins de Cerdanyola. És un resultat espacial, no una adscripció de servei.",
+        "C": "Camp Municipal de Futbol Pla d'en Boet: el punt és dins de Pla d'en Boet. És un resultat espacial, no una adscripció de servei.",
+        "D": "Centre Cívic Molins: el punt és dins de Els Molins. És un resultat espacial, no una adscripció de servei."
+      },
+      "source": "Equipaments · DS_EQUIP01 (EQU) · Límit dels barris de Mataró (BAR) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified",
+      "territoryIds": [
+        "ec2672932d172",
+        "e5dae51eb6781",
+        "ecdba5bf02144",
+        "e0336f26577c5"
+      ],
+      "relation": "zone"
+    },
+    {
+      "id": "t13-l02-barris-q08",
+      "topic": 13,
+      "lessonId": "t13-l02-barris",
+      "conceptId": "t13-l02-barris",
+      "lessonRef": "content/especific/tema-13/llicons/02-barris.md",
+      "difficulty": "advanced",
+      "questionType": "case-study",
+      "prompt": "Un punt del directori cau a l’Eixample però la denominació del centre diu Pla d’en Boet. Com ho registres?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Moc el punt fins al barri homònim"
+        },
+        {
+          "key": "B",
+          "text": "Nom original i intersecció en camps diferents"
+        },
+        {
+          "key": "C",
+          "text": "Canvio el límit del barri"
+        },
+        {
+          "key": "D",
+          "text": "Canvio el nom pel polígon"
+        }
+      ],
+      "correctOption": "B",
+      "explanationCorrect": "Descriuen el servei i la geometria respectivament.",
+      "explanationsIncorrect": {
+        "A": "Seria una coordenada inventada.",
+        "C": "Una fitxa no modifica la capa oficial.",
+        "D": "Es perdria la denominació publicada."
+      },
+      "source": "Límit dels barris de Mataró (BAR) · Equipaments · DS_EQUIP01 (EQU) · Carrers · DS_CARRER01 (VIA) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "t13-l02-barris-q09",
+      "topic": 13,
+      "lessonId": "t13-l02-barris",
+      "conceptId": "t13-l02-barris",
+      "lessonRef": "content/especific/tema-13/llicons/02-barris.md",
+      "difficulty": "advanced",
+      "questionType": "case-study",
+      "prompt": "Què permet superposar el SHP en metres i el directori en graus?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Interpretar els metres directament com graus"
+        },
+        {
+          "key": "B",
+          "text": "Intercanviar latitud i longitud sense projectar"
+        },
+        {
+          "key": "C",
+          "text": "Reanomenar les columnes X i Y"
+        },
+        {
+          "key": "D",
+          "text": "Transformar les coordenades respectant els sistemes d’origen"
+        }
+      ],
+      "correctOption": "D",
+      "explanationCorrect": "L’importador transforma EPSG:25831 en coordenades geogràfiques.",
+      "explanationsIncorrect": {
+        "A": "Són sistemes incompatibles sense transformació.",
+        "B": "Canvia l’ordre però no resol les unitats.",
+        "C": "Canviar noms no canvia les unitats."
+      },
+      "source": "Límit dels barris de Mataró (BAR) · Equipaments · DS_EQUIP01 (EQU) · Carrers · DS_CARRER01 (VIA) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "t13-l02-barris-q10",
+      "topic": 13,
+      "lessonId": "t13-l02-barris",
+      "conceptId": "t13-l02-barris",
+      "lessonRef": "content/especific/tema-13/llicons/02-barris.md",
+      "difficulty": "advanced",
+      "questionType": "case-study",
+      "prompt": "Una via apareix amb més d’un barri. Què s’ha comprovat?",
+      "codeSnippet": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Hi ha fragments de línia en contacte amb diversos polígons"
+        },
+        {
+          "key": "B",
+          "text": "La brigada assignada és compartida"
+        },
+        {
+          "key": "C",
+          "text": "Cada portal pertany a tots els barris"
+        },
+        {
+          "key": "D",
+          "text": "És un error que exigeix dividir la via en nous codis"
+        }
+      ],
+      "correctOption": "A",
+      "explanationCorrect": "La selecció considera la longitud d’intersecció.",
+      "explanationsIncorrect": {
+        "B": "La intersecció no acredita l’organització del treball.",
+        "C": "La geometria de via no descriu cada porta.",
+        "D": "Un codi pot conservar diversos trams."
+      },
+      "source": "Límit dels barris de Mataró (BAR) · Equipaments · DS_EQUIP01 (EQU) · Carrers · DS_CARRER01 (VIA) · 16/12/2026",
+      "normativeReference": null,
+      "verificationStatus": "verified"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "conceptId": "t17-l01-pla-inspeccions",
+  "topic": 17,
+  "cards": [
+    {
+      "id": "t17-l01-fc01",
+      "topic": 17,
+      "lessonId": "t17-l01-pla-inspeccions",
+      "front": "Què origina un correctiu?",
+      "back": "Un defecte ja detectat, fins i tot si la reparació es programa per a més endavant.",
+      "tags": [
+        "tema-17",
+        "pla-inspeccions"
+      ]
+    },
+    {
+      "id": "t17-l01-fc02",
+      "topic": 17,
+      "lessonId": "t17-l01-pla-inspeccions",
+      "front": "Què annexa l’empresa al certificat segons l’art. 19?",
+      "back": "Instruccions d’ús i manteniment amb esquema unifilar, característiques fonamentals i croquis del traçat.",
+      "tags": [
+        "tema-17",
+        "pla-inspeccions"
+      ]
+    },
+    {
+      "id": "t17-l01-fc03",
+      "topic": 17,
+      "lessonId": "t17-l01-pla-inspeccions",
+      "front": "Qui fa la inspecció reglamentària de la ITC-BT-05?",
+      "back": "Un organisme de control acreditat per a aquest camp, diferent de la verificació prèvia de l’instal·lador.",
+      "tags": [
+        "tema-17",
+        "pla-inspeccions"
+      ]
+    },
+    {
+      "id": "t17-l01-fc04",
+      "topic": 17,
+      "lessonId": "t17-l01-pla-inspeccions",
+      "front": "Quin exterior supera el llindar del punt 4.1.g?",
+      "back": "El de més de 5 kW instal·lats. Exactament 5 kW no el supera.",
+      "tags": [
+        "tema-17",
+        "pla-inspeccions"
+      ]
+    },
+    {
+      "id": "t17-l01-fc05",
+      "topic": 17,
+      "lessonId": "t17-l01-pla-inspeccions",
+      "front": "Quan pot un lleu condicionar la inspecció?",
+      "back": "Quan procedeix d’una inspecció anterior i continua sense corregir-se.",
+      "tags": [
+        "tema-17",
+        "pla-inspeccions"
+      ]
+    }
+  ]
+}

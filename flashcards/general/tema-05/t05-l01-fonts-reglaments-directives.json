@@ -1,0 +1,13 @@
+{
+  "conceptId": "t05-l01-fonts-reglaments-directives",
+  "topic": 5,
+  "cards": [
+    { "id": "t05-l01-fc01", "topic": 5, "lessonId": "t05-l01-fonts-reglaments-directives", "front": "Article 288: cinc actes", "back": "Reglament, directiva, decisió, recomanació i dictamen.", "tags": ["fonts"] },
+    { "id": "t05-l01-fc02", "topic": 5, "lessonId": "t05-l01-fonts-reglaments-directives", "front": "Reglament", "back": "Abast general. Obligatori en tots els elements. Directament aplicable a cada Estat membre.", "tags": ["reglament"] },
+    { "id": "t05-l01-fc03", "topic": 5, "lessonId": "t05-l01-fonts-reglaments-directives", "front": "Directiva", "back": "Obliga l'Estat quant al resultat. La forma i els mitjans són nacionals.", "tags": ["directiva"] },
+    { "id": "t05-l01-fc04", "topic": 5, "lessonId": "t05-l01-fonts-reglaments-directives", "front": "Recomanació i dictamen", "back": "No vinculen.", "tags": ["recomanació"] },
+    { "id": "t05-l01-fc05", "topic": 5, "lessonId": "t05-l01-fonts-reglaments-directives", "front": "Procediment legislatiu ordinari", "back": "Articles 289 i 294. Parlament i Consell, a proposta de la Comissió. No es diu codecisió.", "tags": ["procediment"] },
+    { "id": "t05-l01-fc06", "topic": 5, "lessonId": "t05-l01-fonts-reglaments-directives", "front": "Terminis de l'article 294", "back": "Tres mesos i sis setmanes. Ampliables, com a màxim, un mes i dues setmanes.", "tags": ["terminis"] },
+    { "id": "t05-l01-fc07", "topic": 5, "lessonId": "t05-l01-fonts-reglaments-directives", "front": "Acte delegat", "back": "Article 290. No legislatiu, d'abast general, només elements no essencials. Al títol: delegat o delegada.", "tags": ["delegació"] }
+  ]
+}
